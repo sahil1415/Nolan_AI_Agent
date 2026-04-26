@@ -6,10 +6,7 @@ from google.genai import types
 
 from nolan_agent import root_agent
 
-# ==========================
 # SESSION SERVICE
-# ==========================
-
 session_service = InMemorySessionService()
 
 runner = Runner(
@@ -18,10 +15,7 @@ runner = Runner(
     session_service=session_service
 )
 
-# ==========================
 # MAIN LOOP
-# ==========================
-
 async def main():
 
     session = await session_service.create_session(
@@ -57,8 +51,5 @@ async def main():
 
         print()
 
-# ==========================
 # START
-# ==========================
-
 asyncio.run(main())

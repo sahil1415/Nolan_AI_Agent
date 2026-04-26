@@ -2,18 +2,12 @@ import os
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-# ==========================
 # BASE PATH
-# ==========================
-
 BASE_DIR = os.path.dirname(
     os.path.dirname(__file__)
 )
 
-# ==========================
 # VECTOR DB PATHS
-# ==========================
-
 MOVIE_DB_PATH = os.path.join(
     BASE_DIR,
     "vector_db",
@@ -32,18 +26,12 @@ KAGGLE_DB_PATH = os.path.join(
     "kaggle_db"
 )
 
-# ==========================
 # LOAD MODEL
-# ==========================
-
 model = SentenceTransformer(
     "sentence-transformers/all-MiniLM-L6-v2"
 )
 
-# ==========================
 # LOAD DATABASES
-# ==========================
-
 movie_client = chromadb.PersistentClient(
     path=MOVIE_DB_PATH
 )
@@ -64,10 +52,7 @@ kaggle_collection = kaggle_client.get_collection(
     "kaggle_movies_tv"
 )
 
-# ==========================
 # UNIFIED SEARCH
-# ==========================
-
 def unified_search(query, top_k=5):
 
     query_embedding = model.encode(query).tolist()

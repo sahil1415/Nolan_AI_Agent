@@ -7,10 +7,7 @@ def rank_recommendations(results, mood_data, preferences):
 
     preferred_genres = preferences.get("genres", [])
 
-    # ==========================
     # LOOP THROUGH ALL SOURCES
-    # ==========================
-
     for source_name, source_results in results.items():
 
         docs = source_results.get("documents", [[]])[0]
@@ -26,29 +23,21 @@ def rank_recommendations(results, mood_data, preferences):
 
             rating = float(meta.get("rating", 0))
 
-            # ==========================
             # MOOD MATCH
-            # ==========================
-
             if mood in text:
                 score += 30
 
             if intent in text:
                 score += 20
 
-            # ==========================
             # GENRE MATCH
-            # ==========================
 
             for genre in preferred_genres:
 
                 if genre in text:
                     score += 25
 
-            # ==========================
             # RATING BONUS
-            # ==========================
-
             score += rating * 5
 
             ranked.append({
@@ -58,10 +47,7 @@ def rank_recommendations(results, mood_data, preferences):
                 "metadata": meta
             })
 
-    # ==========================
     # SORT
-    # ==========================
-
     ranked = sorted(
         ranked,
         key=lambda x: x["score"],

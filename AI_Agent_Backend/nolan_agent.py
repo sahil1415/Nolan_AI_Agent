@@ -1,16 +1,10 @@
 import os
 from dotenv import load_dotenv
 
-# ==========================
 # LOAD ENV VARIABLES
-# ==========================
-
 load_dotenv()
 
-# ==========================
 # IMPORTS
-# ==========================
-
 from google.adk.agents.llm_agent import Agent
 
 from agent.recommendation_pipeline import (
@@ -21,9 +15,7 @@ from tools.personalized_summary_tool import (
     generate_personalized_summary
 )
 
-# ==========================
 # TOOL FUNCTION
-# ==========================
 
 def recommendation_tool(user_query: str) -> str:
 
@@ -47,15 +39,25 @@ def recommendation_tool(user_query: str) -> str:
             or "Unknown"
         )
 
+        # overview = metadata.get(
+        #     "overview",
+        #     "No summary available."
+        # )
+        # summary = generate_personalized_summary(
+        #     title,
+        #     overview,
+        #     user_query
+        # )
         overview = metadata.get(
             "overview",
             "No summary available."
         )
-        summary = generate_personalized_summary(
-            title,
-            overview,
-            user_query
-        )
+
+        if overview and len(overview) > 180:
+            summary = overview[:180] + "..."
+        else:
+            summary = overview or "No summary available."
+        
         formatted_response.append(
             f"""
 {title}
@@ -70,13 +72,9 @@ Summary:
 
     return "\n".join(formatted_response)
 
-# ==========================
 # ROOT AGENT
-# ==========================
-
 root_agent = Agent(
     model="gemini-2.5-flash",
-    # model="openai/gpt-oss-120b",
 
     name="nolan_agent",
 
@@ -134,7 +132,7 @@ Summary: A mysterious island where guests experience their deepest fantasies, th
 Fantasy Ireland
 Release Date: 2020-10-01
 Rating: 7.0
-Summary: A scenic exploration of Ireland’s folklore, myths, and magical landscapes.
+Summary: A scenic exploration of Ireland's folklore, myths, and magical landscapes.
 
 -----------------------------------
 """,

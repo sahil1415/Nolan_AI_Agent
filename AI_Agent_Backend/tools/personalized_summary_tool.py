@@ -2,24 +2,15 @@ import os
 from dotenv import load_dotenv
 from google import genai
 
-# ==========================
 # LOAD ENV VARIABLES
-# ==========================
-
 load_dotenv()
 
-# ==========================
 # GEMINI CLIENT
-# ==========================
-
 client = genai.Client(
     api_key=os.getenv("GOOGLE_API_KEY")
 )
 
-# ==========================
 # PERSONALIZED SUMMARY
-# ==========================
-
 def generate_personalized_summary(
     title,
     overview,

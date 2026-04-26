@@ -2,28 +2,19 @@ import pandas as pd
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-# ==========================
 # LOAD KAGGLE DATA
-# ==========================
-
 CSV_PATH = "AI_Agent_Backend/data/kaggle/TMDB_Movies_TV.csv"
 
 df = pd.read_csv(CSV_PATH)
 
 print(f"Rows Loaded: {len(df)}")
 
-# ==========================
 # LOAD EMBEDDING MODEL
-# ==========================
-
 model = SentenceTransformer(
     "sentence-transformers/all-MiniLM-L6-v2"
 )
 
-# ==========================
 # CREATE VECTOR DB
-# ==========================
-
 client = chromadb.PersistentClient(
     path="AI_Agent_Backend/vector_db/kaggle_db"
 )
@@ -32,16 +23,10 @@ collection = client.get_or_create_collection(
     name="kaggle_movies_tv"
 )
 
-# ==========================
 # OPTIONAL CLEANING
-# ==========================
-
 df = df.fillna("")
 
-# ==========================
 # CREATE EMBEDDINGS
-# ==========================
-
 for index, row in df.iterrows():
 
     try:

@@ -3,7 +3,7 @@ async function sendMessage() {
     const input = document.getElementById("userInput");
     const chatBox = document.getElementById("chatBox");
 
-    const query = input.value;
+    const query = input.value.trim();
 
     if (!query) return;
 
@@ -48,26 +48,36 @@ async function sendMessage() {
 
         let cleanResponse = data.response;
 
-        // Remove markdown stars
+        // Clean formatting
         cleanResponse = cleanResponse.replace(/\*\*/g, "");
-
-        // Convert bullet points nicely
         cleanResponse = cleanResponse.replace(/\* /g, "• ");
-
-        // Paragraph spacing
         cleanResponse = cleanResponse.replace(/\n\n/g, "<br><br>");
         cleanResponse = cleanResponse.replace(/\n/g, "<br>");
 
-        // Render cleaned response
         agentDiv.innerHTML = cleanResponse;
 
     } catch (error) {
 
-        agentDiv.innerHTML =
-            "Failed to connect to backend.";
+        agentDiv.innerHTML = "Failed to connect to backend.";
 
         console.error(error);
     }
 
     chatBox.scrollTop = chatBox.scrollHeight;
 }
+
+
+// ENTER TO SEND
+
+document.getElementById("userInput").addEventListener(
+    "keydown",
+    function(event) {
+
+        if (event.key === "Enter" && !event.shiftKey) {
+
+            event.preventDefault();
+
+            sendMessage();
+        }
+    }
+);

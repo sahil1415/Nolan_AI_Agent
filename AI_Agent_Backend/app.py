@@ -10,10 +10,7 @@ from google.genai import types
 
 from nolan_agent import root_agent
 
-# ==========================
 # FASTAPI
-# ==========================
-
 app = FastAPI()
 
 app.add_middleware(
@@ -24,10 +21,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# ==========================
 # ADK SETUP
-# ==========================
-
 session_service = InMemorySessionService()
 
 runner = Runner(
@@ -36,17 +30,11 @@ runner = Runner(
     session_service=session_service
 )
 
-# ==========================
 # REQUEST MODEL
-# ==========================
-
 class QueryRequest(BaseModel):
     query: str
 
-# ==========================
 # AGENT RESPONSE
-# ==========================
-
 async def get_agent_response(query: str):
 
     session = await session_service.create_session(
@@ -79,10 +67,8 @@ async def get_agent_response(query: str):
 
     return final_response
 
-# ==========================
-# ROUTE
-# ==========================
 
+# ROUTE
 @app.post("/recommend")
 async def recommend_movies(request: QueryRequest):
 
