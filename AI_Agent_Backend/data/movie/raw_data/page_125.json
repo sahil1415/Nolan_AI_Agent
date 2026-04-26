@@ -1,0 +1,397 @@
+{
+    "page": 125,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rVTeajiYbZJAuwqsPdpMA5TJFxj.jpg",
+            "genre_ids": [
+                53,
+                35,
+                80
+            ],
+            "id": 1046758,
+            "title": "Sew Torn",
+            "original_language": "en",
+            "original_title": "Sew Torn",
+            "overview": "A seamstress gets tangled in her own thread after stealing a briefcase from a drug deal gone bad. In an escalating game of cat and mouse, her different choices lead to drastically different outcomes along the way.",
+            "popularity": 1.9756,
+            "poster_path": "/6N3bJq0VInPhifYml7cZ0TjRrXb.jpg",
+            "release_date": "2025-09-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.147,
+            "vote_count": 32
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/slnHm1jqNRpVa6NefQljRFU6LG7.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1626738,
+            "title": "OH DEER",
+            "original_language": "en",
+            "original_title": "OH DEER",
+            "overview": "2 friends are driving at night when they hit a deer with their car. How will they respond?",
+            "popularity": 0.0143,
+            "poster_path": "/nLwnP2K3GSor3usQQtxqpZPa56g.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1566960,
+            "title": "Charlie Kirk: An American Original",
+            "original_language": "en",
+            "original_title": "Charlie Kirk: An American Original",
+            "overview": "",
+            "popularity": 0.0071,
+            "poster_path": "/mB6KF3RdSazS1IAWXDL2Olo9FfB.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5OZqlaiL84SyioXSsZvXnqaouwj.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1550433,
+            "title": "Downton Abbey Celebrates the Grand Finale",
+            "original_language": "en",
+            "original_title": "Downton Abbey Celebrates the Grand Finale",
+            "overview": "Stars of the beloved period drama Downton Abbey reunite at London's Savoy Hotel to share memories and behind-the-scenes tales, plus a sneak peek at the final film.",
+            "popularity": 0.4202,
+            "poster_path": "/63JLtV4IQfYPgxXVvnzzRCqalsv.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1546112,
+            "title": "RFK: Legacy",
+            "original_language": "en",
+            "original_title": "RFK: Legacy",
+            "overview": "From the turmoil of the 1960s to the chaos of today, RFK: Legacy follows the father-son journey of two political insurgents who refused to play by the rules. Robert F. Kennedy and Robert F. Kennedy Jr. stood up to the establishment in pursuit of truth, justice, and accountability—at great personal cost. This powerful documentary is both a tribute and a warning: history doesn’t repeat itself—it echoes.",
+            "popularity": 0.4121,
+            "poster_path": "/8a3OTtBUzQgJlJkcP5zIQx7R3ph.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1544661,
+            "title": "Wasted",
+            "original_language": "en",
+            "original_title": "Wasted",
+            "overview": "\"Wasted\" explores our abusive yet dependent relationship with food through thought provoking imagery and factual statements, compiled entirely with stock footage",
+            "popularity": 0.051,
+            "poster_path": "/vPgwTtx0FIQlxrIGVCsNQetdAs6.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qQp8iHMUler6ID48X4WrdtK6WU3.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1544396,
+            "title": "Drainage",
+            "original_language": "en",
+            "original_title": "Drainage",
+            "overview": "Don’t Forget To Clean The Pipes!! A Short Horror Film directed by Ronan Bird, as a homework piece for his Media Studies A-level Class.",
+            "popularity": 0.0404,
+            "poster_path": "/i0felkBV4L35svtNTx3d94hl71x.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4kBLHQRpHAjtPNGrcqn54Ebwzfd.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1542105,
+            "title": "This Is Not Me",
+            "original_language": "en",
+            "original_title": "This Is Not Me",
+            "overview": "This Is Not Me is an intimate, haunting exploration of identity, longing, and the truths we try to hide. A raw, dreamlike film built from five striking monologues. Each character reveals the parts of themselves they’d rather keep hidden, blurring the line between confession and performance.",
+            "popularity": 0.1064,
+            "poster_path": "/4I7qHJz3SxxSlc5uraFDVxBNUg1.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/emKT1nMAcc1ZFBycWwA1o9zlHNN.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1537438,
+            "title": "The Astronomer",
+            "original_language": "en",
+            "original_title": "The Astronomer",
+            "overview": "When an astronomer gets a mysterious call telling him his lover has died, he is forced to go beyond charts and figures and look towards the stars to confront his grief.",
+            "popularity": 0.0495,
+            "poster_path": "/zIs46PxsEppITlyi7mrwJR40b23.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vCaCdkLEQlnKMdEikY2BhTZNZu.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1526222,
+            "title": "There Are No Words",
+            "original_language": "en",
+            "original_title": "There Are No Words",
+            "overview": "Over 40 years ago, filmmaker Min Sook Lee’s mother died by suicide. Using her camera, Lee explores long-held silences, unstable memories and unforgettable truths, attempting to understand what happened.",
+            "popularity": 0.0707,
+            "poster_path": "/AgVxf05HEhlnrrqYGtfssGkyQUq.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mlqOAgAAzbqOemxT7YTfgnTkC0m.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1515792,
+            "title": "Hikes Of Darkness",
+            "original_language": "en",
+            "original_title": "Hikes Of Darkness",
+            "overview": "Documentary filmmaker Rupert Tothington chronicles the troubled production of famed director Maximillian Silverstein's latest feature film.",
+            "popularity": 0.1112,
+            "poster_path": "/o2vMkpZSTvErUOnw6Na3u0k9uhs.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q9H6zeOl5aoBqjVtQYLkwUq2NbJ.jpg",
+            "genre_ids": [
+                35,
+                18,
+                14
+            ],
+            "id": 1336415,
+            "title": "D(e)ad",
+            "original_language": "en",
+            "original_title": "D(e)ad",
+            "overview": "Tillie, a floundering young woman and her charismatic, alcoholic father, struggle to resolve their fractured relationship in the weirdest possible way: after he dies, his ghost appears in mirrors to haunt everyone in the family but Tillie. The family must do everything they can to make Tillie see her father or else they will be plagued by this ghost forever.",
+            "popularity": 1.1977,
+            "poster_path": "/lbwiX8TiG0V4XTWlrr0K6PlwrET.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jvzPTf0nhsqAXodYT6ILKb99IA2.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1289936,
+            "title": "Downton Abbey: The Grand Finale",
+            "original_language": "en",
+            "original_title": "Downton Abbey: The Grand Finale",
+            "overview": "When Mary finds herself at the center of a public scandal and the family faces financial strife, the entire household grapples with the threat of social disgrace. The Crawleys must embrace change as the staff prepares for a new chapter with the next generation leading Downton Abbey into the future.",
+            "popularity": 6.0449,
+            "poster_path": "/m1tLlMTCwc6oK6OjWTOI4b32wnA.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.081,
+            "vote_count": 252
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2dlt9I2ga6hweywz9zsFUz1PVii.jpg",
+            "genre_ids": [
+                878,
+                53,
+                27
+            ],
+            "id": 604079,
+            "title": "The Long Walk",
+            "original_language": "en",
+            "original_title": "The Long Walk",
+            "overview": "In a dystopian 1970s America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains.",
+            "popularity": 17.5219,
+            "poster_path": "/wobVTa99eW0ht6c1rNNzLkazPtR.jpg",
+            "release_date": "2025-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.915,
+            "vote_count": 1376
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1fGhljwhj3OcPclqOqt8S3Xkz1.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1565733,
+            "title": "Tangled Hearts",
+            "original_language": "en",
+            "original_title": "Tangled Hearts",
+            "overview": "Tangled Hearts follows four couples as they navigate the highs and lows of their relationships, each facing challenges that test their love, faith, and trust. As their lives intertwine, these four couples learn that love is more than just romance–it requires faith, sacrifice, and sometimes, forgiveness. Their journeys are filled with emotional twists that challenge their hearts and redefine their relationships.",
+            "popularity": 0.0377,
+            "poster_path": "/43bgegr9XQVBM0i5xEMCBLQUzWE.jpg",
+            "release_date": "2025-09-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mRtAc8GJIs7vxKtFVf1mS4pxxfK.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1544714,
+            "title": "The Night Before 19",
+            "original_language": "en",
+            "original_title": "The Night Before 19",
+            "overview": "A short film by the students of Los Angeles Valley College  In a defining milestone for the Cinema Club, The Night Before 19 marks our very first fully-produced narrative short film. From casting calls and voted creative leads to a full pre-production and post pipeline, this project was a collaborative effort built from the ground up by emerging filmmakers.",
+            "popularity": 0.0362,
+            "poster_path": "/dY2NHiMGbxYKTh9HB815QiVc2An.jpg",
+            "release_date": "2025-09-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                14,
+                878
+            ],
+            "id": 1544201,
+            "title": "Estrela Kdente",
+            "original_language": "en",
+            "original_title": "Estrela Kdente",
+            "overview": "Once upon a time, there was a shooting star. One day, someone wished it would become human and come to Earth. In this short film, the shooting star feels the growing pains of turning into human.",
+            "popularity": 0.0764,
+            "poster_path": "/ow9ePaon073TvtqfR8HI8rwmftr.jpg",
+            "release_date": "2025-09-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2eMQg6SfbpjiPEe4nGUxPFTPONO.jpg",
+            "genre_ids": [
+                27,
+                53,
+                35
+            ],
+            "id": 1543742,
+            "title": "Tetanus",
+            "original_language": "en",
+            "original_title": "Tetanus",
+            "overview": "A man is infected with tetanus, but refuses to accept the truth.",
+            "popularity": 0.042,
+            "poster_path": "/mwR02Gql2CDSezIeDsNHhjKhDKH.jpg",
+            "release_date": "2025-09-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6g3VdZTNu7Fa7pCkageHKDgabes.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1535377,
+            "title": "Jordan Jensen: Take Me with You",
+            "original_language": "en",
+            "original_title": "Jordan Jensen: Take Me with You",
+            "overview": "In her hilarious debut special, Jordan Jensen delivers unapologetic takes on failing at femininity, the paradox that is “self love” and the horrors of trying to find it.",
+            "popularity": 0.4124,
+            "poster_path": "/vQ8T0pK0vfjUe5jUiOj6uZHbypJ.jpg",
+            "release_date": "2025-09-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j6Ni8rVtc0xiJwlJnNjV5DddRV7.jpg",
+            "genre_ids": [
+                28,
+                80
+            ],
+            "id": 1533554,
+            "title": "Whiskey Run",
+            "original_language": "en",
+            "original_title": "Whiskey Run",
+            "overview": "Once a prolific thief, Tyson Richmond now lives out of his car trying to make it big as a musician in Nashville, Tennessee. Despite swearing off a life of crime, Tyson decides to take a quick job heisting a pricey bottle of Whiskey from one of Nashville's biggest country music stars. What he discovers, however, will either bring untold riches or land him in jail for good.",
+            "popularity": 0.1415,
+            "poster_path": "/hm1HnGj9uCM3gBuxJ92d2AONExU.jpg",
+            "release_date": "2025-09-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,392 @@
+{
+    "page": 225,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/z9z3q0H9wED37Lqa5EwqLPJclVB.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 1664517,
+            "title": "Chill",
+            "original_language": "en",
+            "original_title": "Chill",
+            "overview": "A hitman determined to leave his violent past behind confronts his manipulative mob boss for his final payday, but the meeting spirals into a dangerous battle of loyalty, control, and survival.",
+            "popularity": 0.0783,
+            "poster_path": null,
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                99
+            ],
+            "id": 1661228,
+            "title": "4 or 5 things I want you to know about me (an essay)",
+            "original_language": "en",
+            "original_title": "4 or 5 things I want you to know about me (an essay)",
+            "overview": "An experimental essay film blending documentary and fiction, where women's voices turn a satiric eye on AI, agesim, and the absurdities of capitalism.",
+            "popularity": 0.0698,
+            "poster_path": "/vRhLELh72FQnygEFBuQFfwVxcGC.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1583235,
+            "title": "Feathers",
+            "original_language": "en",
+            "original_title": "Feathers",
+            "overview": "Love blossoms in the Welsh highlands.",
+            "popularity": 0.1481,
+            "poster_path": "/wmrivhhMHepaioqow2fntJ4CZ8l.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1565241,
+            "title": "Get Active",
+            "original_language": "en",
+            "original_title": "Get Active",
+            "overview": "A rap artist known as Hundred tries to leave his past behind him in favor of a more safe and comfortable lifestyle, but the violence of his old life follows him and his family.",
+            "popularity": 0.0214,
+            "poster_path": null,
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tmDp3rhZmgeEKmFFFzsMSqDShvM.jpg",
+            "genre_ids": [
+                28,
+                80,
+                36
+            ],
+            "id": 1537072,
+            "title": "Harsens Island Revenge",
+            "original_language": "en",
+            "original_title": "Harsens Island Revenge",
+            "overview": "WWI veterans on Harsens Island square off against the infamous 'Purple Gang' over illegal liquor in the 1920s.",
+            "popularity": 0.1917,
+            "poster_path": "/5ZKR8R9TkFPgfQKQ47EpDjwzaNC.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m2qNP1oRTo0u0wPoqrO4NczS6pk.jpg",
+            "genre_ids": [
+                18,
+                14
+            ],
+            "id": 1535332,
+            "title": "Gretel & Hansel",
+            "original_language": "en",
+            "original_title": "Gretel & Hansel",
+            "overview": "After escaping the witch’s gingerbread house, Gretel and Hansel struggle to rebuild their lives—but the trauma lingers. With Hansel spiraling into violent candy addiction, Gretel seeks help from a mysterious alchemist whose cure may cost more than they can afford. As desperation deepens, Gretel is forced to confront dark truths, impossible choices, and the haunting legacy of their past.",
+            "popularity": 0.0286,
+            "poster_path": "/2EwV87r8aLdb0Czm6EvX63UImj7.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yJFt6AqfqVHrVDZUXUHqmNxKpus.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 1501467,
+            "title": "Essence of Yourself",
+            "original_language": "en",
+            "original_title": "Essence of Yourself",
+            "overview": "In a moment of turmoil, stress, and overwhelmment, Celly, the brain cell, escapes her body seeking excitement in the outside world, unaware that her body is in grave danger, if she doesn't take a break.",
+            "popularity": 0.0239,
+            "poster_path": "/AeDLkCOoEkDs79p0b2P26P6WGIQ.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rfO0JMkrZMiRup7jn4ASK2sp4rd.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1489985,
+            "title": "Waltz With Luna",
+            "original_language": "en",
+            "original_title": "Waltz With Luna",
+            "overview": "A young woman re-lives her past relationship through a series of silhouettes in the night's sky.",
+            "popularity": 0.1074,
+            "poster_path": "/yog472bd6prdohQT1CyjiDekihJ.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AmUBvnlO4Hl4at2ZgYQrJMzuySM.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 1484217,
+            "title": "Sleepwalker",
+            "original_language": "en",
+            "original_title": "Sleepwalker",
+            "overview": "Detective Parker Sullivan must investigate a string of murders occurring outside of his New York apartment. With the help of his superior, Sgt. Landon Andrews, he discovers that the killer is not who they seem.",
+            "popularity": 0.089,
+            "poster_path": "/xktXCeE9lptL9YbPE0BGZ2Owr6I.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ftsA2bu0J6GbeYNHMus9ScP6H4r.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1477544,
+            "title": "Comedy is Difficult",
+            "original_language": "hi",
+            "original_title": "Comedy is Difficult",
+            "overview": "Comedy is Difficult - Standup Comedy by Varun Grover",
+            "popularity": 0.0281,
+            "poster_path": "/c0JGMsKK8717Nl9oAqudK3c1Y6.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jx3rGiHNn2gDf0aCpIFUBTzL4dQ.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1473204,
+            "title": "Seven Miles From Forever",
+            "original_language": "en",
+            "original_title": "Seven Miles From Forever",
+            "overview": "A marketing exec’s perfect romance with a firefighter unravels as secrets, jealousy, and difficult choices challenege their love.",
+            "popularity": 0.0495,
+            "poster_path": "/pHinbz3XLSYrelztBDDwCvbD9H5.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1472446,
+            "title": "Trapped in Temptation",
+            "original_language": "en",
+            "original_title": "Trapped in Temptation",
+            "overview": "In a tale of love, betrayal, and forbidden desires, a devoted wife grapples with loneliness and her unraveling marriage to her workaholic husband.",
+            "popularity": 0.0499,
+            "poster_path": "/nfeYzViZ7CNnQiiDQzQp0E6Sw7O.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kQuwHsxSXJw3GM0wjLsjDLg6hgt.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1470564,
+            "title": "Ligalig",
+            "original_language": "en",
+            "original_title": "Ligalig",
+            "overview": "A broken father, desperate for redemption, tries to mend his fractured relationship with his son—only to realize that some wounds may never heal.",
+            "popularity": 0.0071,
+            "poster_path": "/qXftmTNp6zSqQaeyGoyKFfZW9dF.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j7RgSEhRdjrPHdmtqhr8KTqfzQV.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1470411,
+            "title": "Landline",
+            "original_language": "en",
+            "original_title": "Landline",
+            "overview": "A stranded military sergeant receives eerie calls from an old landline, each guiding him to save his pregnant wife from a relentless killer—only to watch her die again and again in a nightmarish loop.",
+            "popularity": 0.2465,
+            "poster_path": "/sgZYD9TSifuVKSGRoJLF1nNQMnA.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1469079,
+            "title": "Jazzing",
+            "original_language": "en",
+            "original_title": "Jazzing",
+            "overview": "Damien meets a young girl through his roommate and falls in love immediately",
+            "popularity": 0.0605,
+            "poster_path": "/sIESnpnLgiDncmxiBzvLKgZFDdB.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1468488,
+            "title": "The Long Shot",
+            "original_language": "en",
+            "original_title": "The Long Shot",
+            "overview": "Ray Mueller is a lovable slacker who lives and works at the city’s historic municipal golf course — aka Muny — whose world is turned upside down when a no-nonsense consultant arrives to decide whether the course deserves to survive. As Ray and his band of misfit staff scramble to prove Muny’s value, they find themselves up against greedy tech bros, unscrupulous city officials, and the relentless pressures of Austin’s high cost of living.",
+            "popularity": 0.2678,
+            "poster_path": "/p6vuZwH9QGfEmfiuMabi4tWKd0I.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10402
+            ],
+            "id": 1465358,
+            "title": "On the Ground",
+            "original_language": "en",
+            "original_title": "On the Ground",
+            "overview": "A man grapples with the trappings of the modern world and refuses to conform to the system, man.",
+            "popularity": 0.0261,
+            "poster_path": null,
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lVbSlrh6JnatCepydoiuc5Z4wLH.jpg",
+            "genre_ids": [],
+            "id": 1464994,
+            "title": "Inspiration",
+            "original_language": "en",
+            "original_title": "Inspiration",
+            "overview": "A short film about artist's block.",
+            "popularity": 0.0143,
+            "poster_path": "/B4f6r5Ce8oQx7WpixOEnjHxxpV.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uUst6D5uksVXcz5a3GYLT9oDVwF.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1458180,
+            "title": "The Arborist",
+            "original_language": "en",
+            "original_title": "The Arborist",
+            "overview": "A grief-stricken arborist and her son awaken a haunting when they begin felling trees at the estate of a mysterious recluse.",
+            "popularity": 0.6126,
+            "poster_path": "/nbolGr9Fi60rWxSJwz3USzDtE76.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5BYUGEColZb8U1Jl449YyyJP0fA.jpg",
+            "genre_ids": [],
+            "id": 1453794,
+            "title": "Heavy is the Head",
+            "original_language": "en",
+            "original_title": "Heavy is the Head",
+            "overview": "Heavy is the Head is a short experimental film that navigates the journey of a Black boy coming of age in America. The story is an exploration of identity and the expectations that weigh on a boy learning to navigate a world that often sees him before he truly sees himself.",
+            "popularity": 0.0786,
+            "poster_path": "/tGcPtXlkfikaielbdM4yCx2bQkt.jpg",
+            "release_date": "2025-04-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

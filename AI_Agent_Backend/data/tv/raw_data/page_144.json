@@ -1,0 +1,437 @@
+{
+    "page": 144,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/p2JFgczzy4JHRVSzgcyHNvrJItp.jpg",
+            "genre_ids": [
+                10751,
+                10759,
+                35,
+                10765,
+                18
+            ],
+            "id": 59369,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Spellbound",
+            "overview": "Cece Parker Jones' life is turned upside-down when she discovers she's a real witch. Magical mayhem ensues at the Paris Opera Ballet School when Cece begins to practice her spell work, making things harder to juggle as she balances new magical identity, dance, and simply being a teenager! Things get even more complicated when she accidentally summons her enemies, a group called the Mystics.",
+            "popularity": 1.743,
+            "poster_path": "/t7l0XbTTT8NUISOBfPsop4kHbVc.jpg",
+            "first_air_date": "2023-08-31",
+            "softcore": false,
+            "name": "Spellbound",
+            "vote_average": 8.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ff9AurSrpTD87sKvJjHRxWwmxA5.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 232745,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Heart of Invictus",
+            "overview": "Follow six people competing in the 2022 Invictus Games, a global event founded by Prince Harry that helps wounded service members heal through sports.",
+            "popularity": 0.3866,
+            "poster_path": "/9Rwvtd3Yq0CfbbBsV0FCkri0RGB.jpg",
+            "first_air_date": "2023-08-30",
+            "softcore": false,
+            "name": "Heart of Invictus",
+            "vote_average": 7.375,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i3QiUjRgK3ie8bUoRwMH0cGXMpC.jpg",
+            "genre_ids": [
+                99,
+                9648
+            ],
+            "id": 231483,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Live to 100: Secrets of the Blue Zones",
+            "overview": "Travel around the world with author Dan Buettner to discover five unique communities where people live extraordinarily long and vibrant lives.",
+            "popularity": 0.9354,
+            "poster_path": "/aI22aHKtFHQ5r6AVu0uf7q9UUAn.jpg",
+            "first_air_date": "2023-08-30",
+            "softcore": false,
+            "name": "Live to 100: Secrets of the Blue Zones",
+            "vote_average": 7.6,
+            "vote_count": 37
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7raV0GBfFWOLVl2qMDDxUtH64d3.jpg",
+            "genre_ids": [],
+            "id": 237464,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Drug Marko",
+            "overview": "Comrade Marko is a feature-documentary series produced by \"GFC\", premiered on the first program of RTS  It follows the life and activities of Aleksandar Ranković, whose character is played by Nebojša Dugalić and Pavle Čemerikić . The narrator is Tihomir Stanić , and the series has ten episodes.",
+            "popularity": 0.0311,
+            "poster_path": "/xSzulMMfWZ0Ifucd1olkFDBjZY2.jpg",
+            "first_air_date": "2023-08-29",
+            "softcore": false,
+            "name": "Drug Marko",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mxmzuuNqqDaNAblYWwjLhctDvts.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 233651,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Selling Super Houses",
+            "overview": "Aspiring estate agents compete for the job of a lifetime, showcasing and selling super prime properties for Paul Kemsley at his exclusive independent agency.",
+            "popularity": 0.2399,
+            "poster_path": "/cXj4RApInwixl0Xzd4bx9w6Hev1.jpg",
+            "first_air_date": "2023-08-29",
+            "softcore": false,
+            "name": "Selling Super Houses",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7D0YQEGbTwA4IJFdqL68tWJUkFW.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 218348,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Following Events are Based on a Pack of Lies",
+            "overview": "Two very different women, Alice a formidable PA and Cheryl a best-selling fantasy author, become trapped in a triangle of epic proportions with Rob an eccentric and celebrated 'ecopreneur' who may or may not be trying to destroy them both.",
+            "popularity": 1.3532,
+            "poster_path": "/mKWj5nfgqwaGgQlJmJro6LzchU7.jpg",
+            "first_air_date": "2023-08-29",
+            "softcore": false,
+            "name": "The Following Events are Based on a Pack of Lies",
+            "vote_average": 7.111,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2GEPZrHAVz6jEV13Th6LeNuB4Wu.jpg",
+            "genre_ids": [
+                18,
+                10766
+            ],
+            "id": 274490,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Goodbye, My CEO",
+            "overview": "James Knight is your boss. Sexy, rich, and totally off limits. Dating him might destroy your career, but loving him will certainly break your heart. Because what’s worse than knowing you want something, besides knowing you can never have it?",
+            "popularity": 0.3323,
+            "poster_path": "/5fXV6XGOTuQyHwJlYMBASNhAkba.jpg",
+            "first_air_date": "2023-08-28",
+            "softcore": false,
+            "name": "Goodbye, My CEO",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gMnDX3kvdtdhLxQXzYS64NAk7n9.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 234324,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "RoboDoc: The Creation of RoboCop",
+            "overview": "An in-depth look into the ground breaking franchise and features new interviews with cast and crew.",
+            "popularity": 2.2764,
+            "poster_path": "/zujjEN5J3hUYRRmNcAb7ofptYdd.jpg",
+            "first_air_date": "2023-08-28",
+            "softcore": false,
+            "name": "RoboDoc: The Creation of RoboCop",
+            "vote_average": 7.9,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mpCCDXBYIxephWbkmJ3DFoGbkUR.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 209922,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Woman in the Wall",
+            "overview": "When Lorna Brady, a survivor of one of Ireland's Magdalene Laundries, wakes to find a corpse in her house, she has no idea who the dead woman is or if she's responsible for the apparent murder, because she has long suffered from extreme bouts of sleepwalking.",
+            "popularity": 2.1867,
+            "poster_path": "/tnqCuFq0RNBCdI8Tl3nFD0WLlis.jpg",
+            "first_air_date": "2023-08-27",
+            "softcore": false,
+            "name": "The Woman in the Wall",
+            "vote_average": 6.683,
+            "vote_count": 91
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 283082,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "BABY born",
+            "overview": "Join Emma, Teddy, and her friends as they use their imagination to play big. Get ready for original songs, lots of laughs, and heartwarming stories. BABY born the animated series. For over 30 years, BABY born has been the nurturing doll brand that parents trust and kids love. Our inclusive, realistic, and premium-quality dolls and accessories have been designed to encourage empathy, imaginative play, and finding the fun in every day. Made for children of all ages and stages - growing up is sweeter with BABY born.",
+            "popularity": 0.0466,
+            "poster_path": "/90YOxoNHx9bgxSd3YAABgA6ZCcq.jpg",
+            "first_air_date": "2023-08-26",
+            "softcore": false,
+            "name": "BABY born",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h6aFBGJQkRhjCWhpghHHBKwwQL3.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 233258,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Jane McDonald: Lost in Japan",
+            "overview": "Jane travels across Japan on an epic adventure. In Tokyo, she finds herself in the sumo ring, struggles to eat noodles using chopsticks and has a night out in a karaoke bar!",
+            "popularity": 0.1524,
+            "poster_path": "/oYjb6UPTKaJLIdnxlc1OKdVFLhw.jpg",
+            "first_air_date": "2023-08-25",
+            "softcore": false,
+            "name": "Jane McDonald: Lost in Japan",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tkeP9GuTC6j5vDDjC1q3qPE6JAn.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 232442,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "आख़िरी सच",
+            "overview": "A bone-chilling tale that unravels the most twisted ties of fate, the trapped secrets of a family and the terrifying horrors an investigator has ever seen.",
+            "popularity": 0.9392,
+            "poster_path": "/3IECENDEtwSkNS7QeTleI3FmEk4.jpg",
+            "first_air_date": "2023-08-25",
+            "softcore": false,
+            "name": "Aakhri Sach",
+            "vote_average": 7.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fwkq1roF6k4s0I4nQXJVfKNa2f.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 231319,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Wanted: The Escape of Carlos Ghosn",
+            "overview": "The riveting story of CEO-turned-fugitive Carlos Ghosn, including his reign of power, shocking arrest, and calculated getaway that stunned the world.",
+            "popularity": 0.6918,
+            "poster_path": "/2edG1gG9BxbvuDNn2nSJazUjX66.jpg",
+            "first_air_date": "2023-08-25",
+            "softcore": false,
+            "name": "Wanted: The Escape of Carlos Ghosn",
+            "vote_average": 7.0,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 243610,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Lighthouse Legacy",
+            "overview": "The Lighthouse Legacy is a podcast created by Bethany Institutions, Bangalore to honour the community that has grown within its walls for the past 60 years. This student-run venture offers an inside look into the lives of the teachers, alumni and staff that have been impacted in Bethany as it celebrates its diamond jubilee year!",
+            "popularity": 0.0168,
+            "poster_path": null,
+            "first_air_date": "2023-08-24",
+            "softcore": false,
+            "name": "The Lighthouse Legacy",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1U4NVB7PWtPdjSzvSVQqg5CkLLV.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 233356,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Wayne Shorter: Zero Gravity",
+            "overview": "A cinematic ode to jazz legend, Wayne Shorter. Depicted in 3 portals, the viewer is transported into prolific periods of Shorter's life and how through adversity, he grew to greatness, shattered the limitations of jazz, and became one of the most influential musicians and composers in American music.",
+            "popularity": 1.2077,
+            "poster_path": "/hLZ6fiL33b26XW7s9fBffjoE4wA.jpg",
+            "first_air_date": "2023-08-24",
+            "softcore": false,
+            "name": "Wayne Shorter: Zero Gravity",
+            "vote_average": 8.6,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/grRS1JR1IB6NXriWaX4M9rc8aXo.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 232907,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Caught Up",
+            "overview": "Jazzy, like most women in their twenties, wants it all – the career, the home, the husband. Enter Wayne. Handsome, successful, thoughtful, and spontaneous, he sweeps Jazzy off her feet almost instantly. But after spending a year building their perfect partnership, she finds out that Wayne has been unfaithful…to his long-time girlfriend-turned-fiancée.",
+            "popularity": 0.7757,
+            "poster_path": "/sOkZ2FJ4hhVKMyO7EkHOjgKqs4L.jpg",
+            "first_air_date": "2023-08-24",
+            "softcore": false,
+            "name": "Caught Up",
+            "vote_average": 7.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gs8Mu6iK3w4HeBIaF0eHewxpQWz.jpg",
+            "genre_ids": [
+                10759,
+                80,
+                18
+            ],
+            "id": 227318,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Who Is Erin Carter?",
+            "overview": "A British woman's tranquil life in Barcelona spirals out of control when an armed robbery at a supermarket exposes her secret... and violent past.",
+            "popularity": 3.4806,
+            "poster_path": "/1FCsjYtEtuine1TUssIFjy6vmJW.jpg",
+            "first_air_date": "2023-08-24",
+            "softcore": false,
+            "name": "Who Is Erin Carter?",
+            "vote_average": 6.98,
+            "vote_count": 222
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10767,
+                99
+            ],
+            "id": 278262,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Unfollowed",
+            "overview": "Unfollowed examines cancel culture in social media through real-life stories of South African celebs",
+            "popularity": 0.1801,
+            "poster_path": "/dVz9sz0HjsJtmxVWCKiz4i2u7Q4.jpg",
+            "first_air_date": "2023-08-23",
+            "softcore": false,
+            "name": "Unfollowed",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nORle85IwCiSQFC28MfWuHCgZGY.jpg",
+            "genre_ids": [
+                9648,
+                99
+            ],
+            "id": 254932,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "V/H/S",
+            "overview": "missing footage of teenagers",
+            "popularity": 0.0868,
+            "poster_path": "/nHTEs7EnzKwysqBH2e9BUHoNv.jpg",
+            "first_air_date": "2023-08-23",
+            "softcore": false,
+            "name": "V/H/S",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zoS7ALAs98tIitwtH1HW1OJseql.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 233362,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "School Friends",
+            "overview": "A slice-of-life show that explores the lives of 5 quirky school teenagers who've just entered 11th Commerce, as they navigate friendships, heartbreaks, peer pressures, more importantly figuring out who they really want to be. All this in a society that finds it difficult to cope with the fast-changing Gen Z world.",
+            "popularity": 3.5679,
+            "poster_path": "/c0XiNTHqk46GdsW1BgGnhHgeKUO.jpg",
+            "first_air_date": "2023-08-23",
+            "softcore": false,
+            "name": "School Friends",
+            "vote_average": 4.3,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

@@ -1,0 +1,443 @@
+{
+    "page": 139,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/9STTs3xmD2LpzZJ3rcWe53YPxEA.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 236277,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cold Case Files: The Rifkin Murders",
+            "overview": "Documents the real-time New York State Police cold case investigation into the two unidentified victims of serial killer Joel Rifkin, the most prolific serial killer in New York State history.",
+            "popularity": 0.1545,
+            "poster_path": "/uSi0R3yIUpExaKM8gKu9gAaTY6r.jpg",
+            "first_air_date": "2023-09-30",
+            "softcore": false,
+            "name": "Cold Case Files: The Rifkin Murders",
+            "vote_average": 8.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6RB1NMHt7Ip26Qarkqb02veuge8.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 238849,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rebuilding Black Wall Street",
+            "overview": "Morris Chestnut hosts this renovation docuseries chronicling the ongoing reconstruction of Tulsa's Greenwood District, which was destroyed in the 1921 massacre, while celebrating the personal and professional journeys of Black Wall Street descendants.",
+            "popularity": 0.6853,
+            "poster_path": "/instfZXTt43Qgs2v2fCng1xLvQO.jpg",
+            "first_air_date": "2023-09-29",
+            "softcore": false,
+            "name": "Rebuilding Black Wall Street",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pwIKa0BC4Xm0nuRgu8xgiCJ93AH.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 236166,
+            "origin_country": [
+                "IE",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Spooked Ireland",
+            "overview": "Medium Chris Fleming, paranormal researcher Ryan O'Neill and parapsychologist Evelyn Hollow join presenter Vogue Williams to investigate haunted locations in Ireland.",
+            "popularity": 0.5738,
+            "poster_path": "/9QlBZavZbhMV9kfr3uTfhjakjkn.jpg",
+            "first_air_date": "2023-09-29",
+            "softcore": false,
+            "name": "Spooked Ireland",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/is0AZt44dib1aAJJnvnBA8Y3Pkl.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 234843,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murder in the 21st",
+            "overview": "A compelling new true crime series exploring some of this century’s most notorious homicide investigations through a deep dive into each victim’s digital footprint. Analyzing social media posts, texts, emails and podcasts alongside authentic archival materials and police records, “Murder in the 21st” provides unflinching access to each case as investigators uncover motive, means and opportunity.",
+            "popularity": 0.1256,
+            "poster_path": "/6Fstd0Gsq53qPXhcz5nCKwaOsCh.jpg",
+            "first_air_date": "2023-09-29",
+            "softcore": false,
+            "name": "Murder in the 21st",
+            "vote_average": 8.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ygykAssQceF0mF6yCPyX3JqDuxO.jpg",
+            "genre_ids": [
+                35,
+                80,
+                18
+            ],
+            "id": 230418,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "चूना",
+            "overview": "When an unlikely group of misfits discovers a common enemy in the same ruthless yet superstitious politician, they plot a heist to exact revenge.",
+            "popularity": 0.8091,
+            "poster_path": "/eHw6BNGGTnR4tA1yGSoFKnShvqi.jpg",
+            "first_air_date": "2023-09-29",
+            "softcore": false,
+            "name": "Choona",
+            "vote_average": 6.9,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qj0JgrwwKRFWY3cpxikzDOl0aog.jpg",
+            "genre_ids": [
+                10767,
+                35
+            ],
+            "id": 236647,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The After Shave with Danny Beard",
+            "overview": "Danny Beard commiserates with the queens who sashayed away from RuPaul's Drag Race UK. They chat lewks, gags, shade... and spill the tea about what went on in the werk room.",
+            "popularity": 0.3787,
+            "poster_path": "/2EQbjsauOk45iTNUacF2w15Dr9P.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "The After Shave with Danny Beard",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cfjZvVBTax4mR4KWqXwzpiJyd92.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 235963,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Who's Your Gynac",
+            "overview": "Dr Vidushi Kothari, a 28-year-old optimistic OB-GYN struggles with her personal and professional problems while solving clinical cases that come her way",
+            "popularity": 0.5386,
+            "poster_path": "/vVZRh4ta94udBeoWAm6mzl8q9HT.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "Who's Your Gynac",
+            "vote_average": 5.5,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sk2m542ICXoADUrQWXtkP2xTmQn.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 235728,
+            "origin_country": [
+                "NG"
+            ],
+            "original_language": "en",
+            "original_name": "SHE Must Be Obeyed",
+            "overview": "The story of Victoria's insatiable ambition to rise in the entertainment industry following her training as a personal assistant to a high-powered executive.",
+            "popularity": 0.2973,
+            "poster_path": "/t7qwfs9IIZLaGYSol4k6VITWUAQ.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "SHE Must Be Obeyed",
+            "vote_average": 5.9,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9hiyYB2RWXcqfo524BPNkOeFIEj.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 226624,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Golden Bachelor",
+            "overview": "One hopeless romantic is given a second chance at love in the search for a partner with whom to share the sunset years of life. The women arriving at the mansion have a lifetime of experience, living through love, loss and laughter, hoping for a spark that ignites a future full of endless possibilities. In the end, will our Golden man turn the page to start a new chapter with the woman of his dreams?",
+            "popularity": 1.5506,
+            "poster_path": "/vdwirJ2EmVDb1JO6m88nrUmdpgQ.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "The Golden Bachelor",
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xi2GoHeReEdANPEla55PCdY0nfs.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 211465,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "C*A*U*G*H*T",
+            "overview": "Four Australian soldiers are sent on a secret mission to a war-torn country. Mistaken for Americans, they are captured by freedom fighters and produce a hostage video that goes viral. When the soldiers reach celebrity status, they realise that being caught might just be the best thing that could’ve happened to them.",
+            "popularity": 2.5655,
+            "poster_path": "/3XoxZ6PhqsHTD3HbGNVhnGGMlZq.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "C*A*U*G*H*T",
+            "vote_average": 5.3,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
+            "genre_ids": [
+                10759,
+                18,
+                10765
+            ],
+            "id": 205715,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Gen V",
+            "overview": "At America's only college for superheroes, gifted students put their moral boundaries to the test, competing for the university's top ranking, and a chance to join The Seven, Vought International's elite superhero team. When the school's dark secrets come to light, they must decide what kind of heroes they want to become.",
+            "popularity": 33.5831,
+            "poster_path": "/uuot1N5AgZ7xRCKgm4ZCwOhgIJu.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "Gen V",
+            "vote_average": 7.661,
+            "vote_count": 1402
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1swj9HxDkjzsO3yHlSwRA38hMFN.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                18
+            ],
+            "id": 123548,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Castlevania: Nocturne",
+            "overview": "As revolution sweeps France, Richter Belmont fights to uphold his family's legacy and prevent the rise of a ruthless, power-hungry vampire ruler.",
+            "popularity": 6.0877,
+            "poster_path": "/4XJwo95ktJ7xupw1bCMuP91kyYr.jpg",
+            "first_air_date": "2023-09-28",
+            "softcore": false,
+            "name": "Castlevania: Nocturne",
+            "vote_average": 7.778,
+            "vote_count": 263
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3TBRZnjoavlxXm4gclEII6TUov9.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 236024,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "While the Men are Away",
+            "overview": "While the men are away fighting in WWII, two Women’s Land Army recruits join an Italian immigrant, her Indigenous domestic, and their draft-dodging farmhand to run the family farm – but can the improbable freedom and kinship they find survive beyond the war?",
+            "popularity": 0.517,
+            "poster_path": "/mJq9N5fYXllTj3PXQHyE4kS5mz7.jpg",
+            "first_air_date": "2023-09-27",
+            "softcore": false,
+            "name": "While the Men are Away",
+            "vote_average": 4.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jZLujRDdOZfQ6Hevua4kGJvUdwv.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 235858,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Badgers: Their Secret World",
+            "overview": "Observing badger behaviour at its wildest, with cameras in setts to capture every moment.",
+            "popularity": 0.2029,
+            "poster_path": "/jE5gFjmeUIMOzz1YUia7faHkXoA.jpg",
+            "first_air_date": "2023-09-27",
+            "softcore": false,
+            "name": "Badgers: Their Secret World",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nZB7xjP3njvAQg1FbzzXUsRUAod.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 232811,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Encounters",
+            "overview": "Mass UFO sightings from the last 50 years fuel a mystery in this documentary series featuring eyewitness accounts, expert interviews and new evidence.",
+            "popularity": 1.761,
+            "poster_path": "/sSL6ugjkcK0Hjx9YwKwDUjEG6WY.jpg",
+            "first_air_date": "2023-09-27",
+            "softcore": false,
+            "name": "Encounters",
+            "vote_average": 7.0,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bn0KRhFiN8w9B6vx0JrBBcF8j5r.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 232624,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Snake Oil",
+            "overview": "Contestants are pitched unique products by convincing entrepreneurs – some of whom are showcasing real business ventures, while the others are “Snake Oil Salesmen,” whose products are fake.",
+            "popularity": 1.9895,
+            "poster_path": "/o9Jfby5QXxXaSGNS20hxjMLGnZZ.jpg",
+            "first_air_date": "2023-09-27",
+            "softcore": false,
+            "name": "Snake Oil",
+            "vote_average": 4.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2gnIklIXasNfYvRrswxW9YiJ9zf.jpg",
+            "genre_ids": [
+                10765,
+                18,
+                10759
+            ],
+            "id": 204508,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Robyn Hood",
+            "overview": "Follows Robyn Loxley and anti-authoritarian masked hip-hop band, The Hood, as they call out injustices and fight for freedom and equality in the city of New Nottingham.",
+            "popularity": 1.3714,
+            "poster_path": "/8KQzlUzkHstzl5SSvYEFELSkhrE.jpg",
+            "first_air_date": "2023-09-27",
+            "softcore": false,
+            "name": "Robyn Hood",
+            "vote_average": 1.5,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5efxEnWoV9o5GIyBWCemzA1GMHT.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 242145,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Savdhaan India: Apni Khaki",
+            "overview": "Delving into the psyche of vicious criminals, the police go in-depth to unravel the mysteries of a crime. And the chase is as harrowing as it gets.",
+            "popularity": 3.8252,
+            "poster_path": "/oJeSgqdfOgAplrlgS7eXVy26KXw.jpg",
+            "first_air_date": "2023-09-26",
+            "softcore": false,
+            "name": "Savdhaan India: Apni Khaki",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/muYyuRFs1b5haUWoZBfM207PsVY.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 235840,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "72 Seconds in Rittenhouse Square",
+            "overview": "Two men, a chance meeting, and nothing would ever be the same. A city teeters on a knife's edge as this provocative documentary challenges us to reconsider a case that seemed like a no-brainer at first glance. Stream the new docuseries exclusively on Paramount+.",
+            "popularity": 0.376,
+            "poster_path": "/9m7OwS0MQluF4nUcrVTlNoWTIWv.jpg",
+            "first_air_date": "2023-09-26",
+            "softcore": false,
+            "name": "72 Seconds in Rittenhouse Square",
+            "vote_average": 2.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mPucdbSF7zw8fwLFoXRzgE2zZKX.jpg",
+            "genre_ids": [
+                35,
+                80,
+                18
+            ],
+            "id": 235769,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Obituary",
+            "overview": "When Elvira’s editor informs her that she will be paid per article, she begins murdering people to avoid going broke. Her plans are shaken when she falls for the crime reporter.",
+            "popularity": 3.0117,
+            "poster_path": "/wPXRHoafzOiqz3WqUYNu66awUvo.jpg",
+            "first_air_date": "2023-09-26",
+            "softcore": false,
+            "name": "Obituary",
+            "vote_average": 7.5,
+            "vote_count": 30
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

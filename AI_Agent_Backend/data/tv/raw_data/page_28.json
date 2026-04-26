@@ -1,0 +1,435 @@
+{
+    "page": 28,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/6nofLgqO7Mp6ZM3CLWlAWF4Ri5.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 299286,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Countdown: Canelo vs. Crawford",
+            "overview": "Go inside Canelo Álvarez and Terence Crawford's training camps and personal lives as they prepare for their once in a lifetime super middleweight matchup.",
+            "popularity": 0.8301,
+            "poster_path": "/zEg8KDKgqSxH80sSD7HCbdYOkGs.jpg",
+            "first_air_date": "2025-09-04",
+            "softcore": false,
+            "name": "Countdown: Canelo vs. Crawford",
+            "vote_average": 7.2,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bolAZI95VNE12KH3zAUwMv2o6CD.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 274479,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lynley",
+            "overview": "Tommy Lynley, an aristocratic detective, and Barbara Havers, a working-class maverick sergeant, share little in common; except a passion for justice. His intellect and her instincts make them an unlikely but formidable team.",
+            "popularity": 3.6116,
+            "poster_path": "/nBwCKjg3CNonSWMmE7VghNc4qBm.jpg",
+            "first_air_date": "2025-09-04",
+            "softcore": false,
+            "name": "Lynley",
+            "vote_average": 5.857,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qtMVO0McAXN4IV30SMFAVmXraBL.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 253941,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Paper",
+            "overview": "The documentary crew that immortalized Dunder Mifflin's Scranton branch is in search of a new subject when they discover a historic Toledo newspaper, The Truth Teller, and the eager publisher trying to revive it.",
+            "popularity": 6.0052,
+            "poster_path": "/ySA5MvhoxTdezNUMe0ifPmhxH4w.jpg",
+            "first_air_date": "2025-09-04",
+            "softcore": false,
+            "name": "The Paper",
+            "vote_average": 7.1,
+            "vote_count": 72
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ub0xUWZUBoAwy1eBG1uwi9ikaVg.jpg",
+            "genre_ids": [
+                10759,
+                18,
+                80
+            ],
+            "id": 247732,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "NCIS: Tony & Ziva",
+            "overview": "When his security company is attacked, Tony and Ziva must go on the run across Europe, try to figure out who is after them and maybe even learn to trust each other again so that they can finally have their unconventional happily ever after.",
+            "popularity": 4.842,
+            "poster_path": "/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
+            "first_air_date": "2025-09-04",
+            "softcore": false,
+            "name": "NCIS: Tony & Ziva",
+            "vote_average": 7.453,
+            "vote_count": 74
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aNIuoDJJznakkEMPe6mrNqREfcb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 298623,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Street Cops: Catching the Yobs",
+            "overview": "Following Britain's police as they head out to clean up the streets, from chasing down illegal e-scooters, and tackling drunks rampaging through the town centre, to cutting brazen drug dealers down to size.",
+            "popularity": 0.0657,
+            "poster_path": "/eteS2VyUpjviww3X3izvgTN7rH3.jpg",
+            "first_air_date": "2025-09-03",
+            "softcore": false,
+            "name": "Street Cops: Catching the Yobs",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rpYv4bJfTtl4ueyIDEwa1CVGmud.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 299787,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Iain Stirling's Roast The Internet",
+            "overview": "Iain Stirling's Roast The Internet is a studio comedy entertainment show all about the very worst things on the internet (that we're legally able to talk about on broadcast television). Every episode, Iain roasts social clips, posts and trends, with three famous faces - comedians, online celebrities and TV personalities - joining him each week to tackle their own online bugbears.",
+            "popularity": 0.847,
+            "poster_path": "/2n7ExlgwiV6fm5IjASS6VxKC5UB.jpg",
+            "first_air_date": "2025-09-01",
+            "softcore": false,
+            "name": "Iain Stirling's Roast The Internet",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ntiRv71LfIga2gLaqLceLIZuV5I.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297332,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Chrisleys: Back to Reality",
+            "overview": "The series follows the Chrisley family as Todd and Julie Chrisley are released from prison after being pardoned. It chronicles their emotional reunion, the challenges the family faced during their incarceration, and their journey to move on and \"set the record straight.\" The show also addresses ongoing family drama, including the rift between Savannah and her sister Lindsie.",
+            "popularity": 0.3584,
+            "poster_path": "/5lhzXbhAENNytMzsyl5rRLK6WSB.jpg",
+            "first_air_date": "2025-09-01",
+            "softcore": false,
+            "name": "The Chrisleys: Back to Reality",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qJGldzhiTpq0NZdWsee4pXP8lag.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 296962,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ruby & Jodi: A Cult of Sin and Influence",
+            "overview": "Mom vlogger Ruby Franke and rogue therapist Jodi Hildebrandt preach discipline — and yet behind closed doors, their teachings fuel a cult-like system of control, isolation and abuse. When a child escapes, the truth unravels and echoes beyond prison walls.",
+            "popularity": 0.4004,
+            "poster_path": "/3abeuQ8B7ZxhWXtKlAGi4zGcSM9.jpg",
+            "first_air_date": "2025-09-01",
+            "softcore": false,
+            "name": "Ruby & Jodi: A Cult of Sin and Influence",
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tdUxBzgtMeEbFa9hgbrq4PIT6mU.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 272265,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Guest",
+            "overview": "When a cleaner is hired by a wealthy businesswoman, her life changes forever as their initial friendship threatens to become a manipulative, psychological game of cat and mouse.",
+            "popularity": 2.5636,
+            "poster_path": "/amPFS0P9eZSgu23mmNTZS8cpnHF.jpg",
+            "first_air_date": "2025-09-01",
+            "softcore": false,
+            "name": "The Guest",
+            "vote_average": 7.15,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oyr8vPGD66eNqruV3LjoI72UNxl.jpg",
+            "genre_ids": [
+                18,
+                35,
+                10751
+            ],
+            "id": 248833,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Runarounds",
+            "overview": "Follow a tight-knit group of young adults from all walks of life who come together to form a rock band the summer after graduating from high school. Set against the backdrop of Wilmington, North Carolina, The Runarounds must choose between succumbing to the pressures of real life or risking everything to become the greatest band of all time.",
+            "popularity": 2.4228,
+            "poster_path": "/653V492dSynzQcSDPubzZLJAjkf.jpg",
+            "first_air_date": "2025-09-01",
+            "softcore": false,
+            "name": "The Runarounds",
+            "vote_average": 7.9,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cwszYLXipVnU0NqOttHLb5TzqZA.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 299095,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "I Fought the Law",
+            "overview": "Ann Ming is distraught when her 22-year-old daughter Julie goes missing. The police suggest that Julie must have fled to London to reunite with Julie's estranged husband, but Ann knows that Julie would never leave 5-year-old Kevin behind.",
+            "popularity": 2.8211,
+            "poster_path": "/4GYFm59BY10qBoU73Qzs3woeUp1.jpg",
+            "first_air_date": "2025-08-31",
+            "softcore": false,
+            "name": "I Fought the Law",
+            "vote_average": 7.1,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u3deZ5ERSekSaWUSuOCjOaC9VFW.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 298714,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "The Traitors Ireland",
+            "overview": "22 strangers are pitted against each other in a remote castle, where they must play a game an imaginative game of strategy. The twist? Some players, known as the Traitors, are secretly tasked with eliminating their competitors each night without being detected.",
+            "popularity": 0.9218,
+            "poster_path": "/43c2u9G9iRHAusHWr9RyTnRsXb5.jpg",
+            "first_air_date": "2025-08-31",
+            "softcore": false,
+            "name": "The Traitors Ireland",
+            "vote_average": 3.9,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6l1H9LNOUsSxxsjoFVyKwkoNeBF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 296074,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Let the Devil In",
+            "overview": "A haunting and mysterious documentary series about a decades-old tragedy that destroyed one family and ignited the darkest fears of a small New Jersey town. For the first time, witnesses, friends, and community members try to make sense of the unthinkable events, some believing that Satan took hold of a vulnerable teen boy, while others believe that far more earthly demons were to blame.",
+            "popularity": 0.6298,
+            "poster_path": "/b4S9UW7b8m9cjDOwnenWhMSxclF.jpg",
+            "first_air_date": "2025-08-31",
+            "softcore": false,
+            "name": "Let the Devil In",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wRVoXGXJNsIXqu1RpSG1JUBHUQT.jpg",
+            "genre_ids": [
+                18,
+                37
+            ],
+            "id": 293943,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Crossroad Springs",
+            "overview": "The Hamilton family faces financial struggles and staffing shortages on Hamilton Ranch. Pastor James and Janet return to help the family, encountering a generational feud between the family owners. James starts a cowboy church on the farm, where faith, family, and ranch life are intertwined, despite the lack of worship spaces on the vast farmland.",
+            "popularity": 1.8749,
+            "poster_path": "/belHwVZS7JYuFynY4t8rw8LjIBV.jpg",
+            "first_air_date": "2025-08-30",
+            "softcore": false,
+            "name": "Crossroad Springs",
+            "vote_average": 9.333,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 299993,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sambhava Vivaranam Nalara Sangham",
+            "overview": "Sonyliv Series",
+            "popularity": 0.0071,
+            "poster_path": null,
+            "first_air_date": "2025-08-29",
+            "softcore": false,
+            "name": "Sambhava Vivaranam Nalara Sangham",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ny1XAjxuuCLzzWM8bRrwDHLCUf4.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 296982,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Comic Shop",
+            "overview": "Welcome to Oh Em Gee Comics! The shop that's constantly holding on for its dear life in a Los Angeles strip mall that's seen...well, better days. This comic store and its crew are fighting a constant uphill battle against the ever-evolving digital age, financial ruin, and their own incompetence.",
+            "popularity": 2.1141,
+            "poster_path": "/81Mj57Z1wllzWJYhQurLfTK2gHQ.jpg",
+            "first_air_date": "2025-08-29",
+            "softcore": false,
+            "name": "The Comic Shop",
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h2sZ6klVi4wj695IPhvJyo4Rhhv.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 296976,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "KPOPPED",
+            "overview": "Global music icons team up with world-renowned K-pop idols for spectacular song battles. Performing their biggest hits with a K-pop twist, these artists show up, show out, and shut it down in a friendly competition for the ultimate bragging rights.",
+            "popularity": 3.863,
+            "poster_path": "/gIOJfyABw8QWjvRT1BfkPyoBISe.jpg",
+            "first_air_date": "2025-08-28",
+            "softcore": false,
+            "name": "KPOPPED",
+            "vote_average": 3.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 284225,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Week Away: The Series",
+            "overview": "At Camp Aweegaway, a Christian summer camp filled with adventure and camaraderie, kids come together for experiences that challenge and inspire them. Between team-building competitions, campfires, and heartfelt conversations, they form deep friendships and uncover new layers of their faith and identity. Each day at camp offers opportunities for growth, connection, and unforgettable memories.",
+            "popularity": 1.4041,
+            "poster_path": "/le0WTLWbYV4nww6nGzwFBX0sBMY.jpg",
+            "first_air_date": "2025-08-28",
+            "softcore": false,
+            "name": "A Week Away: The Series",
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1PMrsy2oeuVPEhefvOwJnHbDNCT.jpg",
+            "genre_ids": [
+                10759,
+                18
+            ],
+            "id": 254701,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Atomic",
+            "overview": "When the path of free-spirited drug smuggler Max collides with JJ, an enigmatic outsider on the run, an unlikely friendship is formed. They're swept into a chaotic, high-stakes mission they never signed up for, trafficking highly enriched uranium across North Africa and the Middle East, with the CIA, MI6, and a global web of opposing forces closing in fast.",
+            "popularity": 3.3664,
+            "poster_path": "/iVpapvAdSQEE5OZOxOvjVlFZhYx.jpg",
+            "first_air_date": "2025-08-28",
+            "softcore": false,
+            "name": "Atomic",
+            "vote_average": 6.1,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3cCBtlZVhLLxqYyY4fRlXS2i7e3.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 299320,
+            "origin_country": [
+                "PH"
+            ],
+            "original_language": "en",
+            "original_name": "1 in 7641",
+            "overview": "Explore the Philippines' rich history, culture and cuisine through the kaleidoscope of Filipino identity in this documentary series.",
+            "popularity": 0.2027,
+            "poster_path": "/hCSaGhI4QRnuVTTnFljf8y7yk69.jpg",
+            "first_air_date": "2025-08-27",
+            "softcore": false,
+            "name": "1 in 7641",
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

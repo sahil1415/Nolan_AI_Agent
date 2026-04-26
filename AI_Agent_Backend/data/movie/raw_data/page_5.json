@@ -1,0 +1,406 @@
+{
+    "page": 5,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rZfmzpixLKLR3Hg2u0WgC7XLFl8.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1339713,
+            "title": "Obsession",
+            "original_language": "en",
+            "original_title": "Obsession",
+            "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+            "popularity": 6.315,
+            "poster_path": "/40I66L7QKguTFDPvcLcdiTbAD7I.jpg",
+            "release_date": "2026-04-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/99W7BptqslScAyupDqg9NADLhh1.jpg",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 1242332,
+            "title": "Normal",
+            "original_language": "en",
+            "original_title": "Normal",
+            "overview": "Interim sheriff Ulysses, called to the snowbound town of Normal, MN, uncovers an international criminal conspiracy at the heart of the seemingly quaint whistle-stop when he comes to the aid of a bank-robbing couple caught up in a deadly mess.",
+            "popularity": 18.7799,
+            "poster_path": "/nVIOGKbUdRxud0EXYJDMGCGcYbo.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A2tzVTVtnTvpji96IZmleN78KKv.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1239134,
+            "title": "Bhooth Bangla",
+            "original_language": "hi",
+            "original_title": "भूत बंगला",
+            "overview": "A man inherits a palace in rural Mangalpur and plans his sister's wedding there, but strange supernatural events and panicked locals force him to investigate the property's mysterious past.",
+            "popularity": 8.3851,
+            "poster_path": "/79RBp8afL4u4z3nVGR78z6eIvBB.jpg",
+            "release_date": "2026-04-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/isKS6cjAbvfNoCI3pzHsLn1LZmx.jpg",
+            "genre_ids": [
+                10402,
+                53,
+                14,
+                18
+            ],
+            "id": 1102883,
+            "title": "Mother Mary",
+            "original_language": "en",
+            "original_title": "Mother Mary",
+            "overview": "Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance.",
+            "popularity": 10.8485,
+            "poster_path": "/qMgUI6pxkPtIuoXX4DcJ6X7bdt2.jpg",
+            "release_date": "2026-04-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.75,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1677050,
+            "title": "2 hours of On This Spot files to sleep to (or if you’re really high)",
+            "original_language": "en",
+            "original_title": "2 hours of On This Spot files to sleep to (or if you’re really high)",
+            "overview": "This is a compilation video. There might be too much in here. Might not be a good idea. But here it is.  I didn’t have any adventures this week. I just worked a job & tried to sleep. Like everybody does.  Sometimes life’s like that.  How are you doing? Let me know, okay? I need some good news.",
+            "popularity": 0.0718,
+            "poster_path": "/bOoePy1JgJyrnLKTjJuR3iddkLx.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4c4lYLpKUfQmZBPoXKqkVa2g4tc.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1673887,
+            "title": "Edinburgh 2026",
+            "original_language": "en",
+            "original_title": "Edinburgh 2026",
+            "overview": "A short home movie documenting a road trip from Liverpool, England to Edinburgh, Scotland, up the M6 and through Hartside Pass - both ways.  A questionable decision, in hindsight.  Featuring questionable navigation, Tesco Clubcard economics, and a surprisingly capable small car.",
+            "popularity": 0.0486,
+            "poster_path": "/AoAfrDNXgBuGVVwiDloEgYLRarM.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uArLEgF6qVtvdAPFOj1dykFqrgy.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1673353,
+            "title": "Dragongate USA: The Gate Of Sin City",
+            "original_language": "en",
+            "original_title": "Dragongate USA: The Gate Of Sin City",
+            "overview": "High-speed technical wrestling and legendary tradition collide in the heart of the desert as Dragongate USA presents The Gate Of Sin City, a premier event held at the Horseshoe Las Vegas as part of The Collective 2026.",
+            "popularity": 0.0338,
+            "poster_path": "/zexPBXhU93uvhsmT5MjMs2xuyHQ.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sbO0WhYFq6yBdCvJ4fwbtD7vHQE.jpg",
+            "genre_ids": [
+                18,
+                28
+            ],
+            "id": 1673241,
+            "title": "PoderMania~! 2026",
+            "original_language": "en",
+            "original_title": "PoderMania~! 2026",
+            "overview": "The ‘Power of Lucha' ignites the Las Vegas Strip as PoderMania~! makes its high-octane debut as part of The Collective 2026. Streaming live on TrillerTV+, this afternoon spectacle at Horseshoe Las Vegas kicks off the Wednesday festivities of The Collective and TrillerTV's Mania Week.",
+            "popularity": 0.0476,
+            "poster_path": "/of41T7eDGXJOQOo6sXfwPuyX32Q.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uOHpkuuAfJ3CJR52xpDj4F7f4SZ.jpg",
+            "genre_ids": [],
+            "id": 1673074,
+            "title": "W*NKER",
+            "original_language": "en",
+            "original_title": "W*NKER",
+            "overview": "A man witnesses a total stranger begin to stimulate himself in public on Boxing Day morning",
+            "popularity": 0.1467,
+            "poster_path": "/u74LtlS8Hx4b9dxUcfAd0pr4EcQ.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gNLJu8mz1coJZ4XzRwpMDY7aCqG.jpg",
+            "genre_ids": [
+                10402,
+                27,
+                16
+            ],
+            "id": 1671598,
+            "title": "Only in Dreams",
+            "original_language": "en",
+            "original_title": "Only in Dreams",
+            "overview": "A man returns to his room one evening in distress",
+            "popularity": 0.0816,
+            "poster_path": "/rUBzRlVEEJ8Gu7VvrueyfsdVt4K.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1670003,
+            "title": "The Ovvlog",
+            "original_language": "en",
+            "original_title": "The Ovvlog",
+            "overview": "Documenting a group of thespians as they traverse NYC, visionary director Ovcharov takes the audience up close and personal as we see their triumphs... and their pitfalls.",
+            "popularity": 0.0596,
+            "poster_path": "/mKqBHO7GeNUOXUiso6fmhu9UKqn.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1597154,
+            "title": "Strange Encounters",
+            "original_language": "en",
+            "original_title": "Strange Encounters",
+            "overview": "Collection of strange pictures encountered by the director, all gathered in a short strange experimental film inspired by 2001 a space odyssey and the style of david lynch films.",
+            "popularity": 0.1634,
+            "poster_path": "/9a67yVzXV88uwQPmy7hKeItmlpY.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3gI8gS7YIpmEzUehg3cZVQ62phl.jpg",
+            "genre_ids": [
+                35,
+                80,
+                28
+            ],
+            "id": 1416391,
+            "title": "Toaster",
+            "original_language": "hi",
+            "original_title": "टोस्टर",
+            "overview": "Murder and chaos erupt when a miser becomes obsessed with a toaster he gave as a wedding gift.",
+            "popularity": 20.3169,
+            "poster_path": "/cbYyWHc1dL1bfwEJbaMYDYKgWG2.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.389,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6D2NsU3FIQVthPgjT6RAsX58qZ6.jpg",
+            "genre_ids": [
+                28,
+                53,
+                9648,
+                18
+            ],
+            "id": 1414413,
+            "title": "Brothers Under Fire",
+            "original_language": "en",
+            "original_title": "Brothers Under Fire",
+            "overview": "Captain Jordan Wright's squadron on leave for a wedding in Mexico encounters a murderous cartel. As Jordan tries to lead survivors to safety, war erupts between his squad and the cartel, forcing him into a battle to save his men.",
+            "popularity": 14.0374,
+            "poster_path": "/e5EKqk9V7N3w0WvYFhl6wSVrMp0.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zc08qkHtWfZ2cQGQBK1S5yafJmR.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1304313,
+            "title": "Lee Cronin's The Mummy",
+            "original_language": "en",
+            "original_title": "Lee Cronin's The Mummy",
+            "overview": "The young daughter of a journalist disappears into the desert without a trace—eight years later, the broken family is shocked when she is returned to them, as what should be a joyful reunion turns into a living nightmare.",
+            "popularity": 125.6582,
+            "poster_path": "/8L8efNkz8rUmwR7sV0g3vnC9yjn.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.818,
+            "vote_count": 143
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kb8EKLFgfL6LdjXPLrGfZYeOcoe.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1281195,
+            "title": "Truly Naked",
+            "original_language": "en",
+            "original_title": "Truly Naked",
+            "overview": "An introverted teen Alec, who has only ever experienced sex through the lens while working for his father’s pornography business, must step out from behind the camera when a feisty classmate challenges him to embrace a real connection.",
+            "popularity": 2.1428,
+            "poster_path": "/bGbCNEGn0kLwamrEEWysowzhGDJ.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jRsjWwZzI39bTm44FNhRtiICd9k.jpg",
+            "genre_ids": [
+                35,
+                28,
+                12
+            ],
+            "id": 1084577,
+            "title": "Balls Up",
+            "original_language": "en",
+            "original_title": "Balls Up",
+            "overview": "Two marketing executives go \"balls out\" and pitch a bold full‑coverage condom sponsorship with the World Cup. After their drunken celebration in Brazil sparks a global scandal, they must outrun furious fans, criminals, and power-hungry officials to salvage their careers and make it home alive.",
+            "popularity": 114.5049,
+            "poster_path": "/xwvJ3WzdJ1OCuDoY8LAxBUlQyig.jpg",
+            "release_date": "2026-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.638,
+            "vote_count": 130
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1676306,
+            "title": "Lousy connection",
+            "original_language": "en",
+            "original_title": "Lousy connection",
+            "overview": "A young wolf from southern China discovers a new world through his screen, but is he losing his identity? This boundary pushing experimental short film is the hottest thing this summer!",
+            "popularity": 0.2186,
+            "poster_path": "/4I0ho45DKFiQThhJEInNfQ23uhl.jpg",
+            "release_date": "2026-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iMkcs7CZTllifF59yA26ORnxRma.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1674221,
+            "title": "Willa - A Short Film (B&W Version)",
+            "original_language": "en",
+            "original_title": "Willa - A Short Film (B&W Version)",
+            "overview": "David wakes up at a train station, and is trying to find Willa. When he finds Willa he realizes that not all is what it seems.",
+            "popularity": 0.1456,
+            "poster_path": "/rlLsyFOh2GISNA1CbCpFjYxco8.jpg",
+            "release_date": "2026-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nyEA8CZR2wE6ZHTyxW32tPJCxV7.jpg",
+            "genre_ids": [
+                27,
+                35,
+                53
+            ],
+            "id": 1671254,
+            "title": "Arohara",
+            "original_language": "en",
+            "original_title": "Arohara",
+            "overview": "A group of friends in Chennai use an Ouija board, when things go awry, they must come face to face with something they revealed amongst the mortal realm in this neighbourhood populated with devotees.",
+            "popularity": 0.259,
+            "poster_path": "/ujtm4DRxgoCmwsPE5W2ULrHtZfk.jpg",
+            "release_date": "2026-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

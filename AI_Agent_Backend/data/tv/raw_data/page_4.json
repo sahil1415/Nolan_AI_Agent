@@ -1,0 +1,431 @@
+{
+    "page": 4,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/1zjKBLSiJlQN2RXPvsdRz24iCHd.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 312697,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Jury Duty Presents: Company Retreat",
+            "overview": "Anthony, a real temp, is hired at Rockin' Grandma's Hot Sauce (a fake company) for its annual retreat - the final one for the company's CEO Doug before retirement. Doug's son Dougie Jr. struggles to prove his leadership abilities while a polished private-equity team courts the company for acquisition.",
+            "popularity": 8.0303,
+            "poster_path": "/3CRKP1KJvloaUB89eDOAdFv3Tok.jpg",
+            "first_air_date": "2026-03-20",
+            "softcore": false,
+            "name": "Jury Duty Presents: Company Retreat",
+            "vote_average": 6.643,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wySgT9mfmQzJgttiSDuONykUVh5.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10765
+            ],
+            "id": 316945,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Unicorn Academy: Secrets Revealed",
+            "overview": "A new mystery unfolds at Unicorn Academy as long-buried secrets begin to surface, threatening the very balance of Unicorn Island. As Sophia and her friends return for another year, they are drawn into a dangerous quest filled with hidden powers, unexpected betrayals, and dark forces growing stronger in the shadows. With every step, the stakes rise, pushing the riders to their limits. Packed with magic, suspense, and emotional twists, this chapter promises a thrilling adventure where not everything is as it seems, and every secret could change their destiny forever.",
+            "popularity": 1.6266,
+            "poster_path": "/7ISVs3g7rjCnhFqnWLdwqxw9Wus.jpg",
+            "first_air_date": "2026-03-19",
+            "softcore": false,
+            "name": "Unicorn Academy: Secrets Revealed",
+            "vote_average": 9.0,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r1yBSDaUeZ33iOX2L4Sb8HgsEr1.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 317085,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Beyond the Brush",
+            "overview": "This series takes you on a journey through the ages of art, exploring the evolution of creativity across centuries. Each episode uncovers hidden secrets, personal struggles, and the cultural shifts that shaped history's greatest masterpieces. From the brushstrokes of genius to the untold stories behind the canvas, we reveal how every work of art holds far more than meets the eye.",
+            "popularity": 0.0388,
+            "poster_path": "/ORZxAweM2IqN3QlTMOEw6znuyv.jpg",
+            "first_air_date": "2026-03-18",
+            "softcore": false,
+            "name": "Beyond the Brush",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yea7VjmPCNuGI0WyfbeTgPVJVUs.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 318417,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Daredevil: Born Again Official Podcast",
+            "overview": "The \"Daredevil: Born Again\" cast and crew sit down to discuss Season 2's thrilling twists and turns.",
+            "popularity": 1.1061,
+            "poster_path": "/pXr32DqmkiEJTQbpf9u6JRgPPzB.jpg",
+            "first_air_date": "2026-03-17",
+            "softcore": false,
+            "name": "Daredevil: Born Again Official Podcast",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7pA0bV3vVk14RMTW5Z8K5VTtSBm.jpg",
+            "genre_ids": [],
+            "id": 317257,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ultras",
+            "overview": "The future of fandom? Across Scottish football, ultras groups are transforming match days. Beyond the headlines of flares and trouble is a powerful sense of belonging for young men.",
+            "popularity": 0.1246,
+            "poster_path": "/uIaCUnHd1EBSEiPcVrsVOqTmrVa.jpg",
+            "first_air_date": "2026-03-17",
+            "softcore": false,
+            "name": "Ultras",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qzwXSpoYHSDya64HMhs8I1iBKj8.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 316804,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "ONE PIECE BONUS CONTENT",
+            "overview": "Take a voyage behind the scenes in this showcase of the effects, Easter eggs and jaw-dropping stunts that brought Season 2 to life.",
+            "popularity": 1.2355,
+            "poster_path": "/vsa5qAIgtSHPgXdf32RRjyyphkg.jpg",
+            "first_air_date": "2026-03-17",
+            "softcore": false,
+            "name": "ONE PIECE BONUS CONTENT",
+            "vote_average": 9.7,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1RejXo8s6ot7ZbrgR8J16DVaaTi.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                80
+            ],
+            "id": 108181,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Imperfect Women",
+            "overview": "After a murder shatters the lives of three best friends, their decades-long bond is tested when an investigation reveals betrayals and shocking truths.",
+            "popularity": 20.2448,
+            "poster_path": "/wW7rimhnokiQ8V6ha6VKIwHg8IV.jpg",
+            "first_air_date": "2026-03-17",
+            "softcore": false,
+            "name": "Imperfect Women",
+            "vote_average": 6.0,
+            "vote_count": 38
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zEKR4UUaAIrOSbDlhlbyjGRhyDP.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 314922,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Born to Bowl",
+            "overview": "Go inside the colorful world of professional bowling and follow five stars of the sport as they chase glory, respect, and much-needed prize money on the Professional Bowlers Association (PBA) Tour.",
+            "popularity": 2.07,
+            "poster_path": "/4vTG083oV7EHBtlXKeREvNJRSl2.jpg",
+            "first_air_date": "2026-03-16",
+            "softcore": false,
+            "name": "Born to Bowl",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 273866,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Other Bennet Sister",
+            "overview": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
+            "popularity": 5.2823,
+            "poster_path": "/esU4D2XSA7hNHC8G2bmMkvX5g5H.jpg",
+            "first_air_date": "2026-03-15",
+            "softcore": false,
+            "name": "The Other Bennet Sister",
+            "vote_average": 8.447,
+            "vote_count": 19
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "id": 259819,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rooster Fighter",
+            "overview": "Keiji is more than just an ordinary rooster—he's humanity's greatest defender! His opponents may be ten stories tall, but nothing is bigger than his stout heart and his fearsome battle cry—Kokekokko!",
+            "popularity": 16.78,
+            "poster_path": "/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg",
+            "first_air_date": "2026-03-15",
+            "softcore": false,
+            "name": "Rooster Fighter",
+            "vote_average": 8.345,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bufhSJ1M0e1FmMOPZuS42dUhsw6.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 315794,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Race for Ancient Egypt in Colour",
+            "overview": "In 1922, Egypt’s fight for independence and a global mania over Tutankhamun’s tomb provoke an extraordinary struggle for control of the country’s ancient history.",
+            "popularity": 0.3523,
+            "poster_path": "/iTwSsDEMwMwLucvCq5DnkThO1Jq.jpg",
+            "first_air_date": "2026-03-14",
+            "softcore": false,
+            "name": "The Race for Ancient Egypt in Colour",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lhQQE9vlNCKOYWamaHW8CBiI09B.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 225891,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Madison",
+            "overview": "The Clyburns uproot their comfortable New York City lives to the wild, untamed beauty of Montana's Madison River Valley on a search for connection.",
+            "popularity": 24.1198,
+            "poster_path": "/nZVRyqVbDqfLSOrLcsGGTUHccZ8.jpg",
+            "first_air_date": "2026-03-14",
+            "softcore": false,
+            "name": "The Madison",
+            "vote_average": 8.2,
+            "vote_count": 68
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7z2cmuREaHOFaDtzTgDNy1wbkc2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 315800,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Twisted Yoga",
+            "overview": "Ex-members of a tantric yoga school speak out about how they went from searching for wellness and community to fearing they'd joined a cult, and seeking justice for alleged abuse and manipulation at the hands of a self-styled guru.",
+            "popularity": 2.2762,
+            "poster_path": "/ka3A5KXE5V372POop6yVeCVzJzl.jpg",
+            "first_air_date": "2026-03-13",
+            "softcore": false,
+            "name": "Twisted Yoga",
+            "vote_average": 7.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/drWappLrpSgPuQ3wcY9LbvIwgH7.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 315159,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dynasty: The Murdochs",
+            "overview": "Offers an unprecedented look at one the world’s most powerful families at a crossroads, as its patriarch, Rupert Murdoch, makes one last play to ensure his legacy at all costs.",
+            "popularity": 1.4831,
+            "poster_path": "/j5wfKP6lxz6A2IBca5rqSXru5v0.jpg",
+            "first_air_date": "2026-03-13",
+            "softcore": false,
+            "name": "Dynasty: The Murdochs",
+            "vote_average": 8.0,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x20sGCxZR51taOtbyElelE4htCB.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 315110,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Claudia Winkleman Show",
+            "overview": "Good vibes, great guests, glorious fringe. Your weekly dose of Claudia‑powered joy, as she has a chat with Hollywood stars, the best of British and her gorgeous studio audience.",
+            "popularity": 1.8902,
+            "poster_path": "/tsat2BoHQsx13BzYR6J1eI8WM0E.jpg",
+            "first_air_date": "2026-03-13",
+            "softcore": false,
+            "name": "The Claudia Winkleman Show",
+            "vote_average": 3.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/86hBPbq5CHJw9UuzrTyZase0Yt1.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 316456,
+            "origin_country": [
+                "NZ"
+            ],
+            "original_language": "en",
+            "original_name": "Crackhead",
+            "overview": "Drug-addicted party-animal Frankie has blown it all up - her inheritance, her relationships, and most recently, her sister's house. It's time to go to rehab.",
+            "popularity": 3.7667,
+            "poster_path": "/kFan6zkpglIV93sAfKQxHL418C5.jpg",
+            "first_air_date": "2026-03-12",
+            "softcore": false,
+            "name": "Crackhead",
+            "vote_average": 5.75,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8n4i5EXDOmmQU2B6xXQKVSEO2YG.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 275566,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Wild Rose",
+            "overview": "Roosevelt aka \"Rose,\" comes from a family of assassins that also happen to run a nonprofit organization. Behind the nonprofit facade is an elite, family-run, hired-gun agency known for taking down high-profile targets. Rose's life turns upside down when his wife and daughter mysteriously walk out of his life and disappear for months. Suspecting foul play, Rose embarks on a journey to uncover the truth, unraveling a web of secrets that force him to question his identity within his own family.",
+            "popularity": 1.495,
+            "poster_path": "/lDB2KoUNcsbfY1BBxlnq4OUfnQ3.jpg",
+            "first_air_date": "2026-03-12",
+            "softcore": false,
+            "name": "Wild Rose",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wiQNb7PGdQwlAiep9Ojt3J1bq0j.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 316436,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Decoding History's Prophecies",
+            "overview": "Throughout history, tales of legendary figures have emerged with remarkable powers to see beyond the veil of time. From ancient China, Egypt and Rome to medieval Europe and the 20th-century United States, join historians, scholars and literati on a deep dive into the esoteric world of healers, hoaxers, mystics and oracles.",
+            "popularity": 0.1223,
+            "poster_path": "/pAy89POfxUMHDssMTipElnYZDhb.jpg",
+            "first_air_date": "2026-03-11",
+            "softcore": false,
+            "name": "Decoding History's Prophecies",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 316346,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "That’s So Dee",
+            "overview": "Dee Carter is a twelve-year-old powerhouse juggling a global business empire, a burgeoning music career, and the hilarious chaos of life in a mansion with her two superstar sisters. While she’s the CEO of the boardroom, navigating middle school and her \"Visionary\" siblings proves to be her biggest challenge yet. With a sharp wit and a \"Mogul\" mindset, she proves that age is just a number when you’re building a dynasty. That’s just how Dee does it!",
+            "popularity": 0.0459,
+            "poster_path": null,
+            "first_air_date": "2026-03-11",
+            "softcore": false,
+            "name": "That’s So Dee",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aHqbCEtuYRC4bfVYEQqdkXimIbm.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 295170,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "A Woman of Substance",
+            "overview": "The life of Emma Harte, from kitchen maid at the beginning of the 20th-century, to respected businesswoman and grandmother in the 1980s. From humble beginnings, Emma Harte starts her business with a small shop, but over the next twenty years, she expands her stores and invests in the growing textile industry in Leeds.",
+            "popularity": 3.6201,
+            "poster_path": "/tW7pp996pGVd0YTLtc7ZyW9VMqk.jpg",
+            "first_air_date": "2026-03-11",
+            "softcore": false,
+            "name": "A Woman of Substance",
+            "vote_average": 8.875,
+            "vote_count": 8
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

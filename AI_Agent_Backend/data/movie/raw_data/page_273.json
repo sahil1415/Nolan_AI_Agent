@@ -1,0 +1,403 @@
+{
+    "page": 273,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1433114,
+            "title": "Tarot Curse",
+            "original_language": "en",
+            "original_title": "Tarot Curse",
+            "overview": "After a Tarot reading in New Orleans, a group of students are horrified to realize the cards are predicting their gruesome deaths one by one.",
+            "popularity": 1.2338,
+            "poster_path": "/gAUyxtELzgi1HrcGTHMyqgMkErK.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1430460,
+            "title": "Inbound",
+            "original_language": "en",
+            "original_title": "Inbound",
+            "overview": "Documenting the shared trajectory between Canada’s rise as a global basketball powerhouse and the circumstances that helped shape the country’s multicultural identity.",
+            "popularity": 0.1543,
+            "poster_path": "/haSJsah4mxl0dAkbYIZx93VdVDD.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1428529,
+            "title": "Northlore",
+            "original_language": "en",
+            "original_title": "Northlore",
+            "overview": "Weaving animation and live action, Northlore delves into the transformational stories of people living in Canada’s North and their deep connection to the land and its wildlife.",
+            "popularity": 0.0835,
+            "poster_path": "/oJsNHDmmp9UBhsJZT4qnfTcLh12.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yzLxmHfjPrNcsiIPgsGQEgkkbCw.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1422308,
+            "title": "Chris Distefano: It's Just Unfortunate",
+            "original_language": "en",
+            "original_title": "Chris Distefano: It's Just Unfortunate",
+            "overview": "Chris Distefano is trying to be the best father he can be but nowadays, words speak louder than actions—so Chris is acting with the right intentions, but not always the right moves.",
+            "popularity": 0.0831,
+            "poster_path": "/kG8loSHTu2mWefkF54O30Z8gXFB.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7SAOOmiU7pXuRAqXgFvSjOAl5fL.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1401503,
+            "title": "Alice-Heart",
+            "original_language": "en",
+            "original_title": "Alice-Heart",
+            "overview": "Alice-Heart is an aimless college student residing in Philadelphia. She aspires to be a famous writer but drops out of school in her last semester of senior year on a whim. Immediately cut off from her disappointed Filipino mother and dumped by her studious boyfriend, she finds that she has to pay bills on her own for the first time. Distraught, she takes solace in her neighbor Tony, a self sufficient freelance photographer. Tony encourages her to pursue her passions and hold onto her friendships. With this in mind, Alice-Heart navigates the beginnings of adulthood and combats “adult baby” allegations along the way.",
+            "popularity": 0.1778,
+            "poster_path": "/AtYnyJdQ3BYJXT8M25E664tfY6s.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/36oQb6G3uB87g7oJXim3jRv2oVo.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1369332,
+            "title": "Art Spiegelman: Disaster Is My Muse",
+            "original_language": "en",
+            "original_title": "Art Spiegelman: Disaster Is My Muse",
+            "overview": "Explores the life and career of cartoonist Art Spiegelman including the creation and ground-breaking impact of his Pulitzer Prize-winning graphic novel MAUS.",
+            "popularity": 0.2801,
+            "poster_path": "/zzDeEDjR96B04SIaDTyJNQDQsJz.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uv0NpvD9bkzUuBcjtvT57PoTtxx.jpg",
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1236471,
+            "title": "Everyone Is Going to Die",
+            "original_language": "en",
+            "original_title": "Everyone Is Going to Die",
+            "overview": "On his daughter's birthday, a wealthy father's reconciliation attempt is hijacked by two female burglars. A shakedown evolves into a lethal cat-and-mouse as hidden motives emerge, culminating in a life-altering revelation.",
+            "popularity": 1.3961,
+            "poster_path": "/EgTrSbVPLFesQySBsEpGrrj7gn.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zgzTqUqdpJ59l3Y3SwVD7Z9UjHj.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1227852,
+            "title": "Las Tres Sisters",
+            "original_language": "en",
+            "original_title": "Las Tres Sisters",
+            "overview": "Following in the footsteps of their beloved grandmother, three Mexican-American sisters take an adventure through Mexico to complete a traditional pilgrimage and repair their relationship.",
+            "popularity": 0.3691,
+            "poster_path": "/cOuwEupfObFw7FZSQrssFehG3F0.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xycWNLKdgxZCkQtc02EvWxk5Dd0.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1212411,
+            "title": "Morningside",
+            "original_language": "en",
+            "original_title": "Morningside",
+            "overview": "A powerful story about ambition, resilience, and the devastating impact of gun violence. It follows a young man striving to build a better future for himself, a teen influencer chasing musical stardom with raw talent and big dreams, and a security guard determined to earn his place on the police force. But their aspirations collide with harsh realities when a single act of violence sends shockwaves through their lives, forcing them to confront the true cost of their environment and the choices they make.",
+            "popularity": 0.462,
+            "poster_path": "/3oexcZqFt1PFizgaKVUxkBn0yxz.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s4CHQ8m27TPBji3ZQAzgEEg0X8U.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1196942,
+            "title": "Mere Husband Ki Biwi",
+            "original_language": "hi",
+            "original_title": "मेरे हज़्बन्ड की बीवी",
+            "overview": "A Delhi professional faces a love triangle when his old flame returns as he falls for someone new. This leads to a series of comedic misunderstandings in his relationships.",
+            "popularity": 1.0343,
+            "poster_path": "/fQMBYG4JOD6WN8QzViPYqxuIsru.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.944,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pJO0sq8WN6cUbKLGAa9JLEUyGQN.jpg",
+            "genre_ids": [
+                27,
+                9648,
+                14
+            ],
+            "id": 1126897,
+            "title": "A Wonderful Way with Dragons",
+            "original_language": "en",
+            "original_title": "A Wonderful Way with Dragons",
+            "overview": "A group of six children and a sinister, possibly imaginary, friend, abandoned on an enigmatic island after a pandemic has swept the world. Their struggle to survive becomes paled by individual desires for each other and for power.",
+            "popularity": 0.3721,
+            "poster_path": "/gyk8U4uSCmWrXabq58sa6hJdIml.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zFrX8m432AsVHVLWVzdxG5Hqf4n.jpg",
+            "genre_ids": [
+                18,
+                99,
+                36
+            ],
+            "id": 1100775,
+            "title": "UnBroken",
+            "original_language": "en",
+            "original_title": "UnBroken",
+            "overview": "The daughter of a Holocaust survivor embarks on an international quest to uncover answers about the plight of her mother and her six siblings who, as mere children, escaped Nazi Germany relying solely on their own youthful bravado and the kindness of German strangers.",
+            "popularity": 0.225,
+            "poster_path": "/y4NN0tnhWXPiRynnsqFcp9efyBk.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xm1FGWFXaDXdQuk3gyLt6DHDQJQ.jpg",
+            "genre_ids": [
+                878,
+                10749,
+                18
+            ],
+            "id": 1084440,
+            "title": "Daniela Forever",
+            "original_language": "en",
+            "original_title": "Daniela Forever",
+            "overview": "A man struggling to come to terms with the sudden death of his girlfriend in an accident six months prior signs up for a sleep trial that allows him to reconstruct his life with her through the use of lucid dreams.",
+            "popularity": 0.8378,
+            "poster_path": "/sPTAz3frxpVxOnSyEwy3jmEtEHE.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/36WVHSEUnBNDEQL2wo0Iqnz2z1g.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                18
+            ],
+            "id": 1078812,
+            "title": "Lifeline",
+            "original_language": "en",
+            "original_title": "Lifeline",
+            "overview": "A late-night suicide hotline operator receives a disturbing call from someone claiming to be him, knowing personal details only he would know. The caller threatens to end his life within the hour, forcing the operator into a tense, emotional race against time. As the clock ticks down, he must confront his deepest fears and uncover the truth before it’s too late to save “himself.”",
+            "popularity": 0.8945,
+            "poster_path": "/epOQz87kzBnxDZMrgYCmFuDZXNx.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.048,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qwmnIkXZKaVkbj7g1mhZsRmxGtT.jpg",
+            "genre_ids": [
+                35,
+                53
+            ],
+            "id": 823399,
+            "title": "Daniel's Gotta Die",
+            "original_language": "en",
+            "original_title": "Daniel's Gotta Die",
+            "overview": "Daniel Powell’s plan to reconnect with his siblings hits a snag when he discovers they all want to kill him for his inheritance. As the brothers and sisters are forced to spend the weekend together at the family beach house on the Cayman Islands, one thing becomes painfully clear: Daniel’s going to find out what family means, even if it kills him.",
+            "popularity": 0.6451,
+            "poster_path": "/bnhVg20AlU3ECelPm21ynrsrsYa.jpg",
+            "release_date": "2025-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jQfMMNQqaXSX9zVKJbpFXX8UnQI.jpg",
+            "genre_ids": [
+                99,
+                10402,
+                80
+            ],
+            "id": 1594733,
+            "title": "Trapped",
+            "original_language": "en",
+            "original_title": "Trapped",
+            "overview": "Trapped is a 2025 documentary telling the real-life story of OG Pressure, also known as James Logan, a 10-time Billboard-charting artist, producer, and songwriter. The film explores his journey of survival, transformation, and rise from small-town Alabama during the crack era to becoming a respected independent force in music and media.",
+            "popularity": 0.0143,
+            "poster_path": "/4ao0UD5hIE5bpUTBc6NsEsr2Xd9.jpg",
+            "release_date": "2025-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1547201,
+            "title": "There's no escape There's no escape? There's no escape!",
+            "original_language": "en",
+            "original_title": "There's no escape There's no escape? There's no escape!",
+            "overview": "A Brawl Stars animation.",
+            "popularity": 0.0143,
+            "poster_path": "/zGPxgup15R7UHoNfV4XqnHBRdcs.jpg",
+            "release_date": "2025-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rvTKIvdG0w8zdHga5MiTq6IwIPt.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1530695,
+            "title": "Attempted Murder",
+            "original_language": "en",
+            "original_title": "Attempted Murder",
+            "overview": "When a socially awkward teen, Daniel, discovers the identity of the infamous “Jack-O’-Lantern Killer,” he sees a dark path to fulfilling his deepest desires. Mentored by the killer himself, Daniel aims to carry on the gruesome legacy, but his own ineptitude threatens to derail all of his hopes and dreams.",
+            "popularity": 0.2233,
+            "poster_path": "/9YDnAxBWo3gJW93j9OnoYRDoyzp.jpg",
+            "release_date": "2025-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1446498,
+            "title": "Big Jay Oakerson: Them",
+            "original_language": "en",
+            "original_title": "Big Jay Oakerson: Them",
+            "overview": "Part 1 of Big Jay Oakerson's two-part crowd work comedy special, filmed live in Denver at Comedy Works.",
+            "popularity": 0.1368,
+            "poster_path": "/pnw36UdwFkZ9NCtN3bI6R5y8Syf.jpg",
+            "release_date": "2025-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                80,
+                53
+            ],
+            "id": 1442131,
+            "title": "The House Always Wins",
+            "original_language": "en",
+            "original_title": "The House Always Wins",
+            "overview": "A young man enters a poker game with some low level mobsters to earn some money, ignorant to the danger this represents",
+            "popularity": 0.0705,
+            "poster_path": "/bOUI3jxPX4LgC0DJuz7Jqk4zpIZ.jpg",
+            "release_date": "2025-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

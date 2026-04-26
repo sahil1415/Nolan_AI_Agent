@@ -1,0 +1,434 @@
+{
+    "page": 34,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ahedBn0bqv3XZdMufCF9zmOcP9j.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10765,
+                10759
+            ],
+            "id": 232869,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mickey Mouse Clubhouse+",
+            "overview": "Mickey and pals welcome everyone back to the clubhouse for all-new adventures filled with songs, laughs, handy helping, and fun new surprises.",
+            "popularity": 7.0433,
+            "poster_path": "/w4vgYff7qKO8jBQgVIt7F2Buobf.jpg",
+            "first_air_date": "2025-07-21",
+            "softcore": false,
+            "name": "Mickey Mouse Clubhouse+",
+            "vote_average": 7.6,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vZLgcH7fVyBfazGWIRxDOekyRiG.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 295167,
+            "origin_country": [
+                "NG"
+            ],
+            "original_language": "en",
+            "original_name": "To Kill a Monkey",
+            "overview": "Efemini, a down-on-his-luck everyman whose life changes forever after a chance meeting with an old friend. Forced by circumstance to suppress his principles and explore a life of cybercrime, he finds himself making ever-greater moral compromises to stay ahead of the consequences of his new choices and broadening tastes.",
+            "popularity": 0.796,
+            "poster_path": "/a40q3ps7Z8VHtRXOum0KqVmy4Fd.jpg",
+            "first_air_date": "2025-07-18",
+            "softcore": false,
+            "name": "To Kill a Monkey",
+            "vote_average": 8.2,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3W9wD1xVPJ3jfjATp3lfUK9dxbH.jpg",
+            "genre_ids": [],
+            "id": 294343,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Fixer",
+            "overview": "In this new FOX reality series, The Fixer, successful business investor and entrepreneur Marcus Lemonis puts his money to work and uses his signature 3 P’s philosophy – People, Process, and Product – to empower businesses to thrive.  In each episode, Lemonis meets with business owners from across the country whose companies are at a crossroad and need to make impactful changes. Struggling with tough decisions and looking for direction, he’ll assess their prospects and pick one business in the hope that they will all make a profit. As they address extraordinary challenges together in a revealing behind-the-scenes journey to success, they will benefit from Marcus’s candid instruction and business know-how in an effort to seek an investment.",
+            "popularity": 0.6724,
+            "poster_path": "/pc42j3eQPp7sNsb4uXQYJZnm0sp.jpg",
+            "first_air_date": "2025-07-18",
+            "softcore": false,
+            "name": "The Fixer",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iFAZ89ziLF6oLChvGid1I9pZo7E.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 287967,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Billy Joel: And So It Goes",
+            "overview": "An expansive portrait of the life and music of Billy Joel, exploring the love, loss, and personal struggles that fuel his songwriting. With unprecedented access to never-before-seen performances, home movies, and personal photographs, along with extensive, in-depth one-on-one interviews, the documentary intimately explores the life and work of Joel, whose music has endured across generations.",
+            "popularity": 2.1208,
+            "poster_path": "/xxXyWzAMNanhgiBzvfpRZJ5RdMU.jpg",
+            "first_air_date": "2025-07-18",
+            "softcore": false,
+            "name": "Billy Joel: And So It Goes",
+            "vote_average": 8.4,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zQMWnM9tSI7hbjH7EGVZVfsq7zn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 296275,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Griff's Great American South",
+            "overview": "A rich and surprising journey into the beating heart of the United States - the Deep South. With his trademark wit and curiosity, Griff Rhys Jones explores a region that has long fascinated outsiders, including himself.",
+            "popularity": 0.4306,
+            "poster_path": "/e218I8r1cU4fXWxuqNILQQX50Wt.jpg",
+            "first_air_date": "2025-07-17",
+            "softcore": false,
+            "name": "Griff's Great American South",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zAp978gKWio8EI2hSiOI1d2X8G3.jpg",
+            "genre_ids": [],
+            "id": 294584,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Krays: London’s Gangsters",
+            "overview": "Twin brothers Ronnie and Reggie Kray rose to power in London's East End during the 1950s and 1960s, building a notorious criminal empire. Featuring never before heard prison audio, it explores their deep and complex relationship.",
+            "popularity": 0.1288,
+            "poster_path": "/earX3GYbYfPx0y0lxON3nYYX8Kx.jpg",
+            "first_air_date": "2025-07-17",
+            "softcore": false,
+            "name": "Krays: London’s Gangsters",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10764
+            ],
+            "id": 294300,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Family Recipe Showdown",
+            "overview": "Academy Award-winning actress Octavia Spencer returns to her Southern roots this summer in the new home cooking competition Family Recipe Showdown. Set in New Orleans, the series features Octavia as the host, alongside Southern cooking royalty Edgar “Dook” Chase as the resident expert.",
+            "popularity": 0.9925,
+            "poster_path": "/bQeOk4rCH1evpOVZV14xsMJ5S6l.jpg",
+            "first_air_date": "2025-07-17",
+            "softcore": false,
+            "name": "Family Recipe Showdown",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qwh0goMPDOy2H614XXT2iNhOrOx.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 293496,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Furry Detectives: Unmasking a Monster",
+            "overview": "Unpack the 2018 event known in the Furry community as the \"Furry Zoosadist Leaks,\" which exposed a horrifying conspiracy of animal abuse lurking beneath the Fandom's playful exterior.",
+            "popularity": 0.3991,
+            "poster_path": "/aY9BknZjRZJE1V9p88ofuJomiSB.jpg",
+            "first_air_date": "2025-07-17",
+            "softcore": false,
+            "name": "The Furry Detectives: Unmasking a Monster",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oGsh97JAA6LYu92B6TEswrjac8W.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 248852,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "UNTAMED",
+            "overview": "In the vast expanse of Yosemite National Park, a woman's death draws a federal agent into lawless terrain — where nature obeys no rules but its own.",
+            "popularity": 8.7541,
+            "poster_path": "/tclYY8RGieQwkJXDxZGf505Zybr.jpg",
+            "first_air_date": "2025-07-17",
+            "softcore": false,
+            "name": "UNTAMED",
+            "vote_average": 7.214,
+            "vote_count": 373
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bx26v6trU13B2VfzSMfpMJe7OGb.jpg",
+            "genre_ids": [
+                99,
+                80,
+                9648
+            ],
+            "id": 294726,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Amy Bradley Is Missing",
+            "overview": "This true-crime series investigates the 1998 disappearance of a 23-year-old woman from a Caribbean cruise and her family's tireless search for answers.",
+            "popularity": 0.5924,
+            "poster_path": "/bS7hWmAGEFXbgSYyKqX0uapxWO7.jpg",
+            "first_air_date": "2025-07-16",
+            "softcore": false,
+            "name": "Amy Bradley Is Missing",
+            "vote_average": 6.911,
+            "vote_count": 45
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9RsIDovYbf80cJUZwJ4H8ZQbKOc.jpg",
+            "genre_ids": [
+                80,
+                9648,
+                18
+            ],
+            "id": 251597,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Bookish",
+            "overview": "Gabriel Book, proprietor of an antiquarian bookshop, relies on his vast collection to unravel baffling cases. He nurtures a group of lovable yet troubled individuals, providing informal protection and guidance.",
+            "popularity": 2.8603,
+            "poster_path": "/9StiB7RgLunR7EcMM3i6C9yCUou.jpg",
+            "first_air_date": "2025-07-16",
+            "softcore": false,
+            "name": "Bookish",
+            "vote_average": 6.482,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p1Bos1xX8ooyaY0W8xiQdB26gZ5.jpg",
+            "genre_ids": [],
+            "id": 296345,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Coastal Adventures with Helen, Jules & JB",
+            "overview": "Helen Skelton, JB Gill and Jules Hudson take the ultimate coastal adventure in the UK.",
+            "popularity": 0.1614,
+            "poster_path": "/b6FVZps5LNL5wpYFwe1pqaTua08.jpg",
+            "first_air_date": "2025-07-15",
+            "softcore": false,
+            "name": "Coastal Adventures with Helen, Jules & JB",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e7SHsekFWjI57IsXKvbG6METSPp.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 296219,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "911: Did The Killer Call?",
+            "overview": "Three horrific murders. Three different 911 calls. All three callers claim they’re innocent — but for the police, the call can reveal so much more than just the facts of the case. Find out which of them is the real killer in disguise.",
+            "popularity": 0.4348,
+            "poster_path": "/udWs6ermyg8Cxba2fpNrNTNYyaK.jpg",
+            "first_air_date": "2025-07-15",
+            "softcore": false,
+            "name": "911: Did The Killer Call?",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3ykoWmvRrrMaDFgMhputLCUHdBW.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295826,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Dr Ann's Secret Lives",
+            "overview": "ABC's beloved nature nerd, Dr Ann gets hands on as she joins scientists researching some of the world's most elusive and sometimes dangerous animals, all in a bid to uncover their secrets.",
+            "popularity": 0.2253,
+            "poster_path": "/nyI5FE3xpGsdCbRhhIhYtve38v0.jpg",
+            "first_air_date": "2025-07-15",
+            "softcore": false,
+            "name": "Dr Ann's Secret Lives",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h6OMcX0k96eBNKdkMB4m4Q1rSwi.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295309,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Her Last Broadcast: The Abduction of Jodi Huisentruit",
+            "overview": "In 1995, rising TV news anchor Jodi Huisentruit disappeared from her Iowa apartment just before dawn, leaving behind signs of a violent abduction. Her case quickly became one of the nation’s most haunting unsolved mysteries. Now, 30 years later, “Her Last Broadcast: The Abduction of Jodi Huisentruit” follows a major break that reenergized the case.",
+            "popularity": 0.2062,
+            "poster_path": "/dA1MfnJezhhpL9VDh0sx0LD0XaU.jpg",
+            "first_air_date": "2025-07-15",
+            "softcore": false,
+            "name": "Her Last Broadcast: The Abduction of Jodi Huisentruit",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2GyKXAdCyPZSeSrgT7CqRBrfQDV.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 294593,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Trouble With Tessa",
+            "overview": "When disgraced documentarian Tessa Fowler rents a rural house to escape the big city, they unearth a box of old tapes - one seemingly capturing a murder. They set out to unravel the dark secrets buried in this perfect town's past.",
+            "popularity": 0.4251,
+            "poster_path": "/ddiI7UuBlcXxcDa23fMl3OjePgW.jpg",
+            "first_air_date": "2025-07-15",
+            "softcore": false,
+            "name": "The Trouble With Tessa",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xfTMMBaSS8N5mOaQAj7gEpTiyhd.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295261,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Human",
+            "overview": "Paleoanthropologist Ella Al-Shamahi reveals humanity's incredible story across 300,000 years of human evolution – and how the story is stranger and more surprising than ever imagined.",
+            "popularity": 0.385,
+            "poster_path": "/mUbJv4IMynM14IMCYKb20ImqATl.jpg",
+            "first_air_date": "2025-07-14",
+            "softcore": false,
+            "name": "Human",
+            "vote_average": 6.2,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iE0hoRpswifSpguQLVNhTe76JpL.jpg",
+            "genre_ids": [
+                10762,
+                16
+            ],
+            "id": 294895,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Meet Iron Man and His Awesome Friends",
+            "overview": "Join young genius inventor Tony Stark (Iron Man) and his team of heroic friends as they embark on thrilling adventures, using their tech, teamwork, and quick thinking to save the day!",
+            "popularity": 1.4897,
+            "poster_path": "/gg1Jo5iwoiuVwxGV7FgWxBlZSh5.jpg",
+            "first_air_date": "2025-07-14",
+            "softcore": false,
+            "name": "Meet Iron Man and His Awesome Friends",
+            "vote_average": 3.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ivm1ZowkPQ6rwuwZ7oy8WZCTkFO.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 294828,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Shark! Celebrity Infested Waters",
+            "overview": "A group of ocean-phobic celebrities dare to confront their greatest fear – sharks. Throughout their adrenaline-fueled, challenge-heavy journey in the Bahama, these A-listers will push past their limits to come nose to nose with nature’s ‘villains.’",
+            "popularity": 1.2522,
+            "poster_path": "/rGs9JQ1w3mAbCTW91n71CtjefRm.jpg",
+            "first_air_date": "2025-07-14",
+            "softcore": false,
+            "name": "Shark! Celebrity Infested Waters",
+            "vote_average": 7.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rkWdrO1eZlITg0rYdt1S8XApkFr.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 294219,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Killer Among Friends",
+            "overview": "The murder of one of their own changes groups of friends forever. The tragic loss of a member of their inner circle — and their terrifying closeness to the killer — haunt them as they uncover secrets and confront the painful truth.",
+            "popularity": 1.307,
+            "poster_path": "/eK2EsnQ7bSiSoRbUNENHtYf9WqU.jpg",
+            "first_air_date": "2025-07-14",
+            "softcore": false,
+            "name": "A Killer Among Friends",
+            "vote_average": 8.4,
+            "vote_count": 8
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

@@ -1,0 +1,436 @@
+{
+    "page": 96,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/xkACbPkr4nGZpHUY3xjlNkor3HH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 254593,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Clive Myrie’s Caribbean Adventure",
+            "overview": "Clive Myrie is on an epic Caribbean journey to reconnect with family, explore his own heritage and experience the rich mix of cultures that makes island life so very special.",
+            "popularity": 0.1862,
+            "poster_path": "/1Gx6x6rYUVs5T8cXywCfrsg09nt.jpg",
+            "first_air_date": "2024-05-27",
+            "softcore": false,
+            "name": "Clive Myrie’s Caribbean Adventure",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iC9RoDptmOoOFWGzgKpgFRnSm98.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 252729,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fallen Idols: Nick and Aaron Carter",
+            "overview": "Explore the controversy surrounding allegations of sexual assault against Nick Carter and the personal battles faced by his brother Aaron, including mental health issues and substance abuse that led to his tragic death in 2022.",
+            "popularity": 0.3957,
+            "poster_path": "/l2rqxfxQOb4vkbeogmiOayjuwFE.jpg",
+            "first_air_date": "2024-05-27",
+            "softcore": false,
+            "name": "Fallen Idols: Nick and Aaron Carter",
+            "vote_average": 6.1,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bHzEvXyMkTNZ392IcVKCQlLEiN4.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 252130,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Erased: WW2's Heroes of Color",
+            "overview": "From Idris Elba, whose grandfather fought in WW2, this landmark series reveals the untold stories of soldiers of color in the war. By mixing war sequences with character portraits, this series restores the role of these soldiers and their units to their rightful place in the narrative of WW2 and reveals how these heroes inspired Civil Rights Movements in America and across the world.",
+            "popularity": 1.2098,
+            "poster_path": "/dz2US9u4VH6M2rCR7ek6lL421yd.jpg",
+            "first_air_date": "2024-05-27",
+            "softcore": false,
+            "name": "Erased: WW2's Heroes of Color",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b94tUokX5cK4VHmkRwwq12uVpvJ.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 250469,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "The Real Housewives Ultimate Girls Trip - South Africa",
+            "overview": "The series follows several women from The Real Housewives franchise as they vacation together.",
+            "popularity": 0.6584,
+            "poster_path": "/bsaLunFmCAEUwHIR7bdnM4HicAt.jpg",
+            "first_air_date": "2024-05-27",
+            "softcore": false,
+            "name": "The Real Housewives Ultimate Girls Trip - South Africa",
+            "vote_average": 5.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/unSOEDvwhhcMhEnNW0QVanjcHcs.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 258672,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Menendez Brothers: Victims or Villains",
+            "overview": "Lyle and Erik Menendez were two greedy rich kids from Beverly Hills who murdered their parents for their inheritance, or so it seemed. But a swirl of media and politics influenced this infamous case.",
+            "popularity": 0.2072,
+            "poster_path": "/9MgqcJHD68gqxl4ked3T5gNxD8k.jpg",
+            "first_air_date": "2024-05-26",
+            "softcore": false,
+            "name": "Menendez Brothers: Victims or Villains",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q1aysSt3gK4i1scPX4tDagBIRjC.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255919,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Fiennes: Return to the Wild",
+            "overview": "Sir Ranulph Fiennes and actor cousin Joseph Fiennes traverse British Columbia's challenging landscapes and stunning scenery. They discuss Ran's historic triumphs, expeditions, Parkinson's diagnosis, strengthening their familial bond.",
+            "popularity": 0.6892,
+            "poster_path": "/h9ghhvZgPFHeXmr4uUpQMaBwbq1.jpg",
+            "first_air_date": "2024-05-26",
+            "softcore": false,
+            "name": "Fiennes: Return to the Wild",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rG7r7iK7d7rQ29S5S7B7NcPlDAk.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255537,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Shetland: Scotland's Wondrous Isles",
+            "overview": "Stunning islands with beautiful landscape where we meet native Shetlanders and 'incomers'.",
+            "popularity": 0.0563,
+            "poster_path": "/Au2AGTqXtPkEvwi0mGzTLVG1eWe.jpg",
+            "first_air_date": "2024-05-26",
+            "softcore": false,
+            "name": "Shetland: Scotland's Wondrous Isles",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mnrmTJf9z5knu1ZobD1hs4i33X1.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255437,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The 1970s: Those Were the Days",
+            "overview": "An affectionate look at life in 1970s Britain - the news, fads, fashions, music and more.",
+            "popularity": 0.5384,
+            "poster_path": "/kYOmNGS2y6nleBYRU90DObLTd8I.jpg",
+            "first_air_date": "2024-05-25",
+            "softcore": false,
+            "name": "The 1970s: Those Were the Days",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/o4exgiRvfDDZ9eMlpWkgfNnBb1U.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 254671,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Jamnapaar",
+            "overview": "Depicting life from the humble homes of East Delhi to the glamourous skyscrapers of South Delhi, the narrative revolves around Shanky’s life.",
+            "popularity": 2.897,
+            "poster_path": "/tIVGnsK5ZZNzasNuyDjHpxxw6ZY.jpg",
+            "first_air_date": "2024-05-24",
+            "softcore": false,
+            "name": "Jamnapaar",
+            "vote_average": 7.3,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765,
+                10762,
+                10751
+            ],
+            "id": 237512,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Jurassic World: Chaos Theory",
+            "overview": "The Camp Cretaceous gang comes together to unravel a mystery when they discover a global conspiracy that brings danger to dinosaurs — and to themselves.",
+            "popularity": 12.4487,
+            "poster_path": "/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
+            "first_air_date": "2024-05-24",
+            "softcore": false,
+            "name": "Jurassic World: Chaos Theory",
+            "vote_average": 8.3,
+            "vote_count": 186
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dNl4uAnISxaMyZ5PP7W6ROKUzji.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 257509,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Empini",
+            "overview": "A vengeful daughter makes it her mission to repay her father's betrayal. She infiltrate's the shady world of VIP security to face a man who is hardened by political enemies.",
+            "popularity": 2.4026,
+            "poster_path": "/920ttKHVDJm51c1x6Y328JQHI40.jpg",
+            "first_air_date": "2024-05-23",
+            "softcore": false,
+            "name": "Empini",
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/57lIS9z4gzIJZ0t82I673t4j1gc.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 253389,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Thirst with Shay Mitchell",
+            "overview": "Shay Mitchell explores the world one drink at a time as she visits exotic locations, samples unique ingredients, and meets expert hosts. On her journey, she encounters the latest drink trends, the best bars, and 8,000 years of sipping history.",
+            "popularity": 0.5615,
+            "poster_path": "/ydBtrmKvUcwdUxoBBlrB5kmO6CV.jpg",
+            "first_air_date": "2024-05-23",
+            "softcore": false,
+            "name": "Thirst with Shay Mitchell",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ayRyvbpsyB8Ui2Hudqkw6i2NMRu.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 252701,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "El extraño retorno de Diana Salazar",
+            "overview": "In the 17th century, Leonor and Eduardo's forbidden love ends tragically when she is executed for witchcraft. Centuries later their souls reincarnate in Diana and Mario, but they face the fear of being discovered for their true selves.",
+            "popularity": 2.2947,
+            "poster_path": "/aqaAgRgBtFfaTUNwzpTee8zM3G2.jpg",
+            "first_air_date": "2024-05-23",
+            "softcore": false,
+            "name": "El extraño retorno de Diana Salazar",
+            "vote_average": 7.9,
+            "vote_count": 61
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xyS9R7Dno812rPLzpN4gJrDUUFd.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 247522,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Tires",
+            "overview": "At his father's auto shop, a hapless manager strives to improve customer service and drive profits while keeping his troublemaking cousin in line.",
+            "popularity": 4.5715,
+            "poster_path": "/cNHTFUV39qyEsm7edSaJdSqJYtJ.jpg",
+            "first_air_date": "2024-05-23",
+            "softcore": false,
+            "name": "Tires",
+            "vote_average": 6.432,
+            "vote_count": 74
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lMlSTaD73MiT4R2G4FmL08qeTLS.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 242102,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Insomnia",
+            "overview": "Emma a successful woman fears of losing her mind after suffering from sleep deprivation two weeks before turning 40. Only by investigating the truth of her painful past, can she find the answers to her present.",
+            "popularity": 2.8082,
+            "poster_path": "/z4sjqU4EpvpyyOyUHJQP1FQM6ro.jpg",
+            "first_air_date": "2024-05-23",
+            "softcore": false,
+            "name": "Insomnia",
+            "vote_average": 6.1,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l7qGNQqEspVKLMrN5SvOxXfZWG0.jpg",
+            "genre_ids": [],
+            "id": 274787,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Decoding the Universe",
+            "overview": "How big is the universe? What is it made of? Are we alone? Questions like these have inspired amazing discoveries that have transformed our understanding of the universe since the 1970s, shedding light on everything from exoplanets to black holes to the mysterious dark matter and energy that rule the cosmos. And closer to home, quantum physicists have discovered the weird laws that govern the subatomic world, unlocking amazing technologies – from the smart phone in your pocket to powerful new quantum computers taking shape in labs today.",
+            "popularity": 0.469,
+            "poster_path": "/tWrS6VIaPyqdGNJQ3XBVMROY3ff.jpg",
+            "first_air_date": "2024-05-22",
+            "softcore": false,
+            "name": "Decoding the Universe",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/phqnxxHGj7hB0Qgeu300qcFdFUm.jpg",
+            "genre_ids": [
+                10768,
+                99
+            ],
+            "id": 255616,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "D-Day: The Soldiers' Story",
+            "overview": "Docuseries that presents the story of June 6th, 1944 in an original and revelatory way.",
+            "popularity": 0.1846,
+            "poster_path": "/54dNBr8eRmWUXi5NaIQfGkevafX.jpg",
+            "first_air_date": "2024-05-22",
+            "softcore": false,
+            "name": "D-Day: The Soldiers' Story",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vL47aYXSzmn10diQMnuKak1Et2T.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 253913,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Toughest Forces on Earth",
+            "overview": "Three adventurous veterans train alongside some of the world's most elite military units, getting an inside look at their tactics and weaponry.",
+            "popularity": 0.3901,
+            "poster_path": "/4Ncb3dfoJCUNE2UGlmmVZdqeua7.jpg",
+            "first_air_date": "2024-05-22",
+            "softcore": false,
+            "name": "Toughest Forces on Earth",
+            "vote_average": 5.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3xx6jC32y7K5e7CKVh05q3Ev2Ef.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 249046,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Buying London",
+            "overview": "Follow high-end agent Daniel Daggers and team as they navigate London's luxury property market, where the drama is as jaw-dropping as the price tags.",
+            "popularity": 0.9023,
+            "poster_path": "/tNd9SCEWETYDUrs1hAtSwtVqeG2.jpg",
+            "first_air_date": "2024-05-22",
+            "softcore": false,
+            "name": "Buying London",
+            "vote_average": 5.4,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7IqKmc46B8ZtIabJBWnttBqPcHd.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 255135,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "A Killer Makes a Call",
+            "overview": "The call comes through. Murder. But maybe the caller isn't as innocent as they seem...",
+            "popularity": 0.5031,
+            "poster_path": "/jepgpwz2mdkkcpriOVqH11UboOb.jpg",
+            "first_air_date": "2024-05-21",
+            "softcore": false,
+            "name": "A Killer Makes a Call",
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

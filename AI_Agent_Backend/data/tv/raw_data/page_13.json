@@ -1,0 +1,441 @@
+{
+    "page": 13,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/xeZk5bgHge5tORht7yEDvcxJhxE.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 311376,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MrBeast: Insane Competitions!",
+            "overview": "In this season, MrBeast stages giant competitions with massive groups, iconic athletes, and unforgettable rivalries.",
+            "popularity": 0.0681,
+            "poster_path": "/yP44m4GhXRIAIr8NgIDIONtD89.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "MrBeast: Insane Competitions!",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dWbjhcewQeeCmyorWV8jjg0ZmZY.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 311375,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MrBeast: Epic Adventures!",
+            "overview": "In this season, MrBeast takes friends and contestants on journeys into crazy environments.",
+            "popularity": 0.1199,
+            "poster_path": "/oputqZzvoesRu5l4kcalJTsxEG8.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "MrBeast: Epic Adventures!",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zH1nfoj7QxYzam2xVK0er39S9N2.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 311355,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MrBeast: Luxury Experiences!",
+            "overview": "In this season, MrBeast brings the height of luxury down to Earth. Everything from expensive dates, to high-paying jobs, to the world's most impressive superyachts.",
+            "popularity": 0.3637,
+            "poster_path": "/eOPM31IvNb00S46OM4gLiogM4qj.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "MrBeast: Luxury Experiences!",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oVUhpvbl2Mesv6LDoJp74cXeFT3.jpg",
+            "genre_ids": [],
+            "id": 310037,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Time is Money",
+            "overview": "Sara Davies hosts the quick-fire quiz where contestants are given their prize money upfront but must race to keep hold of it while coping with pressure.",
+            "popularity": 0.1809,
+            "poster_path": "/5O73CfvLnaaKYLdK12YS0LEw7W8.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "Time is Money",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cRrPDcxKC6A4d0Sx7oWuqUt5VLZ.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 309959,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MrBeast: Extreme Survival!",
+            "overview": "In this season, MrBeast pushes contestants and himself into the toughest survival experiments imaginable, from one hundred days in bunkers and circles to freezing expeditions and isolation tests. Every scenario is designed to strip life to its basics and reveal who has the strength, patience, and ingenuity to endure.",
+            "popularity": 0.4788,
+            "poster_path": "/pnzaHNqab5ImCcKVLN0Zfd3a27n.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "MrBeast: Extreme Survival!",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cdTtfQQof7tHiKK6oVzkmbQZSPe.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 309598,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Run",
+            "overview": "The extraordinary life of Australia’s most notorious bank robber, Brenden Abbott, is dramatized in this action-packed series about his unprecedented career in crime and chaotic life on the run.",
+            "popularity": 1.6763,
+            "poster_path": "/qXhhcxHyLgU9M7bxtfoW32rHwY4.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "Run",
+            "vote_average": 8.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dZyoEPF9VfqjuSQOPi68RdYmJjA.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 309157,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Dear Life",
+            "overview": "After losing her fiancé, a grieving woman tracks down the recipients of his donated organs, leading to unexpected connections and emotional revelations.",
+            "popularity": 0.6238,
+            "poster_path": "/pymuhdTFbRAsd5EOykleb6cEEEz.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "Dear Life",
+            "vote_average": 4.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m34ZKGnWobTp1tbn4V8QyPCpMPt.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 308762,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Crime in Progress",
+            "overview": "The story of each crime is woven together through raw, unfiltered video from the point of view of officer body cam and surveillance footage for a first-hand look at justice in action. Each episode follows the entire arc of an investigation - capturing crimes as they unfold in real time, exactly as they happened, with no reenactments or narration. From the first 911 call to the final verdict, every angle, every split-second decision, and every pulse-pounding confrontation is presented in vivid detail. The result is a visceral, edge-of-your-seat experience where viewers feel the weight of responsibility as officers make instant, life-altering choices, giving an unparalleled, 360-degree view of each case.",
+            "popularity": 0.3089,
+            "poster_path": "/1RF5vIlXfJs9MWsjhJaM8X8CQRD.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "Crime in Progress",
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wbehhA8O3Ui71OV6LF18YbCvoBD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 308098,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Cult of the Real Housewife",
+            "overview": "Ex-members and family speak out about The Real Housewives of Salt Lake City star Mary Cosby and the troubling inner workings of Faith Temple Pentecostal Church.",
+            "popularity": 1.7291,
+            "poster_path": "/xa3gp2ivjjXK31Y9Zj9tgXihalU.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "The Cult of the Real Housewife",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1jBYTcOuiPNJsTcfYk66bbVLSBz.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 244244,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Run Away",
+            "overview": "A desperate father searching for his runaway daughter gets caught up in a murder case — and stumbles upon secrets which could destroy his family for good.",
+            "popularity": 6.6917,
+            "poster_path": "/frKxKytEHIA2vXg4RAz14Sc0UmS.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "Run Away",
+            "vote_average": 6.597,
+            "vote_count": 129
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oh56WWyWPuPV19rzeZbybJvGjFP.jpg",
+            "genre_ids": [
+                16,
+                9648
+            ],
+            "id": 213446,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Shaun Tan's Tales from Outer Suburbia",
+            "overview": "Two siblings discover a strange world beneath a deceptively ordinary surface: a wise local buffalo; an inch-tall exchange student; a hidden room that leads to other countries; a lost deep sea diver and many other mysteries, all raising questions about what it means to be a family.",
+            "popularity": 0.7974,
+            "poster_path": "/v0AxVrDc18kiGmnqWpq1UUvIDdP.jpg",
+            "first_air_date": "2026-01-01",
+            "softcore": false,
+            "name": "Shaun Tan's Tales from Outer Suburbia",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10765,
+                10759
+            ],
+            "id": 310550,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Doc Scmock and Moe",
+            "overview": "A mad scientist and his teenage friend get caught up in a lot chaos in this parody for the ages.",
+            "popularity": 0.5478,
+            "poster_path": null,
+            "first_air_date": "2025-12-31",
+            "softcore": false,
+            "name": "Doc Scmock and Moe",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qM3l3YnU8FeWOcA0dRiqdLcngMx.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "id": 295284,
+            "origin_country": [
+                "MX",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "El Guapo Vs. The Narco Vampires",
+            "overview": "Welcome to a Mexploitation Mextravaganza!!! A hilariously violent and action-packed tale of death, redemption, tequila and more death.",
+            "popularity": 1.6482,
+            "poster_path": "/31Hk2RN3LiXECe0cIDcJzhxcetK.jpg",
+            "first_air_date": "2025-12-30",
+            "softcore": false,
+            "name": "El Guapo Vs. The Narco Vampires",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f8CQHKlJf9qQ7PgRHSZBw2v0YDu.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 308989,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Murder at the Post Office",
+            "overview": "When postmistress Diana Garbutt was found murdered in her Yorkshire post office in 2010, suspicion quickly turned to her husband, Robin. Convicted in 2011, he has always maintained his innocence. Now, with the Horizon system - the tech at the heart of the Post Office Scandal - under fire, could his case be reopened?",
+            "popularity": 0.3833,
+            "poster_path": "/hIhW7L0rc5Vancr0HvFLu0M7AUH.jpg",
+            "first_air_date": "2025-12-29",
+            "softcore": false,
+            "name": "Murder at the Post Office",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l8K5d5aEc4M6IMyTPDDeis1Aqjj.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 306517,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Members Only: Palm Beach",
+            "overview": "Within the exclusive enclaves of Palm Beach County, follow a group of women navigating the unspoken rules, inherited traditions and high-stakes hierarchies of America's most rarefied social circles. In this manicured world of privilege and private clubs, reputations are built over brunch, alliances shift over champagne, and while wealth is ubiquitous, power, influence and access are the true currency.",
+            "popularity": 0.5044,
+            "poster_path": "/shteveRMvIbcdlPsMVqqQeCIGOS.jpg",
+            "first_air_date": "2025-12-29",
+            "softcore": false,
+            "name": "Members Only: Palm Beach",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sSVlOEH3FPzYojMe02iACfO61Wy.jpg",
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 262967,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Titanic Sinks Tonight",
+            "overview": "This docuseries aims to provide a complete picture of the most famous 160 minutes in maritime history, telling the astonishing story of the sinking of the Titanic in real time. From the crucial seconds just before the ship hits the iceberg, to the moment the hull sinks beneath the waves, this boxset series pieces together the events, minute by minute, to reveal exactly what happened to the 2240 passengers and crew on 14 and 15 April, 1912.",
+            "popularity": 1.9963,
+            "poster_path": "/icJbEDVQeJMnQyHr903lg2CFo6q.jpg",
+            "first_air_date": "2025-12-28",
+            "softcore": false,
+            "name": "Titanic Sinks Tonight",
+            "vote_average": 7.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mRVPTh5JpzvXNtgNXppKROOdrzd.jpg",
+            "genre_ids": [
+                10759,
+                9648,
+                10765
+            ],
+            "id": 246412,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Copenhagen Test",
+            "overview": "When an analyst discovers his eyes and ears have been hacked, he's drawn into a controlled world designed by his agency to draw out their enemies.",
+            "popularity": 6.3161,
+            "poster_path": "/iAjcpCceLixP5k9lRw1y4fhsLwV.jpg",
+            "first_air_date": "2025-12-27",
+            "softcore": false,
+            "name": "The Copenhagen Test",
+            "vote_average": 6.388,
+            "vote_count": 80
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mflXKqJWbhzq7BCiN4DCt4tnDjQ.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 309334,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Junk or Jackpot?",
+            "overview": "Follow collectors as they discover the true monetary value of the unusual collections that are overtaking their homes. With designer Bobby Berk, they must decide if they're willing to sell some of their items to help pay for much needed home renovations.",
+            "popularity": 0.9321,
+            "poster_path": "/85946mouwpgW66KSg93AbBDWzcW.jpg",
+            "first_air_date": "2025-12-26",
+            "softcore": false,
+            "name": "Junk or Jackpot?",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l6kJn2V8Xxnb1VIPa5gYzcmmEqn.jpg",
+            "genre_ids": [
+                35,
+                80,
+                18
+            ],
+            "id": 258918,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Sunny Nights",
+            "overview": "A brother and sister venture from the US to Sydney, determined to grow their new spray tan business Tansform, but when they get caught up in the city's criminal underworld, they must figure out how to stay alive, out of prison, and in the black.",
+            "popularity": 2.6921,
+            "poster_path": "/7n91F2320KptcPUXXY3lMtx3k1I.jpg",
+            "first_air_date": "2025-12-26",
+            "softcore": false,
+            "name": "Sunny Nights",
+            "vote_average": 7.0,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9FMgZLwXhB6kJHeLmg2fzI48W13.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 308975,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Incas: The Rise and Fall",
+            "overview": "The rise and fall of the Inca is a story of a civilization marked by gold, power and ingenuity. From monumental cities and vast empires stretching across the Andes to dazzling treasures that inspired legends, the Incas conquered millions and reshaped South America. But their golden age ended suddenly, leaving behind mysteries, monumental ruins, and a legacy that still captivates the world.",
+            "popularity": 0.1421,
+            "poster_path": "/cpfP6gjRnxvDhGkFPyeRFZSKHBh.jpg",
+            "first_air_date": "2025-12-22",
+            "softcore": false,
+            "name": "Incas: The Rise and Fall",
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

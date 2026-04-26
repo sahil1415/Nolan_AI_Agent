@@ -1,0 +1,427 @@
+{
+    "page": 374,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 285588,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Descendants: The Planning of the Royal Wedding",
+            "overview": "Mal and Ben are getting married! Mal asks Evie to be her maid of honor, try wedding cakes, and design her wedding dress.",
+            "popularity": 0.3379,
+            "poster_path": "/9SqIiJQaofnYCLXifkSFxUQSUs5.jpg",
+            "first_air_date": "2020-08-20",
+            "softcore": false,
+            "name": "Descendants: The Planning of the Royal Wedding",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x12TopR07TkMymqLQzbjI9KDmzV.jpg",
+            "genre_ids": [
+                10765,
+                10759,
+                10751
+            ],
+            "id": 230382,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Thunderbirds: The Anniversary Episodes",
+            "overview": "Gerry and Sylvia Anderson’s hit series is stunningly re-imagined for its 50th anniversary, combining the original voice tracks with classic filmmaking techniques.",
+            "popularity": 1.2171,
+            "poster_path": "/rrQCrWssn5gmjrsdZd0ajKlTape.jpg",
+            "first_air_date": "2020-08-20",
+            "softcore": false,
+            "name": "Thunderbirds: The Anniversary Episodes",
+            "vote_average": 7.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5eN8K76TXACacXZGqlB6DFDMc4M.jpg",
+            "genre_ids": [
+                10765
+            ],
+            "id": 107867,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Etheria",
+            "overview": "From post-apocalyptic westerns to demented comedies to terrifying horror and gore, ETHERIA serves up the perfect blend of mind-bending and panic-inducing excitement from the best emerging women genre directors in the world. Each episode showcases a vision of the fantastic in this new anthology series created to introduce amazing directors to devoted genre fans.",
+            "popularity": 2.9112,
+            "poster_path": "/pv7CtfV3mfrgWh9kOwYUh0tXT3X.jpg",
+            "first_air_date": "2020-08-20",
+            "softcore": false,
+            "name": "Etheria",
+            "vote_average": 6.4,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n5IniVYKxiX6Kyv7K2CVVBNZOPl.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 107694,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Gone Game",
+            "overview": "In the midst of a pandemic, Sahil Gujral goes missing. Thought to be a victim of the coronavirus at first, his death points to a mysterious crime. Sahil's sister and father takes matter into their own hand to find what actually happened.",
+            "popularity": 0.8687,
+            "poster_path": "/wWSVKhxAZWMdZc32JZ9UCvAUDei.jpg",
+            "first_air_date": "2020-08-20",
+            "softcore": false,
+            "name": "The Gone Game",
+            "vote_average": 7.0,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yRQEbvBX4SxxgIp7zNogyuHejZZ.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10762
+            ],
+            "id": 91309,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Fungies!",
+            "overview": "Seth, a young Fungie, wants to share his love of science with friends – but his search for adventure often stirs up trouble in prehistoric Fungietown, leading to hilarious and heartwarming surprises.",
+            "popularity": 2.6818,
+            "poster_path": "/ziqYvMMvQGSKQtPIkFmc41FU1nb.jpg",
+            "first_air_date": "2020-08-20",
+            "softcore": false,
+            "name": "The Fungies!",
+            "vote_average": 6.3,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/65nMsqveGQdeDN4DnyPqphwc1Nm.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 223350,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Me & My Sugar Daddy",
+            "overview": "A look at women in their 20s who make money from having relationships with men over 50. This work earns these women over thousands of pounds.",
+            "popularity": 0.2867,
+            "poster_path": "/vpUIKDL00GiBoOCAXqXkek8SUML.jpg",
+            "first_air_date": "2020-08-19",
+            "softcore": false,
+            "name": "Me & My Sugar Daddy",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/45ulzy7YtAonXS4Cexw4SC8oxmd.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 107011,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "DeMarcus Family Rules",
+            "overview": "Rascal Flatts bassist Jay DeMarcus and ex-beauty queen Allison DeMarcus write their own rules for juggling family and fun in this reality show.",
+            "popularity": 0.3289,
+            "poster_path": "/qEaMoWEzk9RUc1Chy9IkL83P90e.jpg",
+            "first_air_date": "2020-08-19",
+            "softcore": false,
+            "name": "DeMarcus Family Rules",
+            "vote_average": 4.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2eS3Cusln496CZuCg9zDjhnVYM.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 106996,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Growing Belushi",
+            "overview": "Actor and comedian Jim Belushi embarks on a new career as a legal cannabis farmer. Viewers get unprecedented access to Belushi’s marijuana farm in southern Oregon, as he builds a cannabis business from the ground up.",
+            "popularity": 0.8971,
+            "poster_path": "/awzHQD0Dqp04A5O12XQgVkkHWQJ.jpg",
+            "first_air_date": "2020-08-19",
+            "softcore": false,
+            "name": "Growing Belushi",
+            "vote_average": 8.8,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6iCMnvcqY8ogqyhsl3S8P07ye9M.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 106754,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "High Score",
+            "overview": "This docuseries traces the history of classic video games, featuring insights from the innovators who brought these worlds and characters to life.",
+            "popularity": 2.5044,
+            "poster_path": "/ooN2RcOSi2tpfL1P6wCRI7LGq8I.jpg",
+            "first_air_date": "2020-08-19",
+            "softcore": false,
+            "name": "High Score",
+            "vote_average": 7.428,
+            "vote_count": 257
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 227544,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Safe Haven",
+            "overview": "Safe Haven is a romantic comedy series that revolves around the unexpected love between Dave and Terrence that started from a petty fight on the famous social media platform Twitter.",
+            "popularity": 0.0379,
+            "poster_path": "/lT1OqyXKBtx0Rew5DZiqFe5BTg8.jpg",
+            "first_air_date": "2020-08-18",
+            "softcore": false,
+            "name": "Safe Haven",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kuPXlIgxMGcSobljSnpEoag7RPr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 108388,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Great Acceleration",
+            "overview": "This remarkable science-history series investigates the blistering pace of human endeavour in space exploration, computing, energy, resources, Earth science and our understanding of the evolution of life itself.",
+            "popularity": 0.3131,
+            "poster_path": "/8x6YaKKhUi9Uwp2Iw6PjPzKVco8.jpg",
+            "first_air_date": "2020-08-18",
+            "softcore": false,
+            "name": "The Great Acceleration",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z1DUzJzRUjlOroAjkduw8cMFTsX.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                10765
+            ],
+            "id": 107609,
+            "origin_country": [
+                "IO"
+            ],
+            "original_language": "hi",
+            "original_name": "Bhanwar",
+            "overview": "A couple moves into a new apartment and discovers that the place is already occupied by their own ghosts. They soon realise they have time travelled and can see the person who killed them",
+            "popularity": 0.2026,
+            "poster_path": "/w8M2GyEg6FXPs5G2LbbJmeHDnGH.jpg",
+            "first_air_date": "2020-08-18",
+            "softcore": false,
+            "name": "Bhanwar",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5XaVENhIkYp1mRHKTLVaAunp4kj.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 107128,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Darcey & Stacey",
+            "overview": "Twins Darcey and Stacey do everything together -- they got married at the same age, divorced on the same day and more. This is about to change, however, as Darcey tries to move past her toxic relationships and Stacey’s Albanian fiancé heads to America.",
+            "popularity": 0.7881,
+            "poster_path": "/pZBbcY3cxuChpGzaDxEta0lnCz8.jpg",
+            "first_air_date": "2020-08-16",
+            "softcore": false,
+            "name": "Darcey & Stacey",
+            "vote_average": 5.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qx7qy2GJOc7yGY6WENyBU3OVv7A.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                10765
+            ],
+            "id": 82816,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lovecraft Country",
+            "overview": "The anthology horror series follows 25-year-old Atticus Freeman, who joins up with his friend Letitia and his Uncle George to embark on a road trip across 1950s Jim Crow America to find his missing father. They must survive and overcome both the racist terrors of white America and the malevolent spirits that could be ripped from a Lovecraft paperback.",
+            "popularity": 6.3991,
+            "poster_path": "/fz7bdjxPColvEWCGr5Kiclzc86d.jpg",
+            "first_air_date": "2020-08-16",
+            "softcore": false,
+            "name": "Lovecraft Country",
+            "vote_average": 7.127,
+            "vote_count": 757
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eUiBHlq9nndVe4RVNQXvhKSNM6l.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 299098,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Construction Fails",
+            "overview": "",
+            "popularity": 0.6332,
+            "poster_path": "/rXhSnmn0ZxFpnXwLKsfGsyAoFOF.jpg",
+            "first_air_date": "2020-08-15",
+            "softcore": false,
+            "name": "Construction Fails",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 125946,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "#JURIFUL_DAYS",
+            "overview": "Vlog series following Juri of kpop group Rocket Punch",
+            "popularity": 0.2079,
+            "poster_path": null,
+            "first_air_date": "2020-08-15",
+            "softcore": false,
+            "name": "#JURIFUL_DAYS",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wr4pVtopzf6s242243l34HEWMxp.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 107576,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Made in A Day",
+            "overview": "The last decade has seen a revolution in manufacturing. A just in time economy means the products we love are being made on a massive scale in record time. While lightening logistics mean global trade and distribution happens faster than ever. This is the story of how some of today's biggest brands, from Tesla Cars to Gibson Guitars, from Tabasco Sauce to Space Rockets, are made in America.",
+            "popularity": 0.4188,
+            "poster_path": "/i6DXUO3JXgJAoflXUxWbFh4uspa.jpg",
+            "first_air_date": "2020-08-15",
+            "softcore": false,
+            "name": "Made in A Day",
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 208911,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Prabha ki Diary",
+            "overview": "An unsatisfied wife who desires to win her husband's love, continues to fail till a stranger enters her life. Her first instinct is to shut him out and suppress her feelings but she couldn't resist the blazing passion for long - A shut door which is eventually opened, comes to stand as a metaphor for the exploration of female desire.",
+            "popularity": 0.0453,
+            "poster_path": "/dxvz0HZpsgAAVfd72V00vzFwZ7b.jpg",
+            "first_air_date": "2020-08-14",
+            "softcore": false,
+            "name": "Prabha ki Diary",
+            "vote_average": 1.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 205437,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Viral Vignettes",
+            "overview": "Twelve one-act comedies that introduced us to 21 unique characters – stuck at home during the pandemic, trying to make sense of an unprecedented situation. A once-in-a-lifetime snapshot, capturing that period in all of its strangeness and unexpected humor.",
+            "popularity": 1.3,
+            "poster_path": "/A6tcCYBo9moUVAEddZm1NSiAKYe.jpg",
+            "first_air_date": "2020-08-14",
+            "softcore": false,
+            "name": "Viral Vignettes",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18,
+                16,
+                10767
+            ],
+            "id": 122860,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "en",
+            "original_name": "Hasya Katta Official",
+            "overview": "Hasya Katta Official a youtube show by Smit Shetye",
+            "popularity": 0.2135,
+            "poster_path": "/6O5HRRTk8hykC1lO3mBKUyG0Dc1.jpg",
+            "first_air_date": "2020-08-14",
+            "softcore": false,
+            "name": "Hasya Katta Official",
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

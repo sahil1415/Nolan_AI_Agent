@@ -1,0 +1,397 @@
+{
+    "page": 470,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                10402,
+                53
+            ],
+            "id": 1298462,
+            "title": "Meal Ticket",
+            "original_language": "en",
+            "original_title": "Meal Ticket",
+            "overview": "Twelve minutes before showtime, a young music manager is forced to decide what to do with life-changing news about his client, a hot-headed hip-hop star on the rise.",
+            "popularity": 0.1468,
+            "poster_path": "/k9T1i3x1FKaevDb30f2EqHkGTTz.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1285425,
+            "title": "Mary: Through Glass",
+            "original_language": "en",
+            "original_title": "Mary: Through Glass",
+            "overview": "Faced with boredom in the confinement of a one-bedroom apartment, a curious cat explores the fast life of the city as an attempt to break the dreary reality of a daily routine.",
+            "popularity": 0.0696,
+            "poster_path": "/e9R6JtlO0hVDFzA11d701J4hkzw.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1280396,
+            "title": "Sunburnt Unicorn",
+            "original_language": "en",
+            "original_title": "Sunburnt Unicorn",
+            "overview": "Lost in an endless desert, an injured teenager adopts the identity of a mythical unicorn to survive surreal encounters and rescue his father from the Cactus King.",
+            "popularity": 0.0538,
+            "poster_path": "/whCPdweRoeasRo4qTkKccLBXLS7.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qYqctk67Bd13B7uiMLrXWnqTmm.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1278724,
+            "title": "Rebel Country",
+            "original_language": "en",
+            "original_title": "Rebel Country",
+            "overview": "Country music is changing — or maybe it’s returning to its roots. This musical documentary traces the troubled history and inclusive future of the genre with performances from today's most talented iconoclasts, including Blanco Brown, Jelly Roll, Lainey Wilson, and BRELAND.",
+            "popularity": 0.2612,
+            "poster_path": "/9W6mP5HA1DdgPL5oHXJLHpgj6tr.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sIwhdAN3sqk3oK1fUORqbrG4aEn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1247031,
+            "title": "Federer: Twelve Final Days",
+            "original_language": "en",
+            "original_title": "Federer: Twelve Final Days",
+            "overview": "Originally a home video never intended for public viewing, this film captures the final chapter in Roger Federer's legendary tennis career, featuring Roger, his family, and his three main rivals: Rafael Nadal, Novak Djokovic, and Andy Murray.",
+            "popularity": 1.486,
+            "poster_path": "/kunqcryDeYZxBg4ESat2We5qRtD.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.4,
+            "vote_count": 69
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2kjHlR8T0N4lTxoE4VF1DvJnY0.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1124816,
+            "title": "Mara Has Three Jobs in San Juan, Puerto Rico",
+            "original_language": "en",
+            "original_title": "Mara Has Three Jobs in San Juan, Puerto Rico",
+            "overview": "After the loss of her father, a young woman takes on a third job to make ends meet in San Juan, Puerto Rico.",
+            "popularity": 0.0792,
+            "poster_path": "/caIAsYrOey63BMw4EqDvIVVRGZ7.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 881680,
+            "title": "Frank Miller: American Genius",
+            "original_language": "en",
+            "original_title": "Frank Miller: American Genius",
+            "overview": "Explore the near half-century career of the legendary comic book artist and writer. Made for his fans following a near death experience, the documentary delves into Miller's radical and defining influence on art, storytelling and culture. Following his small town beginnings in Vermont, to New York City, Hollywood, and beyond; this intimate documentary delves into his failures, successes, self-destruction and re-discovery.",
+            "popularity": 0.5811,
+            "poster_path": "/xcVc5RdduDlbSsz8wPnamOSLeMH.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oYFZMbg06ZmQL7OwVD2iBFP7ZIL.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 742869,
+            "title": "Maybe Elephants",
+            "original_language": "en",
+            "original_title": "Kanskje det var Elefanter",
+            "overview": "Three rebellious teenage daughters, a restless mother, a father struggling with potatoes, and maybe some elephants, find themselves in Nairobi. What could possibly go wrong?",
+            "popularity": 0.2412,
+            "poster_path": "/5P4KxYLvmhFAcDxNOYK5IExuE02.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5RvWZitqgSi6z6TDavrioMB9f8O.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1309663,
+            "title": "Madhur Virli: The IIT Dream",
+            "original_language": "hi",
+            "original_title": "Madhur Virli: The IIT Dream",
+            "overview": "Madhur Virli's first special on Youtube.",
+            "popularity": 0.0261,
+            "poster_path": "/60nwbSN7HviWQaM46jl31MkD6hF.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1303526,
+            "title": "Kino",
+            "original_language": "en",
+            "original_title": "Kino",
+            "overview": "The Year? 1989. The Month? October. On the approaching eve of Halloween, one business mogul with an insatiable appetite will knock on the door to eternity only to find that what answers that knock, is less than welcoming.",
+            "popularity": 0.1074,
+            "poster_path": "/aqBPB1vyKsUuq8zGUWitATNBLE7.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                18
+            ],
+            "id": 1303388,
+            "title": "Likewise, Olive",
+            "original_language": "en",
+            "original_title": "Likewise, Olive",
+            "overview": "Charlie and his daughter Emma arrive at a cabin, eagerly anticipating Charlie's once-in-a-lifetime opportunity. When Charlie's name is finally called, he must deliberate whether he should proceed with this life-altering experience or wait for another chance. In the waiting room, he forms a bond with another participant, ultimately leading him to embrace the experience.",
+            "popularity": 0.053,
+            "poster_path": "/eldDrou48Odea1X5CCkSMyX8FhI.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/k5d7qZPIdOoVnQJkkvZPrDSFkLR.jpg",
+            "genre_ids": [
+                18,
+                53,
+                10770
+            ],
+            "id": 1302733,
+            "title": "Gaslit by My Husband: The Morgan Metzer Story",
+            "original_language": "en",
+            "original_title": "Gaslit by My Husband: The Morgan Metzer Story",
+            "overview": "After a masked intruder assaults Morgan Metzer in her home, her estranged husband, Rodney, shows up minutes later. Questioned by the authorities, Rodney's story doesn't seem to add up, making him the prime suspect in the attack.",
+            "popularity": 0.8638,
+            "poster_path": "/jwt1Iyr7zkWXGwBiQXt4CGWV4q8.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.588,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1293983,
+            "title": "Unstoppable",
+            "original_language": "en",
+            "original_title": "Unstoppable",
+            "overview": "A paraplegic former defence contractor must reclaim his strength and self-belief to survive in this high-octane cat-and-mouse action-thriller.",
+            "popularity": 0.0791,
+            "poster_path": "/jDOaPW5OEeAfnXxnoLzJ5D1PjeF.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1293257,
+            "title": "Claudius",
+            "original_language": "en",
+            "original_title": "Claudius",
+            "overview": "Claudius has grown ill and it's up to his best friend Kyle to embark on a journey to finding the doctor that can save his life.",
+            "popularity": 0.0143,
+            "poster_path": "/tlKOQn7Io7sjmGr15TQuYv8SohW.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1292783,
+            "title": "Short Cuts : Mortelle Randonnée",
+            "original_language": "en",
+            "original_title": "Short Cuts : Mortelle Randonnée",
+            "overview": "Director Shih-Yen Huang revisits Claude Miller's crime thriller Mortelle randonnée in a one-minute animated film.",
+            "popularity": 0.0362,
+            "poster_path": "/7VVC58tvADiC1cRhT5fQIYNFZDP.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1286135,
+            "title": "Valsa la vista !",
+            "original_language": "en",
+            "original_title": "Valsa la vista !",
+            "overview": "At a dinner party, an unexpected waltz unfolds, breaking free from the silent constraints of wage inequality and addressing unspoken issues.",
+            "popularity": 0.0168,
+            "poster_path": "/v88V2sLwEAFGND4wa19IGud0l9J.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1286132,
+            "title": "The Lords of Water \"Launch Film\"",
+            "original_language": "en",
+            "original_title": "The Lords of Water \"Launch Film\"",
+            "overview": "This fierce collaboration with ilovedust saw us merging cel animation and motion graphics, acting as a warning to humanity to stop drinking from plastic bottles or face the wrath of the Lords of Water.",
+            "popularity": 0.0261,
+            "poster_path": null,
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.8,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1286120,
+            "title": "Opener 2023",
+            "original_language": "en",
+            "original_title": "Opener 2023",
+            "overview": "What am I? Who am I? Why am I here?",
+            "popularity": 0.0143,
+            "poster_path": null,
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iLkWMAfoKFc0TuIIEeizYgLI8VI.jpg",
+            "genre_ids": [
+                16,
+                27
+            ],
+            "id": 1285518,
+            "title": "Last Night",
+            "original_language": "en",
+            "original_title": "Last Night",
+            "overview": "A man's desire for a beautiful stranger leads him down a dark and dangerous path, where he discovers a terrifying secret lurking beneath the surface as he searches for the woman who stole his heart.",
+            "popularity": 0.07,
+            "poster_path": "/awnjnUfXxnzQ3N8uiFNaW8AEoXj.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1282844,
+            "title": "Moral Support",
+            "original_language": "en",
+            "original_title": "Moral Support",
+            "overview": "The film is inspired by Slovenian band Laibach’s music and their song \"Moral Support\". Through artistic movements it evokes traces of the 20th century’s first few decades.",
+            "popularity": 0.0214,
+            "poster_path": "/ohVRWH4MgWcZalR0qGEY45hkXXv.jpg",
+            "release_date": "2024-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

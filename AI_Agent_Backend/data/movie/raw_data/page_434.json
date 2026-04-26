@@ -1,0 +1,401 @@
+{
+    "page": 434,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/kEvBFfqCtJvtvwZcrprAT3dSvij.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1067485,
+            "title": "Sebastian",
+            "original_language": "en",
+            "original_title": "Sebastian",
+            "overview": "Max is a 25-year-old freelance writer and aspiring novelist who seems well on his way to success in London’s cultural spheres. Yet by night, he finds a different kind of exhilaration as a sex worker with the pseudonym Sebastian, meeting men via an escorting platform. Max uses his experiences as Sebastian to fuel his stories and the worthy debut novel that he has been longing to write, finally seems within reach.",
+            "popularity": 2.4326,
+            "poster_path": "/22JTGme2MLETmvhHQdiKP78S5Qf.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.362,
+            "vote_count": 47
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aA5B2OsN6rccwnhn8TEG4m4V3jI.jpg",
+            "genre_ids": [
+                80,
+                35
+            ],
+            "id": 1059064,
+            "title": "The Instigators",
+            "original_language": "en",
+            "original_title": "The Instigators",
+            "overview": "Rory and Cobby are unlikely partners thrown together for a heist. But when it goes awry, they team up with an unusual accomplice — Rory's therapist — to outrun police, backward bureaucrats, and a vengeful crime boss.",
+            "popularity": 4.3133,
+            "poster_path": "/dnYWsIFDmygCjNg65rY3uBymx81.jpg",
+            "release_date": "2024-08-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.15,
+            "vote_count": 616
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hoeooOsGEYsr5du9j1j12jGv0UL.jpg",
+            "genre_ids": [
+                35,
+                53
+            ],
+            "id": 1054221,
+            "title": "Coup!",
+            "original_language": "en",
+            "original_title": "Coup!",
+            "overview": "A mysterious grifter appears on an isolated seaside estate claiming to be a wealthy family's new chef. When the Spanish Flu pandemic of 1918 descends on the island, the mischievous cook rouses his fellow staff to rebel and take over the mansion.",
+            "popularity": 0.894,
+            "poster_path": "/9a9Uo1YtkEeXPgAFvDyEGcMnYCX.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 38
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qfcVAdvnh0AbV7P72yAwJKu7iPM.jpg",
+            "genre_ids": [
+                27,
+                18,
+                53
+            ],
+            "id": 933290,
+            "title": "Bardovi",
+            "original_language": "hi",
+            "original_title": "बारडोवी",
+            "overview": "Anant is a middle aged hearse-driver who brings corpses to the crematorium. He has little liking for the usual day to day routine and prefers to live along. He is and always has been fascinated by death. One day, Anant finds out his dead mother was part of a mysterious organization. He sets out to discover if everything he knew about his mother was a lie.",
+            "popularity": 0.4176,
+            "poster_path": "/ezko33W72peI6ek6LYYo43DFwb0.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cqSe1ZAwIootVNLkJF9HUMRmvo2.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1613961,
+            "title": "The Outpost",
+            "original_language": "en",
+            "original_title": "The Outpost",
+            "overview": "In 1948, an ageing, Jewish assassin hides in the countryside with his wife and sickly father. An upcoming mission in London will finally challenge the tension between his work and family.",
+            "popularity": 0.113,
+            "poster_path": "/oHVIdnorEdkujG2wm106VeTZsSS.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                99,
+                36
+            ],
+            "id": 1492263,
+            "title": "The Reality of Time",
+            "original_language": "en",
+            "original_title": "The Reality of Time",
+            "overview": "The Reality of Time takes viewers on an immersive journey through the mysteries of time, from the Big Bang to modern physics, ancient philosophy, and myth. Using groundbreaking generative AI to re-create scientific phenomena, historical epochs, and mythological concepts, the film brings to life complex ideas that bridge science and storytelling. It is the world's first feature length cinematic movie created with Generative AI.",
+            "popularity": 0.1236,
+            "poster_path": "/8sFJCzapKr2kmyS55JYvmUfsyPa.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n7whZbFpkbzN1bPOv6OgfXprTZ3.jpg",
+            "genre_ids": [
+                18,
+                80,
+                53
+            ],
+            "id": 1471153,
+            "title": "Oru Kalaiyin Por",
+            "original_language": "en",
+            "original_title": "Oru Kalaiyin Por",
+            "overview": "Oru kalaiyin por is dark and suspenseful investigative thriller between vintage renowned director and a supreme police officer",
+            "popularity": 0.0143,
+            "poster_path": "/mdRseawUwa2fWBU1b6t7s1Nqt0I.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1466839,
+            "title": "Forest",
+            "original_language": "en",
+            "original_title": "Forest",
+            "overview": "A depiction of the forest.",
+            "popularity": 0.0214,
+            "poster_path": "/kPmk4Hm9Fm7AdIJ1XzxI652cOe1.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bgEaQbzOBGnScIvtvQMZTFXJ410.jpg",
+            "genre_ids": [],
+            "id": 1435788,
+            "title": "The King of UFOs",
+            "original_language": "en",
+            "original_title": "The King of UFOs",
+            "overview": "The film explore the British Royal family's interest in UFOs and the paranormal from the days of Lord Louis Mountbatten, Prince Philip and now King Charles. It also explores the claims that Charles flew a UFO back in 1975 in Canada",
+            "popularity": 0.0071,
+            "poster_path": "/5kUHaz2tOZboc0ehxXoamgGIbgA.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sJm8TJFdCTAuMHPxMrxuRMPqhtA.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1376913,
+            "title": "Keanu Reeves: The One and Only",
+            "original_language": "en",
+            "original_title": "Keanu Reeves: The One and Only",
+            "overview": "The story of Keanu Reeves, from a turbulent upbringing to becoming not only one of the most beloved actors in the world, but also one of the most beloved people.",
+            "popularity": 0.6641,
+            "poster_path": "/zcM3twJ5E75MAz5lGggcU9N0Tf.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5ayBrVktvWFebUm22bqS3Tda3KZ.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1364169,
+            "title": "Diddy: Summit to Plummet",
+            "original_language": "en",
+            "original_title": "Diddy: Summit to Plummet",
+            "overview": "Call him Diddy, Puff Daddy, or Brother Love. No alias can mask the flood of sexual abuse lawsuits levied against music mogul Sean Combs. Will 3 decades of bad boy behavior be his swan song?",
+            "popularity": 0.3027,
+            "poster_path": "/sbN18u0fKQ9vHmjbhUTGV6S01k8.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1356334,
+            "title": "No Use Crying",
+            "original_language": "en",
+            "original_title": "No Use Crying",
+            "overview": "A man encounters a nightmarish situation when making a cup of tea.",
+            "popularity": 0.0143,
+            "poster_path": "/kCgmecQegaaJxMg5m8fOl0Qv7e3.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iBeCNjXVLCsA8jdZvWrIJ65igGy.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1336636,
+            "title": "The Apocalypse Box",
+            "original_language": "en",
+            "original_title": "The Apocalypse Box",
+            "overview": "Piers Stonesmith, right-wing politician, aims to \"Keep Britain British.\" On election eve, he gathers 6 strangers to unlock a wish-granting box. Ella, his spin doctor, faces chaos, scandal, and temptation with the mysterious \"Apocalypse Box.\"",
+            "popularity": 0.3245,
+            "poster_path": "/qVYUyCamy8hB90kMj6zmdvsfjxH.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.8,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dHoRIZJgwA26zE5WKyEazKUoZAZ.jpg",
+            "genre_ids": [
+                27,
+                53,
+                9648
+            ],
+            "id": 1328402,
+            "title": "The People in the Walls",
+            "original_language": "en",
+            "original_title": "The People in the Walls",
+            "overview": "A viral ritual allows three kids to conjure people from the walls as they must now try to put them back before it is too late.",
+            "popularity": 1.3228,
+            "poster_path": "/3NyL99rcDr5S4qQ8FXDwWiLujEE.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nY9teyeu0dotPqU3w2F8121x9Q9.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1327875,
+            "title": "Stomach Bug",
+            "original_language": "en",
+            "original_title": "Stomach Bug",
+            "overview": "Struggling to adjust to a lonelier kind of life after his daughter leaves home, a father begins to experience something rather more disturbing in this enthralling and deeply unnerving film by director Matty Crawford.",
+            "popularity": 0.0621,
+            "poster_path": "/qdRloBuNTBctEJ7NGabavS2OKTq.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                12,
+                80,
+                18
+            ],
+            "id": 1323513,
+            "title": "Takeout",
+            "original_language": "en",
+            "original_title": "带走",
+            "overview": "Lorenzo Vincenzo (Clive Coe) is an Italian gangster who loves Chinese culture. When his right-hand man Elio (Elia Riebel) gets into a mix-up with an old friend, chaos unfolds.",
+            "popularity": 0.0362,
+            "poster_path": "/4KRVJJQQE3ShiojyXiGkrqujPPr.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                14
+            ],
+            "id": 1320438,
+            "title": "Fly",
+            "original_language": "en",
+            "original_title": "Fly",
+            "overview": "Misfit Mary-Kate and her Lego companion adventure through her town and escape the demons that follow her.",
+            "popularity": 0.0991,
+            "poster_path": "/mR0WgwdR8A6YdWLDjo66WHgKnqd.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mIzA2MOTiPP8mE4afzfxa0580V2.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1308858,
+            "title": "Dreams in Nightmares",
+            "original_language": "en",
+            "original_title": "Dreams in Nightmares",
+            "overview": "After an abrupt layoff, Z embarks on a trip across the Midwestern United States in search of a friend who has seemingly disappeared off the grid. Traveling with her two closest friends, these three queer black femmes find their priorities tested as shapeshifting threats in each city expose (inter)personal and ideological fractures.",
+            "popularity": 0.4426,
+            "poster_path": "/aXv801kxHJVpkCZ8mjVyQeLYQbm.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                36,
+                10752,
+                18
+            ],
+            "id": 1303403,
+            "title": "Stairway",
+            "original_language": "en",
+            "original_title": "Stairway",
+            "overview": "A peek into the true coming-of-age story of Robert Mutz, a Jewish teenager who escaped Vienna in the 1930s and traveled to Houston, America as a refugee from the Holocaust. Becoming the lone survivor of his village.",
+            "popularity": 0.0495,
+            "poster_path": "/qXPaRcAj2q6ifsQkUiniBjo8GL0.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6IKA0qbQay2Toru8yFt9KolOX7d.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1297487,
+            "title": "Salem Witch Doll",
+            "original_language": "en",
+            "original_title": "Salem Witch Doll",
+            "overview": "Sarah, a depressed college drop out, must uncover her family's twisted history, and her own greater purpose if she is to defeat the Salem Doll, a monstrous wooden creature that terrorises Sarah and her loved ones.",
+            "popularity": 0.1387,
+            "poster_path": "/g9PEMrDwT1qboPsMS9En5M3DSEN.jpg",
+            "release_date": "2024-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

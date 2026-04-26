@@ -1,0 +1,441 @@
+{
+    "page": 9,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/35ygKwRX00JANG4bFTeQUWDNIsf.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 307823,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Dog Park",
+            "overview": "In the grip of a mid-life crisis, Roland meets the eternal optimist Samantha and her life-loving group of dog-parkers. As Roland begrudgingly keeps returning to the park, he realises he might need a community to belong to.",
+            "popularity": 0.6125,
+            "poster_path": "/pzrbb3gTWj8Qtuxz4tmpkJOrn6B.jpg",
+            "first_air_date": "2026-02-01",
+            "softcore": false,
+            "name": "Dog Park",
+            "vote_average": 5.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eMvePnQ1KHbzQf0eHPCV8MheeOT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 288595,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rise of the 49ers",
+            "overview": "Using rare and never-before-seen footage, as well as one-on-one interviews, discover how the San Francisco 49ers rose from an also-ran into pro football's most glamorous franchise during the '80s and early '90s.",
+            "popularity": 1.3248,
+            "poster_path": "/vp1SsOSfcvVMjPX0dwu0eyfygz7.jpg",
+            "first_air_date": "2026-02-01",
+            "softcore": false,
+            "name": "Rise of the 49ers",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qI2pX6IWQojvh2kaLv6M233Iwqb.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 287231,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Vanished",
+            "overview": "When a romantic getaway to Paris takes a dark turn with the sudden disappearance of her boyfriend Tom aboard a train to the south of France, Alice is plunged into a web of intrigue and danger, uncovering shocking secrets about the man she thought she knew.",
+            "popularity": 5.5861,
+            "poster_path": "/6Htrg4SobTHu9aYaYLGZaNLJvLX.jpg",
+            "first_air_date": "2026-02-01",
+            "softcore": false,
+            "name": "Vanished",
+            "vote_average": 6.51,
+            "vote_count": 50
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tLTveaFz0o4IddqJyKlPGSEhnpM.jpg",
+            "genre_ids": [
+                10767,
+                35
+            ],
+            "id": 312758,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Pete Davidson Show",
+            "overview": "Comedian Pete Davidson welcomes friends and fampu faces for an intimate weekly hangout at the most exclusive venue in New York — his garage.",
+            "popularity": 1.3244,
+            "poster_path": "/motcx8LuEJbhYh7zFmvq5EQWuZw.jpg",
+            "first_air_date": "2026-01-30",
+            "softcore": false,
+            "name": "The Pete Davidson Show",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 308972,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Balance: A Perimenopause Journey",
+            "overview": "Two monks confront perimenopause -- and uncover the global health crisis every woman needs to know about.",
+            "popularity": 0.2971,
+            "poster_path": "/lUvj5tT5CdBgRBTU0CCew16Z2m3.jpg",
+            "first_air_date": "2026-01-30",
+            "softcore": false,
+            "name": "Balance: A Perimenopause Journey",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eV31zFSUF534xmpBEkHINkmsSnG.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 262262,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Under Salt Marsh",
+            "overview": "Morfa Halen is a tight-knit Welsh town precariously nestled between towering mountains and a fast-encroaching sea that threatens its very existence. As a once-in-a-generation storm begins to gather far out at sea, former detective turned teacher Jackie Ellis discovers the body of her 8-year-old pupil, Cefin, seemingly drowned. The discovery sends shockwaves through the community, reviving the ghost of an unsolved cold case that rocked the town three years prior - the disappearance of Jackie’s niece, Nessa, which cost her career.",
+            "popularity": 9.1957,
+            "poster_path": "/dZQUJiG2scf8APdnMnMilB8A9GS.jpg",
+            "first_air_date": "2026-01-30",
+            "softcore": false,
+            "name": "Under Salt Marsh",
+            "vote_average": 6.9,
+            "vote_count": 36
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bd0usdz6dgmEE6HVhEhepR5r6MP.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 249766,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "दलदल",
+            "overview": "Haunted by the guilt of her past and dealing with the demons of her present, a newly-appointed DCP, Rita Ferreira, must embark on an investigation of a series of murders that puts her on a collision course with a cold-blooded serial killer.",
+            "popularity": 2.057,
+            "poster_path": "/wvAwkKeIs7bkb6EJAYRzpANhfxM.jpg",
+            "first_air_date": "2026-01-30",
+            "softcore": false,
+            "name": "Daldal",
+            "vote_average": 6.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3KHsYztMdRu94K0PFeFpZHw5d2k.jpg",
+            "genre_ids": [
+                18,
+                10764,
+                35,
+                10751
+            ],
+            "id": 312551,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Wheel Of Fortune India",
+            "overview": "Recognised by Guinness World Records as the world's most popular TV game show, Wheel of Fortune arrives in India in spectacular fashion, hosted by Akshay Kumar- Contestants enter a thrilling word game, decoding phrases spanning Bollywood, pop culture and everyday life- Blending entertainment with edge-of- the-seat moments, every alphabet can change the game as players compete for paisa and prizes!",
+            "popularity": 1.7586,
+            "poster_path": "/rJEeYiafPQrtFI3d0bpUP7NOmCL.jpg",
+            "first_air_date": "2026-01-27",
+            "softcore": false,
+            "name": "Wheel Of Fortune India",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jyMyGmLQ5kuKURs1OR2me7PHpbV.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262275,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Take That",
+            "overview": "The story of one of the greatest boy bands in UK history. For more than 30 years, they have brought us hit after hit, 12 of which became UK number ones.",
+            "popularity": 1.7002,
+            "poster_path": "/6XIjXmnuOWdU0G86ClBtS0uNf8X.jpg",
+            "first_air_date": "2026-01-27",
+            "softcore": false,
+            "name": "Take That",
+            "vote_average": 6.7,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/los8S8iCRn5Q7irl0LNAp6C6Gmz.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 198178,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Wonder Man",
+            "overview": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
+            "popularity": 12.6874,
+            "poster_path": "/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
+            "first_air_date": "2026-01-27",
+            "softcore": false,
+            "name": "Wonder Man",
+            "vote_average": 7.1,
+            "vote_count": 266
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 312434,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cartoon Cartoons",
+            "overview": "The revival of the Cartoon Cartoons Program, featuring many new shorts across the Cartoon Network Studios Team Staff.",
+            "popularity": 2.3522,
+            "poster_path": "/q6YZGtlLLJCrFOsDYSugXqZ5IMR.jpg",
+            "first_air_date": "2026-01-26",
+            "softcore": false,
+            "name": "Cartoon Cartoons",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nf9kB509WGp4oL9JNG0z5cj4d1F.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 312354,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "History's Deadliest with Ving Rhames",
+            "overview": "The stories of astonishing places, people and events throughout history that have killed in the most spectacular ways. Each episode reveals the strange truths behind the world's most prolific and powerful killers: from criminals, tyrants and natural disasters to the deadliest weapons, battles - or even islands.",
+            "popularity": 0.7363,
+            "poster_path": "/nvbErxXUMcQkHwigVux7W2sVh4T.jpg",
+            "first_air_date": "2026-01-26",
+            "softcore": false,
+            "name": "History's Deadliest with Ving Rhames",
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9cSi7qxdr1zX8IaTeGtaGVncMR5.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 311244,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Clive Myrie's African Adventure",
+            "overview": "Clive Myrie has always wanted to explore the Africa that's rarely see on TV. He gets the chance to live life local-style and discover his family roots as he explores this vibrant land.",
+            "popularity": 0.3115,
+            "poster_path": "/cNeNGBrTDquDFxGmS19U0hN2spQ.jpg",
+            "first_air_date": "2026-01-26",
+            "softcore": false,
+            "name": "Clive Myrie's African Adventure",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ifCvSx7U1EiRoleSUtv1Nb9NBoS.jpg",
+            "genre_ids": [
+                10751
+            ],
+            "id": 308402,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "It's Not Like That",
+            "overview": "Freshly divorced Lori and recently widowed minister Malcolm, friends with teens, navigate singlehood while questioning if their longstanding bond hints at a romantic future",
+            "popularity": 2.1598,
+            "poster_path": "/tNmwWz76PjoLvMVU88IFFNiwwPc.jpg",
+            "first_air_date": "2026-01-25",
+            "softcore": false,
+            "name": "It's Not Like That",
+            "vote_average": 8.3,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/llrSuUkFiR6EjDnh79dq8HEeziF.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 291339,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Memory of a Killer",
+            "overview": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+            "popularity": 23.0523,
+            "poster_path": "/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+            "first_air_date": "2026-01-25",
+            "softcore": false,
+            "name": "Memory of a Killer",
+            "vote_average": 7.5,
+            "vote_count": 34
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8BCidbE49ZcKknYIqlbyAI9cPIV.jpg",
+            "genre_ids": [
+                18,
+                10767,
+                80
+            ],
+            "id": 317442,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Geek and The Detective",
+            "overview": "Hosted by award‑winning podcaster Amy Lynn, this series exposes the real risks behind everyday technology. Amy (The Geek), a digital defender, teams up with Detective Derrick Stevens (The Detective), a seasoned investigator, after a 2024 case revealed a new frontier of crime. Together they break down cyberstalking, doxing, hacking, and more with straight talk, real stories, and practical protection strategies.",
+            "popularity": 0.3718,
+            "poster_path": "/s8Y1Uj3r5Qcv8XZITb5yiMUbghX.jpg",
+            "first_air_date": "2026-01-24",
+            "softcore": false,
+            "name": "The Geek and The Detective",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gLnBrO0AhSHDSm8DZSz5cbx9vzK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 312190,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Redemption Run",
+            "overview": "A uniquely diverse and eclectic group of Canadian athletes compete with dreams of representing their country on the world stage in one of the most punishing sports of all: bobsleigh.",
+            "popularity": 0.6192,
+            "poster_path": "/7c0fMVbnrH57OpxrXPBrX7UCmRR.jpg",
+            "first_air_date": "2026-01-23",
+            "softcore": false,
+            "name": "Redemption Run",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b2aqt6McezsiRxE0AOVbUulV2cU.jpg",
+            "genre_ids": [
+                18,
+                10765
+            ],
+            "id": 311632,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "स्पेस जेन: चंद्रयान",
+            "overview": "Indian space engineers face mounting pressure to redeem themselves following the Chandrayaan 2 lunar mission's unexpected outcome.",
+            "popularity": 1.0947,
+            "poster_path": "/d6WIr1vycFCCdYewgRf8dpWxQQE.jpg",
+            "first_air_date": "2026-01-23",
+            "softcore": false,
+            "name": "Space Gen: Chandrayaan",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5ECEMrt5DbTcXQqGfVwhtOtdcJl.jpg",
+            "genre_ids": [
+                99,
+                35
+            ],
+            "id": 308112,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mel Brooks: The 99 Year Old Man!",
+            "overview": "Directors Judd Apatow and Michael Bonfiglio explore the life and legacy of Mel Brooks, one of the most enduring comedic voices of our time.",
+            "popularity": 3.223,
+            "poster_path": "/htSwFYOyepCbLUUuyCtvC0uCQ3b.jpg",
+            "first_air_date": "2026-01-22",
+            "softcore": false,
+            "name": "Mel Brooks: The 99 Year Old Man!",
+            "vote_average": 7.611,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wuC7mXI7cqXW9WYuHYD1bzQYy4b.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 307913,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Canada Shore",
+            "overview": "Canadians may have a reputation for being polite, but they can be just as feisty, loud, dramatic, and unapologetic as anyone else. Follows the wildest, most outrageous young Canadians who party with their future chosen family this summer.",
+            "popularity": 1.274,
+            "poster_path": "/lUn56AxVbCqak4CURJMPSyskxS1.jpg",
+            "first_air_date": "2026-01-22",
+            "softcore": false,
+            "name": "Canada Shore",
+            "vote_average": 6.8,
+            "vote_count": 4
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

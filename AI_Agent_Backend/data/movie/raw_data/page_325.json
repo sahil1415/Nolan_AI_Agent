@@ -1,0 +1,404 @@
+{
+    "page": 325,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1309064,
+            "title": "Saint Nick",
+            "original_language": "en",
+            "original_title": "Saint Nick",
+            "overview": "A single mother with a planned business trip is put in an impossible situation when the father is unable to pick up their 10 year old son, Trevor, for the holidays. With such short notice she is forced to turn to the last person she would ever want to take care of Trevor, her down-and-out brother Nick. Nick will be put to the test to see if he can handle the responsibilities of taking care of Trevor and quite possibly have the best Christmas of their lives.",
+            "popularity": 0.0861,
+            "poster_path": "/sVmYWFUgmB1zaURJYhJIwet027W.jpg",
+            "release_date": "2024-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gNxxsgs8RaREKmUk4xsvJaKC41g.jpg",
+            "genre_ids": [
+                35,
+                10770
+            ],
+            "id": 1253971,
+            "title": "Cunk on Life",
+            "original_language": "en",
+            "original_title": "Cunk on Life",
+            "overview": "Pioneering documentary maker Philomena Cunk returns with her most ambitious quest to date: venturing right up the universe and everything to examine life and existence in an attempt to find out the point of it all. Along the way, she interrogates experts on subjects from the big bang to biology and art to artificial intelligence. Really get to the nub of it.",
+            "popularity": 1.9421,
+            "poster_path": "/zZx5a595bYuNxd8TdoRflxATFML.jpg",
+            "release_date": "2025-01-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.41,
+            "vote_count": 167
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xnnBBwUq2FL2NhF6WTa27AetMqt.jpg",
+            "genre_ids": [
+                10749,
+                35,
+                18
+            ],
+            "id": 1168294,
+            "title": "Young Werther",
+            "original_language": "en",
+            "original_title": "Young Werther",
+            "overview": "Charming, passionate, totally irresponsible young novelist Werther is sent to the city on an errand by his mother. By chance, he meets lovely Charlotte, whose allure and commitment to her impressive, stable fiancé Albert will turn Werther’s life upside down. Werther and Charlotte embark on an emotional affair, while Werther and Albert start an awkward friendship. The more entwined this trio becomes, the harder it is to navigate the complexities of lust, affinity, and love.",
+            "popularity": 0.7477,
+            "poster_path": "/531mYSPKTgWi0l3kXDy4mA5z4wG.jpg",
+            "release_date": "2024-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aMbKYfaexixvsBZKc5whYO7yibR.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 1082195,
+            "title": "The Order",
+            "original_language": "en",
+            "original_title": "The Order",
+            "overview": "A string of violent robberies in the Pacific Northwest leads veteran FBI agent Terry Husk into a white supremacist plot to overthrow the federal government.",
+            "popularity": 5.7566,
+            "poster_path": "/r3BPhDb45sy87kNV41Q1TwCL6BS.jpg",
+            "release_date": "2024-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.583,
+            "vote_count": 866
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e906cyPR9attUUJskwlwYUq8LTI.jpg",
+            "genre_ids": [
+                18,
+                36
+            ],
+            "id": 1013406,
+            "title": "Modi, Three Days on the Wing of Madness",
+            "original_language": "en",
+            "original_title": "Modi, Three Days on the Wing of Madness",
+            "overview": "Through the streets of World War I Paris, Italian bohemian artist Modigliani attempts to outmaneuver bombs, policemen, girlfriends, and critics in a increasingly desperate search of a home for his art.",
+            "popularity": 0.7622,
+            "poster_path": "/AmZqMwCvdlqFTOWHObsDYxS06J0.jpg",
+            "release_date": "2024-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rhc8Mtuo3Kh8CndnlmTNMF8o9pU.jpg",
+            "genre_ids": [
+                53,
+                28
+            ],
+            "id": 1005331,
+            "title": "Carry-On",
+            "original_language": "en",
+            "original_title": "Carry-On",
+            "overview": "An airport security officer races to outsmart a mysterious traveler forcing him to let a dangerous item slip onto a Christmas Eve flight.",
+            "popularity": 5.9542,
+            "poster_path": "/sjMN7DRi4sGiledsmllEw5HJjPy.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.886,
+            "vote_count": 2703
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
+            "genre_ids": [
+                16,
+                14,
+                12,
+                28
+            ],
+            "id": 839033,
+            "title": "The Lord of the Rings: The War of the Rohirrim",
+            "original_language": "en",
+            "original_title": "The Lord of the Rings: The War of the Rohirrim",
+            "overview": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg.",
+            "popularity": 5.4882,
+            "poster_path": "/hE9SAMyMSUGAPsHUGdyl6irv11v.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.54,
+            "vote_count": 838
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1406454,
+            "title": "Longevity Hackers",
+            "original_language": "en",
+            "original_title": "Longevity Hackers",
+            "overview": "Explores the latest longevity research and whether dramatically extended human lifespan is achievable. Features top scientists, startup leaders, celebrities, and critics offering balanced perspectives on this fascinating field.",
+            "popularity": 0.4959,
+            "poster_path": "/qR9iQUYfCMFkRMc3E7vsTskYvg7.jpg",
+            "release_date": "2024-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7as7o7vJkOiCI4I7gxnR8KOsMAP.jpg",
+            "genre_ids": [
+                10402,
+                10770
+            ],
+            "id": 1398180,
+            "title": "92nd Annual Christmas in Rockefeller Center",
+            "original_language": "en",
+            "original_title": "92nd Annual Christmas in Rockefeller Center",
+            "overview": "The 92nd annual tree-lighting ceremony in New York kicks off the holiday season with a dazzling display of musical talents, star-studded surprises and the lighting of the iconic Rockefeller Center Christmas tree.",
+            "popularity": 0.4361,
+            "poster_path": "/mnBEtffIBZXRG6QNR03LSsoJFRN.jpg",
+            "release_date": "2024-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fCHflikCco37xce6cgAnFgWA3d2.jpg",
+            "genre_ids": [
+                35,
+                10751,
+                10770
+            ],
+            "id": 1397896,
+            "title": "Jimmy Fallon's Holiday Seasoning Spectacular",
+            "original_language": "en",
+            "original_title": "Jimmy Fallon's Holiday Seasoning Spectacular",
+            "overview": "Jimmy and his friends present a hour long special inspired by his album, \"Holiday Seasoning\".",
+            "popularity": 0.9075,
+            "poster_path": "/nSjIV97Ker3o8oI9Rk8AsIw3IS7.jpg",
+            "release_date": "2024-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1397782,
+            "title": "Memories of CS:GO – The Final Years",
+            "original_language": "en",
+            "original_title": "Memories of CS:GO – The Final Years",
+            "overview": "As CS:GO approached its final years, it cemented its legacy as more than a game—it became a global phenomenon. Legendary teams reigned supreme, while unforgettable underdog stories inspired millions. Sold-out arenas and clutch moments defined an era of unrelenting competition. Fans celebrated a decade of passion, unity, and memories. But how did those final years unfold?",
+            "popularity": 0.0379,
+            "poster_path": "/boOL3pRFtvhlgpiIGhEyACiIbvB.jpg",
+            "release_date": "2024-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u07IKigR7729ECzU4zVwxmO9650.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1397262,
+            "title": "The Chef",
+            "original_language": "en",
+            "original_title": "The Chef",
+            "overview": "A 70's style slasher short film about four college students dine and dash, but their prank turns deadly when a vengeful chef hunts them down. As the night descends into horror, they’re forced to face his twisted masterpiece...",
+            "popularity": 0.1792,
+            "poster_path": "/Zx01CboErXfFpvZny7cADj5Dfc.jpg",
+            "release_date": "2024-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cA88pwGnHa64BBcU3R1oCcJH9Qc.jpg",
+            "genre_ids": [
+                28,
+                27,
+                53,
+                878
+            ],
+            "id": 970450,
+            "title": "Werewolves",
+            "original_language": "en",
+            "original_title": "Werewolves",
+            "overview": "A year after a supermoon’s light activated a dormant gene, transforming humans into bloodthirsty werewolves and causing nearly a billion deaths, the nightmare resurfaces as the supermoon rises again. Two scientists attempt to stop the mutation but fail and must now struggle to reach one of their family homes.",
+            "popularity": 4.9062,
+            "poster_path": "/otXBlMPbFBRs6o2Xt6KX59Qw6dL.jpg",
+            "release_date": "2024-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.85,
+            "vote_count": 482
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jYajIVL7Sf98giBshTcJxHfoC6L.jpg",
+            "genre_ids": [
+                27,
+                14
+            ],
+            "id": 1604674,
+            "title": "Oz",
+            "original_language": "en",
+            "original_title": "Oz",
+            "overview": "Dorothy faces a twisted Wizard and inner demons in a surreal world, racing to protect her humanity before it's too late.",
+            "popularity": 0.0363,
+            "poster_path": "/ghKIUBk95WKb2KJlC1lRFTHfGyt.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sMkgl15HRATmoX74ZfkuQ4Lbotk.jpg",
+            "genre_ids": [],
+            "id": 1465760,
+            "title": "The Unususal Duo",
+            "original_language": "en",
+            "original_title": "The Unususal Duo",
+            "overview": "A group of detectives must solve a foul plot in an 80's Limerick, to clear their names.",
+            "popularity": 0.0636,
+            "poster_path": "/lmKEltBOCiFXaxaYXi4pibV8F6A.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1399680,
+            "title": "Tea & Biscuit Crumbs",
+            "original_language": "en",
+            "original_title": "Tea & Biscuit Crumbs",
+            "overview": "Dorothy is an elderly woman who struggles with loneliness and is suffering the loss of her late partner. Strange and inexplainable happenings begin to follow her around the house, causing her unease. That is until she uncovers the cause and resists her family’s contempt, unveiling a curious and heartwarming relationship.",
+            "popularity": 0.1869,
+            "poster_path": null,
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cy7q8cJcjCgMBcMhAcGDUzd5Go3.jpg",
+            "genre_ids": [
+                27,
+                14,
+                18
+            ],
+            "id": 1398903,
+            "title": "The Vord",
+            "original_language": "en",
+            "original_title": "The Vord",
+            "overview": "An ancient Nordic entity known as The Shadow in the modern world and Ivar in the old world corrupts a priest to secure the coveted soul of a woman so he may deliver her as a gift to The Old One and thereby secure redemption.",
+            "popularity": 0.4822,
+            "poster_path": "/6dHXpqM2NJfePT8o1kQlMtnocE8.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1398749,
+            "title": "Vortex",
+            "original_language": "en",
+            "original_title": "Vortex",
+            "overview": "On a quiet day in the life of a Pixar-style young woman, everything seems perfectly normal. He wakes up, listens to the radio, feeds his cats and goes about his daily routines. But an unexpected encounter in the middle of a forest changes his world completely. A mysterious vortex draws her in and drags her through a series of surreal, space-like worlds. As you travel through this strange landscape, you hear voices that seem to come from important moments in your life. The experience is disconcerting without knowing what awaits you on the other side.",
+            "popularity": 0.0143,
+            "poster_path": "/cK40VjpJUW7dFyU6LNChZ02PVP6.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jYEAtonMlJorltpYDOFlfqMpkcm.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1397557,
+            "title": "Santa's Cousin",
+            "original_language": "en",
+            "original_title": "Santa's Cousin",
+            "overview": "Santa enlists his reluctant cousin, Colton, on a mission to help save the Christmas Jubilee in a small New Mexico town. Along the way he meets Natalie, a loving but hard-headed woman who is desperate to make the holiday season special for her son, Zack. Together, Colton and Natalie create a little Christmas magic in order to give the town its very own miracle...and maybe discover love along the way.",
+            "popularity": 0.4092,
+            "poster_path": "/1j6cdPfy1J9jF8nAhW9CJXwIkKB.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sVmFbm6dC2F2Une4e5CCRqaP6BF.jpg",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 1397413,
+            "title": "South Side Hero",
+            "original_language": "en",
+            "original_title": "South Side Hero",
+            "overview": "After serving a 10-year sentence on a RICO charge, reformed gangster Tommy 'Ace' Crown returns home to find his 15-year old daughter Sierra missing after she ran away with a man she met online. When the police decline to help, Ace is determined to track her down himself.",
+            "popularity": 0.1472,
+            "poster_path": "/qnaJquOCbFSQRChwBHy6REJbxUs.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

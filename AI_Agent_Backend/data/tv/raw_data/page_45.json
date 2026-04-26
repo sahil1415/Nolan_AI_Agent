@@ -1,0 +1,436 @@
+{
+    "page": 45,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/lx1pHXc4B6HbLx05i6YjhDnqY44.jpg",
+            "genre_ids": [
+                10763,
+                10767
+            ],
+            "id": 290182,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Weekend: Primetime",
+            "overview": "Ayman Mohyeldin, Antonia Hylton, Catherine Rampell, and Elise Jordan team up to bring their wide range of political expertise to “TheWeekend: Primetime,” every Saturday and Sunday evening. Fresh analysis of the week's biggest events and a rotating crew of major newsmakers.",
+            "popularity": 2.5294,
+            "poster_path": "/xXz6yULACbk157oiaO907gh0rOQ.jpg",
+            "first_air_date": "2025-05-03",
+            "softcore": false,
+            "name": "The Weekend: Primetime",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/48XNU2etOqdqFZ3qH7mCben1kPS.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 290374,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Black, White & Gray - Love Kills",
+            "overview": "Truth is never black or white. A high-profile case of serial killings takes an unexpected turn when forbidden love and deception come into play. In a world where love can kill, uncovering the truth is more dangerous than ever.",
+            "popularity": 0.9292,
+            "poster_path": "/6PXpJDC6wRhD6H8OCGPjSLpaXoZ.jpg",
+            "first_air_date": "2025-05-02",
+            "softcore": false,
+            "name": "Black, White & Gray - Love Kills",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wSG8rVnaBNkC1tEIa16bs9g5MdB.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 289222,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Kull: The Legacy of the Raisingghs",
+            "overview": "A dysfunctional royal family implodes with the death of their diabolical patriarch. Now, the three surviving Raisingghs battle it out for power and kingship.",
+            "popularity": 0.7361,
+            "poster_path": "/9Hyt7uiMMARtySYz7PCJCuua3uk.jpg",
+            "first_air_date": "2025-05-02",
+            "softcore": false,
+            "name": "Kull: The Legacy of the Raisingghs",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f8kg7znkr6tqYL4HpenIW8ofYCK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 299622,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Dictator: The Hitler Interviews",
+            "overview": "What made him possible? His friends, his classmates, his co-workers, his admirers, his enablers. Many Nazis, several war criminals, few to trust. A series of unique and deeply disturbing interviews with some of Hitler's closest associates.",
+            "popularity": 0.6166,
+            "poster_path": "/jlLKBB0kU1DdFvqzuK97FF4X3F5.jpg",
+            "first_air_date": "2025-05-01",
+            "softcore": false,
+            "name": "Dictator: The Hitler Interviews",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kcEnySTRfUyPw5STLVOErifvaM7.jpg",
+            "genre_ids": [
+                10759,
+                10751,
+                9648,
+                10764
+            ],
+            "id": 292096,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Sun Shines Different in Miami",
+            "overview": "The Sun Shines Different in Miami is an ambient film series drifting through beach, bike, boat, and park journeys. Each episode explores a different path to restoration, blending slow visuals and calming soundscapes to invite healing.",
+            "popularity": 0.2247,
+            "poster_path": "/jOt6HxXDqZdWscY1H1VqCZhDj0x.jpg",
+            "first_air_date": "2025-05-01",
+            "softcore": false,
+            "name": "The Sun Shines Different in Miami",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/UJfDoG9KH9ZzBHhwMDFTQI10aP.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 285283,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Genghis Khan: The Secret History of the Mongols",
+            "overview": "A fearless warrior and ruthless conqueror, Genghis Khan’s epic rise and the Mongolian Empire’s incredible expansion are brought to thrilling life in this six-part series. Drawing on a new translation of “The Secret History of the Mongols,” the series reveals stunning insights into the life and many battles of the legendary ruler known widely as Genghis Khan.",
+            "popularity": 0.4495,
+            "poster_path": "/nagkrLlwbVyvPQBCbxQm8zPBZ3O.jpg",
+            "first_air_date": "2025-05-01",
+            "softcore": false,
+            "name": "Genghis Khan: The Secret History of the Mongols",
+            "vote_average": 6.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xJATsbyFLf4LMtJBOco08RNxqPE.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 243316,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Four Seasons",
+            "overview": "The decades-long friendship between three married couples is tested when one divorces, complicating their tradition of quarterly weekend getaways.",
+            "popularity": 5.1027,
+            "poster_path": "/w09XeYl096pwES8riRMZwEA9rnh.jpg",
+            "first_air_date": "2025-05-01",
+            "softcore": false,
+            "name": "The Four Seasons",
+            "vote_average": 6.542,
+            "vote_count": 132
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lRJAv7RCr4SM1rm5sY4IEEtFXO5.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 289458,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Cheat: Unfinished Business",
+            "overview": "Sun, scandal and second chances collide in this reality show in which former cheaters reconnect with their exes.",
+            "popularity": 0.3663,
+            "poster_path": "/nR2OI6h24qoloeR2kAdXfONNYdh.jpg",
+            "first_air_date": "2025-04-30",
+            "softcore": false,
+            "name": "Cheat: Unfinished Business",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yGCt11S62nIIY1GtBB0oNmuRaH1.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 286788,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Turning Point: The Vietnam War",
+            "overview": "This thought-provoking documentary series examines the harrowing consequences of the Vietnam War, from the Gulf of Tonkin incident to the fall of Saigon.",
+            "popularity": 1.4412,
+            "poster_path": "/pwyhia2REWLVv3UmY9Cc5N7Gtfx.jpg",
+            "first_air_date": "2025-04-30",
+            "softcore": false,
+            "name": "Turning Point: The Vietnam War",
+            "vote_average": 7.318,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bL24DXXUfkq6uFcRH4uoZIRVQbf.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 262855,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Genius Game",
+            "overview": "Eleven strategically minded players, chosen not just for their high intellectual prowess but also their social IQ, participate in never before seen games designed to not only test their intellect but encourage them to carefully and creatively use the art of manipulation to outfox their opponents and win a cash prize.",
+            "popularity": 1.0683,
+            "poster_path": "/rWGCikTImI4xVKEiz6rxotFIJUw.jpg",
+            "first_air_date": "2025-04-30",
+            "softcore": false,
+            "name": "The Genius Game",
+            "vote_average": 6.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u41RabPPKrUPb3xEZryShF4Ts45.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 229236,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Suspect: The Shooting of Jean Charles De Menezes",
+            "overview": "London is rocked by terrorist attacks as armed police shoot dead an innocent man on his way to work.",
+            "popularity": 2.0837,
+            "poster_path": "/s3JThgTo3W3rl9F6o2tvBx52ih0.jpg",
+            "first_air_date": "2025-04-30",
+            "softcore": false,
+            "name": "Suspect: The Shooting of Jean Charles De Menezes",
+            "vote_average": 6.9,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8OyTHmUEkndqoo0uyjLjTa7eZzL.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 288841,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Castle Impossible",
+            "overview": "With passion, determination and grit, Daphne and Ian will confront budget constraints, battle bug infestations, hunt for rumored hidden treasure and tackle a seemingly endless list of projects head-on to breathe new life into the historic estate and preserve her grandfather's legacy.",
+            "popularity": 0.3513,
+            "poster_path": "/6HETpu8Vza3qf22wEAA9Bq0gabX.jpg",
+            "first_air_date": "2025-04-29",
+            "softcore": false,
+            "name": "Castle Impossible",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pcmmM2o3xEQcQNlGXi9Bf6O52ts.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 287622,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Red Bull Soapbox Race",
+            "overview": "Hosted by NASCAR Hall of Famer Dale Earnhardt Jr. and motorsports announcer Mike Bagley, the series features amateur teams as they design and build one-of-a-kind, gravity-powered soapbox racers that compete - and crash - on intricate, downhill courses.",
+            "popularity": 0.3144,
+            "poster_path": "/4I5K2zfhBu2JJOdei0ZpqbT746c.jpg",
+            "first_air_date": "2025-04-29",
+            "softcore": false,
+            "name": "Red Bull Soapbox Race",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qjPMfoSEEaZgk9j1Rj1zuNxcH2N.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 262821,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Wear Whatever the F You Want",
+            "overview": "Clinton Kelly and Stacy London return to television in this new style transformation show, giving people the confidence and style savvy to wear whatever they want. Over the course of a couple of days, they empower each client to live out their fashion fantasy and find their style truth in the journey of a lifetime.",
+            "popularity": 0.3779,
+            "poster_path": "/omFGtTJZAlXUMRWqLBVMNqZ4FY7.jpg",
+            "first_air_date": "2025-04-29",
+            "softcore": false,
+            "name": "Wear Whatever the F You Want",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 290599,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Kerry: Tides of Time",
+            "overview": "Two-part series telling the story of Kerry’s rich natural history, geology and of some of those behind that story. Part one explores Kerry's deep history, geology, and human story.",
+            "popularity": 0.3785,
+            "poster_path": "/drtxcS5EIUHWomvv3kXaGWEQ4sL.jpg",
+            "first_air_date": "2025-04-28",
+            "softcore": false,
+            "name": "Kerry: Tides of Time",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sNrl31999zt6z3AM6mbhW9wmHfk.jpg",
+            "genre_ids": [
+                10751
+            ],
+            "id": 290190,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Floor (AU)",
+            "overview": "Combining intense strategy, high-stakes trivia, and edge-of-your-seat suspense, The Floor is a gripping game of wits and endurance that every family member can play at home!",
+            "popularity": 0.5667,
+            "poster_path": "/dsdlb0z1xd7BQ8sDlM1EW3gSZte.jpg",
+            "first_air_date": "2025-04-28",
+            "softcore": false,
+            "name": "The Floor (AU)",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/90zopQb0eD1zmj8QPwUY3JFkukp.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 289400,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "America's Most Wanted: Missing Persons",
+            "overview": "All-new format focusing on finding missing people and reuniting them with families; experts analyze cases, with multiple experts conducting field investigations; viewers are encouraged to provide tips to help law enforcement find missing individuals.",
+            "popularity": 0.1876,
+            "poster_path": "/qf862Pm4HdFfUrJZVmckFdptFyZ.jpg",
+            "first_air_date": "2025-04-28",
+            "softcore": false,
+            "name": "America's Most Wanted: Missing Persons",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zQUV9yeZ1R8Xc07wgz4rMcPxKxK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 289315,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Essex Millionaire Murders",
+            "overview": "Control, manipulation, murder. The stranger-than-fiction true story of Carol & Stephen Baxter, a wealthy couple who fell prey to a callous killer with a string of online identities.",
+            "popularity": 0.1107,
+            "poster_path": "/A6Pk9neca6KHqoXdexiXnHHVPF1.jpg",
+            "first_air_date": "2025-04-28",
+            "softcore": false,
+            "name": "The Essex Millionaire Murders",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iJIqBMD125uPB3sgHMCpG1AvsJr.jpg",
+            "genre_ids": [
+                10759,
+                10765
+            ],
+            "id": 289024,
+            "origin_country": [
+                "IE",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Wayfinders",
+            "overview": "Follows three high schoolers mistakenly transported to a brutal medieval world. Falling in with unlikely comrades caught in a civil war, the teens fight for survival as they search for a way back home.",
+            "popularity": 3.5847,
+            "poster_path": "/vpkcQzxw2wbKxDnhwGfEtuH5xf7.jpg",
+            "first_air_date": "2025-04-28",
+            "softcore": false,
+            "name": "The Wayfinders",
+            "vote_average": 7.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hLVplaY48Exc5kJlgfz8QkJT2Yh.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285635,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Yes, Chef!",
+            "overview": "In an all-new competition hosted by icons Martha Stewart and José Andrés, 12 talented chefs must overcome their greatest obstacles... themselves! In this transformation show disguised as a cooking competition, the chefs compete in strategic challenges where they must put their egos on the back burner as they go head to head in the kitchen - all in pursuit of a life-changing cash prize.",
+            "popularity": 1.0875,
+            "poster_path": "/dmYmZWYb2K5BeYrpjQNJEMREWOQ.jpg",
+            "first_air_date": "2025-04-28",
+            "softcore": false,
+            "name": "Yes, Chef!",
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

@@ -1,0 +1,397 @@
+{
+    "page": 316,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/8yIKDRQG3kJXCoGGvxYqF88SRK2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1396285,
+            "title": "Election Night",
+            "original_language": "en",
+            "original_title": "Election Night",
+            "overview": "A close-up look at the New Yorkers who took to the streets during the 2024 Presidential Election.",
+            "popularity": 0.1132,
+            "poster_path": "/q0zoS7BHI2oj8IxqG5jaQwoerxz.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pP6Uk0bWZ1KeVE0Bj1zOqxC9tEz.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1394115,
+            "title": "Dame Maggie Smith - A Celebration",
+            "original_language": "en",
+            "original_title": "Dame Maggie Smith - A Celebration",
+            "overview": "A tribute to the celebrated and enigmatic actress, with her life story told by those who knew her best, celebrating her much-loved appearances across film and TV spanning almost 70 years. Smith, who died in September of this year, had gained a new level of popularity playing the razor-tongued Lady Violet Crawley in Downton Abbey, but for all her success, remained a very private person who had little time for the trappings that came with fame. The film tells the story of a girl born in pre-war Essex who, against the odds, took Broadway and the West End by storm before eventually becoming one of the world's most popular and respected performers.",
+            "popularity": 0.4897,
+            "poster_path": "/wYPwwltpBa4AwcaSUgSmsyQwruK.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6ad6aNuuMFtgVlnRap4t2uFsM0H.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1380062,
+            "title": "Sheep Barn",
+            "original_language": "hi",
+            "original_title": "Bhediya Dhasaan",
+            "overview": "A labourer visits his ancestral village in the Himalayan foothills to take his aged father with him to the city. But his father's refusal to leave the village makes the labourer prolong his stay in the village which becomes gripped by the terror and drama of a lurking man-eater.",
+            "popularity": 0.1016,
+            "poster_path": "/cKjky725QZ457TVgkraOEhyWEKg.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jLTUdKVP3sxq6wvTM5ZjAkcsCh.jpg",
+            "genre_ids": [
+                18,
+                10770
+            ],
+            "id": 1374439,
+            "title": "Mistletoe & Matrimony",
+            "original_language": "en",
+            "original_title": "Mistletoe & Matrimony",
+            "overview": "Olivia Morris, a detail-oriented wedding planner faces a whirlwind of emotions when tasked with organizing her free-spirited sister’s Christmas Eve wedding. The situation grows more complicated when her ex-boyfriend Isaiah returns from overseas to assist with the arrangements. As sparks fly and family dynamics shift, Olivia is forced to reconsider her outlook on love and life—just in time for the holidays.",
+            "popularity": 0.1403,
+            "poster_path": "/k7TSdO7OOSG3mBGOE6eyvSSTvOQ.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tRkZRTqZ5kznXPZUCkwTLNJ3uyR.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361225,
+            "title": "The Santa Class",
+            "original_language": "en",
+            "original_title": "The Santa Class",
+            "overview": "Kate North reluctantly takes over her father’s struggling Santa School, where she and a colleague discover an amnesiac Santa Claus and must help him regain his memories through their training program to save both the school and Christmas.",
+            "popularity": 0.4217,
+            "poster_path": "/gxgpLCC1TJIwLauSJo4hTokAJD5.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jgndQXyjIe4nuIbMC3cRHtH2zEV.jpg",
+            "genre_ids": [
+                18,
+                10770
+            ],
+            "id": 1341136,
+            "title": "The Holiday Junkie",
+            "original_language": "en",
+            "original_title": "The Holiday Junkie",
+            "overview": "Follows Andie, who runs a decorating company with her mother. After her mother's passing, Andie navigates her first Christmas alone while trying to find love.",
+            "popularity": 0.8282,
+            "poster_path": "/bRDVjnCeohsrPvdRcdX5CAVM8nu.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wAA54b5QxfeHNuuW0YIItd4LaRt.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                18,
+                10749
+            ],
+            "id": 1310637,
+            "title": "Get Him Back for Christmas",
+            "original_language": "en",
+            "original_title": "Get Him Back for Christmas",
+            "overview": "Up-and-coming singer songwriter Bella Harlan comes home for Christmas and enlists her high-school songwriting partner Jack Grayton to craft a song to win back her rockstar boyfriend by Christmas. As the two reunite for the first time in a decade, they embark on a Christmas journey down memory lane, and soon realize true love may be closer than they thought.",
+            "popularity": 0.4158,
+            "poster_path": "/4UJ9wXfafypG7D55tefoPQYmIqD.jpg",
+            "release_date": "2024-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1441319,
+            "title": "Stuck in a Box",
+            "original_language": "en",
+            "original_title": "Stuck in a Box",
+            "overview": "a short film about how friendship can bring you back to life or take out of the box",
+            "popularity": 0.0071,
+            "poster_path": "/i0Tarl4lT8zbIVQx4t1v44qKsvT.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gAsxGqXIU84BHCVvIi4STkJiLng.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1440988,
+            "title": "Paperman",
+            "original_language": "en",
+            "original_title": "Paperman",
+            "overview": "Neurodivergent Screenwriter Roger David partners up with young nepotistic producer Arthur Loomis, Roger begins to get manipulated by the cocky producer into changing everything about his story while Roger deals with a strange noise in his home.",
+            "popularity": 0.0338,
+            "poster_path": "/w2Dts3vqmG6ldiC5EdDXREbGXvo.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                18
+            ],
+            "id": 1433469,
+            "title": "We Go Past Future",
+            "original_language": "en",
+            "original_title": "We Go Past Future",
+            "overview": "\"We Go Past Future\" is an experimental paper collage film by Anna Malina. The film reimagines a series of Soviet films from 1919 to 1953, blending them into a unique visual narrative.",
+            "popularity": 0.0143,
+            "poster_path": "/kFEf6GqtIozW5JdPMYKG7Fe0EB0.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                99
+            ],
+            "id": 1422882,
+            "title": "Threads Through Time",
+            "original_language": "en",
+            "original_title": "Threads Through Time",
+            "overview": "An observational short film that that depicts the various creative techniques and its intricacies that the artisans have formed through their craft of working with wool in the Deccan and Kullu Valley region of India.",
+            "popularity": 0.0462,
+            "poster_path": "/s2J2fao2aECjn4KYKPEkAg8fvu8.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1414609,
+            "title": "Zabt",
+            "original_language": "hi",
+            "original_title": "Zabt",
+            "overview": "Uday, a builder, is about to close an important deal but needs a large amount of money to buy the land. He borrows it from an underworld loan shark, but the money is stolen, which puts him in a serious trouble. At the same time, people seeking revenge on Chandra, a criminal who is now dead, turn their focus toward Uday. Trapped in danger, Uday must recover his stolen money, protect himself, and clear his name—unaware that an unexpected twist is yet to come.",
+            "popularity": 0.1481,
+            "poster_path": "/yZ2A7HQxDXRKLifibWDE3BI7f7U.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gt4j8zqfEIrEcVbG5lyYQvnmVkY.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1410953,
+            "title": "Bystander",
+            "original_language": "en",
+            "original_title": "Bystander",
+            "overview": "When a cynical and self-destructive young man finds that he's become invisible to his friends, a journey of self-reflection is needed to believe in himself again.",
+            "popularity": 0.0239,
+            "poster_path": "/3Knu3Mddxaa0a1YGy30fWNePtlB.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1405743,
+            "title": "2024–2025 New York Cat Film Festival",
+            "original_language": "en",
+            "original_title": "2024–2025 New York Cat Film Festival",
+            "overview": "The NY Cat Film Festival™ is an exploration through film of the fascinating felines who share our lives, creating a shared audience experience that inspires, educates and entertains.  Cats have their own unique and indescribable bond with people – even when living independently as community cats. For far too long, felines have been the “invisible” part of the human-animal bond and it’s time to shine the spotlight on these magnificent creatures and the humans devoted to them.  A portion of every ticket at every destination goes to a local animal welfare non-profit, bringing community awareness and support for the needs of local kitties.",
+            "popularity": 0.0563,
+            "poster_path": "/77dPwQs1pADYs2yMfLOWwCQVTgW.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wbqGojugGlqyqMlqEwyu6a0ToJ1.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1401969,
+            "title": "Up the Catalogue",
+            "original_language": "en",
+            "original_title": "Up the Catalogue",
+            "overview": "HOLE_AID presents Up the Catalogue, an ambitiously small film set in a fictional shopping channel by the name of 4QTV. Tasked with flogging a seemingly endless cycle of questionable products, star presenter, Hailey Cartin, is starting to fear she might be trapped in live television.  When a rival product demonstrator eventually forces Hailey to confront her own quest-defying reality, will she ever be able to climb out of the hole she’s now in? Maybe. But maybe not. (And certainly not without the generous help of the film’s sponsors, HOLE_AID.)  A story for the ages, Up the Catalogue boldly takes the shopping channel film genre away from cult classic territory and straight into the mainstream.",
+            "popularity": 0.6852,
+            "poster_path": "/n6UuI4qVhQxHzU7okMTPcVgWvaR.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7iGZ3b8U6Ejimq9n4O55xB0Usut.jpg",
+            "genre_ids": [
+                35,
+                16
+            ],
+            "id": 1401565,
+            "title": "The Society of Virtue Saves Christmas!",
+            "original_language": "en",
+            "original_title": "The Society of Virtue Saves Christmas!",
+            "overview": "This time, the big villain is a very mysterious man who is paid by various governments for his mercenary espionage services.",
+            "popularity": 0.1279,
+            "poster_path": "/A3L55TZSM4bv4GGECOwYUsRKuz2.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z9eBXKMhMwTEdnq0lWLcuPfJNxq.jpg",
+            "genre_ids": [
+                14,
+                35
+            ],
+            "id": 1400421,
+            "title": "Mime Prophecy",
+            "original_language": "en",
+            "original_title": "Mime Prophecy",
+            "overview": "A bard, desperate to be rid of a curse, finds a shady wizard who promises to help him.",
+            "popularity": 0.0873,
+            "poster_path": "/uRKJTiIWyrMIfld4urUkttaGiub.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qUNpb6JPmZwl8eOBKVzcwPxCHwN.jpg",
+            "genre_ids": [],
+            "id": 1399836,
+            "title": "Missionary",
+            "original_language": "en",
+            "original_title": "Missionary",
+            "overview": "'Missionary,’ a short film featuring Dr. Dre and Snoop Dogg.",
+            "popularity": 0.4772,
+            "poster_path": "/7emQTZMkjZt2ijLZtX8kS47e9Fb.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pBmvDfBEmk5hustBUVGeXh3dDVl.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1399108,
+            "title": "The New York Sack Exchange",
+            "original_language": "en",
+            "original_title": "The New York Sack Exchange",
+            "overview": "The year was 1981: A president and a pope survived assassins, gas cost about a buck-thirty and “Don’t Stop Believin'” was Top 10. And a phenomenon was sweeping the NFL. The Jets’ front four of Mark Gastineau, Joe Klecko, Marty Lyons and Abdul Salaam — all of whom the team drafted during the 1970s — led the league with 66 quarterback sacks and became stars.",
+            "popularity": 0.1457,
+            "poster_path": "/rPb5ngD0bFByP5vHKCwO0gENgGB.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/96chZtIQqucvpBvYW9OetdsN67x.jpg",
+            "genre_ids": [
+                27,
+                18,
+                9648
+            ],
+            "id": 1399011,
+            "title": "Goodbye Mommy",
+            "original_language": "en",
+            "original_title": "Goodbye Mommy",
+            "overview": "This horror machinima short by Alvin Soprano tells the story of little Lucy walking in on her recently deceased mother crossing over to the light.",
+            "popularity": 0.2819,
+            "poster_path": "/n8LuxnGoDnoILFqjrxrIh7zK8qk.jpg",
+            "release_date": "2024-12-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 5
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

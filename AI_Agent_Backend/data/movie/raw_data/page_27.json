@@ -1,0 +1,402 @@
+{
+    "page": 27,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1522065,
+            "title": "The Plan",
+            "original_language": "en",
+            "original_title": "The Plan",
+            "overview": "Inside a modest Los Angeles apartment over the course of a single day, a group of disillusioned young adults prepares for a radical act they believe will change the world. As paranoia builds and fractures deepen, the lines between purpose, fear, and identity blur.",
+            "popularity": 0.829,
+            "poster_path": "/2dJntc3SvZmVVHoZUhzOVUkNhtr.jpg",
+            "release_date": "2026-02-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1394424,
+            "title": "Transitional Object",
+            "original_language": "en",
+            "original_title": "Transitional Object",
+            "overview": "A young girl’s beloved stuffed snowman guides her through imagined landscapes of memories, fears, and dreams.",
+            "popularity": 0.0776,
+            "poster_path": null,
+            "release_date": "2026-02-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u9oPNfWcMZZhiUF3V6qVPtxV1Js.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1652026,
+            "title": "Saving the Hidden Coral of the Mediterranean",
+            "original_language": "en",
+            "original_title": "Saving the Hidden Coral of the Mediterranean",
+            "overview": "The coral in the mediterranean form unique underwater habitats, usually between 30–150m deep. These ecosystems support more than 1,800 species but have been decimated by destructive bottom trawling fishing, which can flatten centuries-old coral structures in minutes. RAZOR’s Russell Beard meets Anastasia Miliou and her team of scientists at the Archipelagos Institute of Marine Conservation. They have been mapping coral to provide the hard scientific evidence needed to secure their long-term protection. Their work has led to the recent creation of a protected no-trawl zone around the Fourni Islands. Over the years the organization has developed into one of the Mediterranean's most respected marine research and conservation institutes, attracting a new generation of scientists tooling up for a future of fighting the colossal challenges facing our seas. Over 26 years, they have hosted over 27,000 young people from 43 countries.",
+            "popularity": 0.0465,
+            "poster_path": "/hKg01IqhCGiVcqYfYyOiALoMhgp.jpg",
+            "release_date": "2026-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oXgqvQLW6b8CYv89W8Y27LeIQFE.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1643668,
+            "title": "Figure Skating Exhibition Gala | Milano Cortina 2026",
+            "original_language": "en",
+            "original_title": "Figure Skating Exhibition Gala | Milano Cortina 2026",
+            "overview": "A star-studded line-up of figure skaters, including Olympic champions Alysa Liu, Mikhail Shaidorov, Guillaume Cizeron/Laurence Fournier Beaudry, and Miura Riku/Kihara Ryuichi deliver a spectacular show on ice to wrap up the 2026 Winter Olympics.",
+            "popularity": 0.1313,
+            "poster_path": "/fw8WyMR4DYS4M6PDCPJuFVxrGFB.jpg",
+            "release_date": "2026-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8oAsm6Yc6bbDdjLtKXlC19Vb0JF.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1608619,
+            "title": "The Stars Between Us",
+            "original_language": "en",
+            "original_title": "The Stars Between Us",
+            "overview": "Seven years ago, Kim made a connection with a stranger during an eclipse event. Now a fledgling news reporter, Kim returns to Illinois for this year's eclipse, unaware that their paths may cross again.",
+            "popularity": 1.1243,
+            "poster_path": "/yltItS6duf9MfSVn45oUupFu1oO.jpg",
+            "release_date": "2026-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                878
+            ],
+            "id": 1559637,
+            "title": "Dracula in Space",
+            "original_language": "en",
+            "original_title": "Dracula in Space",
+            "overview": "In the near future, the crew of the research vessel Orpheus embarks on a deep-space mission to investigate a derelict spacecraft drifting near the edge of a black hole. Upon boarding the ghost ship, they discover strange ancient relics and a sealed sarcophagus-evidence of a long-forgotten expedition that disappeared centuries ago. Dismissing the superstitions of one crewmember, the team brings the sarcophagus aboard the Orpheus for study. But as they journey back toward Earth, the crew begins to vanish-one by one-under mysterious and violent circumstances.",
+            "popularity": 0.9602,
+            "poster_path": "/9tlykNIu36D7AEglAXZwY0JoKcA.jpg",
+            "release_date": "2026-02-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1640071,
+            "title": "East River Cross Section",
+            "original_language": "en",
+            "original_title": "East River Cross Section",
+            "overview": "Shot between Spring and Summer 2025, divided between Wall St in Manhattan, and Red Hook/Gowanus in Brooklyn.",
+            "popularity": 0.0297,
+            "poster_path": "/bxPp0Je8UdrJxdzyaIAGzLYNL0c.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/idnxQjDQpwrcF2UnwHF5ZBkt4H1.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1639960,
+            "title": "Frankenstein's Bride",
+            "original_language": "en",
+            "original_title": "Frankenstein's Bride",
+            "overview": "On the day of Frankenstein’s Monster’s wedding, villagers riot and kill him. His bride escapes, vows revenge on the townsfolk responsible, and eventually resurrects the Monster – leading a trail of blood in her wake.",
+            "popularity": 0.7597,
+            "poster_path": "/uCzPZIVVqy6kWo4pu3JqYdsq5Ox.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.9,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                28
+            ],
+            "id": 1639306,
+            "title": "Prestiege Wrestling Roseland XIII",
+            "original_language": "en",
+            "original_title": "Prestiege Wrestling Roseland XIII",
+            "overview": "The final show ever of Prestiege Wrestling took place on 2.20.2026 Main Evented by Kevin Blackwood vs Icarus",
+            "popularity": 0.0214,
+            "poster_path": "/rUs2awFh4vZbEqqASYIKnDAFO3p.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1638803,
+            "title": "Meeting at the Center of the Pit",
+            "original_language": "en",
+            "original_title": "Meeting at the Center of the Pit",
+            "overview": "Lauren is excited to see her best-friend. She is observed in the time which precedes this.",
+            "popularity": 0.0143,
+            "poster_path": null,
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402,
+                12,
+                10749,
+                35
+            ],
+            "id": 1638659,
+            "title": "Camaramotion's December",
+            "original_language": "en",
+            "original_title": "Camaramotion's December",
+            "overview": "The musical/short film based off \"December (Demo)\" by Camaramotion. Alejandro drives around thinking about his lover, how he feels, moments with her and what to do next.",
+            "popularity": 0.0168,
+            "poster_path": "/kNNwsMS3mT8QcvvexdNxlzYqlNB.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zuu9StGuCC7tueDhV6W6RJsSB31.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 1636196,
+            "title": "I Don't Love You Anymore",
+            "original_language": "en",
+            "original_title": "I Don't Love You Anymore",
+            "overview": "A man is found floating lifeless in a suburban couple’s pool, and nothing about the story adds up. In separate police interrogations, their conflicting accounts twist and fracture, revealing a Rashomon-like web of deceit, buried desire, and long-denied truths. As the night of the shooting replays from shifting perspectives, a tale of love, loyalty, and betrayal slowly surfaces — darker and more disturbing than anyone wants to admit.",
+            "popularity": 1.1444,
+            "poster_path": "/vhjWC24lprVmoEO6wRFCYquQcW4.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1626734,
+            "title": "DEAD GRANDMA",
+            "original_language": "en",
+            "original_title": "DEAD GRANDMA",
+            "overview": "Grandma died at the worst possible moment.",
+            "popularity": 0.1183,
+            "poster_path": "/DjsMVS4pC38ESsXxxPvQzgUqZd.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mbWCuTLo4SpD3zFyWiYlGnQY6W8.jpg",
+            "genre_ids": [
+                14,
+                28,
+                80
+            ],
+            "id": 1617412,
+            "title": "Lazarus: The Awakening",
+            "original_language": "en",
+            "original_title": "Lazarus: The Awakening",
+            "overview": "A vigilante resurrected from death hunts a drug empire in Jackson, clashing with a kingpin, a reporter, and a city consumed by fentanyl. Justice becomes war.",
+            "popularity": 1.272,
+            "poster_path": "/ruNGo42Z0mguTz5CqxHU7csvVQw.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8c6v9bzll4Pc4JT2ROTnlgg7TKy.jpg",
+            "genre_ids": [
+                27,
+                80,
+                18,
+                9648,
+                53
+            ],
+            "id": 1607468,
+            "title": "Into the Spiral",
+            "original_language": "en",
+            "original_title": "Into the Spiral",
+            "overview": "Tom, an ordinary guy, finds himself in a seemingly never-ending nightmare, forced to play multiple characters in a surreal fictional film—a spiral he must escape, or the filmmaker will keep him trapped within it.",
+            "popularity": 0.0193,
+            "poster_path": "/lYVzIpNTZ6pTfWziotMfFYhwyWj.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pfbnVCoMltXj5wLk3H2v1TPrVoS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1601118,
+            "title": "The LeMieurs",
+            "original_language": "en",
+            "original_title": "The LeMieurs",
+            "overview": "Fearing regret and desperate to keep hold of their history, the five sons of a small-town Minnesota matriarch must reconcile her getting on in years. Meanwhile, for her three grandsons who own and operate a funeral home, death cannot be run from.",
+            "popularity": 0.0826,
+            "poster_path": "/sLnen6bm8wiv6BLEbp0qz3KQdMj.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/onCRqG4FxfKUsKvLriQ6cHpC1fc.jpg",
+            "genre_ids": [
+                878,
+                35,
+                27
+            ],
+            "id": 1493590,
+            "title": "Attack of the Killer Tomatoes: Organic Intelligence",
+            "original_language": "en",
+            "original_title": "Attack of the Killer Tomatoes: Organic Intelligence",
+            "overview": "Plot details TBA but is described as \"pitting the eternal power of nature against AI’s best and brightest\".",
+            "popularity": 1.2525,
+            "poster_path": "/6Hv9TCfBTvaefD8ZnBAu905a6xa.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1470269,
+            "title": "Human Hibachi 3: The Last Supper",
+            "original_language": "en",
+            "original_title": "Human Hibachi 3: The Last Supper",
+            "overview": "A man who suffers from hyper-religiosity, leads a cult of devout followers to partake in a \"last supper\" where sacrificed humans are the main course.",
+            "popularity": 0.7379,
+            "poster_path": "/iJjGqMVjd3LhuAw3EHO9B8WLFJV.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
+            "genre_ids": [
+                99,
+                18,
+                36
+            ],
+            "id": 1439660,
+            "title": "Fukushima: A Nuclear Nightmare",
+            "original_language": "en",
+            "original_title": "Fukushima: A Nuclear Nightmare",
+            "overview": "The definitive account of Japan’s struggle as it faced a nuclear catastrophe while still reeling from the devastation of an earthquake and tsunami.",
+            "popularity": 1.8485,
+            "poster_path": "/nL2f1g1cMPUsPmFWB71qHqjyVFd.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xprL040VY3rZYxuanOpJB0gNVx1.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                878
+            ],
+            "id": 1404169,
+            "title": "Space Cadet",
+            "original_language": "en",
+            "original_title": "Space Cadet",
+            "overview": "A young astronaut and her guardian robot which explores grief, loss and love across generations.",
+            "popularity": 1.0704,
+            "poster_path": "/eTxfcOXIZs8mSaL7dqdmpnVmB5l.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,437 @@
+{
+    "page": 441,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/tgH5BaWIrPGbDNnFyA4aHtamjWF.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 79086,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Godfather of Harlem",
+            "overview": "Loosely based on infamous crime boss Bumpy Johnson, who in the early 1960s returned from ten years in prison to find the neighborhood he once ruled in shambles. With the streets controlled by the Italian mob, Bumpy attempts to regain his piece of Harlem.",
+            "popularity": 21.3434,
+            "poster_path": "/avhyzJycLNi3nXov2lREhDkP3ik.jpg",
+            "first_air_date": "2019-09-29",
+            "softcore": false,
+            "name": "Godfather of Harlem",
+            "vote_average": 8.072,
+            "vote_count": 728
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jG4aJmESvySzX8jrlP7DeOEUAhI.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 98765,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Shook",
+            "overview": "A scripted single-camera narrative, “Shook” centers around Mia, a 15-year-old who yearns to dance professionally but is hindered by daily obligations to her little sister, Skylar, and their single mom, a registered nurse.",
+            "popularity": 0.9947,
+            "poster_path": "/cKT3ibluRH18V7rNtJPMzsDBrC2.jpg",
+            "first_air_date": "2019-09-28",
+            "softcore": false,
+            "name": "Shook",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/snHAVkmMj36OZbPKfNFWEYbN4xR.jpg",
+            "genre_ids": [
+                35,
+                9648
+            ],
+            "id": 94485,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "en",
+            "original_name": "Kamini",
+            "overview": "Men in a village are disappearing in the darkness of the night. Is it the work of a mystical enchantress, or is there some other mystery?",
+            "popularity": 0.5403,
+            "poster_path": "/nxhyWnhSDDL7xeQgacq6UzCkucL.jpg",
+            "first_air_date": "2019-09-27",
+            "softcore": false,
+            "name": "Kamini",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/laV8ZR4g1bx9X2yo4lUtx0532S7.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                35,
+                10762,
+                10765,
+                18
+            ],
+            "id": 94045,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dragons: Rescue Riders",
+            "overview": "Twins Dak and Leyla and their dragon friends devote their lives to rescuing others, defending their home of Huttsgalor and having fun along the way.",
+            "popularity": 2.9358,
+            "poster_path": "/gk588hozezLty9l2CLGO2JE9b8w.jpg",
+            "first_air_date": "2019-09-27",
+            "softcore": false,
+            "name": "Dragons: Rescue Riders",
+            "vote_average": 6.6,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4d1Jg0xRFUUFxx0AeJ073FP61fV.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 91571,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "You're Not a Monster",
+            "overview": "Max Seward's patients really are the horrifying monsters they think they are... because they really are horrifying monsters. But as this para-therapist struggles with his own demons - and his vampire great-grandfather who left him his practice - he learns that the only thing worse than being undead is being unloved.",
+            "popularity": 1.5607,
+            "poster_path": "/7qlGy79S1F0IpOrXnW2cOxTVsl1.jpg",
+            "first_air_date": "2019-09-27",
+            "softcore": false,
+            "name": "You're Not a Monster",
+            "vote_average": 6.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s0FqBD48QNib8BxzErMot9hIrBS.jpg",
+            "genre_ids": [
+                10759,
+                18
+            ],
+            "id": 91016,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Bard of Blood",
+            "overview": "Years after a disastrous job in Baluchistan, a former Indian spy must confront his past when he returns to lead an unsanctioned hostage-rescue mission.",
+            "popularity": 1.8434,
+            "poster_path": "/gKyQzUoYMQu7iWVOBGLQ493u4Qx.jpg",
+            "first_air_date": "2019-09-27",
+            "softcore": false,
+            "name": "Bard of Blood",
+            "vote_average": 7.1,
+            "vote_count": 35
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2Hi1sT1Wx1p26sOFJ0l3yxP7w3d.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 83127,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Politician",
+            "overview": "Payton has known since childhood that he's going to be president. First he'll have to navigate the most treacherous political landscape: high school.",
+            "popularity": 4.0606,
+            "poster_path": "/5Bm3rMQAoXSFKAVYMxPYQRyM07U.jpg",
+            "first_air_date": "2019-09-27",
+            "softcore": false,
+            "name": "The Politician",
+            "vote_average": 6.968,
+            "vote_count": 221
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dPGdlkChu4HQwofuq2QbyeIpdLd.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 111143,
+            "origin_country": [
+                "SG"
+            ],
+            "original_language": "en",
+            "original_name": "Last Madame",
+            "overview": "Shrouded with secrets and mysteries, a run-down shophouse in Singapore draws attention to banker Chi Ling who returns from Hong Kong to claim its inheritance. As she discovers the drudgeries and intrigues of her great-grandmother's world - in a brothel set in early 1940s Singapore - she is pushed to decide the fate of the building and to reconcile with her roots and history. The Last Madame is a story that intertwines two seemingly opposite generations through the fascinating story of Chi Ling and her great-grandmother, Fung Lan. A story of the past and present - The Last Madame tells the story of the last brothel owner, Fung Lan, in 1940s Singapore. Set in 2019, the successful but cold-hearted Chi Ling returns from Hong Kong to settle an inheritance from her great-grandmother, Fung Lan - only to discover that therein lies deeper and controversial histories behind house.",
+            "popularity": 1.2653,
+            "poster_path": "/8n19yRapa4N5QhFmwlKWXyfMMEN.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Last Madame",
+            "vote_average": 7.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7lSsUMdG7ZKqKVAIdx1V8BgOC3d.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 101179,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Kiss, Date, Eliminate",
+            "overview": "They say it only takes seven seconds for someone to make a first impression, and only 7% of a first impression is based on the words one says. \"Kiss, Date, Eliminate\" is a modern take on a classic party game that's taking it one step further- a dating game show.",
+            "popularity": 0.0649,
+            "poster_path": "/rmxrf1f4XoAMY3PqvcMnANmjVQn.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Kiss, Date, Eliminate",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oZ2jpGpr4bVf9YFdSp3j9ZmRfDN.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 93479,
+            "origin_country": [
+                "AU",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Frayed",
+            "overview": "Fabulously wealthy London housewife Sammy, is forced to return to the town in Australia she grew up in. But in coming home, Sammy must revisit her past and the events that led her to flee as a teenager years ago.",
+            "popularity": 2.3959,
+            "poster_path": "/g4cdvm4RGeIs3n5NwIYroFoaum3.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Frayed",
+            "vote_average": 7.4,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/efmlTxn9xI0d7G9sKvmTL0P8vsk.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 92634,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sunnyside",
+            "overview": "A disgraced New York politician who was the city's youngest city councilman in history until he was brought down by a public intoxication incident gets an opportunity to rebuild his life when he is hired by a group of immigrants who hope to become American citizens.",
+            "popularity": 2.5925,
+            "poster_path": "/pvnTGNaLKO7vpSLoGoUt38HYLcY.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Sunnyside",
+            "vote_average": 5.2,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1VZqfHsYQiXW64WlcNxpLAXpfIM.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 92462,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Carol's Second Act",
+            "overview": "After raising her two children, getting divorced and retiring from teaching, Carol Chambers embarks on a unique second act: she’s going to become a doctor.",
+            "popularity": 4.5346,
+            "poster_path": "/7XOT3uguMpkZoCWNmDOA6tPI8CB.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Carol's Second Act",
+            "vote_average": 6.1,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m3xe5V7vmFi5HTl1c81IU32jLd3.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 92139,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Perfect Harmony",
+            "overview": "When former Princeton music professor Arthur Cochran unexpectedly stumbles into choir practice at a small-town church, he finds a group of singers that are out of tune in more ways than one.",
+            "popularity": 3.1185,
+            "poster_path": "/mhs4Wx9KKNK92bGcACGVzK5nd3z.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Perfect Harmony",
+            "vote_average": 6.136,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ttB60pxSxMyyW9mIDlq89RLf0vQ.jpg",
+            "genre_ids": [
+                80,
+                18,
+                9648
+            ],
+            "id": 86848,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Evil",
+            "overview": "Skeptical forensic psychologist Kristen Bouchard joins priest-in-training David Acosta and technology expert Ben Shakir as they investigate supposed miracles, demonic possessions, and other extraordinary occurrences to assess for a scientific explanation or if something truly supernatural is at work.",
+            "popularity": 30.2217,
+            "poster_path": "/auRAAVxlyT6YACql96UdtnpFHy3.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Evil",
+            "vote_average": 7.783,
+            "vote_count": 995
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/snfoAKeCQc2MLsLtrybiWuPUjOM.jpg",
+            "genre_ids": [
+                9648,
+                10765
+            ],
+            "id": 86686,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Creepshow",
+            "overview": "A young boy's horror comic book comes to life in this anthology series of terrifying tales.",
+            "popularity": 11.0237,
+            "poster_path": "/fassm77VqtSDHv9x17eJ3DkGVml.jpg",
+            "first_air_date": "2019-09-26",
+            "softcore": false,
+            "name": "Creepshow",
+            "vote_average": 7.426,
+            "vote_count": 332
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v16Z6K2BbJAVd4U0ZesuVqpl9Y9.jpg",
+            "genre_ids": [],
+            "id": 252355,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "en",
+            "original_name": "Neverland",
+            "overview": "",
+            "popularity": 0.3396,
+            "poster_path": "/238Fk5o4xNIRkO10bsilVfClKkT.jpg",
+            "first_air_date": "2019-09-25",
+            "softcore": false,
+            "name": "Neverland",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7Ci0dHBamS2EMPKMQ32PsnBlC9s.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 134734,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Underground Worlds",
+            "overview": "British documentary series exploring incredible feats of human endeavour underground, revealing what people have built, where they have built it, how and why.",
+            "popularity": 0.3474,
+            "poster_path": "/o9wqBC8AkqsKLrqxiY6T5E5PksH.jpg",
+            "first_air_date": "2019-09-25",
+            "softcore": false,
+            "name": "Underground Worlds",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 119305,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Oh Jerome, No",
+            "overview": "An extremely sensitive young man in Brooklyn goes way too far in his quest to adhere to society's expectations of traditional masculinity.",
+            "popularity": 1.8974,
+            "poster_path": "/kzN1uVfbTJP6T2Q81nNqNKDvRJr.jpg",
+            "first_air_date": "2019-09-25",
+            "softcore": false,
+            "name": "Oh Jerome, No",
+            "vote_average": 6.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mLVnc8yQozZforqN6cnNiY88HAR.jpg",
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 93035,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cake",
+            "overview": "A handcrafted assortment of bite-sized content served up to viewers as a tasty treat for the mind. Featuring a diverse array of narratives from storytellers both new and established, this carefully curated half-hour weekly showcase features both live-action and animated comedy programs of varied length that are equal parts thought-provoking, laugh-inducing, artistic, authentic and raw. (Not to mention, totally gif-able!)",
+            "popularity": 1.5655,
+            "poster_path": "/jQKFnUT8olc2HQLO6pmuLpCMyd1.jpg",
+            "first_air_date": "2019-09-25",
+            "softcore": false,
+            "name": "Cake",
+            "vote_average": 5.4,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/quKYtwofrkIClTQLCSUoD0x1JhP.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 89440,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Stumptown",
+            "overview": "Dex Parios is a strong, assertive, and unapologetically sharp-witted Army veteran working as a P.I. in Portland, Oregon. With a complicated personal history and only herself to rely on, she solves other people’s messes with a blind eye toward her own.",
+            "popularity": 7.7382,
+            "poster_path": "/3KphzAbThulphwHGCu22RzFlhqR.jpg",
+            "first_air_date": "2019-09-25",
+            "softcore": false,
+            "name": "Stumptown",
+            "vote_average": 7.18,
+            "vote_count": 169
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

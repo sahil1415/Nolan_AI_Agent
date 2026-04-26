@@ -1,0 +1,415 @@
+{
+    "page": 327,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                18
+            ],
+            "id": 1457931,
+            "title": "Bran And Fey",
+            "original_language": "en",
+            "original_title": "Bran And Fey",
+            "overview": "Bran (23) is devastated after being betrayed by Fey (22). Consumed by rage, he becomes determined to end his lover's life.",
+            "popularity": 0.0865,
+            "poster_path": "/5EK5fURgBzT8VtnTrjotRZnUP2.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1i3Nc1QSvtrfiJ8vbmow6yGofrt.jpg",
+            "genre_ids": [
+                878,
+                28
+            ],
+            "id": 1451448,
+            "title": "Tales Beyond the Galaxy",
+            "original_language": "en",
+            "original_title": "Tales Beyond the Galaxy",
+            "overview": "Space Vessel Iris and its crew encounter a troubling discovery as they embark to what they believe to be an uninhabited planet. After a devastating tragedy, an astronaut struggles to complete his interstellar mission to rescue a lost crew. A brilliant young woman on a four year mission to an alien planet finds herself remembering her childhood and facing her inner demons. An astronaut on the Goldilocks Missions, searches the stars for a new home, when a circuit failure in his ship threatens to jeopardize the mission. Two elite astronauts wake up in the abyss of space attempting to return to their stranded ship.",
+            "popularity": 0.2708,
+            "poster_path": "/gRK7clR2wtHNQndCymOLLjCRAGa.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.2,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zJMFRb69HbP5H1BaRGhzFTYySsQ.jpg",
+            "genre_ids": [
+                18,
+                14
+            ],
+            "id": 1426332,
+            "title": "Vagabond Buccaneers",
+            "original_language": "en",
+            "original_title": "Vagabond Buccaneers",
+            "overview": "In the fading light of day, a climactic duel between a legendary pirate captain and his first mate becomes a metaphor for the battle between dreams and reality.",
+            "popularity": 0.057,
+            "poster_path": "/wIMefbdq0ur2EmZoBQSNbqHdVmY.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bedKTPmxYEnJhdCGqegTicQTElS.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 1406385,
+            "title": "Angel Pavement",
+            "original_language": "en",
+            "original_title": "Angel Pavement",
+            "overview": "A tale from Quentin Blake's Box of Treasures.  Corky and Loopy are two ordinary girls who happen to also be secret angels! With the aid of a magic pencil that can draw in the air, they go on 'angel patrol;, amazing people in their town with beautiful art and rescuing the odd animal.  When they meet street artist Sid, they decide to help him take part in a local drawing competition by lending him the special pencil. Sid creates incredible drawings in the sky and brings joy and wonder to all.",
+            "popularity": 0.4611,
+            "poster_path": "/geLOjiLWrUJss5l9m1pomsFpqZj.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/he3iisNHmq2V5kHB1pI6yG22gzJ.jpg",
+            "genre_ids": [
+                53,
+                9648,
+                80
+            ],
+            "id": 1402287,
+            "title": "Liberation",
+            "original_language": "en",
+            "original_title": "Liberation",
+            "overview": "Nanno, a clever and mysterious girl, moves from school to school, exposing lies and misdeeds of the students and faculty at every turn. Those who challenge her always fail, ensuring the guilty face their reckoning with no chance for happy ending.",
+            "popularity": 0.1033,
+            "poster_path": "/nPSAZYLT0COED07m5QOQNDCpPf5.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1397660,
+            "title": "BARK",
+            "original_language": "en",
+            "original_title": "BARK",
+            "overview": "Entirely created by a team of high schoolers, BARK follows a 16-year-old girl through a year of growing pains, navigating struggles with her grandmother and identity issues.",
+            "popularity": 0.0754,
+            "poster_path": "/qklDW47bFwmlzCkstmhsnB3gezC.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fsZz5zfZOuAoNGtmXis9lIcRISf.jpg",
+            "genre_ids": [
+                28,
+                18,
+                80
+            ],
+            "id": 1396822,
+            "title": "Addiction",
+            "original_language": "en",
+            "original_title": "Addiction",
+            "overview": "Based on the growing drug epidemic among young people in Limerick Ireland, Dominic, a teenage boy, gets dragged into the world of youth drugs and organised crime following a night out.",
+            "popularity": 0.0643,
+            "poster_path": "/cvgGQJXozna8gepzFTJj4F0eKZQ.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zRBXfqxdm2YSbH2onvp2v2o2QM7.jpg",
+            "genre_ids": [
+                18,
+                53,
+                10402,
+                14
+            ],
+            "id": 1396800,
+            "title": "Complete Control",
+            "original_language": "en",
+            "original_title": "Complete Control",
+            "overview": "A man looks into a mirror and sees a reflection version of himself dancing, carefree, and rebellious -- only for the reflection to be shattered by a mystery man with a box over his head.",
+            "popularity": 0.1609,
+            "poster_path": "/phOGKLuNnG43WtMb6ZqA4weG7vM.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yMifcMBAxT2dM7BwTqG6UcLmD1t.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1396037,
+            "title": "Cig Fag Smoke",
+            "original_language": "en",
+            "original_title": "Cig Fag Smoke",
+            "overview": "",
+            "popularity": 0.0143,
+            "poster_path": "/8M8XSICK0iIhR28225NrqcxdxCI.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                12,
+                10751
+            ],
+            "id": 1394837,
+            "title": "Mood Bears Christmas",
+            "original_language": "en",
+            "original_title": "Mood Bears Christmas",
+            "overview": "A heart broken father makes it his Christmas mission to return his estranged daughter's beloved lost Mood Bear, Happy Bear.",
+            "popularity": 0.0362,
+            "poster_path": "/rzFXPQskGG01G3gbcknZv3RQ6tE.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sR5RNxDGOU753y7ZwhM4fzAULuR.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1394389,
+            "title": "A Jar Full of Christmas",
+            "original_language": "en",
+            "original_title": "A Jar Full of Christmas",
+            "overview": "In Lake Placid, NY Rose inherits her mom's home, reuniting her with her childhood friend Summer. Sparks fly with old pal Everett, and the trio uses Rose's mom's jam recipe to save the town church, blending nostalgia, love, and community.",
+            "popularity": 0.1285,
+            "poster_path": "/7xuRcFiz3P0cWD4AU33EWsWU91q.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mP1PDQcIsEJjLq6sIls5cwPoUlK.jpg",
+            "genre_ids": [
+                10751,
+                10770,
+                10402
+            ],
+            "id": 1393860,
+            "title": "The Wonderful World of Disney: Holiday Spectacular",
+            "original_language": "en",
+            "original_title": "The Wonderful World of Disney: Holiday Spectacular",
+            "overview": "Hosted by Julianne Hough and Alfonso Ribeiro, The Wonderful World of Disney: Holiday Spectacular returns for its dazzling ninth year. This festive celebration features an enchanting lineup of new musical performances, filmed against the magical backdrops of Walt Disney World Resort in Florida, Disneyland Resort in California, and Aulani, a Disney Resort & Spa in Ko’Olina, Hawaiʻi.",
+            "popularity": 0.4316,
+            "poster_path": "/v0BjufVgslHI4NAOsypmrtFa8J9.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tjOYNmVEO98WoK8SGhUq5aw8qTh.jpg",
+            "genre_ids": [
+                16,
+                12,
+                35,
+                10751
+            ],
+            "id": 1389038,
+            "title": "Mickey and the Very Many Christmases",
+            "original_language": "en",
+            "original_title": "Mickey and the Very Many Christmases",
+            "overview": "Mickey makes a magical wish that every day could be Christmas — but winds up having second thoughts when his wish actually comes true!",
+            "popularity": 1.1764,
+            "poster_path": "/j8HNzRSIsiiCfSzsU1FU8U60VAd.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.6,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bDLLvJfSOMgQj9SsxJhxsqNwRhP.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1381839,
+            "title": "A Bluegrass Christmas",
+            "original_language": "en",
+            "original_title": "A Bluegrass Christmas",
+            "overview": "Katie’s family’s horse sanctuary is on the brink of closure, but in a last-ditch effort to raise the money, Katie must coax her reclusive grandfather, Bluegrass legend Ben Pendleton, back onto the stage for a Christmas benefit concert.",
+            "popularity": 0.2733,
+            "poster_path": "/wRLz8viRayU8mXZGsdA4teKCOCY.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zj7bpNvxQaEFa3JDOsgSAsEaLLR.jpg",
+            "genre_ids": [
+                10751,
+                10749,
+                10770
+            ],
+            "id": 1376005,
+            "title": "Make or Bake Christmas",
+            "original_language": "en",
+            "original_title": "Make or Bake Christmas",
+            "overview": "Lifestyle mogul Leslie aims to acquire charming Sugar Bakers bakery before year's end. She dispatches employee Emma undercover as temp worker to persuade owners, but Emma finds herself enamored with its festive charm and baker David.",
+            "popularity": 0.3931,
+            "poster_path": "/m5wnA5cz2M59ATyW1eWLLuWwiNo.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f5k1VkkRtlq8BYWtx99M6PJ3zuV.jpg",
+            "genre_ids": [
+                18,
+                10770
+            ],
+            "id": 1374514,
+            "title": "The Primrose Railway Children",
+            "original_language": "en",
+            "original_title": "The Primrose Railway Children",
+            "overview": "Follow Phoebe, her older sister Becks, younger brother Perry and their mum who are living a comfortable life in Glasgow when suddenly they are uprooted from their lives and moved to the remote highlands of Scotland.",
+            "popularity": 0.3591,
+            "poster_path": "/A7miJa30WJib7bR9XZ60RWV2pch.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hfM8GOUCONiobNY1IqIju3gW1iC.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1340826,
+            "title": "Home Sweet Christmas",
+            "original_language": "en",
+            "original_title": "Home Sweet Christmas",
+            "overview": "Sophie Marlow is a successful mergers and acquisitions attorney, is called home to Waynesbridge, Washington, following her great uncle’s passing. Uncle Henry left Sophie 60% ownership in his Marlow Maple Meadows, a sprawling patch of sugar maple forest. Though Sophie hasn’t been on the property in decades, she immediately begins retracing the happy steps of her youth before encountering Sam, her long-lost, childhood friend. Sam has returned to the farm after learning Henry left him the other 40% of the property. The legacy property means a quick sale is likely, though Sophie and Sam will discover neither of them is ready to let go just yet.",
+            "popularity": 0.3294,
+            "poster_path": "/rKoJMbmk3Gi2Cw4bB3cnJ15asK7.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wfvQaNlXgVybex8NpTiGA0a6Gdv.jpg",
+            "genre_ids": [
+                10770,
+                10749,
+                12
+            ],
+            "id": 1325917,
+            "title": "The Finnish Line",
+            "original_language": "en",
+            "original_title": "The Finnish Line",
+            "overview": "Anya follows her father's footsteps in sled dog racing. In Finland, she enters his last race but her lead dog is injured. Teaming with Cole's dog, she battles her father's rival Monty while learning to trust her new canine partner to win.",
+            "popularity": 0.5548,
+            "poster_path": "/3lerMQaQX5nnotesTyNggH53ATU.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bnGgV0X5D74Ib9ZF3J5BvMmlEik.jpg",
+            "genre_ids": [
+                10770,
+                10749
+            ],
+            "id": 1325912,
+            "title": "The Christmas Quest",
+            "original_language": "en",
+            "original_title": "The Christmas Quest",
+            "overview": "An archaeologist, her ex-husband who is a Norse language expert, search for legendary treasure in Iceland during Christmas. Others join the hunt, leading to a thrilling race to secure the treasure before the wrong people obtain it.",
+            "popularity": 0.503,
+            "poster_path": "/iWdCr0xFWQP2ei05pFpduyrTxwg.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1218631,
+            "title": "Scream Before You Die",
+            "original_language": "en",
+            "original_title": "Scream Before You Die",
+            "overview": "A woman is kidnapped, tortured and left for dead. The killers think they got away with it. They have no idea who or what is coming for them.",
+            "popularity": 0.3535,
+            "poster_path": "/mt8FqaswAMvMP5xOxSTLQPKEAL3.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

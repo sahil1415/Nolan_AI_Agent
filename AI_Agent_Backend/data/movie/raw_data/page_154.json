@@ -1,0 +1,397 @@
+{
+    "page": 154,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/xqpEQT5wZybWyz5acet0cqIHaVR.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                10770
+            ],
+            "id": 1514655,
+            "title": "Dead Girl Summer",
+            "original_language": "en",
+            "original_title": "Dead Girl Summer",
+            "overview": "When Jade goes missing, Avery realizes it eerily mirrors a past tragedy involving the death of their friend, Mia. When Avery learns that Mia was murdered, she soon discovers someone is orchestrating events to make them relive that horrific summer.",
+            "popularity": 0.2617,
+            "poster_path": "/zF04fTAW2kxleD2MFBvEkYwCzrx.jpg",
+            "release_date": "2025-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1476456,
+            "title": "The Fairy Moon",
+            "original_language": "en",
+            "original_title": "The Fairy Moon",
+            "overview": "In a small English town, a man’s life unravels after a troubling roadside encounter with a sinister stranger.",
+            "popularity": 0.2462,
+            "poster_path": "/saWE7Ip1uAnNvhJnTwUWrgkBdLL.jpg",
+            "release_date": "2025-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mow3uFuLiBMXq5C7CzHc9wmYnDB.jpg",
+            "genre_ids": [
+                27,
+                878
+            ],
+            "id": 1218493,
+            "title": "Ick",
+            "original_language": "en",
+            "original_title": "Ick",
+            "overview": "Science teacher Hank’s life changes when he reconnects with his first love and suspects that a new student may be his daughter—all while facing an alien threat in their town.",
+            "popularity": 1.6559,
+            "poster_path": "/AtfV5Rl0YHtibZWuwC9ilHcHugU.jpg",
+            "release_date": "2025-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.225,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y7tjLYcq2ZGy2DNG0ODhGX9Tm60.jpg",
+            "genre_ids": [
+                28,
+                35,
+                80
+            ],
+            "id": 1106289,
+            "title": "The Pickup",
+            "original_language": "en",
+            "original_title": "The Pickup",
+            "overview": "A routine cash pickup takes a wild turn when mismatched armored truck drivers Russell and Travis are ambushed by ruthless criminals led by savvy mastermind Zoe.",
+            "popularity": 5.6269,
+            "poster_path": "/vFWvWhfAvij8UIngg2Vf6JV95Cr.jpg",
+            "release_date": "2025-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 456
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                35
+            ],
+            "id": 1646394,
+            "title": "For the Record, It was Me",
+            "original_language": "en",
+            "original_title": "For the Record, It was Me",
+            "overview": "Sasha, an average high schooler, has recently befriended her classmate Cameron, a smooth talker that's as cool as a cucumber. But over time, Sasha begins to realize that there's more to Cameron than initially thought.",
+            "popularity": 0.052,
+            "poster_path": "/eXG1btfZwGaOrHoB33Kj60BcvBU.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                14,
+                35
+            ],
+            "id": 1527711,
+            "title": "Breadwinner",
+            "original_language": "en",
+            "original_title": "Breadwinner",
+            "overview": "An obsessive baker moves in with her boyfriend just as her sourdough starter develops a blood-thirsty craving.",
+            "popularity": 0.0389,
+            "poster_path": "/q4nfyzlCSQM0vmwLsIIPUvkXXmf.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1520445,
+            "title": "Road Trip",
+            "original_language": "en",
+            "original_title": "Road Trip",
+            "overview": "Four recent college grads go on a month-long roadtrip across America. With an unbridled sense of freedom, they capture their experiences and the people they meet along the way.",
+            "popularity": 0.0478,
+            "poster_path": "/oZ9m0awNAjQ9Y3kUu4sdGpm3cnd.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gIug0aWgv5mI7KKqm436tySm5Si.jpg",
+            "genre_ids": [],
+            "id": 1520411,
+            "title": "The Kinetic Incident",
+            "original_language": "en",
+            "original_title": "The Kinetic Incident",
+            "overview": "What starts as a casual drive-by spirals into a full-blown glitch in reality. Cars fly, bodies ragdoll, and the laws of physics clock out early. A descent into chaos that feels both accidental and perfectly timed.",
+            "popularity": 0.0256,
+            "poster_path": "/rjIk9wHTMWx7WWSxT8pFjOJyWO9.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4A4haQ89pXlQwtHj7oYb6gdz3x2.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 1519809,
+            "title": "The Car",
+            "original_language": "en",
+            "original_title": "The Car",
+            "overview": "An animation from Ben Holt that follows a turtle as he makes the treacherous journey along a busy street.",
+            "popularity": 0.0445,
+            "poster_path": "/vql3Mw6s3jmH3cvG4efQfr0la7F.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                80,
+                37
+            ],
+            "id": 1519206,
+            "title": "The Men From Down Under",
+            "original_language": "en",
+            "original_title": "The Men From Down Under",
+            "overview": "Two Australian gangsters attempt to have a peaceful picnic but they soon become suspicious of each others actions and the would be peaceful getaway plunges into total madness.",
+            "popularity": 0.0297,
+            "poster_path": "/5JMxWYw2id8ddzSnbNoYczfOMjw.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rg2NplwhNS4e4OfGLenWj93CwU2.jpg",
+            "genre_ids": [
+                10770,
+                18,
+                80
+            ],
+            "id": 1507440,
+            "title": "Before Your Father Finds Us",
+            "original_language": "en",
+            "original_title": "Before Your Father Finds Us",
+            "overview": "Sophia and baby daughter, Emily, are forced to go into witness protection after she has to testify against her ex-husband Mason for his crimes. After years of living a seemingly normal life with new friends and relationships, Sophia learns that Mason has escaped from his maximum security prison. Knowing his strength and connections, Sophia is forced to reveal the truth to her now teenage daughter about who her father really is – and having to leave everything behind. Escaping to an old remote cabin in the woods together, Sophia and Emily must do everything it takes to survive Mason and his ruthless intent to make the family whole again.",
+            "popularity": 0.7107,
+            "poster_path": "/hS3jhoam6XL3bTD9Mwrz6UOFLCl.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m63y5ozkIBpPr3LxjZUFH8vQKlk.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1476740,
+            "title": "Influencers",
+            "original_language": "en",
+            "original_title": "Influencers",
+            "overview": "In the picturesque landscapes of Southern France, a young woman's chilling fascination with murder and identity theft sends her life into a whirlwind of chaos.",
+            "popularity": 2.0735,
+            "poster_path": "/nRdjGDxBW60OhzjAtikLgQBwt3B.jpg",
+            "release_date": "2025-07-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.575,
+            "vote_count": 73
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1678081,
+            "title": "The Inheritace",
+            "original_language": "en",
+            "original_title": "The Inheritace",
+            "overview": "When James Mills inherits a forgotten desert property, he documents the trip-only to encounter ghostly children, strange time-warped objects, and a silent cult stalking him through the night.",
+            "popularity": 0.1006,
+            "poster_path": "/8dC40RpWR1DBJcmtWkpawKfeKZj.jpg",
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cELVi6JeUgRbKv4s3YstaSD52EV.jpg",
+            "genre_ids": [
+                878,
+                12
+            ],
+            "id": 1608279,
+            "title": "Teleport Failure",
+            "original_language": "en",
+            "original_title": "Teleport Failure",
+            "overview": "A scientist and a conman are roped into an alternate dimension after a failed experiment in multiverse technology. When the machine comes alive after being overloaded with power, the two must battle their own creation in order to survive in this brand new dimension.",
+            "popularity": 0.0168,
+            "poster_path": "/8ltUgJ1bEqKzzAGrMHQpBWaii5L.jpg",
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1607488,
+            "title": "Boredom",
+            "original_language": "en",
+            "original_title": "Boredom",
+            "overview": "Simple guy who always feel bored and wanting to end the day early",
+            "popularity": 0.0,
+            "poster_path": null,
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zs7Y07wyg9cboQVQZI3GjfVZMeV.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1549174,
+            "title": "J.I.A.: The Justice Intelligence Agency",
+            "original_language": "en",
+            "original_title": "J.I.A.: The Justice Intelligence Agency",
+            "overview": "A covert Black ops team led by a former lawyer turned vigilante takes on drug cartels, corrupt cops, and global power players-until one of their own is kidnapped, and the mission gets personal.",
+            "popularity": 0.1268,
+            "poster_path": "/buV8A1YdMBYEBJAQ7Osi13gvbJq.jpg",
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/od9G2Tev4FQA88t4oIJXP7RBcgf.jpg",
+            "genre_ids": [
+                14
+            ],
+            "id": 1528579,
+            "title": "Moon Path - Fantasy Film",
+            "original_language": "en",
+            "original_title": "Moon Path - Fantasy Film",
+            "overview": "In a realm ravaged by corruption and forgotten dreams, a lone warrior named Ki embarks on a perilous quest guided by the spectral presence of Lira, his lost sister-or perhaps a fragment of his own soul.",
+            "popularity": 0.0495,
+            "poster_path": "/orwFAJwIbED1gWXyyx5LIJthLpD.jpg",
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1527401,
+            "title": "Loli + Momi",
+            "original_language": "en",
+            "original_title": "Loli + Momi",
+            "overview": "Daughter supports mother, as Mother supports daughter.",
+            "popularity": 0.0777,
+            "poster_path": null,
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1525382,
+            "title": "Anteface",
+            "original_language": "en",
+            "original_title": "Anteface",
+            "overview": "In its one-minute runtime, Anteface sparks a provocative dialogue: what fire is this that boils us, what face is this that we hide? Through the boiling of a pot, we’re led into an honest portrait of the human condition — the feeling of exile, the tension between perfection and imperfection, the individuality of existence, and the disconnection within collective life. Anteface is, in a few words, the curious capture of a human moan muffled by masks.",
+            "popularity": 0.0362,
+            "poster_path": "/Ah5668QcVpJzco4z65Bzqbm9sw1.jpg",
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1523655,
+            "title": "Quench",
+            "original_language": "en",
+            "original_title": "Quench",
+            "overview": "A family trying to make it through a brutal apocalypse must go to the extreme to survive.",
+            "popularity": 0.1048,
+            "poster_path": "/m9Tka0yATqGkirejnOIFoTbd9f5.jpg",
+            "release_date": "2025-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,429 @@
+{
+    "page": 16,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/4MRo6d0eTkB0Lz8lsJnwurrACP0.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 303147,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "The Real Housewives Ultimate Girls Trip: Africa",
+            "overview": "For the first time, we’re bringing together iconic Housewives from across the continent to share their worlds, their stories and their sisterhood. It’s unapologetically Pan-African, women-led and full of the energy and authenticity that make Africa unlike anywhere else on Earth.",
+            "popularity": 0.4153,
+            "poster_path": "/hGr8KeOm36DPb5KDysVJqlQeTq.jpg",
+            "first_air_date": "2025-11-28",
+            "softcore": false,
+            "name": "The Real Housewives Ultimate Girls Trip: Africa",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/QbRbCULZVBcrN2uydpmIOQLV5O.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 301507,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Heated Rivalry",
+            "overview": "Two of the biggest stars in Major League Hockey are bound by ambition, rivalry, and a magnetic pull neither of them fully understands. What begins as a secret fling between two fresh faced rookies evolves into a years-long journey of love, denial, and self-discovery. Over the next eight years, as they chase glory on the ice, they struggle to navigate their feelings for each other. Torn between the sport they live for and the love they can’t ignore, they must decide if there’s room in their fiercely competitive world for something as fragile – and powerful – as real love.",
+            "popularity": 25.4115,
+            "poster_path": "/3YCKbtAkYWCMDLHvkUjGhG7eWoS.jpg",
+            "first_air_date": "2025-11-28",
+            "softcore": false,
+            "name": "Heated Rivalry",
+            "vote_average": 8.724,
+            "vote_count": 428
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tsDmPboTBEDiG7Bklg0OV2b3KlW.jpg",
+            "genre_ids": [
+                10751,
+                18
+            ],
+            "id": 306974,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Perfect Family",
+            "overview": "A Punjabi family appears happy but deals with hidden issues, attending therapy together to address mental health and family bonds while fighting cultural stigma.",
+            "popularity": 2.2073,
+            "poster_path": "/4HZCp7StTidUMJvty4fZ2VJaQgm.jpg",
+            "first_air_date": "2025-11-27",
+            "softcore": false,
+            "name": "Perfect Family",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4CXPLn2VKxTtlfd2fgClRYTBpiM.jpg",
+            "genre_ids": [
+                10759
+            ],
+            "id": 306905,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "The Nowhere Man",
+            "overview": "Lukas, a former mercenary haunted by PTSD, roams the city as a waste picker with his trolley. At the homeless shelter where he lives, he salvages scraps to help others. Using his metalworking skill, he crafts statues and sells them to raise funds, quietly battling the violent past he longs to escape.",
+            "popularity": 1.328,
+            "poster_path": "/iO4PWIZDhyALn5KYFgph57bIYtK.jpg",
+            "first_air_date": "2025-11-27",
+            "softcore": false,
+            "name": "The Nowhere Man",
+            "vote_average": 8.25,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qtCpQdjzFjaHnYOrcEADaUrZDGf.jpg",
+            "genre_ids": [],
+            "id": 305119,
+            "origin_country": [
+                "DE"
+            ],
+            "original_language": "en",
+            "original_name": "Ancient Greece: The Dark Chronicles",
+            "overview": "",
+            "popularity": 0.4643,
+            "poster_path": "/leWNg0ZoWoBf7h2NTNCo2hcxAbC.jpg",
+            "first_air_date": "2025-11-27",
+            "softcore": false,
+            "name": "Ancient Greece: The Dark Chronicles",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2Y74Tj57mwJj5bMuJW1SuuJbPKx.jpg",
+            "genre_ids": [
+                35,
+                9648,
+                10765
+            ],
+            "id": 282836,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "एकाकी",
+            "overview": "A group of friends plan a fun weekend getaway to the mysterious Ekaki Villa, only to find themselves caught between laughter and fear when strange haunting begin. Filled with hilarious chaos, spooky twists, and emotional moments",
+            "popularity": 3.3416,
+            "poster_path": "/eMf48z0p5Jm7V4VHp7EMpPFDF7p.jpg",
+            "first_air_date": "2025-11-27",
+            "softcore": false,
+            "name": "Ekaki",
+            "vote_average": 8.1,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hJfKTsoYegBI3Bq0aHLmBhHV92U.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 276117,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Artist",
+            "overview": "In the Gilded Age, an ensemble of the era’s celebrities including Thomas Edison, Edgar Degas and Evelyn Nesbit meet at the home of an eccentric and failing tycoon. By the end of the night, the mogul is found dead, spurring a historical fiction-themed murder mystery.",
+            "popularity": 3.0425,
+            "poster_path": "/iThI47g23tzm8SHc1PSxHqF3Utt.jpg",
+            "first_air_date": "2025-11-27",
+            "softcore": false,
+            "name": "The Artist",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lW3dVg0y7IsD9pkjAZSpUGVxcdX.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 304115,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Rocky Mountain Mortician Murder",
+            "overview": "Explores the murder of Byron Griffy, a respected mortician, who was found dead on his remote ranch, shot execution-style.",
+            "popularity": 0.809,
+            "poster_path": "/nfs9nimnBWupjk7YjxQtImq4TYM.jpg",
+            "first_air_date": "2025-11-26",
+            "softcore": false,
+            "name": "The Rocky Mountain Mortician Murder",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ewrpL8oDRGCZf6jW3TCol4zmEgR.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 306658,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Man in the Mask: An Orkney Murder",
+            "overview": "Full of jaw-dropping twists, this is the extraordinary story of the first murder in Orkney for 25 years as the police suspect a schoolboy of shooting dead a waiter in a restaurant.",
+            "popularity": 0.2463,
+            "poster_path": "/kuEpj1OLseqJtxCFqiU8FQMY12L.jpg",
+            "first_air_date": "2025-11-25",
+            "softcore": false,
+            "name": "The Man in the Mask: An Orkney Murder",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m25lPAFAIg36FzaCNp8jyQaKF3Q.jpg",
+            "genre_ids": [
+                10767,
+                35
+            ],
+            "id": 305599,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Good Sports with Kevin Hart and Kenan Thompson",
+            "overview": "Kevin Hart and Kenan Thompson break down their favorite moments from the NFL, NBA and the wide, weird world of sports with colorful commentary on highlights, sketches, celebrity and athlete interviews.",
+            "popularity": 1.3013,
+            "poster_path": "/xZugVwXrAxxir7PxqFuQTbprfeY.jpg",
+            "first_air_date": "2025-11-25",
+            "softcore": false,
+            "name": "Good Sports with Kevin Hart and Kenan Thompson",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iHmyJmTkfJIz99KNz4J10p299bc.jpg",
+            "genre_ids": [],
+            "id": 306575,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Shed and Buried: Classic Combine",
+            "overview": "Henry Cole and the team restore a 1950s Massey Ferguson combine, racing to tame the beast and bring in the harvest; laughs, setbacks, and classic Shed & Buried spirit throughout.",
+            "popularity": 0.2801,
+            "poster_path": "/vD34vD8SHI2k4VUKg6xhcKwHBg.jpg",
+            "first_air_date": "2025-11-24",
+            "softcore": false,
+            "name": "Shed and Buried: Classic Combine",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/96Hvc8qjaFxFiJFXDH1Q1P6Zdm6.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 306570,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Angus Ashworth: Yorkshire Heritage Hero",
+            "overview": "Auctioneer Angus Ashworth embarks on a mission to help save Yorkshire's stately homes. Using his skills as a valuer and house clearance specialist, he unearths forgotten relics that can be sold at auction to help fund repairs and restoration work.",
+            "popularity": 0.2887,
+            "poster_path": "/fOAPxJOJrVavHXp283Gfyta880V.jpg",
+            "first_air_date": "2025-11-24",
+            "softcore": false,
+            "name": "Angus Ashworth: Yorkshire Heritage Hero",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8AWEmUaKlldQDbU7cgqcEIP0YvP.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 306219,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Civilisations: Rise and Fall",
+            "overview": "Four mighty civilisations - Rome, Egypt, Japan's Samurai and the Aztecs. Their legends remain - now priceless artefacts reveal what led them to fall into the echoes of history.",
+            "popularity": 1.0637,
+            "poster_path": "/lrJHQZ3TYAL3kP35rmHRJKnoBl5.jpg",
+            "first_air_date": "2025-11-24",
+            "softcore": false,
+            "name": "Civilisations: Rise and Fall",
+            "vote_average": 4.833,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A6JmuKrW0f1rGjuQQqdh63HIOKh.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 309280,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies USA",
+            "overview": "Baddies USA is the eighth season of the popular Zeus Network reality franchise, serving as an all-star, cross-country edition featuring veteran cast members from previous Baddies seasons and Bad Girls Club, focusing on promotional events, touring U.S. cities, and inevitable drama, fights, and unexpected alliances among personalities like Natalie Nunn, Rollie, Tommie Lee, Chrisean Rock, and Tanisha Thomas, all centered around hosting parties and confronting personal beefs.",
+            "popularity": 7.735,
+            "poster_path": "/27IYhrFLxogxRNKIVWivDnNfwF9.jpg",
+            "first_air_date": "2025-11-23",
+            "softcore": false,
+            "name": "Baddies USA",
+            "vote_average": 9.2,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dO2a3Ps1pVgCr1E3G9bwvOjeUI8.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 306895,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Great Escapers",
+            "overview": "The nation’s best-known faces buddy up for the ultimate holiday. Follow their travels to stunning European destinations, as they compete to win the most memorable trip!",
+            "popularity": 0.27,
+            "poster_path": "/lueMwusyMGRLMIIytKxxrpQPH1n.jpg",
+            "first_air_date": "2025-11-23",
+            "softcore": false,
+            "name": "The Great Escapers",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iyie3Q0Xy6JTo8HmPAUXvXaaF4K.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 306502,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Prisoner 951",
+            "overview": "The true story of Nazanin Zaghari-Ratcliffe - imprisoned in Iran and separated from her daughter - and her husband Richard, who fights both the British and Iranian governments to facilitate her release.",
+            "popularity": 1.3398,
+            "poster_path": "/hY6YPeNc0KoyEUOsgfjV92pN0Hj.jpg",
+            "first_air_date": "2025-11-23",
+            "softcore": false,
+            "name": "Prisoner 951",
+            "vote_average": 6.1,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/quMd3njpxeYmKaNFpYM8fcg7DwS.jpg",
+            "genre_ids": [],
+            "id": 306499,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies USA",
+            "overview": "Baddies USA kicks off in DC with a reunion of OG\n\nBad Girls and a Ballroom Dinner.",
+            "popularity": 0.3928,
+            "poster_path": "/kasC42Bu2pSrLBmGBF8HkndGXwF.jpg",
+            "first_air_date": "2025-11-23",
+            "softcore": false,
+            "name": "Baddies USA",
+            "vote_average": 7.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jFs1PjTmgx9dTjWkBSxVXwlwsqA.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 314181,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Alton Brown Cooks Food",
+            "overview": "Alton Brown's new Youtube series.",
+            "popularity": 0.0819,
+            "poster_path": "/6jGRkX2pk0bcj8wpQ3SBhoYYZrQ.jpg",
+            "first_air_date": "2025-11-22",
+            "softcore": false,
+            "name": "Alton Brown Cooks Food",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7nftCXJWOVoXVigNDJlYVJV79VB.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 305200,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Toronto Airport Uncovered",
+            "overview": "Behind-the-scenes look at Toronto Pearson Airport shows how Canada's busiest hub manages millions of passengers and aircraft through snowstorms, tech problems, emergencies, and security issues.",
+            "popularity": 0.576,
+            "poster_path": "/rc94MWM24Jyrlf0Sfo3VKfJ7vMl.jpg",
+            "first_air_date": "2025-11-22",
+            "softcore": false,
+            "name": "Toronto Airport Uncovered",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/33oeHzYG3MEs8fAfQLkI9m4kAUi.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 306089,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "CO-ED",
+            "overview": "Twins Shikha and Nikhil couldn't be more different. But when their all-boys and all-girls schools suddenly go co-ed, the chaos of teenagehood hits them head-on. Now, both must confront new feelings, friendships, and the messy business of growing up together.",
+            "popularity": 1.0996,
+            "poster_path": "/yszfk2In6I82bQIhrNijsoZkoiz.jpg",
+            "first_air_date": "2025-11-20",
+            "softcore": false,
+            "name": "CO-ED",
+            "vote_average": 3.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

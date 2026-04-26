@@ -1,0 +1,440 @@
+{
+    "page": 82,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/oskggc9don7i7TYSETRVHtjhwSi.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 241485,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fight Night: The Million Dollar Heist",
+            "overview": "The story of how on the night of Ali’s defeat of Jerry Quarry, which came after he was banned from boxing for refusing to enter the military draft, hundreds of guests at an after-party were robbed at gunpoint, becoming one of the largest armed robberies the country has ever seen.",
+            "popularity": 2.5625,
+            "poster_path": "/ucxvu9kRykTd23m1omktBJZG2Q1.jpg",
+            "first_air_date": "2024-09-05",
+            "softcore": false,
+            "name": "Fight Night: The Million Dollar Heist",
+            "vote_average": 6.8,
+            "vote_count": 46
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8SSZiqgUUUtqhZB2KuWle5q9lxg.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                80
+            ],
+            "id": 220564,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Perfect Couple",
+            "overview": "Amelia is about to marry into one of the wealthiest families on Nantucket, until a shocking death derails the wedding — and turns everyone into a suspect.",
+            "popularity": 15.3547,
+            "poster_path": "/weyR73iYr1lWg17Q2r4sc7aEr2p.jpg",
+            "first_air_date": "2024-09-05",
+            "softcore": false,
+            "name": "The Perfect Couple",
+            "vote_average": 6.719,
+            "vote_count": 311
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/panPCq5xunV9XhBHUICxpOZLaCD.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 262847,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Zelensky Story",
+            "overview": "Follow Zelensky’s journey from a young actor and entertainer to one of the most recognisable leaders on the planet, presiding over a nation at war with Putin’s Russia.",
+            "popularity": 0.7841,
+            "poster_path": "/2XmlFaZ0KD2MC1YBhLN0EZbOa8Y.jpg",
+            "first_air_date": "2024-09-04",
+            "softcore": false,
+            "name": "The Zelensky Story",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3EV8WuqD7hc79NAj0ZH0FBTqMdY.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 262812,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "How (Not) To Get Rid of a Body",
+            "overview": "Explore the outlandish lengths diabolical killers take to get away with murder. These twisted criminal masterminds make ingenious efforts to dispose of their victims, but the country's top detectives are hellbent on solving these heinous crimes.",
+            "popularity": 0.3082,
+            "poster_path": "/7X51Yu0h9ES0WGxeydLracNiAcI.jpg",
+            "first_air_date": "2024-09-04",
+            "softcore": false,
+            "name": "How (Not) To Get Rid of a Body",
+            "vote_average": 5.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rLo82L6uMCw5wSaI7sl61n2ECkF.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751
+            ],
+            "id": 262153,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "LEGO Pixar: BrickToons",
+            "overview": "Join some of your favorite Pixar characters for adventures set in the world of LEGO! Each of the 5 BrickToon stories deliver familiar faces and places, with heart, humor and a LEGO twist.",
+            "popularity": 2.8679,
+            "poster_path": "/yFswYZNprs9CgzkhaqPpBQuwGya.jpg",
+            "first_air_date": "2024-09-04",
+            "softcore": false,
+            "name": "LEGO Pixar: BrickToons",
+            "vote_average": 5.667,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m5bgPX7stUj9BHW8YpjYdiBskGr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261723,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Icons Unearthed: Tom Cruise",
+            "overview": "From his breakout role in Risky Business with his unforgettable slide and famous grin, to saving the movie business with Top Gun: Maverick, Tom Cruise has pushed himself and those around him to make the best movies possible.",
+            "popularity": 1.1379,
+            "poster_path": "/xQ13OgfAY3KF7c4XnsWWMOZfK1Z.jpg",
+            "first_air_date": "2024-09-04",
+            "softcore": false,
+            "name": "Icons Unearthed: Tom Cruise",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wQevsvyXHqw5gevXk4z6Ee5du1N.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 271080,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Hunt for the Chameleon Killer",
+            "overview": "After a headless, handless body is discovered in a Florida canal in 1990, law enforcement begins a search for the killer which takes them all the way to London before the trail goes cold. What ensues is a string of stolen identities, wrongful accusations, and a twelve-year cat-and-mouse chase across multiple countries as authorities close in on the most wanted woman in the world.",
+            "popularity": 0.3153,
+            "poster_path": "/3hg68NJTNNpYsMdrKaw1r9qiNKO.jpg",
+            "first_air_date": "2024-09-03",
+            "softcore": false,
+            "name": "The Hunt for the Chameleon Killer",
+            "vote_average": 8.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tWqtXWvbMhHBKGtZWDBiJ2Vavc5.jpg",
+            "genre_ids": [
+                10762,
+                16
+            ],
+            "id": 201480,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Kindergarten: The Musical!",
+            "overview": "The series follows 5-year-old Birdy, who, with the help of her amazing teacher and new friends, uses her imagination to express her fears, excitement and joy through big Broadway-style song and dance numbers, proving that kindergarten is just like a big stage and there is nothing a good song can’t fix.",
+            "popularity": 0.801,
+            "poster_path": "/unND3SModl42YqZuGIbU4cMnmss.jpg",
+            "first_air_date": "2024-09-03",
+            "softcore": false,
+            "name": "Kindergarten: The Musical!",
+            "vote_average": 1.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r5IOPqV8eQGywV7KNTpVBrYF7Zh.jpg",
+            "genre_ids": [],
+            "id": 270711,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Descent",
+            "overview": "Convinced they can find a new home for humanity and save the world from climate doom, three 'scientists' descend to the bottom of the ocean...to Eel City.",
+            "popularity": 0.1111,
+            "poster_path": "/8XW1nWmf7SJiwd94ruALU8BaEQR.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "Descent",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xjYwa7F6jEIMDuG1Z0qTc2AGSrT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 270485,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "On The Beat",
+            "overview": "On the Beat provides an inside look at the daily lives of serving Gardaí in Ireland, following officers on duty and highlighting challenges and issues in the policing of districts in Waterford, Longford and Dundalk.",
+            "popularity": 0.101,
+            "poster_path": "/jUORwRZiUJD5WfQFmBE9aAVZg3X.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "On The Beat",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oMRTZAna2FwUjQgYxNkxq47xaW2.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 265228,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Borderline",
+            "overview": "Forced to collaborate on a serious crime, contrasting detectives Philip Boyd and Aoife Regan, with clashing personalities and backgrounds, overcome initial friction to form an unlikely but formidable crime-fighting partnership.",
+            "popularity": 1.4418,
+            "poster_path": "/pITarGliaAOFryTslXtVPr3F9Oq.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "Borderline",
+            "vote_average": 4.6,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pLH21zXrHLymeZFaxm0mmHCz2yX.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 262808,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Child Snatchers: A Day at the Fair",
+            "overview": "Two-part documentary telling the chilling story of a prolific gang of abusers.",
+            "popularity": 0.0256,
+            "poster_path": "/ehga2zy6AkLUpdoCwNsIyJOPeED.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "Child Snatchers: A Day at the Fair",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9BVPSuKLS9ktYFkHdEwCPEIbXk4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261950,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Chicano Squad",
+            "overview": "Chronicles the groundbreaking team of bilingual patrol officers plucked from their beats and suddenly promoted to Detectives to form the first all-Latin homicide unit dedicated to tackling Houston's soaring rate of Latin homicide cases in 1979.",
+            "popularity": 0.5823,
+            "poster_path": "/bvTtha5S2hYtk5JD4I6yZaPhAR4.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "The Chicano Squad",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x4Ck5edQ9eJm3CA3OaMDULBmVH0.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 261449,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Born Evil: The Serial Killer and the Savior",
+            "overview": "Explore the life and crimes of Hadden Clark, a lesser-known serial killer. Dive into the inner workings of the volatile and dysfunctional Clark family, Hadden's path of depravity, and the shocking confessions he made to his cellmate that sent investigators on a search to solve the cold cases allegedly linked to him.",
+            "popularity": 1.1102,
+            "poster_path": "/lBv80THexr4o274WbrXL5jMEmUI.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "Born Evil: The Serial Killer and the Savior",
+            "vote_average": 6.833,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mzCTs9DIcOb95Tl4myzpnI0vP0f.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 258902,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "English Teacher",
+            "overview": "A high school teacher in Austin tries to balance the competing demands of the students and their parents in a world where the rules seem to change every day.",
+            "popularity": 5.3197,
+            "poster_path": "/iSLATWqOkbzizf00LTXWvzgKKDs.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "English Teacher",
+            "vote_average": 6.088,
+            "vote_count": 57
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9WmDfvPWeGqKAuYIGcEsbZV6a7K.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 244324,
+            "origin_country": [
+                "IE",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Dead and Buried",
+            "overview": "Outside the supermarket with her young son, Cathy encounters Michael - the man convicted of the brutal murder of her brother, 20 years earlier. Ignoring the advice of her best friend, Cathy takes to social media, uncovering the successful career and family life Michael has forged for himself since early release from prison, while she grieved for her brother.",
+            "popularity": 1.0004,
+            "poster_path": "/mNOtgyHuat5xZWLKl15JjBz8yqQ.jpg",
+            "first_air_date": "2024-09-02",
+            "softcore": false,
+            "name": "Dead and Buried",
+            "vote_average": 4.9,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1tg7aadJrdcwqUYSlaIRIX2QzyG.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10765
+            ],
+            "id": 291869,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dream Catchers",
+            "overview": "Dream Catchers is a surreal series that follows Star and TV, who are tasked with the job of traveling through people’s dreams to help them with their troubles. Join them, as they learn new things, solve problems, and make new ones!",
+            "popularity": 0.2753,
+            "poster_path": "/AbhmmgeyG9LeGlF21PJGP2Dhy3j.jpg",
+            "first_air_date": "2024-09-01",
+            "softcore": false,
+            "name": "Dream Catchers",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jPu1egBEfD6VaLnmRxulM4MRba3.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 265235,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Big Cats, Small World",
+            "overview": "Three Big Cats occupy the top of the food chain, but they must compete for prey and territory on the shores of Botswana's Gomoti River.",
+            "popularity": 0.566,
+            "poster_path": "/sHUaSEk2FBweUx5kBz0XeMqkP7p.jpg",
+            "first_air_date": "2024-09-01",
+            "softcore": false,
+            "name": "Big Cats, Small World",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mwYVjheb2IPIIdWEWFsDHR9qzaz.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 263351,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "The Boy That Never Was",
+            "overview": "When Dillon’s father Harry races back to their tiny apartment to rescue his child, the apartment is in rubble and there is no sign of his son. Three years later, thousands of miles away in Dublin, Harry spots a six-year-old boy in a crowd and is convinced he is Dillon. Desperate to find his son, Harry’s obsession tears apart his marriage to Robin, exposing shameful secrets that lead to the truth of what happened to their son on the night he went missing.",
+            "popularity": 1.4867,
+            "poster_path": "/5rl4Mop410gjpeShCfswERo7Fhx.jpg",
+            "first_air_date": "2024-09-01",
+            "softcore": false,
+            "name": "The Boy That Never Was",
+            "vote_average": 6.1,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nPiSzzuIZbicAxZICgrCTbWJIrG.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 249277,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Videoland",
+            "overview": "Hayley, a teenager who works at a video store in the 90s, needs help learning how to be a good lesbian.  She takes inspiration from films, but has difficulty finding real queer role models.  How can Hayley become the best lesbian she can be without on-screen examples?  With the help of her friends, Hayley must find a way to become herself, accept her sexuality and impress the girl of her dreams.",
+            "popularity": 0.3489,
+            "poster_path": "/pulHqY5mh8aQ84VhijH3EDzkrdj.jpg",
+            "first_air_date": "2024-09-01",
+            "softcore": false,
+            "name": "Videoland",
+            "vote_average": 8.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

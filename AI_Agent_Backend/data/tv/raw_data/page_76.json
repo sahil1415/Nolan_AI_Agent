@@ -1,0 +1,435 @@
+{
+    "page": 76,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/AlZu6MfbPaFp9rVYCIG4q0pJRj2.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 273251,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Jamie: Fast and Simple",
+            "overview": "Want to make deliciously simple meals, and fast? Jamie Oliver's got us covered, as he strips back cooking to its essentials and shows us some innovative ways to speed up our time in the kitchen.",
+            "popularity": 0.1442,
+            "poster_path": "/7t6fNlP34S4r577DczrH7CwJ3oK.jpg",
+            "first_air_date": "2024-10-07",
+            "softcore": false,
+            "name": "Jamie: Fast and Simple",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8QUYNGTVjeasE6FfwLfvn8HyLw0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 272500,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Solar System",
+            "overview": "Voyage across the solar system with Professor Brian Cox and explore the new discoveries, natural wonders and strange mysteries on the diverse worlds that orbit the sun.",
+            "popularity": 1.0814,
+            "poster_path": "/5ufpE2uTV0GKRKlgY70n67G3z3K.jpg",
+            "first_air_date": "2024-10-07",
+            "softcore": false,
+            "name": "Solar System",
+            "vote_average": 8.2,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pg9GKiaVtBUS7KjRwJWi57zBU5K.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 231751,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Hardacres",
+            "overview": "The sweeping rags to riches story of the Hardacres, a working-class family in 1890s Yorkshire who strike it rich and move from a grimy fish dock to a vast estate.",
+            "popularity": 2.4872,
+            "poster_path": "/yHmGO337Fsx9JxWwaiyL7oen3AI.jpg",
+            "first_air_date": "2024-10-07",
+            "softcore": false,
+            "name": "The Hardacres",
+            "vote_average": 7.9,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 288302,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Creedon's Musical Atlas of Ireland",
+            "overview": "John Creedon is hitting the road on a journey to explore how music has shaped the identity of Ireland and the profound impact music has on Irish culture.",
+            "popularity": 0.0434,
+            "poster_path": null,
+            "first_air_date": "2024-10-06",
+            "softcore": false,
+            "name": "Creedon's Musical Atlas of Ireland",
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j1y4FgHN0QqekFWd57ODSGo1M1N.jpg",
+            "genre_ids": [
+                10764,
+                18
+            ],
+            "id": 273647,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies Caribbean Reunion",
+            "overview": "The Baddies come together in LA to relive the Caribbean. Hosted by rap artist Saucy Santana and Janeisha John.",
+            "popularity": 0.3296,
+            "poster_path": "/jPlB4PWN85rnuG7nehUhwzIpXrv.jpg",
+            "first_air_date": "2024-10-06",
+            "softcore": false,
+            "name": "Baddies Caribbean Reunion",
+            "vote_average": 8.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sBhFWo1VdDKvTM3aCpcrIaQTn2p.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 273481,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "To Catch a Smuggler: Tropical Takedown",
+            "overview": "Agents combat global cocaine trade in the Caribbean.",
+            "popularity": 0.2243,
+            "poster_path": "/uRvdRfsTmyH5T3GtaNwQxfKR3hb.jpg",
+            "first_air_date": "2024-10-06",
+            "softcore": false,
+            "name": "To Catch a Smuggler: Tropical Takedown",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5bkxQ4fXDMhfF8CAToNxmz0gC7O.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 216619,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Franchise",
+            "overview": "The crew of an unloved franchise movie fight for their place in a savage and unruly cinematic universe. The series shines a light on the secret chaos inside the world of superhero moviemaking, to ask the question — how exactly does the cinematic sausage get made? Because every f*ck-up has an origin story.",
+            "popularity": 4.4322,
+            "poster_path": "/kWitzLQnweAcYFyjzVblkoByQDO.jpg",
+            "first_air_date": "2024-10-06",
+            "softcore": false,
+            "name": "The Franchise",
+            "vote_average": 6.5,
+            "vote_count": 75
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/53LtIlwnBx8n71ve040Gf0mNCfY.jpg",
+            "genre_ids": [
+                99,
+                10759
+            ],
+            "id": 284211,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "First Flights with Kate Broug",
+            "overview": "Join pilot and journalist Kate Broug for a global adventure that brings to life the extraordinary individuals and audacious achievements that have defined the world of flight.",
+            "popularity": 0.3112,
+            "poster_path": "/disoDvp0rEXqGLbWdIh3TULExWj.jpg",
+            "first_air_date": "2024-10-05",
+            "softcore": false,
+            "name": "First Flights with Kate Broug",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 278397,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "My Generation",
+            "overview": "High-profile narrators Forest Whitaker, Ethan Hawke, Kristen Bell, Jenna Ortega and Azul Estrada guide viewers through generational histories via original interviews with those who witnessed major events firsthand.",
+            "popularity": 2.813,
+            "poster_path": "/A9KAFlzol3KF5aNRzKZRiwt4Xep.jpg",
+            "first_air_date": "2024-10-05",
+            "softcore": false,
+            "name": "My Generation",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d9imwJf4tcMDLVMANuJqHokWTNT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 273575,
+            "origin_country": [
+                "AT",
+                "DE",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Wild Vietnam",
+            "overview": "Travel from Vietnam's northern mountains to the tropical Mekong Delta in search of the last endemic species threatened by extinction.",
+            "popularity": 0.3441,
+            "poster_path": "/kVmrMd2ZBh9oKHGl1cfY9ruOfSR.jpg",
+            "first_air_date": "2024-10-05",
+            "softcore": false,
+            "name": "Wild Vietnam",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                35,
+                10765
+            ],
+            "id": 308952,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Journey to the Quest",
+            "overview": "Follow a group of misfit adventurers who come together after signing up for a quest posted in a tavern: Jackson the Rogue, Pepper the Bard, Mara the Barbarian, Rayne the Ranger and Elliot the Warlock!",
+            "popularity": 0.5699,
+            "poster_path": "/d2JaE3mM1hxyPvq765jdRUX2lss.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "Journey to the Quest",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cHQULW19ptDxf1JcPoz3fDQW9l7.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 272950,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Charlie Puth Show",
+            "overview": "Charlie Puth attempts to scale the zeitgeist by going beyond pop stardom to become a multi-hyphenate talent after being told it's no longer enough to just be a musician. Featuring artists, comedians, and icons from every area of the pop matrix, the famous faces that populate the show help Charlie to navigate his heightened reality, where his career neurosis and musical perfectionism often get in the way of peace and sanity, ultimately parodying the very zeitgeist he's trying to conquer.",
+            "popularity": 1.4563,
+            "poster_path": "/jPZPWBffuUpZtezvvB49vdT2clK.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "The Charlie Puth Show",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s730dUaBQc3jB9HVibULjaBluYe.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 272572,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Charlie Cooper's Myth Country",
+            "overview": "This Country's Charlie Cooper explores the gloriously bonkers world of British folklore. From crop circles to demon dogs, he's boldly going where no TV presenter has gone before.",
+            "popularity": 0.358,
+            "poster_path": "/st4hXN88x4LPKrcZo1WWyO8WznX.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "Charlie Cooper's Myth Country",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t2tTYgSVqZkJq5yH8e7h1IAQYj4.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 272390,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Scariest House in America",
+            "overview": "Retta takes viewers on a tour of eerie and terrifying homes across the United States, with one lucky homeowner receiving a $150,000 renovation from Alison Victoria.",
+            "popularity": 1.3408,
+            "poster_path": "/l61oSoGVyvsd7fqHWl7ZGhDOMBt.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "Scariest House in America",
+            "vote_average": 3.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ssxkNkxwvW6zNOijY6IIpg0SNZd.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 272337,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "FaceOff: Inside the NHL",
+            "overview": "This series gives unprecedented access to the National Hockey League's biggest teams and most compelling players, all at different stages of their careers, as they embark throughout the season on the ultimate pursuit of glory – winning the coveted Stanley Cup.",
+            "popularity": 0.4995,
+            "poster_path": "/vbhWzVQZZFfi1RHvsNaZL0vOaZC.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "FaceOff: Inside the NHL",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/scEOpPC2jGNqJzNhsnaYLHnDL87.jpg",
+            "genre_ids": [],
+            "id": 270544,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Tia Mowry: My Next Act",
+            "overview": "Tired of people distorting the narrative of her relationships and life, Tia Mowry is removing the filter like never before, while embarking on a fearless and fierce journey of self-discovery post-divorce. Tia was always part of a duo, first as a twin sister, then as a wife…now she’s on her own for the first time in her life.",
+            "popularity": 0.6168,
+            "poster_path": "/wbV22XtIquso4h4Hr2dasVK8ueh.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "Tia Mowry: My Next Act",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1wnyHlm8RXjCmp1CMF2BlfEBGIO.jpg",
+            "genre_ids": [
+                35,
+                10764
+            ],
+            "id": 270506,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Scare Tactics",
+            "overview": "Scary pranks, inspired by popular science-fiction and horror movies, are played on unsuspecting individuals and are captured on hidden cameras turning them into the main characters of their very own horror movies",
+            "popularity": 1.1548,
+            "poster_path": "/yCDKNBBmqAAdgOfDx8rNvCEHk9X.jpg",
+            "first_air_date": "2024-10-04",
+            "softcore": false,
+            "name": "Scare Tactics",
+            "vote_average": 3.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bKwYqjPolMhtbc0eMFbYoy0VNJy.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 261108,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Scrabble",
+            "overview": "Wordsmiths compete in challenging word games to score points and control a giant Scrabble board, displaying strategic skill and mastery of language.",
+            "popularity": 0.8009,
+            "poster_path": "/rPyOMo2sAgntdUdnRY4hnfvgMIa.jpg",
+            "first_air_date": "2024-10-03",
+            "softcore": false,
+            "name": "Scrabble",
+            "vote_average": 8.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sublgjkcTHyPz5o3yGLVbcEOz6Y.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 261107,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Trivial Pursuit",
+            "overview": "The beloved trivia game Trivial Pursuit is reimagined in a question-packed entertainment format. Gameplay takes place on a giant version of the iconic Trivial Pursuit game board, as contestants battle it out over a range of play-along question categories to win wedges and beat each other to the center. The victor then takes on a dramatic finale against the clock to claim the big money jackpot.",
+            "popularity": 1.3663,
+            "poster_path": "/vk2U7azARLXzKHzoJdwnYkojwZl.jpg",
+            "first_air_date": "2024-10-03",
+            "softcore": false,
+            "name": "Trivial Pursuit",
+            "vote_average": 4.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x0S6ocXyNichKOyE9gk8jS7X7kd.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 240903,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Aussie Shore",
+            "overview": "Follow the wild antics of a group of young and rowdy housemates as they work hard, and party even harder whilst navigating the highs and lows of living together 24/7 in the non-stop party town of Cairns.",
+            "popularity": 0.7144,
+            "poster_path": "/496cQp6MM6XAODnne7Zgk5KFsI1.jpg",
+            "first_air_date": "2024-10-03",
+            "softcore": false,
+            "name": "Aussie Shore",
+            "vote_average": 5.7,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

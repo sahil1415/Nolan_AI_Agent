@@ -1,0 +1,441 @@
+{
+    "page": 69,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/1Im1pO3zO0AIodTlqCB9aMxGgyt.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 250449,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Martin Scorsese Presents: The Saints",
+            "overview": "Explore the remarkable stories of eight men and women who risked everything to embody humanity's most noble and complex trait — faith.",
+            "popularity": 2.1729,
+            "poster_path": "/7Fvvaacm57Sb8VjNEQxByTWtfE1.jpg",
+            "first_air_date": "2024-11-17",
+            "softcore": false,
+            "name": "Martin Scorsese Presents: The Saints",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 157741,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Landman",
+            "overview": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics.",
+            "popularity": 38.3576,
+            "poster_path": "/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
+            "first_air_date": "2024-11-17",
+            "softcore": false,
+            "name": "Landman",
+            "vote_average": 8.021,
+            "vote_count": 482
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg",
+            "genre_ids": [
+                10765,
+                18,
+                10759
+            ],
+            "id": 90228,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dune: Prophecy",
+            "overview": "Ten thousand years before the ascension of Paul Atreides, sisters Valya and Tula Harkonnen establish the fabled sect and female order that would become known as the Bene Gesserit to control the future of humankind.",
+            "popularity": 13.7067,
+            "poster_path": "/oWVohNsxkxA3u92EzRo8fTuXIS0.jpg",
+            "first_air_date": "2024-11-17",
+            "softcore": false,
+            "name": "Dune: Prophecy",
+            "vote_average": 7.254,
+            "vote_count": 560
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kAM0dGWqiKtqTqaKrUDXXQmYyBA.jpg",
+            "genre_ids": [
+                99,
+                35
+            ],
+            "id": 276392,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Legends of Comedy with Lenny Henry",
+            "overview": "The award-winning comedian, actor and writer meets four of the country’s most iconic comedians to explore just how to make comedy gold. Each episode sees Lenny carve up the career and work of his funny guest, taking a deep dive to discover how they – and other comedy icons – made their mark.",
+            "popularity": 0.3664,
+            "poster_path": "/ndicx2NCJ0v3cc2Rtg8PMxGqFhj.jpg",
+            "first_air_date": "2024-11-16",
+            "softcore": false,
+            "name": "Legends of Comedy with Lenny Henry",
+            "vote_average": 4.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/GYAAyszjti7jF3qVy7sWGUypF2.jpg",
+            "genre_ids": [
+                9648,
+                80
+            ],
+            "id": 241548,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Moonflower Murders",
+            "overview": "Susan has left publishing and is living in Crete with her long-time boyfriend, Andreas. But her idyll is disturbed by the shadow of a murder committed at a British country hotel eight years ago. Alan Conway visited the hotel and wrote a novel based on what happened there. Cecily MacNeil, the young woman who helps run the hotel, read the book and believed the wrong man had been arrested. Now she has disappeared. Can Susan uncover the secret hidden in the book and find Cecily before it is too late?",
+            "popularity": 3.5706,
+            "poster_path": "/9Nvf4U5dba5Un1RlYemhD2sxZBN.jpg",
+            "first_air_date": "2024-11-16",
+            "softcore": false,
+            "name": "Moonflower Murders",
+            "vote_average": 7.4,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pQEfxI3piDOELesJ0vDXq7DiKov.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 276562,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Paithani",
+            "overview": "Godavari, an artisan, is globally famous for her handmade Paithani sarees. When she decides to retire, her daughter sets out to get her the gift of a lifetime - the last Paithani she wove.",
+            "popularity": 0.4157,
+            "poster_path": "/tMqLRF5agDlICW1ydfm1m3jQRfz.jpg",
+            "first_air_date": "2024-11-15",
+            "softcore": false,
+            "name": "Paithani",
+            "vote_average": 4.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2zGj0sEeeFmpg8W3XWEmSn5smKn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 275689,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Prince William: We Can End Homelessness",
+            "overview": "With unique access to Prince William, this series captures rare behind-the-scenes footage of him at work as he confronts the scale of the homelessness crisis with an ambitious plan.",
+            "popularity": 0.2692,
+            "poster_path": "/fSxMu2YhYl2V40isFcRVSgyx1yT.jpg",
+            "first_air_date": "2024-11-15",
+            "softcore": false,
+            "name": "Prince William: We Can End Homelessness",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wx4V7CcCKap3O74BzqCs2weL8SK.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 275223,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Last Woodsmen",
+            "overview": "In the Pacific Northwest, Jared Douglas and his logging crew risk life and limb to harvest the planet’s remote and valuable trees, but getting these giants from the forest to market is deadly.",
+            "popularity": 0.9271,
+            "poster_path": "/baEQlmk1IcpSTtDLIEa6XAAfNTI.jpg",
+            "first_air_date": "2024-11-15",
+            "softcore": false,
+            "name": "The Last Woodsmen",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tRiE07p2RbK88Fua4Zx6WOkaxRm.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 258427,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Freedom at Midnight",
+            "overview": "Freedom at Midnight is the electrifying story of India's struggle for independence. Based on the bestselling book of the same name, it recounts the partition of India and Pakistan, and the religious and socio-political dynamics of the era.",
+            "popularity": 0.9461,
+            "poster_path": "/gCId3CjVHGePMYtu1pYzhZDXtEc.jpg",
+            "first_air_date": "2024-11-15",
+            "softcore": false,
+            "name": "Freedom at Midnight",
+            "vote_average": 8.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5Srx9kUx439wPTsw8a5n8uRMlbb.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 256201,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Creep Tapes",
+            "overview": "A secluded serial killer lures videographers into his world with the promise of a paid job documenting his life. Unfortunately, as the tape rolls, the killer's questionable intentions surface with his increasingly odd behavior and the victims will learn they may have made a deadly mistake.",
+            "popularity": 2.5791,
+            "poster_path": "/nh4vd3KIVt2PTavs5Nj1gurnMjs.jpg",
+            "first_air_date": "2024-11-15",
+            "softcore": false,
+            "name": "The Creep Tapes",
+            "vote_average": 6.4,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/38JfHH9Ev67KUr5xc5oXBt2BBwb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 234647,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "It's All Country",
+            "overview": "Behind every country song is an untold story. Country music super star Luke Bryan explores the hidden depths of Nashville in search of those stories. The series features never-before-seen performances by some of the biggest stars of country music as Luke uncovers the secrets, the hidden inspirations and the personal moments that shaped the music you love.",
+            "popularity": 0.9685,
+            "poster_path": "/6rAjBgDjTLz1tZU54DtSiE7icEo.jpg",
+            "first_air_date": "2024-11-15",
+            "softcore": false,
+            "name": "It's All Country",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                99
+            ],
+            "id": 304609,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Toffee Volk",
+            "overview": "A series of TikTok videos on a cat named \"Toffee Volk\"",
+            "popularity": 0.1567,
+            "poster_path": null,
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "Toffee Volk",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3d2PnAKfXcX5WJB7tkeJ7l9SOqk.jpg",
+            "genre_ids": [
+                35,
+                18,
+                10751
+            ],
+            "id": 276115,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Magic of Shiri",
+            "overview": "In 1996 Delhi, globalization shuts down Shiri's family business and due to insurmountable pressure, her husband leaves home. Left alone and penniless with her kids, she flouts all social norms to become a stage performing magician. In an era when everyone believed that women can’t stand on their own, she did.",
+            "popularity": 1.7146,
+            "poster_path": "/7iRFzZw0aJlMZGBsxlZBgAMqMcM.jpg",
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "The Magic of Shiri",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xmItkW5c9lemHdPMO51hZYRQ7pP.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 257726,
+            "origin_country": [
+                "CA",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Carl the Collector",
+            "overview": "CARL THE COLLECTOR follows the everyday adventures of Carl, a warm-hearted autistic raccoon who enjoys collecting things and loves his friends and family in Fuzzytown.",
+            "popularity": 1.2477,
+            "poster_path": "/7t62Tdo0P5AeXmVmE9VjfJOxf9j.jpg",
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "Carl the Collector",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 254514,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Harry Potter: Wizards of Baking",
+            "overview": "Pairs of professional bakers compete to create spellbinding edible showpieces on the actual sets where the Harry Potter films were made.",
+            "popularity": 2.7937,
+            "poster_path": "/yHBttKi9pU9A1FdAKL1CMACBzIp.jpg",
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "Harry Potter: Wizards of Baking",
+            "vote_average": 7.81,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gbeldCIJck5L0oyRkyFxHH9xAaG.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 245256,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Say Nothing",
+            "overview": "Through the eyes of various Irish Republican Army (IRA) members, explore the extremes some people will go to in the name of their beliefs, the way a deeply divided society can suddenly tip over into armed conflict, the long shadow of radical violence for both victims and perpetrators, and the emotional and psychological costs of a code of silence.",
+            "popularity": 4.8849,
+            "poster_path": "/bAF3gTGuFNDdzGUIAnDqi5nbFf3.jpg",
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "Say Nothing",
+            "vote_average": 7.439,
+            "vote_count": 98
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/depGpb9zaWhO1ikrdLx6TuesBR6.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 227311,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Holidazed",
+            "overview": "A neighborhood of families explore what it means to celebrate both the chaos and the joy of the holiday season.",
+            "popularity": 2.073,
+            "poster_path": "/tAMKR1rWykwqJOjzSXEKMDD3yq3.jpg",
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "Holidazed",
+            "vote_average": 7.4,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
+            "genre_ids": [
+                80,
+                18,
+                9648
+            ],
+            "id": 213306,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cross",
+            "overview": "Alex Cross is a brilliant but flawed homicide detective and full of contradictions. A doting father and family man, Cross is single-minded to the point of obsession when he hunts killers. He is desperate for love, but his wife’s murder has left him too damaged to receive it.",
+            "popularity": 13.991,
+            "poster_path": "/6hhKdavCEZi8d584ZtIrQIrBvZI.jpg",
+            "first_air_date": "2024-11-14",
+            "softcore": false,
+            "name": "Cross",
+            "vote_average": 6.993,
+            "vote_count": 275
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yYlXc9k9zKyXfz9Pr9gtseeQA3S.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 275937,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Call Me Ted",
+            "overview": "The life and legacy of Ted Turner is told in his own words in this six-part documentary series.",
+            "popularity": 0.7192,
+            "poster_path": "/f5c0BaMTc7MRmnfRcthILFRCxQY.jpg",
+            "first_air_date": "2024-11-13",
+            "softcore": false,
+            "name": "Call Me Ted",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/he52SueYc5WQA0Aenl83LpTLmKx.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 252551,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Stanford Prison Experiment: Unlocking the Truth",
+            "overview": "An unprecedented look at the Stanford Prison Experiment, one of history's most infamous psychology studies, through the firsthand accounts of the original \"guards\" and \"prisoners,\" many of whom are speaking on camera for the very first time.",
+            "popularity": 0.4565,
+            "poster_path": "/h9b0FeHRrtQnGsmhzrOBRqL5wam.jpg",
+            "first_air_date": "2024-11-13",
+            "softcore": false,
+            "name": "The Stanford Prison Experiment: Unlocking the Truth",
+            "vote_average": 7.0,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

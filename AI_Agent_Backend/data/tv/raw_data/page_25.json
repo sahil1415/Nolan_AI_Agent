@@ -1,0 +1,446 @@
+{
+    "page": 25,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/1ELIdCCzB1afeO0KQh2lvUaOxjd.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 250988,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "House of Guinness",
+            "overview": "Dublin, 1868. The Guinness family patriarch is dead, and his four children — each with dark secrets to hide — hold the brewery's fate in their hands.",
+            "popularity": 5.9465,
+            "poster_path": "/cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg",
+            "first_air_date": "2025-09-25",
+            "softcore": false,
+            "name": "House of Guinness",
+            "vote_average": 7.532,
+            "vote_count": 125
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8VmexQZsQrfdyFyLMgu7ycuXD1Z.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 302193,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fatal Engineering",
+            "overview": "Fatal Engineering meticulously dissects high-profile accidents, uncovering the human errors, design flaws, and unforeseen circumstances that led to devastating outcomes.",
+            "popularity": 0.3432,
+            "poster_path": "/wtmBXS0ycxVsFEDl7sC9q5BwRPR.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "Fatal Engineering",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3LVmJe7GPBjqOjGqANTZjdau7Jr.jpg",
+            "genre_ids": [],
+            "id": 301477,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Chhoto Byomkesh",
+            "overview": "Chhoto Byomkesh, a sharp and mischievous truth-seeker, uncovers the secrets everyone else overlooks. With his best friend Ajit close by, he dives into playful mysteries full of surprises and clever twists. Every adventure becomes a fun-filled journey of curiosity and discovery.",
+            "popularity": 0.1981,
+            "poster_path": "/vHS7XHoyR153UfhJeEjZl8Q39v.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "Chhoto Byomkesh",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y4VazXT4ZqhDmmaRFS87ddPw19H.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 287167,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Hack",
+            "overview": "Set between 2002 and 2012, the drama deftly interweaves two real life stories, the uncovering of phone hacking at the News of the World, and running parallel, the investigation into the unsolved murder of private investigator Daniel Morgan.",
+            "popularity": 6.2797,
+            "poster_path": "/eucYkxvmlIVQlkFLYtxRkEotxfZ.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "The Hack",
+            "vote_average": 6.571,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fhwjc61kvd6NoxTbPeqPOZp7xnO.jpg",
+            "genre_ids": [
+                35,
+                10764
+            ],
+            "id": 279990,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Romesh: Can't Knock the Hustle",
+            "overview": "Featuring exclusive material from his latest tour, Romesh is on a hilarious eye-opening mission across the world, to explore the different cultures and approaches to getting that work-life balance to a tee.\n\nFollow Romesh as he travels to India, USA, South Korea and Canada interrogating, unravelling and debunking his own material, in a global exploration of our hustle-obsessed modern existence.",
+            "popularity": 0.3883,
+            "poster_path": "/vAmPPUeYvkm8ni6OvlKumhXh4Oe.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "Romesh: Can't Knock the Hustle",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xmFV4Rc10kFTInBUsYVjyendz1s.jpg",
+            "genre_ids": [
+                10759,
+                18
+            ],
+            "id": 247662,
+            "origin_country": [
+                "IT",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Hotel Costiera",
+            "overview": "Shortly after Daniel, or DD as everybody knows him, starts working at the hotel, one of the owner’s daughters disappears. He must do whatever it takes to find her and bring her home while still solving the ever-changing problems of the exclusive hotel guests.",
+            "popularity": 2.9468,
+            "poster_path": "/biWik6unl9bLfpJVCNvjso2GhAE.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "Hotel Costiera",
+            "vote_average": 6.956,
+            "vote_count": 34
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bqkDYOXQGEdrB4OWGlkoYi0QdT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 233264,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Sneaker Wars: Adidas V. Puma",
+            "overview": "Through unprecedented access to both companies, uncover the tale of two feuding brothers, Adi and Rudi Dassler, whose multi-decade rivalry and competition helped shape the modern sportswear industry.",
+            "popularity": 1.5884,
+            "poster_path": "/h7GOoIGNKdPsQUDI951Zwv5PfR.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "Sneaker Wars: Adidas V. Puma",
+            "vote_average": 7.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
+            "genre_ids": [
+                10765,
+                16,
+                10759
+            ],
+            "id": 138505,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Marvel Zombies",
+            "overview": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
+            "popularity": 12.4091,
+            "poster_path": "/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+            "first_air_date": "2025-09-24",
+            "softcore": false,
+            "name": "Marvel Zombies",
+            "vote_average": 7.2,
+            "vote_count": 332
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                80
+            ],
+            "id": 301092,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bully Hunter",
+            "overview": "The internet can be a dark place, where evil lurks in the shadows, and abusers act with impunity; a team of virtual vigilantes, led by James McGibney, are taking back the initiative, helping the helpless, and making the web a safer place.",
+            "popularity": 0.2394,
+            "poster_path": null,
+            "first_air_date": "2025-09-23",
+            "softcore": false,
+            "name": "Bully Hunter",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/TMfV5xdAEZhzGN9MYXYomuhePz.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 273247,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Lowdown",
+            "overview": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
+            "popularity": 5.1955,
+            "poster_path": "/aPd3Zn6c3iAMwhr79TPTtb6ovzF.jpg",
+            "first_air_date": "2025-09-23",
+            "softcore": false,
+            "name": "The Lowdown",
+            "vote_average": 6.773,
+            "vote_count": 56
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gOLug9gbvGUmuVZ0Jz6S2A1kdYn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 301292,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ancient Autopsy",
+            "overview": "Professor Suzannah Lipscomb deep dives into some of the greatest death mysteries of the ancient world, as she turns forensic detective and re-examines the final moments of four of ancient history's most iconic figures. Blending science, history, and compelling detective work, Suzannah is joined by world-renowned forensic pathologist, Dr Richard Shepherd, who deploys cutting-edge digital autopsy technology to reveal trauma, disease, and possible foul play.",
+            "popularity": 0.4029,
+            "poster_path": "/uxVxtUvARABkBjZFPXD1Aj6P47x.jpg",
+            "first_air_date": "2025-09-22",
+            "softcore": false,
+            "name": "Ancient Autopsy",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7aaxAZBNDLsXD35fgFxCztrTKVa.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 300417,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Into the Void: Life, Death and Heavy Metal",
+            "overview": "Explore the epic struggles and the cultural impacts made by Heavy Metal's most compelling artists. Their intensely personal stories about finding success offer an intoxicating combo of volume and distortion delivered via pulsating tales of murder, addiction, rebellion and redemption.",
+            "popularity": 1.1148,
+            "poster_path": "/kCy8anrdjQHjdveW9M9bf7qRx57.jpg",
+            "first_air_date": "2025-09-22",
+            "softcore": false,
+            "name": "Into the Void: Life, Death and Heavy Metal",
+            "vote_average": 9.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n9wt1JFAFEE94nm7xSaFh5CSvZ5.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 299675,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Inside: USA",
+            "overview": "Content creators scheme, sabotage and spend in wild challenges to win up to $1M in the first US series from British YouTube collective the Sidemen.",
+            "popularity": 1.4023,
+            "poster_path": "/757sSeqtdKCPO48WvARUOEKFTqc.jpg",
+            "first_air_date": "2025-09-21",
+            "softcore": false,
+            "name": "Inside: USA",
+            "vote_average": 4.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 298469,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "99 to Beat",
+            "overview": "100 players compete in unique, funny games. Last-place finishers get eliminated each round. Don't finish last to stay in. Last contestant standing wins $1,000,000.",
+            "popularity": 0.9517,
+            "poster_path": "/4PmwlsYlGQLszZHt07L1ZGOpuOC.jpg",
+            "first_air_date": "2025-09-21",
+            "softcore": false,
+            "name": "99 to Beat",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                10765
+            ],
+            "id": 319691,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Knights of Guinevere",
+            "overview": "Knights of Guinevere is a psychological thriller set in the far future that welcomes you to a planet-wide amusement park in the clouds!... And the shadows beneath it, where a broken Princess Android might be two dreamers’ tickets to better lives, or the end of them.",
+            "popularity": 0.5824,
+            "poster_path": "/gVEIyjKrWpF1k3VWFf2dF02VN9m.jpg",
+            "first_air_date": "2025-09-19",
+            "softcore": false,
+            "name": "Knights of Guinevere",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gxinl8PgGO0wNGJwuvJRnhwe8xI.jpg",
+            "genre_ids": [
+                10765,
+                80,
+                10759,
+                9648
+            ],
+            "id": 310854,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Takeover",
+            "overview": "A depressed tech-repairman in a dangerous dystopian city is thrust into conspiracy after witnessing a murder committed by a powerful company. He is forced to create a team of friends and allies to aim to expose the sinister company's corruption and dark secrets.",
+            "popularity": 0.3472,
+            "poster_path": "/nOX3gjyZmyqLiR4KYEuRV25g57k.jpg",
+            "first_air_date": "2025-09-19",
+            "softcore": false,
+            "name": "Takeover",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                10759,
+                10765,
+                10768
+            ],
+            "id": 305215,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sigmar's Toll",
+            "overview": "“You fell, with glory, at the great battle of the Athelwyrd, as hope again took root within the Emerald Realm.” As Embergard reels in the wake of the Skaven’s incursion, Knight-Questor Leodus is guided by Sigmar's vision to counter the assault.",
+            "popularity": 0.6627,
+            "poster_path": "/oq7V1757aExRXdNFH2z6S1v025B.jpg",
+            "first_air_date": "2025-09-19",
+            "softcore": false,
+            "name": "Sigmar's Toll",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gl5cdEsTrVqZOKcIAO9FKfyIFPM.jpg",
+            "genre_ids": [
+                10765,
+                35,
+                10759,
+                16,
+                10751
+            ],
+            "id": 289411,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past",
+            "overview": "A new threat rises in the galaxy, and Sig Greebling and Darth Dev must combine their powers of Force Building and Sith Breaking to stop it. Alongside Jedi Bob, Yesi Scala and Servo, they will journey into the deepest corners of Lego Star Wars lore, uncovering pieces of all the galaxies that have come before.",
+            "popularity": 2.9123,
+            "poster_path": "/ld6K4sIuTAlgAsIPYwW2yAvSz2m.jpg",
+            "first_air_date": "2025-09-19",
+            "softcore": false,
+            "name": "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past",
+            "vote_average": 6.4,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qQ4tWKwP5wPRyZGxXkiSkKYqzgm.jpg",
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 255752,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Haunted Hotel",
+            "overview": "After inheriting a hotel from her late brother, a single mom moves in with his good-natured ghost — and high-maintenance guests who will never check out.",
+            "popularity": 5.0339,
+            "poster_path": "/4arTlVw8oceZDOhGv9GFrgGztUq.jpg",
+            "first_air_date": "2025-09-19",
+            "softcore": false,
+            "name": "Haunted Hotel",
+            "vote_average": 7.955,
+            "vote_count": 77
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/efbDkbMBPcHAfnsvJ9SXCdHgMBw.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 249039,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Black Rabbit",
+            "overview": "A rising-star restaurateur is forced into New York's criminal underworld when his chaotic brother returns to town with loan sharks on his trail.",
+            "popularity": 7.4149,
+            "poster_path": "/4e9CraVtGY00jLP2YGwsuEtaIjR.jpg",
+            "first_air_date": "2025-09-18",
+            "softcore": false,
+            "name": "Black Rabbit",
+            "vote_average": 6.983,
+            "vote_count": 178
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

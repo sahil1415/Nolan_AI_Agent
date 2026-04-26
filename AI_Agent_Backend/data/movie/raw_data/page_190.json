@@ -1,0 +1,403 @@
+{
+    "page": 190,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                12,
+                35,
+                18,
+                53
+            ],
+            "id": 1458840,
+            "title": "The Imagitech Experience",
+            "original_language": "en",
+            "original_title": "The Imagitech Experience",
+            "overview": "",
+            "popularity": 0.051,
+            "poster_path": null,
+            "release_date": "2025-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kyFiqtCgDfswM2CyKvuvS0gjzFJ.jpg",
+            "genre_ids": [
+                36,
+                18
+            ],
+            "id": 1371995,
+            "title": "The American Miracle",
+            "original_language": "en",
+            "original_title": "The American Miracle",
+            "overview": "Journeys through some of the most significant events in America's rise to power, reliving the improbabilities that demonstrate what the Founders always believed: that events unfolded according to a master plan.",
+            "popularity": 0.4927,
+            "poster_path": "/x5hmP2EDKFV4ogP9VP5Sa5T2cal.jpg",
+            "release_date": "2025-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1309525,
+            "title": "The Tecmo Bowl",
+            "original_language": "en",
+            "original_title": "The Tecmo Bowl",
+            "overview": "The Tecmo Bowl Documentary is a deep dive into the world of the classic NES video game TECMO BOWL and how it has changed the lives of both the elite players who love it and the NFL players themselves as they prepare to compete for the world title in April 2022.",
+            "popularity": 0.0839,
+            "poster_path": "/91b6OiXrsaT9APP84K9GHArPd0o.jpg",
+            "release_date": "2025-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uzZ7LUx4Bb3nZXjvBx5PiqTE7rk.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1301306,
+            "title": "A Woman Scorned",
+            "original_language": "en",
+            "original_title": "A Woman Scorned",
+            "overview": "Jas and her sister Laura are interrupted on their family weekend break in the country side by a group of local men intent on terrorising them. When Laura is attacked and killed by the group, Jas discovers her lifeless body back at the cabin they've hired. She is instilled with grief, rage and fury and intent on hunting down and taking out the gang by whatever means necessary as justice for her sister's murder.",
+            "popularity": 1.7041,
+            "poster_path": "/dlOSBiNULMPzKIze84LDjvEN9z1.jpg",
+            "release_date": "2025-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m9k4N5KKGzSyJRyzvYfF0FUmyv8.jpg",
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1229910,
+            "title": "Kryptic",
+            "original_language": "en",
+            "original_title": "Kryptic",
+            "overview": "A woman’s search for a missing cryptzoologist leads to her own riveting cosmic quest for identity.",
+            "popularity": 3.0626,
+            "poster_path": "/tO4PLOx2Ey9PZunmwEAsGhc4Ah0.jpg",
+            "release_date": "2025-06-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ejFyaTyPWhTr2XPMyCpweiSqQhu.jpg",
+            "genre_ids": [
+                53,
+                9648
+            ],
+            "id": 1636603,
+            "title": "Daggers Inn",
+            "original_language": "en",
+            "original_title": "Daggers Inn",
+            "overview": "When an enigmatic young woman arrives in a remote English village the locals are both intrigued and wary, their suspicions growing as she begins delving into their darkest secrets.",
+            "popularity": 0.0338,
+            "poster_path": "/xBYEs54ggmYwodBw4AaYYzSWQL9.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dmM708m5zVcXgOXajdzQ2SQVRWk.jpg",
+            "genre_ids": [
+                53,
+                28
+            ],
+            "id": 1534270,
+            "title": "A Man Is Dead",
+            "original_language": "en",
+            "original_title": "A Man Is Dead",
+            "overview": "Pushed to the edge, a reclusive man takes vengeance on those that wronged him.",
+            "popularity": 0.1268,
+            "poster_path": "/o5riaP8zEzAiaWmGR5BGgneW4Zs.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ecg4WrFsQCfhJyQWE1geK3N7Qkz.jpg",
+            "genre_ids": [
+                16,
+                14
+            ],
+            "id": 1532960,
+            "title": "Double or Nothing",
+            "original_language": "en",
+            "original_title": "Double or Nothing",
+            "overview": "A statement about our wonderfully greedy world. Inspired by an anecdote from the booming Tokyo of the 80s, the film tells the glamorous story of the vicious property shark Akio Kashiwagi. His passion is illegal gambling in the underworld. An American is on his trail, but Akio's greatest enemy is his own insatiable greed.",
+            "popularity": 0.0286,
+            "poster_path": "/z3lkuQU6NAGeqwJ0U3P4P8aCPM9.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vSyzxo9HptAL1cN9RYr4xEeYbLX.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1523117,
+            "title": "When Alan Yentob Met Jenny Saville",
+            "original_language": "en",
+            "original_title": "When Alan Yentob Met Jenny Saville",
+            "overview": "As a part of a tribute night to broadcaster and television executive Alan Yentob, he interviews leading British artist Jenny Saville. One of the most successful figurative painters working today, she came to prominence as part of the YBA movement in the late 1980s and early 1990s. She has been reluctant to discuss her work for many years on television, until now. Alan Yentob was working with her on a film for Imagine and caught up with her in Vienna on the eve of two major 2025 exhibitions she is mounting. This was the last interview Alan Yentob conducted in a career spanning six decades at the BBC, bringing many of the world’s leading artists and creatives to the screen. Alan also persuaded Jenny to allow cameras into her painting studio for the first time in almost three decades.",
+            "popularity": 0.0929,
+            "poster_path": "/z6zUzDfoDnypWCqLKJZHdM8rF6n.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1511297,
+            "title": "YOU'RE MY MATE.",
+            "original_language": "en",
+            "original_title": "YOU'RE MY MATE.",
+            "overview": "After destroying his best friend’s rehearsal dinner, a man in shambles races to gain control of his life in time for the wedding.",
+            "popularity": 0.0239,
+            "poster_path": "/6poqqDKclfF4sDokLdHqGCWhQBZ.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iGRqMvaNgw1m2BInmBHCKnFu4Sr.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1510565,
+            "title": "Ice of Infinity",
+            "original_language": "en",
+            "original_title": "Ice of Infinity",
+            "overview": "On the verge of despair, she is ready to leave everything, but at the last moment she returns - and it changes everything.",
+            "popularity": 0.0882,
+            "poster_path": "/y7SiyWdbdY0n6KzAsGLmRthpYXX.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3R7JsztxgHJ7d27YCr2jEGNWikp.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 1495471,
+            "title": "The Orkney Assassin: Murder in the Isles",
+            "original_language": "en",
+            "original_title": "The Orkney Assassin: Murder in the Isles",
+            "overview": "In 1994, a masked man shot a waiter in the only Indian restaurant in the Orkney Islands. The murder remained unsolved for years, until new evidence emerged. Delve into one of Scotland's most controversial cases, now with powerful new testimony.",
+            "popularity": 0.1264,
+            "poster_path": "/uMwM8UizEYZX4Vl6TyUFdrEwrad.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/646mUzAU6fCVH3DPdD2B78dOXx.jpg",
+            "genre_ids": [],
+            "id": 1495380,
+            "title": "Morning at Keurners",
+            "original_language": "en",
+            "original_title": "Morning at Keurners",
+            "overview": "A Civil War veteran's lingering trauma begins to unravel his perception of reality.",
+            "popularity": 0.0071,
+            "poster_path": "/BozkRwMEjdoNcDhEYrWSxyeMtQ.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6QcdLHCbebX09Fj3JybkZpadwhc.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1495045,
+            "title": "The Experimentalist",
+            "original_language": "en",
+            "original_title": "The Experimentalist",
+            "overview": "When a man gets fired from his job for not doing his work, he goes crazy and performs an experiment on a person and a bear turning them into one. The man-bear plots revenge against the experimentalist for making him be such a monster and plots revenge.\r Full movie to be found on YouTube",
+            "popularity": 0.0261,
+            "poster_path": "/pUhyT1H4UHK3mUFgHlYfIEmiAQ6.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c7iAc9WzWetT1bAqFJP6GAlJVol.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1495039,
+            "title": "the wheel killer",
+            "original_language": "en",
+            "original_title": "the wheel killer",
+            "overview": "While a civilian is spending time at the skate park, a sinister man in a wheelchair attempts to murder him.",
+            "popularity": 0.0218,
+            "poster_path": "/nkOOjCNcbzZd33lVbaFf6RPM9bW.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iawA11B3pfz1XWtHb6PMazzoUlZ.jpg",
+            "genre_ids": [
+                878,
+                28
+            ],
+            "id": 1494552,
+            "title": "Tomato Soup",
+            "original_language": "en",
+            "original_title": "Tomato Soup",
+            "overview": "A man travels through a post-apocalyptic world, facing various challenges throughout his journey.",
+            "popularity": 0.051,
+            "poster_path": "/7uG3RY8aCmsCvMb4yOl5HkPaiYb.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6s3YkpaJn8GEFY0a7W4g85VwPPI.jpg",
+            "genre_ids": [
+                53,
+                10770
+            ],
+            "id": 1492976,
+            "title": "Seduced by His Lies",
+            "original_language": "en",
+            "original_title": "Seduced by His Lies",
+            "overview": "Returning from an extended work trip overseas, Terri arrives home to find a mysterious yet captivating stranger Marcus, living in her recently purchased town home. Both believing they’ve fallen victim to a real estate scam, the duo team up to expose the criminals. Their passionate pursuit for justice sparks a scorching attraction, blurring the lines between desire and danger. As they plunge deeper into the treacherous underworld of the scam, their shared mission evolves into a seductive dance, where the boundaries between vengeance and passion become dangerously entangled. Unbeknownst to her, their relentless investigation exposes a labyrinth of chilling lies that transcends her darkest nightmares. With every twist and turn, suspicion falls on everyone from the conniving realtor to the deceitful lawyer.",
+            "popularity": 0.3096,
+            "poster_path": "/xPsOBqPeybLt40qX4mkGOoFNA34.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1483496,
+            "title": "1963",
+            "original_language": "en",
+            "original_title": "1963",
+            "overview": "During the height of Soviet fear in the United States, JFK calls a secret meeting with famous icons believing that one of them is a spy.",
+            "popularity": 0.0662,
+            "poster_path": "/6fbFSXsWgFaO5PmTycXf93VM91P.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yhxMGgcYZ6nkeUnvsUgrSxd3pmv.jpg",
+            "genre_ids": [
+                12,
+                878,
+                16,
+                35,
+                10751
+            ],
+            "id": 1480042,
+            "title": "Cardboard",
+            "original_language": "en",
+            "original_title": "Cardboard",
+            "overview": "When an overwhelmed, single dad pig moves his piglets into a rundown trailer park, he fears he’s failed his family. But soon his kids create a wildly imaginative game from a simple cardboard box, and Dad has a choice: dwell on the past or join them on their intergalactic adventure.",
+            "popularity": 0.6684,
+            "poster_path": "/sjFqxzYP0fcwgzBs2bvxe37CW5B.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1474411,
+            "title": "Rise",
+            "original_language": "en",
+            "original_title": "Rise",
+            "overview": "A charismatic young boy who lives on a rubbish dump in Zimbabwe must convince a reclusive boxing coach to teach him to fight in order to find safety and strength in a world that has left him behind.",
+            "popularity": 0.1557,
+            "poster_path": "/46Le3eBdszdQSm542c1C9gAj5eK.jpg",
+            "release_date": "2025-06-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,439 @@
+{
+    "page": 98,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/5sn6LBbtWicbA15ilZAoL4suBCg.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 254659,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Royal Rules of Ohio",
+            "overview": "The Agyekum sisters, who enjoy an opulent lifestyle as the children of royalty from two of Ghana's richest and most influential kingdoms, experience their 20s in Columbus, Ohio.",
+            "popularity": 0.2601,
+            "poster_path": "/AuXEjXhHBGdm9bt3Ly68SsGGbBJ.jpg",
+            "first_air_date": "2024-05-15",
+            "softcore": false,
+            "name": "Royal Rules of Ohio",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tzh3FLRfCUiFVWg32OVxz6G8BAT.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 254654,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "United Gangs of America",
+            "overview": "Current and former gang members reveal the innermost workings of some of the most dangerous gangs across the US.",
+            "popularity": 0.3276,
+            "poster_path": "/gn68EORwe1pFzGD0y6X7wjA9yS4.jpg",
+            "first_air_date": "2024-05-15",
+            "softcore": false,
+            "name": "United Gangs of America",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rWwscaC5POixzoygxcAB3gSBLvI.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 253249,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ashley Madison: Sex, Lies & Scandal",
+            "overview": "When a dating site for people seeking adulterous affairs is hacked, millions of users' intimate data is exposed, wrecking marriages and destroying lives.",
+            "popularity": 3.83,
+            "poster_path": "/f4MOko7qeZ9Qxa4tDz3zYPIklQY.jpg",
+            "first_air_date": "2024-05-15",
+            "softcore": false,
+            "name": "Ashley Madison: Sex, Lies & Scandal",
+            "vote_average": 6.744,
+            "vote_count": 80
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uWpuxrpf9MldyCJnI7sU4cud9Bw.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 246188,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "In the Kitchen with Harry Hamlin",
+            "overview": "Shot in Hamlin's home kitchen, this series puts Hamlin’s passion for cooking and Renee Guilbault's expertise on full display as they share favorite recipes, practical kitchen tips and secrets for a successful dinner party that exudes casual elegance, welcoming new guests into the Hamlin kitchen each week.",
+            "popularity": 1.5924,
+            "poster_path": "/lynPMEEo6KI0yhWdBFLd7nQ8DJC.jpg",
+            "first_air_date": "2024-05-15",
+            "softcore": false,
+            "name": "In the Kitchen with Harry Hamlin",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nlXdC1S7mo0VDLQBtM4nNQwWUNY.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 277383,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Tucker Carlson Show",
+            "overview": "The most interesting people in the world join Tucker in his home.",
+            "popularity": 2.8583,
+            "poster_path": "/i04ChFv2b5c1UUkuv5Kr6KUSHsF.jpg",
+            "first_air_date": "2024-05-14",
+            "softcore": false,
+            "name": "The Tucker Carlson Show",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ySAgQIpfoiW3dwjekKELGVTvIds.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 254443,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Billy Corgan's Adventures in Carnyland",
+            "overview": "Billy juggles his music career with The Smashing Pumpkins, reviving his wrestling promotion National Wrestling Alliance, family life with his fiancée Chloe Mendel and their two kids, in a multitasking whirlwind that tests his limits.",
+            "popularity": 0.379,
+            "poster_path": "/wkkwCtlZcRxhSbQx2fegkfrHzIW.jpg",
+            "first_air_date": "2024-05-14",
+            "softcore": false,
+            "name": "Billy Corgan's Adventures in Carnyland",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wCcPtQ7989tBcaRlvlo3OcJq90s.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 253259,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Pillowcase Murders",
+            "overview": "When dozens of women enjoying their golden years unexpectedly died at Senior Living Communities across the Dallas area, authorities classified the deaths as natural causes. No one suspected that a cold-blooded, serial killer, posing as a maintenance man, was targeting one of the most vulnerable populations: elderly women.",
+            "popularity": 0.4044,
+            "poster_path": "/zmDpUn5HQ759Ax5qPB8JoZIKPpu.jpg",
+            "first_air_date": "2024-05-14",
+            "softcore": false,
+            "name": "Pillowcase Murders",
+            "vote_average": 5.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1AtOUvFN0ZbGa2FC2ADHo7FjszB.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 241272,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Gathering",
+            "overview": "A violent attack on a teenager at an illegal beach rave sends shockwaves of suspicion through a Merseyside community. As secrets and lies are laid bare, will the truth emerge?",
+            "popularity": 1.6539,
+            "poster_path": "/yUBZVZnb1NaxofyOKgApMQHMjfy.jpg",
+            "first_air_date": "2024-05-14",
+            "softcore": false,
+            "name": "The Gathering",
+            "vote_average": 6.917,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10759
+            ],
+            "id": 254336,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fortnite: Taco Bowl LVIII Tournament",
+            "overview": "Fortnite Taco Bowl is a 1V1 arena boxfight tournament that determines the most quick thinking players in all of Fortnite. Prepare your taste buds and fill up on ammo for a culinary adventure of epic proportions. In this rapid fire 1v1 boxfight you'll need to enter a fancy taco restaurant and eliminate the opposing player as fast as possible before they get to you first.",
+            "popularity": 0.0322,
+            "poster_path": "/kq8PXi5E5zBmKQee1v7Lm0MxCdB.jpg",
+            "first_air_date": "2024-05-13",
+            "softcore": false,
+            "name": "Fortnite: Taco Bowl LVIII Tournament",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jeR95WnIUrnM0zkT44DSz8wrCHD.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 253392,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Fortune Hotel",
+            "overview": "Ten pairs of contestants arrive at a Caribbean resort filled with glamour, opulence and deception. Each room has an identical briefcase. Inside one contains £250,000 cash, another contains the dreaded Early Checkout Card, and the rest are empty. Tension builds as each pair must try to uncover who has which case by playing compelling challenges, and as the “Whogotit” mystery ramps up, the couple with the cash must keep their case for eight days to win.",
+            "popularity": 0.9817,
+            "poster_path": "/7rq9I3T0GZXvy0LfN1Ia9yYh3Pr.jpg",
+            "first_air_date": "2024-05-13",
+            "softcore": false,
+            "name": "The Fortune Hotel",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uukY7vGDRPVO5u201BW5rXFH4gy.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 254006,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sins of the South",
+            "overview": "The American South is known for its beauty and culture. However, its dark side – the greed, the lust, the wrath – can be just as alluring. Sins of the South is a true crime series that leans into the drama, history, heat and heinous crimes below the Mason-Dixon line. Unravel the twists and turns of a real-life murder, highlighting the disturbing crimes of the South and the wickedness that led to it. First-hand accounts from victims' loved ones and law enforcement, archival footage and cinematic recreations bring these sinful stories to life.",
+            "popularity": 1.0468,
+            "poster_path": "/rlYiZ1ZmWh91gqjd9y3z8StJLlw.jpg",
+            "first_air_date": "2024-05-12",
+            "softcore": false,
+            "name": "Sins of the South",
+            "vote_average": 2.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/66CF7BL87gvxHq8wA7NFSL5HjPt.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 253342,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Rob and Rylan's Grand Tour",
+            "overview": "Culture-loving Rob Rinder joins architecture fan Rylan as they follow in the footsteps of 19th century romantic poet Lord Byron and other Grand Tourists, immersing themselves in the art, culture, bad behaviour and life-changing exploits of historic Brits abroad.",
+            "popularity": 0.2245,
+            "poster_path": "/jg8EpWjOUJX1SSC5a99yy9e7jNY.jpg",
+            "first_air_date": "2024-05-12",
+            "softcore": false,
+            "name": "Rob and Rylan's Grand Tour",
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i3CzneogOYG4JyNg63yl8zoEZVH.jpg",
+            "genre_ids": [
+                99,
+                10759
+            ],
+            "id": 252287,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Expedition from Hell: The Lost Tapes",
+            "overview": "Mickey Grosman, a former special forces demolitions expert took a group of amateur adventurers on a nearly impossible journey across South America. Positioned as a charity trek for cancer awareness, participants were to be part of a 5,000-mile expedition across the continent through the deepest parts of the Amazon jungle. Only one claims to have made it to the end… Mickey Grosman.",
+            "popularity": 0.4851,
+            "poster_path": "/6evmqI2Zphsgvkq3KHCuXrfN3Jn.jpg",
+            "first_air_date": "2024-05-12",
+            "softcore": false,
+            "name": "Expedition from Hell: The Lost Tapes",
+            "vote_average": 7.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vOWJpxYopa6Bbs8mFGILvsJbzjY.jpg",
+            "genre_ids": [
+                35,
+                16
+            ],
+            "id": 240689,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mr. Birchum",
+            "overview": "Mr. Birchum attempts to navigate a world he doesn't comprehend. He's confused by his gaming streamer son, Eddie, annoyed at his selfie-taking, students and is constantly at war with the school district's appointed \"J.E.D.I.\" Mr. Karponzi.",
+            "popularity": 2.1125,
+            "poster_path": "/aXxQ0VEUXkz8VuAGzRarhAq4pm5.jpg",
+            "first_air_date": "2024-05-12",
+            "softcore": false,
+            "name": "Mr. Birchum",
+            "vote_average": 4.3,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nEFr5QqSmtSl4r5rRbwEFhHCYnd.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 255597,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bahubali Friends: Rise of Aparshatru",
+            "overview": "When Little Singham and the Bahubali Friends get wind that Mirchi Nagar is under attack by the demon Aparshatru and Pralay Astra, the spring into action to stop them.",
+            "popularity": 0.0662,
+            "poster_path": "/yzGtPsiROMWu9QYiQXGRI4vtJqf.jpg",
+            "first_air_date": "2024-05-11",
+            "softcore": false,
+            "name": "Bahubali Friends: Rise of Aparshatru",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gDtZQmfzvErZpeXOVeCBQE9WkSF.jpg",
+            "genre_ids": [
+                10759,
+                18,
+                10765
+            ],
+            "id": 239770,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Doctor Who",
+            "overview": "The Doctor and his companion travel across time and space encountering incredible friends and foes.",
+            "popularity": 21.3263,
+            "poster_path": "/2JP6NSmBwxg75uTcIHiv5R8PpPi.jpg",
+            "first_air_date": "2024-05-11",
+            "softcore": false,
+            "name": "Doctor Who",
+            "vote_average": 6.415,
+            "vote_count": 294
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ha5OhvQvoBIAsba3lJgdxlLVSwG.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 203946,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Doctor Who: Unleashed",
+            "overview": "Following the same format of Doctor Who: Confidential, Steffan Powell takes audiences behind the scenes of each episode of BBC's Doctor Who.",
+            "popularity": 1.8245,
+            "poster_path": "/hpDopWiJ3JjC5UwgU83lJAs0tXL.jpg",
+            "first_air_date": "2024-05-11",
+            "softcore": false,
+            "name": "Doctor Who: Unleashed",
+            "vote_average": 6.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vymrbqj5wUow6kJP6EV0xx6rl1t.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 254035,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "तुझपे मैं फ़िदा",
+            "overview": "In Cole Town, Aira Rajkishore, trapped by duty to her ailing mother, faces the return of Marcus, who seeks to rekindle their past romance. Amidst mysterious deaths in town, they must navigate danger and protect loved ones. As they confront the town's dark secrets, can they save their love, or will Cole Town's mysteries tear them apart? Aira and Marcus's fate hangs in the balance.",
+            "popularity": 1.1025,
+            "poster_path": "/SlgKSU5zQKPRsIVsj9anOGATbD.jpg",
+            "first_air_date": "2024-05-10",
+            "softcore": false,
+            "name": "Tujhpe Main Fida",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7JNeDKUy0yO4GV5xjoVp77R8LXL.jpg",
+            "genre_ids": [
+                80
+            ],
+            "id": 253777,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Murder in Mahim",
+            "overview": "Police officer Shivajirao Jende and his friend, Retired journalist Peter Fernandes plunge into a murder investigation in Mumbai's underbelly. In a thrilling tale adapted from Jerry Pinto's critically acclaimed book, they uncover secrets of desire, greed, despair and also confront the shadows of their long lost friendship.",
+            "popularity": 2.8396,
+            "poster_path": "/aoTEvfNUNCwcZVJvND4fk6TBiuC.jpg",
+            "first_air_date": "2024-05-10",
+            "softcore": false,
+            "name": "Murder in Mahim",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1f77SxDpMPHYm7GHc0QVDZWXj9Z.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 253768,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Sue Perkins: Lost in Thailand",
+            "overview": "Sue Perkins explores three regions of Thailand, meeting extraordinary people and animals.",
+            "popularity": 0.1361,
+            "poster_path": "/dioWQ1zC01TizqKPXbD9eGxUhlO.jpg",
+            "first_air_date": "2024-05-10",
+            "softcore": false,
+            "name": "Sue Perkins: Lost in Thailand",
+            "vote_average": 6.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

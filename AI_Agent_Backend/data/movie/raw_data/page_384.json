@@ -1,0 +1,397 @@
+{
+    "page": 384,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/9Sl9oyD2rrFKbCWvWiHQifwOoTn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1234597,
+            "title": "Architecton",
+            "original_language": "en",
+            "original_title": "Architecton",
+            "overview": "An extraordinary journey through the material that makes up our habitat: concrete and its ancestor, stone. Victor Kossakovsky raises a fundamental question: how do we inhabit the world of tomorrow?",
+            "popularity": 0.5825,
+            "poster_path": "/ko5fY3Y05u3rRFQUXNGyRybnxqT.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3C3LTPEdkH0la3LMbCEgMXzMHlh.jpg",
+            "genre_ids": [
+                80,
+                53,
+                28
+            ],
+            "id": 1047373,
+            "title": "The Silent Hour",
+            "original_language": "en",
+            "original_title": "The Silent Hour",
+            "overview": "While working a case as an interpreter, a hearing-impaired police detective must confront a group of criminals trying to eliminate a deaf murder witness in her apartment building.",
+            "popularity": 3.7934,
+            "poster_path": "/j736cRzBtEPCm0nHnpRN1prqiqj.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.454,
+            "vote_count": 271
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xTRnlDvGPXKI81zAXpZDT1J8i4Y.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1030983,
+            "title": "Spin the Bottle",
+            "original_language": "en",
+            "original_title": "Spin the Bottle",
+            "overview": "When a group of friends play spin the bottle in a house marked by a brutal massacre, they unknowingly unleash an evil spirit and start dying in terrifying ways. Now, the survivors must stick together to uncover the house's dark secrets and end the bloodshed.",
+            "popularity": 2.5118,
+            "poster_path": "/knZo3KnD7mT4aXwLDbYyQw7ZA8Z.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.848,
+            "vote_count": 69
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cKxscfbUSsN1crM59yTeKfsWcxx.jpg",
+            "genre_ids": [
+                28,
+                27,
+                53
+            ],
+            "id": 952813,
+            "title": "The Legend of Johnny Jones",
+            "original_language": "en",
+            "original_title": "The Legend of Johnny Jones",
+            "overview": "Born in the New Jersey public housing, the young Johnny Jones (Robert Crayton) in his life has known only abuse and poverty. Pushed over the edge, Johnny Jones suffers a mental breakdown and ignites a killing spree never seen in history, leaving a trail of death and carnage everywhere he goes. While the tensions and the murders only get worse, the city calls Detective Cutchin (Tom Sizemore) to solve the case and bring Johnny Jones to justice.",
+            "popularity": 1.1687,
+            "poster_path": "/asoj65nwA5asHKxcyjeeAGZXOwR.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n6KXCV9jqUDDL5HCIoKHQ8kD9Fq.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 835113,
+            "title": "Woman of the Hour",
+            "original_language": "en",
+            "original_title": "Woman of the Hour",
+            "overview": "An aspiring actress crosses paths with a prolific serial killer in '70s LA when they're cast on an episode of \"The Dating Game.\"",
+            "popularity": 4.0492,
+            "poster_path": "/nc9ZqrJFbcUdlMg9lxXXtJb24jU.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.407,
+            "vote_count": 1003
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jf1V00dZdNkVfEq7VPk8frrlELk.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 748230,
+            "title": "Salem's Lot",
+            "original_language": "en",
+            "original_title": "Salem's Lot",
+            "overview": "Author Ben Mears returns to his childhood home of Jerusalem's Lot only to discover his hometown is being preyed upon by a bloodthirsty vampire.",
+            "popularity": 4.6183,
+            "poster_path": "/ugcXbEb2WTQmBNBxgjzCA5meNWZ.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.01,
+            "vote_count": 677
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sXLcdRpYV6Sec8Fk8T2nPCxKMuB.jpg",
+            "genre_ids": [
+                27,
+                18,
+                53
+            ],
+            "id": 1440129,
+            "title": "The Painter",
+            "original_language": "en",
+            "original_title": "The Painter",
+            "overview": "In a secluded estate in the heart of the Austro-Hungarian Empire, a young couple battles the crushing weight of grief after losing two children. The wife is pregnant again, and their isolation only deepens the husband’s growing sense of dread and hopelessness. Haunted by the fear of another tragedy, he wrestles with his darkest instincts as the line between love and madness blurs. But when an unexpected decision pulls him back from the edge, the arrival of their child brings consequences far more disturbing than he could have ever imagined.",
+            "popularity": 0.2326,
+            "poster_path": "/betICGha06CYn98pMmmbszVjhme.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1388728,
+            "title": "The Dinner Party",
+            "original_language": "en",
+            "original_title": "The Dinner Party",
+            "overview": "A mysterious nights awaits… what will happen?",
+            "popularity": 0.1151,
+            "poster_path": null,
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ogHfixg8r4BmEb4IdiBrV93aAxR.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1380248,
+            "title": "Just One Night",
+            "original_language": "en",
+            "original_title": "Just One Night",
+            "overview": "Liv, a first-year university student, recounts an absurd evening spent with the ever-so-charming film-bro Guy. Through her reflection with her close friend Margot, she realizes the night was not as magical as she remembered.",
+            "popularity": 0.0261,
+            "poster_path": "/4sJqqmG1N7was4qtUCkD5hmwj73.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zyNTjpsn5IxfzXLYiVYUBrGvn0i.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1365085,
+            "title": "avhlive1(Dm104)",
+            "original_language": "en",
+            "original_title": "avhlive1(Dm104)",
+            "overview": "A performance by AVH recorded in Plugd Records as part of the River Runs Round festival.",
+            "popularity": 0.0721,
+            "poster_path": "/ppLEtD3OFU8diYFWbrD7rjsB8Vl.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1351966,
+            "title": "Abo Zaabal 89",
+            "original_language": "en",
+            "original_title": "أبو زعبل ٨٩",
+            "overview": "Raised in an environment where socialism and the pursuit of justice in Egypt were central, the filmmaker navigates through mixed emotions—pride, burden, and alienation—stemming from his and his parents' intense activist lives. His journey to trace back his family's history highlights the substantial emotional and psychological toll this activism took the thee of them.",
+            "popularity": 0.0757,
+            "poster_path": "/klv8wK7V4PiUyOO81Kpipvv1sSl.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rI9Mh0Q0XAtqTiSgKI0M2fflO1X.jpg",
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 1329336,
+            "title": "The Bad Guys: Haunted Heist",
+            "original_language": "en",
+            "original_title": "The Bad Guys: Haunted Heist",
+            "overview": "The crafty Bad Guys crew embarks on a high-stakes Halloween heist to swipe a priceless amulet from a spooky mansion. What could go wrong?",
+            "popularity": 3.0095,
+            "poster_path": "/oEJC05CqPugMxC4rFu9r6r6vg6m.jpg",
+            "release_date": "2024-10-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.884,
+            "vote_count": 159
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fazUxwGXVS9sfajKsxkJGYW4yI8.jpg",
+            "genre_ids": [
+                10770,
+                53
+            ],
+            "id": 1155123,
+            "title": "Lies My Babysitter Told",
+            "original_language": "en",
+            "original_title": "Lies My Babysitter Told",
+            "overview": "When new mom Carnie wants to go back to work, she hires the neighbor’s son Matt as childcare much to the reluctance of her husband Nick. Yet as Matt inveigles himself into their lives, it seems he has an insurmountable obsession with Carnie making her uncomfortable and on edge. Yet it’s Nick that Matt has history with and the secret is about to come out.",
+            "popularity": 0.3314,
+            "poster_path": "/aW68D6PPJf94N4JT5m7jg2CpAs4.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cnX1kzggc6vGldmq8WOMLv8kn6w.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1037956,
+            "title": "Rogue Elements: A Ryan Drake Story",
+            "original_language": "en",
+            "original_title": "Rogue Elements: A Ryan Drake Story",
+            "overview": "CIA operative Ryan Drake is hoping to recover a valuable CIA asset and must infiltrate a heavily fortified base in order to do so. Unknown to Drake, his every move is being watched by a shadowy figure.  With minimal resistance, Drake silently makes his way into the base and rescues the asset. Things take a turn for the worse when the shadowy figure makes their presence known and all hell breaks out. Drake must now shoot his way out of this base while having to deal with this mysterious assassin.",
+            "popularity": 0.3043,
+            "poster_path": "/l2UJ85g7XmLE8xz0ufgeKhdKbD5.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5rO3pM9R8zpURU9fszQ00bpwGNF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 990754,
+            "title": "Silver Servers",
+            "original_language": "en",
+            "original_title": "Silver Servers",
+            "overview": "Silver Servers tells the story of four ’Super Senior’ tennis players in their 80s and 90s — one of them the oldest living player in the world — as they prepare for the International Tennis Federation Senior World Championships; on their remarkable journey, they show us what drives them to keep on playing and competing, helping us realise what is possible in our own lives, whatever our age... and the joy in keeping on going. Tennis is the sport, but the game is life.",
+            "popularity": 0.2404,
+            "poster_path": "/q7uXMsJXgY5oDo6qkWTrd743xcb.jpg",
+            "release_date": "2024-10-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1671244,
+            "title": "ODB: Wu-Tang Forever",
+            "original_language": "en",
+            "original_title": "ODB: Wu-Tang Forever",
+            "overview": "The Life and Death of the legendary Wu-Tang Clan founder Ol' Dirty Bastard (ODB), which includes all of the Wu-Tang members' interviews and never-seen archive footage. Multi-platinum with the Wu Tang and as a solo artist, first one to live-crash the Grammys, shot by the police, many times in jail, sued the NYPD and won, duet with Mariah Carey, and died from an overdose.",
+            "popularity": 0.0429,
+            "poster_path": "/bax3A8B1vzzz2St1LN5MXKHD1VY.jpg",
+            "release_date": "2024-10-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vbDCUjTk7XEIh9CIza3MRFH8eYL.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1564834,
+            "title": "The Debate",
+            "original_language": "en",
+            "original_title": "The Debate",
+            "overview": "Rising tensions in America. Nick Casal and Kevin Alcazar are set to face off in their first debate of the 2024 election, moderated by Eric Shun. Both candidates will address the issues in the country such as the ongoing wars, inflation, and more.",
+            "popularity": 0.0071,
+            "poster_path": "/zZY6pglP8bAmtVDeo5534rG4AC.jpg",
+            "release_date": "2024-10-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1563144,
+            "title": "Building 13",
+            "original_language": "en",
+            "original_title": "المبنى 13",
+            "overview": "Intrigued by the mysterious Building 13, horror enthusiast Safwan defies warnings and enters, only to be trapped inside by supernatural forces. Through cryptic clues, he must solve riddles involving the number 13 to escape, all while being pursued by a bloodied figure with deadly intent.",
+            "popularity": 0.0071,
+            "poster_path": "/As4asfKE3hhhY4JJV2IBXqWGTVZ.jpg",
+            "release_date": "2024-10-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1466047,
+            "title": "Cats Have No Roots",
+            "original_language": "en",
+            "original_title": "Котките нямат корени",
+            "overview": "Nasko is left at his grandma Fany's for the summer. He teams up with the neighbourhood kids against their scary neighbour with a scar on his face, which ends up involving everyone in an uncomfortable situation.",
+            "popularity": 0.0758,
+            "poster_path": "/bk7sRANEmlmGqYVsdifSY8gIi27.jpg",
+            "release_date": "2024-10-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y2tyhDcSng7fCVEaynAvnO4gPpc.jpg",
+            "genre_ids": [
+                10751,
+                18
+            ],
+            "id": 1465468,
+            "title": "Would You Rather",
+            "original_language": "en",
+            "original_title": "Would You Rather",
+            "overview": "Emilie, a bright and exceptionally creative ten-year-old girl, lives in a world where the line between reality and imagination blurs. Faced with her mother’s well-meaning but conformist expectations, she embarks on a journey of self-discovery learning to embrace the unique differences that make her who she is.",
+            "popularity": 0.07,
+            "poster_path": "/l14Pd53kdKXuGi7GulnmSxrqchC.jpg",
+            "release_date": "2024-10-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

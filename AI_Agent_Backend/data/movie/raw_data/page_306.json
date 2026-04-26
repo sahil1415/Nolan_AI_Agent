@@ -1,0 +1,388 @@
+{
+    "page": 306,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                878
+            ],
+            "id": 1388324,
+            "title": "The Lonely Ones",
+            "original_language": "en",
+            "original_title": "The Lonely Ones",
+            "overview": "When a young couple wake up one morning to discover the world outside their apartment has vanished, they must figure out a way to survive. But are they as alone as they think?",
+            "popularity": 0.1077,
+            "poster_path": "/8NUCZTliMFdngJ2jyZAVCc1sCXC.jpg",
+            "release_date": "2024-12-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dtQCxqBsj2hNL1hw58nXeNIV3nO.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1387786,
+            "title": "Pop Divas",
+            "original_language": "en",
+            "original_title": "Pop Divas",
+            "overview": "POP DIVAS brings an unforgettable tribute show and previously unseen collabs of legendary female pop icons to South Africa. The phenomenal Bonnie Tyler is set to thrill the South African crowd with her timeless hits ‘Total Eclipse of the Heart’ and ‘Holding out for a Hero’. The lineup also includes the enchanting voice of South Africa’s legendary PJ Powers and international star Ellen Foley, who sang the worldwide hit “Paradise by the Dashboard Light” with Meat Loaf. Nádine will host and perform alongside with pop sensation BlackByrd who will pay a heartfelt tribute to Dolly Parton’s timeless songs. The most significant female voices of all time – from Whitney and Tina to Amy, Sinead, Olivia – will be honored. It will ensure an unforgettable night of music and nostalgia as we celebrate the voices that defined an era.",
+            "popularity": 0.1028,
+            "poster_path": "/mM94S55HQnZZyPjsm0X9VRDkh4g.jpg",
+            "release_date": "2024-12-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rDuZ0jCRbCFGLJBocAgmqD2ncfm.jpg",
+            "genre_ids": [
+                99,
+                36
+            ],
+            "id": 1324047,
+            "title": "Toppling a Saint",
+            "original_language": "en",
+            "original_title": "Toppling a Saint",
+            "overview": "An exploration of America’s cultural divide ignited by the 2020 controversy surrounding the forcible toppling of Father Junipero Serra’s statues. Best-selling author Arthur Brooks examines the toxic polarization gripping the nation. Can we bridge this divide, or are we destined to repeat history?",
+            "popularity": 0.1203,
+            "poster_path": "/rQWnaIOFe5VW4gepuZbQkGNKbDU.jpg",
+            "release_date": "2024-12-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1rDdLdDykTfgkNIxpwARrMupEky.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1299562,
+            "title": "CHOKE",
+            "original_language": "en",
+            "original_title": "CHOKE",
+            "overview": "In the quiet town of Oaktown a 911 dispatcher named Leanne receives a call from someone beyond the grave that sends her on a twisted journey to track down an evil that stalks the town.",
+            "popularity": 0.2208,
+            "poster_path": "/foL7PinM4ILL1EBvWARuk9GcvbJ.jpg",
+            "release_date": "2024-12-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c47Uw9ZSOlx9rfxe5Clb7L5mG0O.jpg",
+            "genre_ids": [],
+            "id": 1299326,
+            "title": "Knife's Edge",
+            "original_language": "en",
+            "original_title": "Knife's Edge",
+            "overview": "Is it possible to go from war to peace? A group of ex-guerrillas make a living as tour guides in the jungle where they once fought.",
+            "popularity": 0.0763,
+            "poster_path": "/1qwT8AiP0al8IdL19zEkGSE76Yp.jpg",
+            "release_date": "2024-12-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aDDBtKLMfm1jhcqUZyi88Mw80Jn.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1477706,
+            "title": "Zephaniah",
+            "original_language": "en",
+            "original_title": "Zephaniah",
+            "overview": "A young student Annie unravels the sinister secret of her new acquainted lover she referred as \"Hercules\", slowly turning her fairy-tale dreams into a nightmare and shattered innocence.",
+            "popularity": 0.0,
+            "poster_path": "/xFn5nz3oCgBcUSyeda96wZHWMVX.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qFBaew6ucYZ92zd3s2Ujj2oCbWP.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1417951,
+            "title": "2024: The Year From Space",
+            "original_language": "en",
+            "original_title": "2024: The Year From Space",
+            "overview": "The biggest stories of 2024 told through awe-inspiring satellite images, revealing some of the secrets behind the headlines - from national elections to extreme weather and a solar eclipse.",
+            "popularity": 0.0377,
+            "poster_path": "/lTqsz3VAmvuDF8AWbDQ0PmVGHLa.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1417054,
+            "title": "Shanti Nai",
+            "original_language": "en",
+            "original_title": "Shanti Nai",
+            "overview": "NAF Entertainment is presenting \"Shanti Nai\" a new Bangla drama, where the complexities of relationships can change the lives of multiple characters. Directed by Yasir Arafat Rahim, this drama features performances by Niloy Alamgir, Heme, Monira Akter Mithu, Faiyaz Ahmed Bobby, Nowrin Nahar, and many other talented actors and actresses.",
+            "popularity": 0.2362,
+            "poster_path": "/a3ix2C0hOcReM90gAQX0pdrpQCd.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/asS45X27xChGYZzcjTrVhEJXCRW.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1410094,
+            "title": "Crispy",
+            "original_language": "en",
+            "original_title": "Crispy",
+            "overview": "A witty teen leads a group of friends into the woods on an expedition to locate lost treasure, despite the warnings of this telepathic sister, and soon the crew gets lost and is stalked by a cannibalistic killer.",
+            "popularity": 0.1189,
+            "poster_path": "/dIvztDNQlqFmc10vkHSk4euwFUp.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/w5X0TIHd0Odwq5CE9RAU2Um9W0w.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1409675,
+            "title": "Nosferatu: An Inside Look",
+            "original_language": "en",
+            "original_title": "Nosferatu: An Inside Look",
+            "overview": "An exclusive behind-the-scenes look “Nosferatu,” Robert Eggers’ gothic tale of obsession. Now playing exclusively in theaters.",
+            "popularity": 1.0385,
+            "poster_path": "/ryci6bECkKeSMpcp073hIPEo75a.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sO52ikxnPpkNCssC9S86D4Aow6f.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                12,
+                10749
+            ],
+            "id": 1409016,
+            "title": "MIDNIGHT EXPRESS",
+            "original_language": "en",
+            "original_title": "MIDNIGHT EXPRESS",
+            "overview": "Two years after his friend’s disappearance, a young man returns to his hometown to solve the mystery, coming to terms with his childhood, lost love, and friendship.",
+            "popularity": 0.2133,
+            "poster_path": "/qyyluUpwgSwyV8EVauZkFfiDQwI.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1407977,
+            "title": "The Zebras",
+            "original_language": "hi",
+            "original_title": "The Zebras: Dark Start",
+            "overview": "A photographer in Kolkata who uses artificial intelligence to create virtual monsters, blurring the boundaries between reality and digitization, leading to turmoil in the city's photography and fashion industries.",
+            "popularity": 0.1253,
+            "poster_path": "/hGJvSboK3VXTRawU17FJScFsAbr.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mKigypqn7JSIqJ9yyOSaBNFhpB3.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1397315,
+            "title": "Michelle Buteau: A Buteau-ful Mind at Radio City Music Hall",
+            "original_language": "en",
+            "original_title": "Michelle Buteau: A Buteau-ful Mind at Radio City Music Hall",
+            "overview": "Michelle Buteau talks going viral, raising twins, and the lows of getting high in this herstory-making special.",
+            "popularity": 0.1998,
+            "poster_path": "/nwaJMFfAXUlouzfigpNFCOObsCK.jpg",
+            "release_date": "2024-12-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oZ9aMbL6BMr2UyqPQqO2nc87wTN.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1395432,
+            "title": "Becoming Madonna",
+            "original_language": "en",
+            "original_title": "Becoming Madonna",
+            "overview": "Madonna's rise to fame from 1978 to 1992, exploring her personal life, controversies, and the challenges she faced during that period.",
+            "popularity": 0.8215,
+            "poster_path": "/sgcqHx7oHzLTEGxN0kmyA92QlQt.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.923,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1386444,
+            "title": "Milestone",
+            "original_language": "en",
+            "original_title": "Milestone",
+            "overview": "A small town embroiled in Civil Rights unrest receives a proposition that could change the world. There's just one caveat. They have to come together and put aside their differences.",
+            "popularity": 0.0256,
+            "poster_path": "/tv0Mbb2QccX7thl4SuapzuirIj4.jpg",
+            "release_date": "2024-12-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yMkWIB8SnTTQygDM7JoRkCNJdia.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1510599,
+            "title": "Naveen Richard - Read Between the Lines",
+            "original_language": "en",
+            "original_title": "Naveen Richard - Read Between the Lines",
+            "overview": "Naveen Richard - Read Between The Lines (2024 Full Special)",
+            "popularity": 0.0,
+            "poster_path": "/mIfFyKuSkOuljH9rAXDjxKv23Rx.jpg",
+            "release_date": "2024-12-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                14
+            ],
+            "id": 1502590,
+            "title": "We Three Kings",
+            "original_language": "en",
+            "original_title": "We Three Kings",
+            "overview": "A fantasy-adventure spin on the journey of the three Magi, as they follow a mysterious star and encounter grave danger along the way.",
+            "popularity": 0.0807,
+            "poster_path": "/qA5loC0QfCTQhy84NGwvGohbfdY.jpg",
+            "release_date": "2024-12-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oxLoz8meguyamHYDhvYZwlsysic.jpg",
+            "genre_ids": [],
+            "id": 1408875,
+            "title": "AEW Worlds End 2024: Zero Hour",
+            "original_language": "en",
+            "original_title": "AEW Worlds End 2024: Zero Hour",
+            "overview": "Kick off Worlds End with the Zero Hour PreShow!  AEW Worlds End 2024 is on the horizon, and what better way to get you started? Tune in to the free, live pre-show and get a taste of the big night ahead!",
+            "popularity": 0.17,
+            "poster_path": "/kFMjXOfSSIwizisIrQbcr4fHVEt.jpg",
+            "release_date": "2024-12-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/joSwglbhCu87cNjywtHbuFRGexZ.jpg",
+            "genre_ids": [
+                10770,
+                53
+            ],
+            "id": 1401259,
+            "title": "The Last Thing She Said",
+            "original_language": "en",
+            "original_title": "The Last Thing She Said",
+            "overview": "Kate takes new job that requires working late at her office and befriends her fellow late workers and the night cleaning crew. But one of her coworkers soon develops a dangerous obsession with her.",
+            "popularity": 0.4641,
+            "poster_path": "/Ap1cdn5cjJhl2COj6DZoTLUMOF8.jpg",
+            "release_date": "2024-12-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1573372,
+            "title": "The Highlight Reel: A Chasing in the Wild Special Recap Episode",
+            "original_language": "en",
+            "original_title": "The Highlight Reel: A Chasing in the Wild Special Recap Episode",
+            "overview": "Gab, Hya, direk Thop, and the cast of Chasing in the Wild look back and give exclusive stories on the past season of the University Series.",
+            "popularity": 0.1,
+            "poster_path": "/bb6x4nqK5WkiqpdtAQBQ2YYaErI.jpg",
+            "release_date": "2024-12-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

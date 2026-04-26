@@ -1,0 +1,423 @@
+{
+    "page": 380,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/wBu3BErMuZ51H701J8QjmoHdBHr.jpg",
+            "genre_ids": [
+                18,
+                10766
+            ],
+            "id": 116479,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "अनुपमा",
+            "overview": "Anupama had to sacrifice a lot to become an ideal wife, daughter-in-law, and mother. After a bitter realisation, she sets out to live on her own terms.",
+            "popularity": 3.5507,
+            "poster_path": "/i3ZcFxUiGr6HV5yv1i6n7uKHyj7.jpg",
+            "first_air_date": "2020-07-13",
+            "softcore": false,
+            "name": "Anupamaa",
+            "vote_average": 4.7,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3qsjJtrg2M54PrSD2ap4fKlkwzz.jpg",
+            "genre_ids": [],
+            "id": 113841,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Ishq Mein Marjawan 2",
+            "overview": "She had the perfect life, the perfect man but little did she know that she was walking into the perfect trap. What happens when the man you love turns out to be a genius manipulator.",
+            "popularity": 1.6375,
+            "poster_path": "/4JZdKjETZi8grV6fjTiVrzmM9pz.jpg",
+            "first_air_date": "2020-07-13",
+            "softcore": false,
+            "name": "Ishq Mein Marjawan 2",
+            "vote_average": 5.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                10765
+            ],
+            "id": 106253,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Recorded by Arizal",
+            "overview": "Straight-A student Arizal learns, through a series of personal vlogs, whether the life she signs up for is the life she wants.",
+            "popularity": 0.3534,
+            "poster_path": "/3qAQLGNh24N1o0CYa2bVKmkPrbw.jpg",
+            "first_air_date": "2020-07-13",
+            "softcore": false,
+            "name": "Recorded by Arizal",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/25a1ksgyfAsIZwzV5FYK5ewQrTM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 105978,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Once Upon a Time in Iraq",
+            "overview": "With unique personal archive from civilians and soldiers from both sides of the conflict, this series takes viewers closer to the realities of war and life under Isis than they have ever been before.",
+            "popularity": 1.4169,
+            "poster_path": "/5UAZKSIMiFc9luJsVyZ2y84pg8b.jpg",
+            "first_air_date": "2020-07-13",
+            "softcore": false,
+            "name": "Once Upon a Time in Iraq",
+            "vote_average": 8.3,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1rZRx76q5hZOZpQG17K5vsx4kJb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 105738,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Shoplifters: At War with the Law",
+            "overview": "Shoplifters strike 200 times every hour in Britain, stealing £2.2 billion. With the police crippled by budget cuts, retailers are fighting back. A look on the frontline with those who are putting their lives on the line to catch criminals.",
+            "popularity": 0.3341,
+            "poster_path": "/5i3kQWfcFitl9kP2ZhWq0s6GmJJ.jpg",
+            "first_air_date": "2020-07-13",
+            "softcore": false,
+            "name": "Shoplifters: At War with the Law",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qaBwj91q7bx21y4xFAAYHR7wrDL.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 87017,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "P-Valley",
+            "overview": "Down deep in the Mississippi Delta, Trap music meets film noir in this kaleidoscopic story of a little-strip-club-that-could and the big characters who come through its doors—the hopeful, the lost, the broken, the ballers, the beautiful, and the damned.",
+            "popularity": 18.3778,
+            "poster_path": "/qAuKjGNbcwdhbpxSciak8BFjQ5F.jpg",
+            "first_air_date": "2020-07-12",
+            "softcore": false,
+            "name": "P-Valley",
+            "vote_average": 7.6,
+            "vote_count": 247
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                10759
+            ],
+            "id": 306867,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "ML Office AU",
+            "overview": "Miraculous and The Office crossover",
+            "popularity": 0.0261,
+            "poster_path": "/ce7IUecEfFQRU6cLzqhqnbAGY7g.jpg",
+            "first_air_date": "2020-07-11",
+            "softcore": false,
+            "name": "ML Office AU",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/muBitSezUSTGjgt8MoQBhvdxYX1.jpg",
+            "genre_ids": [],
+            "id": 131858,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Sweet Moments with Hello Kitty",
+            "overview": "It's always an adventure with Hello Kitty animated stories",
+            "popularity": 0.052,
+            "poster_path": "/n15PT1CiCfSAx2f6NM62UbWlYY0.jpg",
+            "first_air_date": "2020-07-11",
+            "softcore": false,
+            "name": "Sweet Moments with Hello Kitty",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2f2gLlLbmk8SSP65bI0iReQ5hNz.jpg",
+            "genre_ids": [],
+            "id": 106493,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Believers",
+            "overview": "This is a paranormal production from the viewpoint of eyewitnesses to supernatural events. This series combines archival footage with dramatic re-enactments and eyewitness accounts that changed them into believers in the paranormal.",
+            "popularity": 0.0404,
+            "poster_path": "/9PFgnDBVguaiFJAW1a2cw5Hh6zF.jpg",
+            "first_air_date": "2020-07-11",
+            "softcore": false,
+            "name": "Believers",
+            "vote_average": 1.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2R8KEBcMH7YRlte9EzMCQnGDqwN.jpg",
+            "genre_ids": [
+                10762,
+                10764
+            ],
+            "id": 105289,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Nickelodeon's Unfiltered",
+            "overview": "In this game show, celebrities hide behind hilarious 3D animated characters and a panel of guests ask questions, gather clues, and play games to correctly guess the mystery guest.",
+            "popularity": 1.6057,
+            "poster_path": "/69f9iE5LmCICfOhcze9jdVR1Kk5.jpg",
+            "first_air_date": "2020-07-11",
+            "softcore": false,
+            "name": "Nickelodeon's Unfiltered",
+            "vote_average": 6.4,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/suJrd698AXDelnxk5cdwdXz0cMr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 105763,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The New York Times Presents",
+            "overview": "A series of standalone documentaries powered by the unparalleled journalism and insight of The New York Times, bringing viewers close to the essential stories of our time.",
+            "popularity": 2.5539,
+            "poster_path": "/rNLd1pJZiDMWtuy09Agy1Aggurz.jpg",
+            "first_air_date": "2020-07-10",
+            "softcore": false,
+            "name": "The New York Times Presents",
+            "vote_average": 7.2,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8Oe8yZqR20AThApCxWvTsRwIa9d.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 105759,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "अनदेखी",
+            "overview": "Show depicts the two aspects of the society - the power-drunk influential people who think they can get away with anything and the oppressed, subjected to years of torture, who finally decide to bring themselves to justice",
+            "popularity": 3.6817,
+            "poster_path": "/mzm5gUiv1oRkpLy7f3aFkDIFbbP.jpg",
+            "first_air_date": "2020-07-10",
+            "softcore": false,
+            "name": "Undekhi",
+            "vote_average": 8.0,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4L8o0AEmbH82M0N30DuWs7kayVc.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 105398,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Epic Tales of Captain Underpants in Space",
+            "overview": "Best friends George and Harold — along with their classmates and tyrannical principal — are recruited for a mysterious mission in outer space.",
+            "popularity": 2.4116,
+            "poster_path": "/gshbAeG0a74amkV23Q0D53h37o1.jpg",
+            "first_air_date": "2020-07-10",
+            "softcore": false,
+            "name": "The Epic Tales of Captain Underpants in Space",
+            "vote_average": 7.625,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/prs7zCDXmcoN0iDxac91LGO1QKZ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 105288,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Down to Earth with Zac Efron",
+            "overview": "Actor Zac Efron journeys around the world with wellness expert Darin Olien in a travel show that explores healthy, sustainable ways to live.",
+            "popularity": 2.2025,
+            "poster_path": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+            "first_air_date": "2020-07-10",
+            "softcore": false,
+            "name": "Down to Earth with Zac Efron",
+            "vote_average": 7.653,
+            "vote_count": 308
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v3xpK8YW1F4cm0b9Tf7f8wGqwdu.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 105220,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "माफिया",
+            "overview": "Six friends who were extremely closely knit in their college days reunite for Tanya's bachelor party in Madhupur. However, all six of them are bound by a horrifying incident which had torn them apart for years. The reunion serves to rake up the trauma afresh, turning an idyllic trip into a dangerous cat-and-mouse game. The friends embark on a round of Mafia, the popular game which many of us enjoyed playing in our childhood. Instead of serving as a bonding activity, the game brings out the worst in them, fuelling each of them to act on their hidden agendas filled with deceit and betrayal.",
+            "popularity": 0.4191,
+            "poster_path": "/uzGDVI3DLSOgZ75qiF786XChHD4.jpg",
+            "first_air_date": "2020-07-10",
+            "softcore": false,
+            "name": "Mafia",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fQjMeNFbMH6EjwBCeUPqKYcKci.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 103783,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Little Voice",
+            "overview": "Meet Bess King, a uniquely talented performer struggling to fulfill her dreams while handling rejection, dating drama, and family issues. This is a story about finding your authentic voice—and the courage to use it.",
+            "popularity": 5.0896,
+            "poster_path": "/vxzWAyNw7T7r7a6aQdPe2bahMPh.jpg",
+            "first_air_date": "2020-07-10",
+            "softcore": false,
+            "name": "Little Voice",
+            "vote_average": 7.345,
+            "vote_count": 55
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mG6bGVC0am8dlix2nNXHvqe72Yl.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 217906,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Purgatory",
+            "overview": "A group of strangers are invited to Shambala, a remote winter resort, for the New Year's Eve festivities. One person, however, has plans that don't involve celebrating.",
+            "popularity": 1.4048,
+            "poster_path": "/cWOn4Q6A4XymEkJJS3i5ZcpvokE.jpg",
+            "first_air_date": "2020-07-09",
+            "softcore": false,
+            "name": "Purgatory",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ldcgbuV9rRRaKcFP81dIDPrbUvX.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 113220,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Dakota Entrapment Tapes",
+            "overview": "In a sleepy North Dakota town, where the crime rate is so low people often don’t lock their front doors, 20-year-old college student Andrew Sadek mysteriously disappears in May 2014 and is found dead almost two months later. What Andrew’s friends and family didn’t know was that in the months before his death, he had been coerced into becoming an informant for an aggressive police task force that had been secretly operating for years. As details of Andrew’s double life are revealed, the cover of the shadowy program is blown, laying bare the collusion and abuse of power of local law enforcement at all levels. Following the Sadek family’s fight for the truth about how their son was killed, the film skillfully uncovers the forces at play in his death and reveals why law enforcement secretly waged a war on drugs, on a college campus that didn’t have a drug problem.",
+            "popularity": 0.142,
+            "poster_path": "/67MygiMZ7aRU4fDr9nUTOvSm74S.jpg",
+            "first_air_date": "2020-07-09",
+            "softcore": false,
+            "name": "The Dakota Entrapment Tapes",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nRbyxXp0LP4pZqpu75u4KxSYtUZ.jpg",
+            "genre_ids": [
+                16,
+                35,
+                9648
+            ],
+            "id": 110682,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dicktown",
+            "overview": "Welcome to Richardsville, NC (aka DICKTOWN to the locals), its famous boy detective, John Hunchman, and his hired muscle, David Purefoy. Except they're not boys any more and while they're still detectives, they still only solve crimes for teenagers.",
+            "popularity": 2.3398,
+            "poster_path": "/flOtMTQoUw7JhBDhMnCbzcZPeoq.jpg",
+            "first_air_date": "2020-07-09",
+            "softcore": false,
+            "name": "Dicktown",
+            "vote_average": 5.6,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hPrdEjkxDZ4v9Dum1cF10ddZ1Yk.jpg",
+            "genre_ids": [],
+            "id": 106813,
+            "origin_country": [
+                "DE"
+            ],
+            "original_language": "en",
+            "original_name": "The Nico Semsrott Show",
+            "overview": "The EU's viewing figures are catastrophic. Can I prevent it from being discontinued? Or will the medieval conservatives force me to take off my hood and give up? Save democracy and watch the NICO SEMSROTT SHOW with Nico Semsrott!",
+            "popularity": 0.0589,
+            "poster_path": "/tkkeljPqujHowbgZBKnVBx0OmYu.jpg",
+            "first_air_date": "2020-07-09",
+            "softcore": false,
+            "name": "The Nico Semsrott Show",
+            "vote_average": 10.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

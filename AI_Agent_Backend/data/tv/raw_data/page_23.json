@@ -1,0 +1,447 @@
+{
+    "page": 23,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 312287,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Love Is Sweet Torture",
+            "overview": "A headstrong fashion designer with a troubled past lands a dream job under a ruthless CEO. As their power game twists into obsession, lines blur between desire and danger, and in a world of secrets and sabotage, love is the riskiest move.",
+            "popularity": 0.1811,
+            "poster_path": "/bwUq9tpZ1btu2t9uKLEdz7e7Oa1.jpg",
+            "first_air_date": "2025-10-07",
+            "softcore": false,
+            "name": "Love Is Sweet Torture",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3JemzXXDCbnBnhxdo0m4EjPddTL.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 302164,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Worlds Apart",
+            "overview": "In the ultimate treasure hunt across Japan, six young brits who have never travelled alone have been paired with pensioners who thought they’d never travel again. Chasing clues and trying to overcome the generation gap to win a life changing cash prize. Can they stay in the game… or will they be Worlds Apart?",
+            "popularity": 0.4177,
+            "poster_path": "/sjJRShKdb8OONqXoODoOnWX0v7j.jpg",
+            "first_air_date": "2025-10-07",
+            "softcore": false,
+            "name": "Worlds Apart",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oS4ZzG1c4xZtZRrJipNqXs1b17Z.jpg",
+            "genre_ids": [
+                99,
+                9648
+            ],
+            "id": 300999,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "True Haunting",
+            "overview": "Paranormal encounters from the viewpoint of those who lived them are detailed through immersive reenactments and present-day interviews.",
+            "popularity": 2.2206,
+            "poster_path": "/8XK4kBkP7QVIPnl6dFfdPSCICs6.jpg",
+            "first_air_date": "2025-10-07",
+            "softcore": false,
+            "name": "True Haunting",
+            "vote_average": 6.19,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fFJigkZ4QoI0MFO1ZN3tKSn2Xnl.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 276643,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Film Club",
+            "overview": "Friday night. 7pm. Film Club Week 198. Evie hasn't left the house in six months after a 'wobble', and Film Club is her escape. A weekly chance to create a world of wonder, deck the garage out in whatever the movie calls for and spend a few uninterrupted hours with Noa - her best friend and one of the few mates who still shows up. But tonight, things are different. Noa's got big news. A dream job is taking him across the other side of the country, which means that all of this is ending.",
+            "popularity": 2.4899,
+            "poster_path": "/5koeXuj7klU2vfVEbLqYUfd0gqK.jpg",
+            "first_air_date": "2025-10-07",
+            "softcore": false,
+            "name": "Film Club",
+            "vote_average": 6.6,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                16
+            ],
+            "id": 305197,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Twisted Plots",
+            "overview": "An animated anthology series which explores the absurdities of modern life and promotes a conservative message, not through heavy handed monologues, rants, or preachy writing, but entertaining stories and jokes. Think “Twilight Zone” meets “The Simpsons” but without the cringe-inducing nihilism of Rick and Morty.",
+            "popularity": 0.0404,
+            "poster_path": null,
+            "first_air_date": "2025-10-06",
+            "softcore": false,
+            "name": "Twisted Plots",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/glHX73A0CIryB3nkyzWURkcNtoE.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 302392,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Joe Wicks: Licensed to Kill",
+            "overview": "What's the truth around ultra-processed food? Joe wicks and Dr Chris van Tulleken carry out a highly provocative stunt to convince the government to change our food laws for good.",
+            "popularity": 0.0445,
+            "poster_path": "/x4QQbPpj1HD4VQX6E73RzbN5b7r.jpg",
+            "first_air_date": "2025-10-06",
+            "softcore": false,
+            "name": "Joe Wicks: Licensed to Kill",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qFbjAPWpH4oQ4kJyLdu0qXUAGD6.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 293205,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dr. Seuss's Horton!",
+            "overview": "Young Horton explores the Jungle of Nool with his two best friends: going on daring adventures, helping their community, and learning how to stand up for what's fair.",
+            "popularity": 1.6221,
+            "poster_path": "/tblqsEAgIy8l5q10Y7N5hOREsdc.jpg",
+            "first_air_date": "2025-10-06",
+            "softcore": false,
+            "name": "Dr. Seuss's Horton!",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1osMkFZKoOQNGMgtPtjMvN4K2rS.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                35,
+                10765
+            ],
+            "id": 291904,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Wonderfully Weird World of Gumball",
+            "overview": "Welcome back to Elmore, where the laws of reality are a joke, and family life is anything but ordinary. Whether he's battling an evil fast-food empire, facing off against a sentient AI in love with his mom, or trying to stop Banana Joe from wearing pants — Gumball Watterson drags his brother Darwin, sister Anais, and the rest of the town of Elmore along for the ride. With even wilder stories, bigger twists, and surreal humor, the show is so amazing that they had to rename it!",
+            "popularity": 10.8797,
+            "poster_path": "/wG6tRzXB8lTE03i7NaqwO04z5Oy.jpg",
+            "first_air_date": "2025-10-06",
+            "softcore": false,
+            "name": "The Wonderfully Weird World of Gumball",
+            "vote_average": 8.443,
+            "vote_count": 70
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6XtOmtNE059aVpRWbiT8tCConO4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 302329,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Tony Shalhoub Breaking Bread",
+            "overview": "The six-episode series shows the authentic Tony behind the neurotic characters he plays — a passionate food lover who makes bread and breaks bread with local bakers, top chefs, home cooks and everyone in between.",
+            "popularity": 0.9364,
+            "poster_path": "/uppXItBYRuhJxaaGyTYqJKZYzC7.jpg",
+            "first_air_date": "2025-10-05",
+            "softcore": false,
+            "name": "Tony Shalhoub Breaking Bread",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vNmYiQSI7FuXPiaYXiFqM4UZMzt.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 301706,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Rob Brydon's Honky Tonk Road Trip",
+            "overview": "Rob Brydon goes on a toe-tapping adventure across the American south to celebrate 100 years of country music. He meets the stars, discovers the genre's roots and dives into the culture.",
+            "popularity": 0.2629,
+            "poster_path": "/ggkEmksghnMS6V8hvEU22PVwg7J.jpg",
+            "first_air_date": "2025-10-05",
+            "softcore": false,
+            "name": "Rob Brydon's Honky Tonk Road Trip",
+            "vote_average": 5.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1n1rikm5OsZ6HFduYx7tFqju8xN.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 285368,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Frauds",
+            "overview": "Bert and Sam have been living in Spain for the last few years, Sam in the rolling hills and Bert in the slightly less idyllic setting of a prison cell. After a decade behind bars, a cancer diagnosis allows Bert to walk free on compassionate discharge. With only a few weeks to live, she resolves to take on a multi-million-pound art heist that will test her mettle, and prove her worth. Sam reluctantly lets Bert back into her life, and quickly finds herself returning to the life of crime she's tried to leave behind.",
+            "popularity": 2.5489,
+            "poster_path": "/vBf5b5ZmgiER20XsEpVCPRdYO83.jpg",
+            "first_air_date": "2025-10-05",
+            "softcore": false,
+            "name": "Frauds",
+            "vote_average": 5.6,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9uigyTXv7OZKeyEm0ZNMxTc6IW.jpg",
+            "genre_ids": [
+                9648,
+                80,
+                18
+            ],
+            "id": 271051,
+            "origin_country": [
+                "FR",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Maigret",
+            "overview": "Jules Maigret is a rising star in the Police Judiciaire, relentless in his investigations, with an uncanny ability to get under the skin of the criminals he is chasing and a matchless knowledge of Paris and its inhabitants",
+            "popularity": 1.9739,
+            "poster_path": "/j4Ns1AoYHkMJfFhH0wqYnipu3uI.jpg",
+            "first_air_date": "2025-10-05",
+            "softcore": false,
+            "name": "Maigret",
+            "vote_average": 6.353,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zi43oIKavc1NPhA6kJOeTjiThrz.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 303154,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Essex Murders: Who Killed Goldfinger?",
+            "overview": "June 24, 2015, John `Goldfinger' Palmer, once one of Britain's richest gangsters, is shot dead. Private investigators TM Eye, led by David McKelvey, re-examine Palmer's murder as part of a present-day investigation.",
+            "popularity": 0.1086,
+            "poster_path": "/2i5oKuELbM3TQLB6B2kXNsR2LGz.jpg",
+            "first_air_date": "2025-10-04",
+            "softcore": false,
+            "name": "The Essex Murders: Who Killed Goldfinger?",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6LejXIyewCE6AEjDpNzRd898lL1.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 301701,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Celebrity Inner Circle",
+            "overview": "Amanda Holden hosts the quiz show where contestants and their celebrity partners must outsmart each other to win big.",
+            "popularity": 0.7207,
+            "poster_path": "/zKG1j91USnd4SQ8vqvmdOeXDV1S.jpg",
+            "first_air_date": "2025-10-04",
+            "softcore": false,
+            "name": "The Celebrity Inner Circle",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                18,
+                10765
+            ],
+            "id": 309711,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Before The Quest",
+            "overview": "Prequel series to Journey To The Quest. Learn the stories behind the adventurers that would go on to become a group.",
+            "popularity": 0.2875,
+            "poster_path": "/9Y0elb3ichvLyFqTg4CZSORjtaU.jpg",
+            "first_air_date": "2025-10-03",
+            "softcore": false,
+            "name": "Before The Quest",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/siswsaViHnrtU9YOz4WTgCWYhhS.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 302060,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Watching You",
+            "overview": "Lina is happily engaged, but a chance encounter with a stranger culminates in a one-night stand. When the affair is secretly filmed and used to blackmail her, she hunts the voyeur, only to discover the danger is far closer than she could imagine.",
+            "popularity": 4.7243,
+            "poster_path": "/inACOKbKfYXjegZTgBVrAfZT9bR.jpg",
+            "first_air_date": "2025-10-03",
+            "softcore": false,
+            "name": "Watching You",
+            "vote_average": 4.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cm2oUAPiTE1ERoYYOzzgloQw4YZ.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 286801,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Monster: The Ed Gein Story",
+            "overview": "The shocking true-life tale of Ed Gein, the infamous murderer and grave robber who inspired many of Hollywood's most iconic on-screen killers.",
+            "popularity": 17.5406,
+            "poster_path": "/iDHzRALtZCzHVmx7uyjTTKvMAPB.jpg",
+            "first_air_date": "2025-10-03",
+            "softcore": false,
+            "name": "Monster: The Ed Gein Story",
+            "vote_average": 7.224,
+            "vote_count": 491
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9GMJTuOp2WnC0It0t2HMv23IdIN.jpg",
+            "genre_ids": [
+                99,
+                35
+            ],
+            "id": 246111,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "How Are You? It's Alan (Partridge)",
+            "overview": "The beloved and, to be fair, revered broadcaster returns to Britain after a year in Saudi Arabia to ask some important questions.",
+            "popularity": 0.7431,
+            "poster_path": "/qk5OdMApS2rY2SrBYdunKPjtGG5.jpg",
+            "first_air_date": "2025-10-03",
+            "softcore": false,
+            "name": "How Are You? It's Alan (Partridge)",
+            "vote_average": 6.9,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mTb7picysLAZ15uv9H5iRD5llCg.jpg",
+            "genre_ids": [
+                10759,
+                10765,
+                16
+            ],
+            "id": 299236,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Sisters Grimm",
+            "overview": "One year after their parents' mysterious disappearance, sisters Sabrina and Daphne move to a magical town where fairytales are real and secrets lurk behind every corner.",
+            "popularity": 3.1725,
+            "poster_path": "/xLWppjhMb8ZgUE4WjlvAkYgvj16.jpg",
+            "first_air_date": "2025-10-02",
+            "softcore": false,
+            "name": "The Sisters Grimm",
+            "vote_average": 8.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a8beHMNvA2rpcpdujVvtzOR9ZPU.jpg",
+            "genre_ids": [
+                10751,
+                16,
+                18,
+                10765
+            ],
+            "id": 205192,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "E.B. White's Charlotte's Web",
+            "overview": "When farm pig Wilbur learns he is being raised for slaughter, barn spider Charlotte writes messages in her web to convince the farmer to let him live.",
+            "popularity": 2.1623,
+            "poster_path": "/aQAgKexRAQFednLUtJyyLBW1yU6.jpg",
+            "first_air_date": "2025-10-02",
+            "softcore": false,
+            "name": "E.B. White's Charlotte's Web",
+            "vote_average": 6.625,
+            "vote_count": 8
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

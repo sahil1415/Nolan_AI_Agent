@@ -1,0 +1,428 @@
+{
+    "page": 497,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/gPtcFV2JFabTowK3gORwv4sUNbw.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 83251,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dirty John",
+            "overview": "Anthology series in which each season is based on a true crime story featuring an epic tale of love gone wrong.",
+            "popularity": 12.5118,
+            "poster_path": "/5QWYsyYuVIdfF7GmUPBZDshILKr.jpg",
+            "first_air_date": "2018-11-25",
+            "softcore": false,
+            "name": "Dirty John",
+            "vote_average": 6.823,
+            "vote_count": 133
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vjLbGCWBozZ5deQDNaQOQ6Erq4q.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 84385,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cousins for Life",
+            "overview": "Cousins Stuart and Ivy may come from different backgrounds, but being family makes them forever friends. And now that they live under the same roof, Ivy and Stuart will soon learn that while they don’t always see eye-to-eye, they’re better together, and when they team up they’re unstoppable!",
+            "popularity": 1.1825,
+            "poster_path": "/vzKP0DV3vx1hlfLlGBORak6Nj0z.jpg",
+            "first_air_date": "2018-11-24",
+            "softcore": false,
+            "name": "Cousins for Life",
+            "vote_average": 7.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bHMnALQoSDc1XNqvQmZQa7Jjxax.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 114623,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Life Sucks",
+            "overview": "In the year 2001, three lovable outcasts constantly humiliate themselves while barely making it through the most awkward phase of their lives: Middle School.",
+            "popularity": 0.2375,
+            "poster_path": "/cswFrgF1um2cJRp8hhC26bYay3C.jpg",
+            "first_air_date": "2018-11-23",
+            "softcore": false,
+            "name": "Life Sucks",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 216552,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Last Drive-In: Joe Bob's Dinners of Death",
+            "overview": "Proving once again that “the drive-in will never die,” iconic horror host and exploitation movie aficionado Joe Bob Briggs is back with an all-new Shudder Original series, hosting weekly Friday night double features streaming live exclusively on Shudder. Every week, The Last Drive-In series offers an eclectic pairing of films, with selections ranging across five decades and running the gamut from horror classics to obscurities and foreign cult favorites. And from time to time, special surprise guests will drop in on Joe Bob and Darcy the Mail Girl.",
+            "popularity": 0.2909,
+            "poster_path": "/pYsYXDkONiKb4meDefS26Ums0Rg.jpg",
+            "first_air_date": "2018-11-22",
+            "softcore": false,
+            "name": "The Last Drive-In: Joe Bob's Dinners of Death",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hwWAQ0xT3DO1zkxkGxOtnJ6dpVF.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                35,
+                10762
+            ],
+            "id": 96501,
+            "origin_country": [
+                "CA",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Let's Go Luna!",
+            "overview": "Luna the moon guides three friends -- a wombat, a butterfly and a frog -- as they visit new places around the world with their parents' traveling performance troupe.",
+            "popularity": 3.6735,
+            "poster_path": "/z39qheqospEq6Zo1ds8d1UEJgIZ.jpg",
+            "first_air_date": "2018-11-21",
+            "softcore": false,
+            "name": "Let's Go Luna!",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vfk4f1EYgKcrRbfhYfwwzA6mKvD.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 84216,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Final Table",
+            "overview": "Team of chefs vie to impress some of the world's toughest palates as they whip up iconic dishes from different nations in this fast-paced competition.",
+            "popularity": 2.5772,
+            "poster_path": "/hJ6ODwOzGMquw2pCcuhve7D6tkg.jpg",
+            "first_air_date": "2018-11-20",
+            "softcore": false,
+            "name": "The Final Table",
+            "vote_average": 6.7,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rnoGD8lOXlXPa3OCzWdZnEtURR0.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 83723,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Kulipari: Dream Walker",
+            "overview": "Now the Blue Sky King, Darel must lead a rescue mission to save a Dream Walker -- leaving the village under the protection of the Kulipari youth.",
+            "popularity": 1.4383,
+            "poster_path": "/ot6oqkhAQLSTLqLiQ3OiLMekild.jpg",
+            "first_air_date": "2018-11-20",
+            "softcore": false,
+            "name": "Kulipari: Dream Walker",
+            "vote_average": 7.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oIAKLnuNfXRAezeplPH2U96AAvE.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 83689,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Motown Magic",
+            "overview": "Imaginative boy Ben transforms his city by bringing colorful street art to life, armed with a magic paintbrush -- and the classic sounds of Motown.",
+            "popularity": 0.6648,
+            "poster_path": "/uSr3kraYtuyTGRZ4tVcVCmGHQ5t.jpg",
+            "first_air_date": "2018-11-20",
+            "softcore": false,
+            "name": "Motown Magic",
+            "vote_average": 7.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wAgvq0cctgcVsSGS8OrtgeNGBSv.jpg",
+            "genre_ids": [],
+            "id": 105826,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Cheers - Friends. Reunion. Goa.",
+            "overview": "Planning the ultimate Goa trip with friends is on everyone's bucket list. It is a place where we can forget all the worries in the world and have a time of our lives with our squad.",
+            "popularity": 0.6711,
+            "poster_path": "/smgflmHowqjIlwqUm2CF0Ja1wy2.jpg",
+            "first_air_date": "2018-11-19",
+            "softcore": false,
+            "name": "Cheers - Friends. Reunion. Goa.",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                16,
+                10759
+            ],
+            "id": 292671,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Koala Man",
+            "overview": "Kevin is a divorced dad stuck in a dull job at the council. But at night, clad in a koala mask, he's a superhero on a mission to rid the streets of petty crime, loiterers, litterers, and local kids who look dodgy at the park.",
+            "popularity": 0.2273,
+            "poster_path": "/aj4aNe9ijITTIDhdg4tXsWIjibP.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "Koala Man",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vL5bnqLcEA5EHyWPh9m4Nm6HMeD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 136717,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "The Flood",
+            "overview": "The Okavango is one of the most diverse habitats on earth. This is a place of spectacular natural dramas where the fortunes of tens of thousands of animals each year are controlled by one ruler - The Great Flood.",
+            "popularity": 0.1241,
+            "poster_path": "/5EPdin4M6cNNUJqQ2DfHErMZD8y.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "The Flood",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/56gXJsZ0FlNPSZqHv74yc1q4FqF.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 84408,
+            "origin_country": [
+                "CN",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "P. King Duckling",
+            "overview": "P. King, the daring but hapless duck, teams up with best buddies Wombat and Chumpkins to find wacky and wild ways to solve their problems.",
+            "popularity": 1.803,
+            "poster_path": "/lI5C5aCpxSsfN0eXuUgILAxchGP.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "P. King Duckling",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 84342,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Dulce venganza",
+            "overview": "n/a12345678978",
+            "popularity": 0.07,
+            "poster_path": null,
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "Dulce venganza",
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nqQqSZSvYUH2Wt7poiOMvsh3PSp.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 84197,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Clinton Affair",
+            "overview": "Exploring broader topics including media, feminism, politics and power, the documentary unfolds and traces the twisted, intertwined series of events that led to the impeachment trial that set the nation on the path towards a more staunchly partisan political system. The series features arresting archival footage as well as comprehensive interviews with the people closest to the events including a timely, in-depth reflection on the topic with Monica Lewinsky.",
+            "popularity": 1.0247,
+            "poster_path": "/mRRebP51v9iyj0lacugYSPI0qS4.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "The Clinton Affair",
+            "vote_average": 6.8,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oOHhekJUduiN9yVk5g2a6JaALr0.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 83548,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Queen America",
+            "overview": "Vicki Ellis, the most renowned (and ruthless) pageant coach in the state, is desperately sought after by young women competing to be Miss America for one reason; she can turn any girl into a winner. But when she gets paired with the beautiful but unpolished Samantha, Vicki’s entire reputation might be at stake.",
+            "popularity": 1.6891,
+            "poster_path": "/brGIOE5tNA3FyyymmqkI2LGFFMk.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "Queen America",
+            "vote_average": 6.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lJPjecwmQ77hZpzdb10ovbmj56y.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 83170,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Enemies: The President, Justice & the FBI",
+            "overview": "An in-depth look into the long history of conflict between American presidents and the FBI. Inspired by Pulitzer Prize-winning author Tim Weiner’s book, Enemies: A History of the FBI, the series presents the long, complex history of presidents testing the rule of law and the FBI’s job to enforce it.",
+            "popularity": 0.5893,
+            "poster_path": "/27kB2fjP5veUmHB5xhDOLboc8Q1.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "Enemies: The President, Justice & the FBI",
+            "vote_average": 6.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/chu6bVjN5viCdfmzBcx5R3xYfTj.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 72039,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Escape at Dannemora",
+            "overview": "The stranger-than-fiction account of a prison break in upstate New York in the summer of 2015, which spawned a massive manhunt for two convicted murderers who were aided in their escape by a married female prison employee with whom they both became sexually entangled.",
+            "popularity": 4.8226,
+            "poster_path": "/odk6ccUtUJlGTzPApKS6s4CTTrK.jpg",
+            "first_air_date": "2018-11-18",
+            "softcore": false,
+            "name": "Escape at Dannemora",
+            "vote_average": 7.485,
+            "vote_count": 275
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pcjg0Ke5t4hEUhBd2LF0Vu0pvJk.jpg",
+            "genre_ids": [
+                99,
+                80,
+                10763
+            ],
+            "id": 83737,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Jonestown: Terror in the Jungle",
+            "overview": "Documentary series that examines the Jonestown Massacre 40 years later.",
+            "popularity": 1.3455,
+            "poster_path": "/65AgYe3PH28vfodfdxNX7ihvmhd.jpg",
+            "first_air_date": "2018-11-17",
+            "softcore": false,
+            "name": "Jonestown: Terror in the Jungle",
+            "vote_average": 6.8,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cLdFj4nRfihLxpGsqGwWwuefNji.jpg",
+            "genre_ids": [
+                10751,
+                18
+            ],
+            "id": 89221,
+            "origin_country": [
+                "CA",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Holly Hobbie",
+            "overview": "Holly's a 13-year-old singer-songwriter who's got her best friends and close-knit family by her side, but she's dreaming of ways to save the world - even if it's starting in her own backyard.",
+            "popularity": 3.6299,
+            "poster_path": "/xqN1haLzynIyZHs0GmgRGQELA5m.jpg",
+            "first_air_date": "2018-11-16",
+            "softcore": false,
+            "name": "Holly Hobbie",
+            "vote_average": 8.4,
+            "vote_count": 66
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/906a4398UqxqYyPn9tn4Y3HnOqw.jpg",
+            "genre_ids": [
+                35,
+                10762
+            ],
+            "id": 84111,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Prince of Peoria",
+            "overview": "A prankster prince who wants to experience life as an ordinary teen leaves his kingdom to live incognito with a single mom and her studious son.",
+            "popularity": 2.5571,
+            "poster_path": "/yeSeRzUnFpwYIbGVRYgu19XpHPr.jpg",
+            "first_air_date": "2018-11-16",
+            "softcore": false,
+            "name": "Prince of Peoria",
+            "vote_average": 5.4,
+            "vote_count": 16
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

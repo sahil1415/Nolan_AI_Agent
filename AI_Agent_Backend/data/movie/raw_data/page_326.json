@@ -1,0 +1,402 @@
+{
+    "page": 326,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/a0v8bX0t0aSsbhZ6oZ7BeVycOAC.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1397374,
+            "title": "Fittest on Earth: Final Showdown in Madtown",
+            "original_language": "en",
+            "original_title": "Fittest on Earth: Final Showdown in Madtown",
+            "overview": "Athletes compete for the title Fittest on Earth experiencing exhilarating highs and devastating lows. This film amplifies the connection between each competitor's intense, personal journey, and their breathtaking feats of pure athleticism.",
+            "popularity": 0.051,
+            "poster_path": "/68PdrfFMPFaOGQDHlBx1gD0XzCZ.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1396266,
+            "title": "The Ritual",
+            "original_language": "en",
+            "original_title": "The Ritual",
+            "overview": "When given the chance to reunite with her deceased father, college sophomore Maria joins a paranormal academic group led by Louis. However, their scientific venture unearths an ancient ritual in which the group is doomed to take part.",
+            "popularity": 0.1462,
+            "poster_path": "/ylh8vsxqQIWXpzTPFyvqgg5sRdL.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hnN7NC0dgcSPgIGr3NrpTIpE2Ub.jpg",
+            "genre_ids": [
+                53,
+                10770
+            ],
+            "id": 1393140,
+            "title": "If I Go Missing",
+            "original_language": "en",
+            "original_title": "If I Go Missing",
+            "overview": "A true crime fanatic becomes obsessed with finding the neighborhood killer responsible for the disappearance of her best friend.",
+            "popularity": 0.2069,
+            "poster_path": "/xYihqbrYn3n6RKXbqqz4Kgn4Zgb.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r38aWn1XBkokFlkET3xdfSy1Fuf.jpg",
+            "genre_ids": [
+                10402,
+                10770
+            ],
+            "id": 1390020,
+            "title": "CMA Country Christmas 2024",
+            "original_language": "en",
+            "original_title": "CMA Country Christmas 2024",
+            "overview": "Hosted by Country Music stars Amy Grant and Trisha Yearwood, \"CMA Country Christmas\" features performances by Jordan Davis, Grant, Lady A, Ashley McBryde, Jon Pardi, Lindsey Stirling, The War And Treaty, Zach Williams, Lainey Wilson and Yearwood. Filmed in Nashville in front of a live audience, the holiday special showcases one-of-a-kind musical performances of festive classics from Country Music's biggest stars.",
+            "popularity": 0.13,
+            "poster_path": "/xb7Meq2SHhKEFdeV0ybNLHUsUyI.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7MPeSTZk4xF7271i9coWyVbqfYZ.jpg",
+            "genre_ids": [
+                10770,
+                10749
+            ],
+            "id": 1386749,
+            "title": "The Perfect Christmas Date",
+            "original_language": "en",
+            "original_title": "The Perfect Christmas Date",
+            "overview": "Marie accidentally swaps diaries with a stranger at speed dating. As Christmas approaches, the holiday magic helps her find the right diary, and the right man, to make her Christmas season truly unforgettable.",
+            "popularity": 0.2824,
+            "poster_path": "/qoLCxXu3di0bHxwsTMxzcpRoq9s.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3IrF1QxYEl4GMlzgW7OhgWOld8X.jpg",
+            "genre_ids": [
+                37,
+                27
+            ],
+            "id": 1337133,
+            "title": "Ghosts of Red Ridge",
+            "original_language": "en",
+            "original_title": "Ghosts of Red Ridge",
+            "overview": "After foiling a good ol' fashioned stickup in the gold bust town of Red Ridge, Texas, the town sheriff jails a mysterious stranger suspected of ties to the gang of outlaws terrorizing residents. But as the sheriff draws closer to unraveling the bandits' identities, ghosts of murdered townspeople begin appearing at his door, leaving him to question whether the spirits are warning him…or seeking vengeance for his own failure to protect them.",
+            "popularity": 0.6,
+            "poster_path": "/eNyj1J1GMasLYzss61o2rXz8Lpi.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.1,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/okJXf165yEZujoiQAbZuIa356Wo.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1259735,
+            "title": "Persona",
+            "original_language": "en",
+            "original_title": "Persona",
+            "overview": "A woman wakes up locked in a house, injured with no memory. She's terrified and a little relieved to find a woman bound in another room. These two strangers must work together to figure out what's really going on before the door is unlocked.",
+            "popularity": 0.6144,
+            "poster_path": "/32ZJN3lIwboI3EFK4dsoovOh0fm.jpg",
+            "release_date": "2024-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402,
+                18
+            ],
+            "id": 1452471,
+            "title": "Ninth Life",
+            "original_language": "en",
+            "original_title": "Ninth Life",
+            "overview": "A predominantly non-verbal drama series exploring the interconnections of a group of young BIPOC creatives in London.",
+            "popularity": 0.042,
+            "poster_path": "/hxq9C94cXpd4sdBOh9UEUWx8uAM.jpg",
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1432541,
+            "title": "The Queen of the Cannibals",
+            "original_language": "en",
+            "original_title": "The Queen of the Cannibals",
+            "overview": "An interview with actress Me Me Lai on her work in the three Italian cannibal-themed movies \"The Man from Deep River\", \"Last Cannibal World\" and \"Eaten Alive\", as well as on her participation in Lars von Trier's \"Element of Crime\".",
+            "popularity": 0.1605,
+            "poster_path": null,
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1412399,
+            "title": "Dad's Stuffings",
+            "original_language": "en",
+            "original_title": "Dad's Stuffings",
+            "overview": "After more than 100 years in business, an Italian family-owned butcher shop that is a staple of South Philadelphia faces a crossroads and an uncertain future.",
+            "popularity": 0.0828,
+            "poster_path": "/UHVrdbhLm76ZOIDfYN7Ro6eMQC.jpg",
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8KODWYu8nM0GVBOKQzT1bhQY9EX.jpg",
+            "genre_ids": [
+                9648,
+                18,
+                10770
+            ],
+            "id": 1396788,
+            "title": "Person of Interest",
+            "original_language": "en",
+            "original_title": "Person of Interest",
+            "overview": "A late night mini-cab driver's feeling paranoid and twitchy in this contemporary London noir starring Asim Chaudhry. Is sleep deprivation playing tricks on Shakil, or has he been sold out?",
+            "popularity": 0.1847,
+            "poster_path": "/wkbxWS9Kj3cNWJCH9ai53Q1JysY.jpg",
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                80
+            ],
+            "id": 1396252,
+            "title": "What Lies Beneath",
+            "original_language": "en",
+            "original_title": "What Lies Beneath",
+            "overview": "What begins as a routine house check for Detective Stone and his partner Detective McKenzie quickly develops a death toll, and Stone is forced into a choice between his moral duty - and the man he'd give his life for.",
+            "popularity": 0.1791,
+            "poster_path": "/7VdmkHxoKYfPUAALOtgCP1ZpM2B.jpg",
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/135pnESJqaitPL1DTaGXXq3Lvlu.jpg",
+            "genre_ids": [
+                35,
+                12,
+                10770
+            ],
+            "id": 1388232,
+            "title": "Jack in Time for Christmas",
+            "original_language": "en",
+            "original_title": "Jack in Time for Christmas",
+            "overview": "Christmas is approaching and Jack Whitehall is racing to get home in time to spend it with his family. Stranded on the other side of the world, he enlists the help of some famous faces and embarks on a far-fetched quest across the globe. His cast of celebrity do-gooders includes Jimmy Fallon, Dave Bautista, Rebel Wilson, Tom Davis, and Michael Bublé. But will they get him back in time for Christmas?",
+            "popularity": 0.7445,
+            "poster_path": "/ezLjq19a1LAWfX5rTMqA2MHEe0.jpg",
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/93Ygf68HllpZcoevhVs9WeIpAou.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1379382,
+            "title": "Fortune Feimster: Crushing It",
+            "original_language": "en",
+            "original_title": "Fortune Feimster: Crushing It",
+            "overview": "From no longer being her mom's stand-in husband to a \"romantic\" honeymoon with her wife, Fortune Feimster is crushing it in this feel-good special.",
+            "popularity": 0.252,
+            "poster_path": "/nzr70rq2m82zJc4SbGeFBVa2yuD.jpg",
+            "release_date": "2024-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.417,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mERxYxv3c9HjklTMUWSwzRbmrse.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1680044,
+            "title": "Perfect Marble",
+            "original_language": "en",
+            "original_title": "Perfect Marble",
+            "overview": "Worlds collide when characters lives are split in new directions. An experimental film utilising the medium of a split screen to follow the stories of a couple loose Sydney siders.",
+            "popularity": 0.0518,
+            "poster_path": "/dVAxdZxx73I82VBmOMteSpKqDQ1.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1558322,
+            "title": "What a day before Christmas",
+            "original_language": "en",
+            "original_title": "What a day before Christmas",
+            "overview": "In What a Day Before Christmas, Nathan and Naomi are at odds about the direction of their marriage and Nathan's reluctance to get in the Christmas spirit. Naomi tasks Nathan with spending the holiday with her parents or else. Nathan agrees and embarks on an unforgettable trip with his cousin, Keith and a very peculiar Uber driver.",
+            "popularity": 0.1173,
+            "poster_path": "/c0gDRweoKr2BOOeo8QlnhOtnEX7.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iNNJY68mBP2bnws8KQcmDVYDjnw.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1541242,
+            "title": "The Extraterrestrial Species Almanac",
+            "original_language": "en",
+            "original_title": "The Extraterrestrial Species Almanac",
+            "overview": "In this eye-opening documentary, viewers are taken on a journey through firsthand accounts from individuals who claim to have encountered extraterrestrial beings. Featuring stories from contactees, human hybrids, and experts, the film sheds light on the existence of both benevolent and malevolent aliens.",
+            "popularity": 0.0885,
+            "poster_path": "/hKp09IdwTLWxagfjKwqKTI9r0Y4.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i9z0noxZ1sCaNofTkl65Dbf6A4u.jpg",
+            "genre_ids": [
+                16,
+                18,
+                27,
+                12
+            ],
+            "id": 1506815,
+            "title": "The Haunted Sweet 16 Birthday Party !!",
+            "original_language": "en",
+            "original_title": "The Haunted Sweet 16 Birthday Party !!",
+            "overview": "In her sweet 16th birthday, her parents took Valerie and her closest friends to the Snow Peaks Resort. There she went skiing with them. But then she noticed the manager, eyeing on her. Now she is in a position she can not escape.",
+            "popularity": 0.084,
+            "poster_path": "/1HNgHhelxMPXNBfkZIw8AtkufRg.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1482974,
+            "title": "Spilled Ink",
+            "original_language": "en",
+            "original_title": "Spilled Ink",
+            "overview": "Four college journalists begin to question everything when a bloody fairy tale, read around the campfire from a stolen journal, starts to come to life.",
+            "popularity": 0.0487,
+            "poster_path": "/zNVkjKcRl9y5mHjNQlvxvJFAqoU.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ejrZ45yBHm18HjZapasXFsiFinv.jpg",
+            "genre_ids": [
+                28,
+                80,
+                18
+            ],
+            "id": 1462072,
+            "title": "Blue Devils",
+            "original_language": "en",
+            "original_title": "Blue Devils",
+            "overview": "Joi and friends turn to stripping after job loss. When a friend is assaulted by the club owner, they plan a heist for justice. As they target a bigger club, a police raid leads to a gripping hostage crisis, testing their bond and strength.",
+            "popularity": 0.8536,
+            "poster_path": "/aOYHPnjGaOENXoz3g0khiqN8E3r.jpg",
+            "release_date": "2024-12-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

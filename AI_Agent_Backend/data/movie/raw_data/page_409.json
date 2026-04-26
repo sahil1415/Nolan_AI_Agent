@@ -1,0 +1,399 @@
+{
+    "page": 409,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/crF6INgzwVsbuFqzszjntvCP3TC.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 951029,
+            "title": "Look into My Eyes",
+            "original_language": "en",
+            "original_title": "Look into My Eyes",
+            "overview": "A group of New York City psychics conduct deeply intimate readings for their clients, revealing a kaleidoscope of loneliness, connection, and healing.",
+            "popularity": 0.2231,
+            "poster_path": "/mp1UYL6Z8A5aMbQQKxyWPWwNJkU.jpg",
+            "release_date": "2024-09-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kZ7IRvOHcowoZJhZ5ngQgq85ppT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 752779,
+            "title": "Knockout Blonde: The Kellie Maloney Story",
+            "original_language": "en",
+            "original_title": "Knockout Blonde: The Kellie Maloney Story",
+            "overview": "The authorized documentary of Kellie Maloney, the famous transgender British boxing manager. This unique film will explore Kellie's story of truth and denial, as she confronted uncertainty and ultimately accepted herself for who she was.",
+            "popularity": 0.2421,
+            "poster_path": "/wlOJvsLgGWx9FAkFHN9mKOswKcL.jpg",
+            "release_date": "2024-09-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fQe4qvRarfjknY4Cs3upeW3I5DU.jpg",
+            "genre_ids": [
+                53,
+                27,
+                18
+            ],
+            "id": 716309,
+            "title": "Kill",
+            "original_language": "en",
+            "original_title": "Kill",
+            "overview": "The story centres on three brothers and their violent father who live in a remote forest. The brothers attempt to kill their father while on a hunting expedition but this instead begins a deadly game of cat-and-mouse.",
+            "popularity": 1.0747,
+            "poster_path": "/mvQVUZ4CNJO2FSb0miNpHM9HhDo.jpg",
+            "release_date": "2024-09-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1359359,
+            "title": "The Adventures of the Black Girl in Her Search for Mabel Dove",
+            "original_language": "en",
+            "original_title": "The Adventures of the Black Girl in Her Search for Mabel Dove",
+            "overview": "When The Great Erasure interrupts her reading of Dove’s story, The Black Girl goes in search of the author. After the Feminist Bookseller and Africanist Professor do not help her, she turns to The Revisionists, in whose cyberarchive she is able to locate Dove and the two spend an afternoon together. Told in the style of a ciné-roman, the film is an homage to Shaw and Dove’s “Adventure” novellas.",
+            "popularity": 0.2139,
+            "poster_path": "/b64qlBMo4T81Iax0qW8lnd2yxYN.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1356373,
+            "title": "Vote For Sale",
+            "original_language": "en",
+            "original_title": "Vote For Sale",
+            "overview": "\"Vote For Sale\" scrutinizes how Black voters are targeted by both major parties and examines the tangible promises made in exchange for their support and tangible outcomes-or lack thereof.",
+            "popularity": 0.0637,
+            "poster_path": "/AkhI3CEWIw4qpxprdwSXIDQgqVq.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g2gUiVOPhoXJwngcAYSufoitEYW.jpg",
+            "genre_ids": [
+                9648,
+                35,
+                18
+            ],
+            "id": 1353087,
+            "title": "Mono-Visual Fly-Posting Anti-Climax",
+            "original_language": "en",
+            "original_title": "Mono-Visual Fly-Posting Anti-Climax",
+            "overview": "A man is putting missing posters up of himself... why?",
+            "popularity": 0.0143,
+            "poster_path": "/yuEQqHHQD1JTI7wZdy9HgydFVLK.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rxjVm8QRvvkI4HFsFQvWuiiF7Z4.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1352660,
+            "title": "The Town Without Halloween",
+            "original_language": "en",
+            "original_title": "The Town Without Halloween",
+            "overview": "In a town immersed in Halloween traditions, a group of teens stumbles upon the Mayor's scheme to abolish the beloved holiday. With dark powers at stake, they must save their community and Halloween itself in The Town Without Halloween.",
+            "popularity": 0.2345,
+            "poster_path": "/49aGeKBBDFLKAtGknJmtEaiXr43.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/22gFTZP4dldREMO86ipCJaWL7Yn.jpg",
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 1327927,
+            "title": "Quota",
+            "original_language": "en",
+            "original_title": "Quotum",
+            "overview": "When every global citizen is required to have their CO2 emissions tracked, it makes little impact…that is, until they discover the consequences of reaching their designated quota.",
+            "popularity": 0.3358,
+            "poster_path": "/huo08pB5wvsPsS6P2fhcicgq83p.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.6,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                27,
+                35
+            ],
+            "id": 1327634,
+            "title": "The Beguiling",
+            "original_language": "en",
+            "original_title": "The Beguiling",
+            "overview": "What seems to be a burgeoning romance between two Indigenous people takes an unexpected turn in this bold and thrilling blend of the satirical and the sinister by writer-director ishkwaazhe Shane McSauby.",
+            "popularity": 0.1325,
+            "poster_path": "/85WzyNKImgKPi2gfdLcCCpD8YBk.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1327620,
+            "title": "The Yellow",
+            "original_language": "en",
+            "original_title": "The Yellow",
+            "overview": "Thrilling performances by Haley Joel Osment and Marin Hinkle help intensify the blend of suburban dread and existential absurdity in directors Maika Monroe and Simone Faoro's skillful adaptation of a story by Samantha Hunt.",
+            "popularity": 0.2904,
+            "poster_path": "/1KSDDkkG92Wg87VnTVwhoWQZbd5.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9HO0UvSkXmYyxNkcjhcqFKIGOJV.jpg",
+            "genre_ids": [
+                99,
+                36,
+                80
+            ],
+            "id": 1326904,
+            "title": "The Last Republican",
+            "original_language": "en",
+            "original_title": "The Last Republican",
+            "overview": "A fan of Hot Tub Time Machine, Republican Congressman Adam Kinzinger invites the left-wing Hollywood director Steve Pink to follow his efforts to hold Donald Trump accountable for the January 6 insurrection.",
+            "popularity": 0.2187,
+            "poster_path": "/vch24Xc8c4M2Ku81wMCKAyiea8N.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h7fDUPtn34mqW0upwht8SKx8VAI.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1326897,
+            "title": "So Surreal: Behind the Masks",
+            "original_language": "en",
+            "original_title": "So Surreal: Behind the Masks",
+            "overview": "A feature documentary that traces the storied journey of Indigenous masks from the far reaches of Turtle Island  into the hands of European Surrealists, influencing the work and worldview of artists and writers like Max Ernst, André Breton, Roberto Matta and Joan Miró – all while following the dramatic quest to return a mask that was brutally stolen from the Kwakwa̱ka̱ʼwakw people on Canada’s northwest coast over a century ago. Part caper, part road trip, part spiritual journey, the film follows Cree filmmaker Neil Diamond (Reel Injun) as he travels coast-to-coast and across the Atlantic and back, gradually piecing together this global story of influence, reconnection and restitution.",
+            "popularity": 0.1528,
+            "poster_path": "/xaxMGZOJxyCz9T0SK4X0g7O2sSL.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aZsHPYp24QXoyVc75LXGbQ6sQSH.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1326055,
+            "title": "Sweet Angel Baby",
+            "original_language": "en",
+            "original_title": "Sweet Angel Baby",
+            "overview": "Eliza is an unassuming and beloved member of a small fishing community in Newfoundland who sees all of her relationships put in jeopardy after her secret social media persona is exposed.",
+            "popularity": 0.2628,
+            "poster_path": "/sZs4QIEQGoGGMqOP5s2s90xERWQ.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nJrdAoebFEjMO1nNxQNYq3VJEBp.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1323299,
+            "title": "Fanatical: The Catfishing of Tegan and Sara",
+            "original_language": "en",
+            "original_title": "Fanatical: The Catfishing of Tegan and Sara",
+            "overview": "Tegan Quin (from Tegan and Sara) has been the victim of identity theft and an ongoing catfishing scam for over 15 years. While investigating, she shares for the first time, how she was ensnared in toxic fan culture that revealed the dark side of fame.",
+            "popularity": 0.2867,
+            "poster_path": "/jKTAFU3QLXqlSAmGhPP6eckhZPX.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bxwQ7q9DzD8XbLsFpLM9VaWY1Ub.jpg",
+            "genre_ids": [
+                99,
+                10752
+            ],
+            "id": 1320382,
+            "title": "Russians at War",
+            "original_language": "en",
+            "original_title": "Russians at War",
+            "overview": "Anastasia Trofimova, a Russian-Canadian filmmaker, gains unprecedented access to follow a Russian Army battalion in Ukraine. Without any official clearance or permits, she earns the trust of foot soldiers and embeds herself over the span of a year with one battalion as it makes its way across Eastern Ukraine. What she discovers is far from the propaganda and labels pushed by the East or West: an army in disarray, soldiers disillusioned and often struggling to understand what they are fighting for.",
+            "popularity": 0.2762,
+            "poster_path": "/3g2S1oUQfQnqfDoKswPYfZt3wjS.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yQA0u8HF0LxVAWefXTPFvkM2FRj.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1317408,
+            "title": "A Horse Named Winx",
+            "original_language": "en",
+            "original_title": "A Horse Named Winx",
+            "overview": "A Horse Named Winx tells the inspirational story of one of our greatest athletes. At the height of her fame, Winx became known as the “people’s horse”—an Australian icon who transcended her sport—joining the realms of fellow legends like Cathy Freeman and Sir Donald Bradman. Although the world’s greatest racehorse retired in 2019, she’s still breaking records. Winx’s only foal sold this year at auction for a world record $10 million dollars. During her reign, huge crowds descended on racetracks across Australia to witness the Phar Lap of the modern era pull off the impossible—33 straight wins—a feat unlikely to ever be repeated.",
+            "popularity": 0.0639,
+            "poster_path": "/3tSy9iVXKnv6sQQZnwMLzs6M2nT.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mk5vjczrSrfNNH1peRwd0s1Y0Zu.jpg",
+            "genre_ids": [
+                53,
+                27,
+                18
+            ],
+            "id": 1311004,
+            "title": "In the Flesh",
+            "original_language": "en",
+            "original_title": "In the Flesh",
+            "overview": "Ted, an unlikable office manager, is one day kidnapped by Jeremy, a bereaved recluse, and forced to play-act his dead brother David. Slowly gaining Jeremy's confidence, Ted discovers his captor's true intentions and makes a plan to escape.",
+            "popularity": 0.1932,
+            "poster_path": "/lcBfYvmSYjH4Zl7hRSkhHuQMjfV.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kAUfcbjPAHcchj69r4GTZO7r1FD.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1286218,
+            "title": "Mira Mira",
+            "original_language": "en",
+            "original_title": "Mira Mira",
+            "overview": "Estranged sisters, Lizzie and Jo, are reunited with their eccentric mother after having witnessed their father’s mysterious death. A traumatized Lizzie becomes entranced by a haunted mirror whose sinister role in tearing this family apart is just beginning.",
+            "popularity": 0.2009,
+            "poster_path": "/ek7Rs8z8MofDUBrHo8Do5Q4ABGO.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jUYn9ytvxrquviR36OD6n2EqBgW.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1203236,
+            "title": "Nutcrackers",
+            "original_language": "en",
+            "original_title": "Nutcrackers",
+            "overview": "Just as Mike is on the heels of closing the biggest deal of his career, he's pulled away from his bachelor life in the big city to a farm in rural Ohio in order to help his recently orphaned nephews find a new home.",
+            "popularity": 2.6219,
+            "poster_path": "/ynVqSbqVTvvLka3nDc23iUaKeIM.jpg",
+            "release_date": "2024-09-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.867,
+            "vote_count": 158
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7QZCkr6hvQM0PDqsAOguUqOETNt.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1154762,
+            "title": "His Three Daughters",
+            "original_language": "en",
+            "original_title": "His Three Daughters",
+            "overview": "Emotions run high when three estranged sisters reunite in a cramped New York City apartment to watch over their ailing father during his final days.",
+            "popularity": 2.6601,
+            "poster_path": "/yTIHBPLQyzhgz1c2spak3btJxsg.jpg",
+            "release_date": "2024-09-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.842,
+            "vote_count": 279
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

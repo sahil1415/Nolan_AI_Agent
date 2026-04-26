@@ -1,0 +1,444 @@
+{
+    "page": 259,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/9DldcTea9sP5Jox9Q68bf9ASOex.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 158843,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Sutliyan",
+            "overview": "A heart-warming tale of an estranged family struggling to deal with their troubled past and unresolved conflicts. What will happen when the siblings gather under one roof for Diwali?",
+            "popularity": 0.3545,
+            "poster_path": "/8j4jmRttdWBnaDODb06hn7L4MY5.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "Sutliyan",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xp9WpuECuvHmK0592KyKBNuLajI.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 157856,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "जुगाड़िस्तान",
+            "overview": "Set in the nation’s capital, this is a story of our youth, on a journey packed with excitement, fun, life lessons, and many a wrong turn. Against the backdrop of college politics, amidst the pressure of impending examinations, a bunch of youngsters find friendship and romance as their paths crisscross, and they take decisions that could define their future, and change their lives forever.",
+            "popularity": 0.6379,
+            "poster_path": "/q3qYHAbDZ4oqpG8XWQmbk3ybHmO.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "Jugaadistan",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1NUZ5ioLzVcVe88RQmbMrm0KZqH.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 157754,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "More Than This",
+            "overview": "A slice of life drama that explores the overwhelming, messy, difficult and beautiful experiences of 5 teens as they navigate relationships, sexuality, grades, an online life, family pressures and taking risks during their final year.",
+            "popularity": 0.5394,
+            "poster_path": "/ivJZdm25g7G7THKBToawKrBSGmX.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "More Than This",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2UrzxbP8o5EqigwrVTVMVWYsuGp.jpg",
+            "genre_ids": [
+                10764,
+                10751
+            ],
+            "id": 157429,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Making Fun",
+            "overview": "Grumpy expert maker Jimmy DiResta fields kids' ideas for delightfully pointless inventions. Then — if he's in the mood — he and his pals build 'em.",
+            "popularity": 0.4526,
+            "poster_path": "/pY8p4kFwnTyBq71MsvvV2ZFfrDA.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "Making Fun",
+            "vote_average": 6.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x1cJUD0gIMsHuD1lJhSZkn9n16r.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 123888,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Rudra: The Edge Of Darkness",
+            "overview": "Set in the Special Crimes Unit of the Mumbai Police, Revolving around DCP Rudraveer Singh, who is under the system’s radar despite being one of its best minds at work.",
+            "popularity": 1.9521,
+            "poster_path": "/5EP4jCFSf5eYONcslGnpxkTnvId.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "Rudra: The Edge Of Darkness",
+            "vote_average": 6.8,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gLyYrZ34u7zcGpEPJEnwxCTGhuP.jpg",
+            "genre_ids": [
+                35,
+                99
+            ],
+            "id": 108265,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "This Joka",
+            "overview": "Will Smith invites a diverse lineup of comics to explore the nature of comedy and its unique ability to bring people together. Watch stand-up sets, intimate interviews with Smith and the comics, and docu-style moments backstage and around Las Vegas.",
+            "popularity": 0.9217,
+            "poster_path": "/syiVecxfBy6ZsTB3exCqeI1qxtX.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "This Joka",
+            "vote_average": 4.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eF3pfdinIPjXz3IXqezlGMFmkPL.jpg",
+            "genre_ids": [
+                80,
+                9648,
+                18
+            ],
+            "id": 99002,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "PIECES OF HER",
+            "overview": "A woman pieces together her mother's dark past after a violent attack in their small town brings hidden threats and deadly secrets to light.",
+            "popularity": 4.3414,
+            "poster_path": "/rQXWrKb5x5O2T34ofvPnNwhxu7M.jpg",
+            "first_air_date": "2022-03-04",
+            "softcore": false,
+            "name": "PIECES OF HER",
+            "vote_average": 6.435,
+            "vote_count": 193
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9R2iysyWgqkMsxuZE7AXco42OKF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 158534,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Gaming Wall St",
+            "overview": "Kieran Culkin narrates this docuseries exploring the historic 2021 short squeeze of GameStop, and how a group of armchair investors and online vigilantes ultimately helped expose the dark underbelly of Wall Street.",
+            "popularity": 0.4239,
+            "poster_path": "/3x2hDJmwAo1kxv8WVZYSJSDpwvC.jpg",
+            "first_air_date": "2022-03-03",
+            "softcore": false,
+            "name": "Gaming Wall St",
+            "vote_average": 6.1,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eRVTqXO5N8NfJkTvHOlsCpPZ19r.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 156304,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bug Out",
+            "overview": "This four-part investigative documentary series holds the magnifying glass to one of the most bizarre crimes in recent history: the theft of 7,000 living bugs from the Philadelphia Insectarium. Delve into this whodunnit through exclusive interviews with insect collectors, bug smugglers, and the law enforcement agencies charged with looking into this case.",
+            "popularity": 0.6318,
+            "poster_path": "/h4oQvdSvpjRcAu88169ZTSosaFr.jpg",
+            "first_air_date": "2022-03-03",
+            "softcore": false,
+            "name": "Bug Out",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7bsHAsS1RDtslictkApeb7cedLL.jpg",
+            "genre_ids": [
+                16,
+                10759
+            ],
+            "id": 152483,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Boys Presents: Diabolical",
+            "overview": "From some of the most unhinged and maniacal minds in Hollywood today comes this animated anthology series, a collection of irreverent and emotionally shocking animated short films. Each episode plunges elbow-deep into unseen crevices of The Boys Universe.",
+            "popularity": 14.5628,
+            "poster_path": "/kZKfZWwFOAicgoKS2IO7oM1GuHZ.jpg",
+            "first_air_date": "2022-03-03",
+            "softcore": false,
+            "name": "The Boys Presents: Diabolical",
+            "vote_average": 7.119,
+            "vote_count": 407
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/94VhbrKAYwGpDQs7k4fv2olMvaE.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 123810,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Joe vs Carole",
+            "overview": "When Carole Baskin, a big cat enthusiast, learns that when fellow exotic animal lover Joe \"Exotic\" Schreibvogel is breeding and using his big cats for profit, she sets out to shut down his venture, inciting a quickly escalating rivalry. But Carole has a checkered past of her own and when the claws come out, Joe will stop at nothing to expose what he sees as her hypocrisy.",
+            "popularity": 2.6257,
+            "poster_path": "/cmqA84Zgb698myAgzbtKq8IdYJH.jpg",
+            "first_air_date": "2022-03-03",
+            "softcore": false,
+            "name": "Joe vs Carole",
+            "vote_average": 4.1,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6IfAtLsAtBhe8AXmThLb0EU32fN.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 122066,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Dropout",
+            "overview": "The story of Elizabeth Holmes, the enigmatic Stanford dropout who founded medical testing start-up Theranos. Lauded as a Steve Jobs for the next tech generation and once worth billions of dollars, the myth crumbled when it was revealed that none of the tech actually worked, putting thousands of people's health in grave danger.",
+            "popularity": 7.0066,
+            "poster_path": "/9SkOJF92FE0H1UXeOgLz7lAnoMb.jpg",
+            "first_air_date": "2022-03-03",
+            "softcore": false,
+            "name": "The Dropout",
+            "vote_average": 7.304,
+            "vote_count": 336
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uDM0qsZ1q1C82Se2RzVj8I8ufhC.jpg",
+            "genre_ids": [
+                35,
+                10759,
+                18
+            ],
+            "id": 109939,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Our Flag Means Death",
+            "overview": "After trading in the seemingly charmed life of a gentleman for one of a swashbuckling buccaneer, Stede Bonnet becomes captain of the pirate ship Revenge. Struggling to earn the respect of his potentially mutinous crew, Stede’s fortunes change after a fateful run-in with the infamous Captain Blackbeard. Stede and crew attempt to get their ship together and survive life on the high seas.",
+            "popularity": 6.372,
+            "poster_path": "/k6CAdKXyR9RMWXZrWAETlSk7b7v.jpg",
+            "first_air_date": "2022-03-03",
+            "softcore": false,
+            "name": "Our Flag Means Death",
+            "vote_average": 7.589,
+            "vote_count": 333
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8jcs3RCYv0i1I6fo6wcgkZ66cf.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 199901,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Li'l Doc",
+            "overview": "With the help of Li'l Doc and her loveable assistant, Geeko, little ones (and even grown-ups) can learn about medical conditions, such as allergy and dementia, in a way that's easy to understand.",
+            "popularity": 0.0557,
+            "poster_path": "/sl70BJvzpfp5RP7hfI4ahuTvbxj.jpg",
+            "first_air_date": "2022-03-02",
+            "softcore": false,
+            "name": "Li'l Doc",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hVXLPBAhMIsVC2wePowWhunPBXO.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 204802,
+            "origin_country": [
+                "PR"
+            ],
+            "original_language": "en",
+            "original_name": "La Boveda de Mr. Cash",
+            "overview": "Program of games, challenges and pure entertainment. Hosted by Josue Carrion \"Mr. Cash\"",
+            "popularity": 0.179,
+            "poster_path": null,
+            "first_air_date": "2022-03-01",
+            "softcore": false,
+            "name": "La Boveda de Mr. Cash",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jhKSfkPf9PgR1rZH8QH8aBJzlV4.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 158496,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Murder in Provence",
+            "overview": "Antoine Verlaque, Investigating Judge in Aix-en-Provence, and romantic partner Marine Bonnet as they investigate the murders, mysteries and dark underbelly of their idyllic home.",
+            "popularity": 1.9204,
+            "poster_path": "/l2gOUSrayIEe8PiCXGueHVWkvrq.jpg",
+            "first_air_date": "2022-03-01",
+            "softcore": false,
+            "name": "Murder in Provence",
+            "vote_average": 6.8,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5tnLbdXL5ffA8Gw9A2YwHKfnt85.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 158389,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Holiday",
+            "overview": "The story follows Kate, a woman who discovers that her husband is having an affair during a luxurious holiday somewhere in the Mediterranean. The troubled couple are sharing a villa with four of Kate’s closest friends, one of which is the adulterous partner, but she doesn’t realise that the guilty party could be prepared to kill in order to keep their secret safe.",
+            "popularity": 1.345,
+            "poster_path": "/lIJlcEiXvIh6Oq0QtXl4K66DXQa.jpg",
+            "first_air_date": "2022-03-01",
+            "softcore": false,
+            "name": "The Holiday",
+            "vote_average": 5.4,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sJO7r3QSDXktrQoRkdDHjCOJWrH.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759,
+                35
+            ],
+            "id": 157285,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Guardians of Justice",
+            "overview": "When their seemingly fearless leader self-destructs, a team of troubled superheroes must confront festering evil in the world — and in themselves.",
+            "popularity": 3.3116,
+            "poster_path": "/ezZDQ8neVO4GK1CizSdFt1IhsUE.jpg",
+            "first_air_date": "2022-03-01",
+            "softcore": false,
+            "name": "The Guardians of Justice",
+            "vote_average": 5.4,
+            "vote_count": 84
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ijqZ6PXFkYrsK2BQemKs2YFwGHH.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 156595,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Worst Roommate Ever",
+            "overview": "Roommates with malevolent and sometimes violent intentions turn the lives of their unsuspecting victims into real-life nightmares. These terrifying true stories unveil some of the worst cohabitation experiences one could ever imagine.",
+            "popularity": 0.9508,
+            "poster_path": "/wKj4eLZnFycD38tGaa81rKkjJxA.jpg",
+            "first_air_date": "2022-03-01",
+            "softcore": false,
+            "name": "Worst Roommate Ever",
+            "vote_average": 6.9,
+            "vote_count": 88
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lbz8bwaNxV88uy32kRsVGOQHEVf.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 155500,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Mood",
+            "overview": "Sasha, a 25-year-old wannabe singer and rapper thrown out of home, but right now she’s a bedroom artist spending her days smoking weed, stalking her ex-boyfriend on social media and avoiding her family.",
+            "popularity": 1.8123,
+            "poster_path": "/iK5JKGeC46cIyDzCDKsdZOH4Xt3.jpg",
+            "first_air_date": "2022-03-01",
+            "softcore": false,
+            "name": "Mood",
+            "vote_average": 4.2,
+            "vote_count": 15
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

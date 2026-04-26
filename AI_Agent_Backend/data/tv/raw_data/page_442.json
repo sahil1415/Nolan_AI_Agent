@@ -1,0 +1,432 @@
+{
+    "page": 442,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/6X36iMqzu18dbsmXGGBxj7UU8wW.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                10765
+            ],
+            "id": 91962,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Emergence",
+            "overview": "A police chief takes in a young child she finds near the site of a mysterious accident who has no memory of what has happened. The investigation draws her into a conspiracy larger than she ever imagined, and the child’s identity is at the center of it all.",
+            "popularity": 5.7835,
+            "poster_path": "/r9nmcmP6IOIJV9K61dXIUuNWxdV.jpg",
+            "first_air_date": "2019-09-24",
+            "softcore": false,
+            "name": "Emergence",
+            "vote_average": 6.947,
+            "vote_count": 199
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5EzSIZQenU1suMcgzvxrEMZvrTy.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 89563,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "mixed-ish",
+            "overview": "Rainbow Johnson recounts her experience growing up in a mixed-race family in the ‘80s and the constant dilemmas they had to face over whether to assimilate or stay true to themselves.",
+            "popularity": 6.6848,
+            "poster_path": "/hjb3f5119sh25BAxlo3u4GjQdca.jpg",
+            "first_air_date": "2019-09-24",
+            "softcore": false,
+            "name": "mixed-ish",
+            "vote_average": 7.2,
+            "vote_count": 53
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 218057,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dragamonz",
+            "overview": "This series follows the journey of our unlikely hero, Dax, who has been bestowed with the task of an epic quest to restore peace in Dragamar as well as unite the land and his fellow Dragamonz.",
+            "popularity": 0.7054,
+            "poster_path": "/cRK0Kn539X9hG1oDfHPGqAOJ4yR.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Dragamonz",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j3WHNsTw94MljtqMXoma6IByoca.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 104027,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rewired",
+            "overview": "",
+            "popularity": 0.1519,
+            "poster_path": "/jTfCGXm4RMO4NGeu7WSRDeAiUjk.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Rewired",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xCgp2Xn7ds0WIUOJqvX0BKNplD.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 94168,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Masked Singer Australia",
+            "overview": "Australian version of the reality singing competition where celebrities battle it out with one major twist: each singer is shrouded from head to toe in an elaborate costume, concealing their identity from the audience and the viewers at home.",
+            "popularity": 2.187,
+            "poster_path": "/fi6aK4YAiEJ9AQiX06cET0Qb0Cz.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "The Masked Singer Australia",
+            "vote_average": 9.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/13BNKL0H5jDUVfNL697WTJlEjCq.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 94034,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Halloween Cake-Off",
+            "overview": "Duff Goldman welcomes talented bakers from across America for a baking and design competition involving the most ghoulish, outlandish and spookiest Halloween cakes. The winner takes home bragging rights and $10,000.",
+            "popularity": 0.5622,
+            "poster_path": "/d9GYX0YY7Fto0Azn7TFDUjUrACi.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Halloween Cake-Off",
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5erCgsFc55EkWOdJiHPevZhNlV.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 93960,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Team Kaylie",
+            "overview": "After a brush with the law, teen celebrity Kaylie Konrad swaps social stardom for court-ordered chaos as a middle school wilderness club leader.",
+            "popularity": 2.965,
+            "poster_path": "/8Bl04gU9cyDUrWsti91aVQDUzA6.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Team Kaylie",
+            "vote_average": 6.2,
+            "vote_count": 19
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/60dGNoEA0FMU5DmofZVpIkrGGu0.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 92461,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bob Hearts Abishola",
+            "overview": "A love story about a middle-aged compression sock businessman from Detroit who unexpectedly falls for his cardiac nurse, a Nigerian immigrant, while recovering from a heart attack and sets his sights on winning her over.",
+            "popularity": 15.4582,
+            "poster_path": "/7NQRz0RcN2ohT98fZv287YEddtW.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Bob Hearts Abishola",
+            "vote_average": 7.5,
+            "vote_count": 68
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/27qMrYslAN7LGMpXWKHNm0EkVRy.jpg",
+            "genre_ids": [
+                80,
+                18,
+                9648
+            ],
+            "id": 91875,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Prodigal Son",
+            "overview": "The son of a notorious serial killer becomes an acclaimed criminal psychologist who uses his unique insight into how killers think to help the NYPD.",
+            "popularity": 11.0214,
+            "poster_path": "/sp5BL7O4SnnTnXf9ECNrXbJQyqt.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Prodigal Son",
+            "vote_average": 8.083,
+            "vote_count": 453
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cjpOEE5PhoEZb7hyupj0MV3eJtD.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 90872,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "All Rise",
+            "overview": "A look at the personal and professional lives of the judges, lawyers, clerks, bailiffs and cops who work at an L.A. County courthouse.",
+            "popularity": 14.7587,
+            "poster_path": "/lgDVAetqJvCoBrZin2MpsYUdnwT.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "All Rise",
+            "vote_average": 7.4,
+            "vote_count": 122
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lAkPVh6Aavqdeu7SZKvqlGOL895.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 86968,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bluff City Law",
+            "overview": "The lawyers of an elite Memphis law firm specializing in the most controversial landmark civil rights cases and led by legendary lawyer Elijah Strait and his brilliant daughter, Sydney Keller, take on the toughest David-and-Goliath cases while navigating their complicated relationship.",
+            "popularity": 2.9773,
+            "poster_path": "/c4kMxeRENGn7YQVvllqNxIXtaK3.jpg",
+            "first_air_date": "2019-09-23",
+            "softcore": false,
+            "name": "Bluff City Law",
+            "vote_average": 7.5,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/31dxgOvZiwirnJs4gXD2eq8qlVA.jpg",
+            "genre_ids": [],
+            "id": 216071,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Phir Laut Aayi Naagin",
+            "overview": "A shapeshifting snake vows to seek revenge after her lover, Nagarjun, is ruthlessly killed by a man. Years later, she learns that Nagarjun is reincarnated as a rich man.",
+            "popularity": 0.3665,
+            "poster_path": "/z9MOT8wfY5nDK9GANNo1tPFxtPw.jpg",
+            "first_air_date": "2019-09-22",
+            "softcore": false,
+            "name": "Phir Laut Aayi Naagin",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3p29cvknFg5VXGimmkKTfM0j0XF.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 105686,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Please Find Attached",
+            "overview": "Two office colleagues decide to be flatmates. Then eventually fall in love with each other..  Meet Shaurya and Sanya. Two young millennials who are trying to find right balance between their work and personal lives in suburban Mumbai. Come on a journey with them as they constantly struggle to find the right work life balance. Can they work it out?",
+            "popularity": 0.7776,
+            "poster_path": "/yBYO3fM0Sgqchon1hbpUtE23ZwQ.jpg",
+            "first_air_date": "2019-09-21",
+            "softcore": false,
+            "name": "Please Find Attached",
+            "vote_average": 7.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j8DvyyFJSuQLdUhLZM2QPBsvmdS.jpg",
+            "genre_ids": [
+                10759,
+                35
+            ],
+            "id": 103659,
+            "origin_country": [
+                "FR",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Power Players",
+            "overview": "A human who is able to transform into a toy-sized action figure recruits a team of toy heroes for adventures around the world.",
+            "popularity": 1.7355,
+            "poster_path": "/nM24X1sYoi1uXKFAhgiSJWhpCzi.jpg",
+            "first_air_date": "2019-09-21",
+            "softcore": false,
+            "name": "Power Players",
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 246277,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "XIII",
+            "overview": "Two university students working on a media project uncover a mysterious book which leads them down a path towards something far more sinister than they could have imagined.",
+            "popularity": 0.1251,
+            "poster_path": null,
+            "first_air_date": "2019-09-20",
+            "softcore": false,
+            "name": "XIII",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 217517,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Inside the Vatican",
+            "overview": "Filmed over an historic year, with unprecedented access inside the Vatican, we follow Pope Francis and the people who live and work inside this independent city state.",
+            "popularity": 0.0931,
+            "poster_path": "/f9a3QxqxKCgORiJBPXZ66KR9U5Y.jpg",
+            "first_air_date": "2019-09-20",
+            "softcore": false,
+            "name": "Inside the Vatican",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gQq3bLCVSSLwQcj8fan06ShjRPu.jpg",
+            "genre_ids": [
+                35,
+                10764
+            ],
+            "id": 129412,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Game Changer",
+            "overview": "In this game show, the game changes every show! Players begin each round without knowing the rules -- and must figure them out while competing to win.",
+            "popularity": 8.2986,
+            "poster_path": "/xsucathtIn3pg5SzxmvEVQgho4P.jpg",
+            "first_air_date": "2019-09-20",
+            "softcore": false,
+            "name": "Game Changer",
+            "vote_average": 8.05,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
+            "genre_ids": [
+                18,
+                10759
+            ],
+            "id": 93352,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "द फ़ैमिली मैन",
+            "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+            "popularity": 7.7209,
+            "poster_path": "/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+            "first_air_date": "2019-09-20",
+            "softcore": false,
+            "name": "The Family Man",
+            "vote_average": 7.69,
+            "vote_count": 179
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e8Rla3XzYcY6A1fIYn6kbrIU674.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 93016,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Inside Bill's Brain: Decoding Bill Gates",
+            "overview": "Take a trip inside the mind of Bill Gates as the billionaire opens up about those who influenced him and the audacious goals he's still pursuing.",
+            "popularity": 2.3384,
+            "poster_path": "/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg",
+            "first_air_date": "2019-09-20",
+            "softcore": false,
+            "name": "Inside Bill's Brain: Decoding Bill Gates",
+            "vote_average": 7.3,
+            "vote_count": 126
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3BrydJp2XpdWevRbMP8ZZ0xJYrj.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 92926,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Criminal: UK",
+            "overview": "Within the walls of an interrogation room, London investigators question suspects accused of grievous crimes until the truth comes to light.",
+            "popularity": 4.4434,
+            "poster_path": "/xkfYO8qOqeCdXoHQGIK0aPTXDE9.jpg",
+            "first_air_date": "2019-09-20",
+            "softcore": false,
+            "name": "Criminal: UK",
+            "vote_average": 7.186,
+            "vote_count": 245
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

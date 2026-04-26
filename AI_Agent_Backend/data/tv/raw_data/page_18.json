@@ -1,0 +1,431 @@
+{
+    "page": 18,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/cmGEyWHi0zuqdnzsqrQEtDCcocG.jpg",
+            "genre_ids": [
+                18,
+                80,
+                35
+            ],
+            "id": 305544,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Reckless",
+            "overview": "When feuding siblings June and Charlie cover up a hit and run in their hometown of Fremantle, their lives spiral wildly out of control. As the lies pile up, so do the consequences and soon, everyone in town has something to lose.",
+            "popularity": 0.5687,
+            "poster_path": "/5xjTEyyVB76GjURbNnexPN5rUNw.jpg",
+            "first_air_date": "2025-11-12",
+            "softcore": false,
+            "name": "Reckless",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d0dskdgHcF6O32Bm2MMESFZMK4q.jpg",
+            "genre_ids": [],
+            "id": 307996,
+            "origin_country": [
+                "RS"
+            ],
+            "original_language": "en",
+            "original_name": "Točak istorije",
+            "overview": "People who forget the history are condemned to another miserable podcast",
+            "popularity": 0.3785,
+            "poster_path": "/leZCVGV5skUi9HXR9htbDE1Odya.jpg",
+            "first_air_date": "2025-11-11",
+            "softcore": false,
+            "name": "Točak istorije",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/o6X4qa36mDuQtdds29WFLECbAwr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 305169,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "James May's Shed Load of Ideas",
+            "overview": "In \"James May's Shed Load of Ideas,\" the beloved presenter fully leans into his persona as a modern-day, pragmatic philosopher. Freed from the world of high-octane automotive challenges, May returns to his natural habitat: a wonderfully cluttered shed. From this cozy HQ, he embarks on a series of intellectual and practical explorations, applying his signature curiosity and dry wit to everything from the history of mundane objects to grand futuristic concepts. The show is a testament to the fact that the subject is almost irrelevant; the true appeal is simply listening to James May think aloud. It's a comforting, witty, and deeply engaging series for anyone who finds joy in the art of thoughtful inquiry.",
+            "popularity": 0.3391,
+            "poster_path": "/n0673xCL5j4nSUNbmbyDp34PWco.jpg",
+            "first_air_date": "2025-11-11",
+            "softcore": false,
+            "name": "James May's Shed Load of Ideas",
+            "vote_average": 6.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uGR9hzpkdgSdqKiwI3Vgvtyo9dO.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 303528,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Surviving Mormonism with Heather Gay",
+            "overview": "Heather Gay explores the secrets and sins behind the Mormon church, fracturing the church's seemingly perfect veneer to expose the secrets that have been kept behind closed doors. Heather has impactful conversations with abuse survivors, ex-Mormons and former LDS church leaders.",
+            "popularity": 0.7136,
+            "poster_path": "/lSGQegaRGazNxbjzhSL4XzTYCHw.jpg",
+            "first_air_date": "2025-11-11",
+            "softcore": false,
+            "name": "Surviving Mormonism with Heather Gay",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lnsUGO1ecITAIukU6scKJE88OcM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 305656,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Infinite Explorer with Hannah Fry",
+            "overview": "Professor Hannah Fry sets off on a global adventure, not just to see the world but to decode it. With curiosity, wit and insight she peels back the layers in six iconic locations: Spain, Vietnam, Greece, South Korea, Ireland, and Iceland. Through stunning landscapes, vibrant cities and off the beaten track treasures, Hannah seeks out extraordinary local voices and unexpected quirks of history and geography that reveal what makes each place truly unique. Always seeking patterns and hidden connections, she uncovers how Spain’s destiny was shaped by mountains, analyses traffic etiquette in Ho Chi Minh City, reveals secrets hidden in the geometry at the Parthenon and how Irish syntax builds a world view. This is much more than a travelogue—it’s a journey into the forces that shape nations and define cultures.",
+            "popularity": 0.6576,
+            "poster_path": "/phxPmtcRLNLsDCIp8FsO7CYi036.jpg",
+            "first_air_date": "2025-11-10",
+            "softcore": false,
+            "name": "The Infinite Explorer with Hannah Fry",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dbO3QUeSlSYpj2KUm6v7i6jFT2k.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 305415,
+            "origin_country": [
+                "AU",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Bill Bailey’s Vietnam",
+            "overview": "Bill Bailey travels to Vietnam on the 50th anniversary of the withdrawal of US forces from Saigon. Immersing himself in its rich culture, stunning landscapes and complex history, he uncovers what makes this fascinating country tick.",
+            "popularity": 0.5626,
+            "poster_path": "/vFww9UQRhorMbIC0p56CPIo5m51.jpg",
+            "first_air_date": "2025-11-10",
+            "softcore": false,
+            "name": "Bill Bailey’s Vietnam",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aG9s3eFH5a7rEzF4843XxDsZkGn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 303649,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Caroline Flack: Search for the Truth",
+            "overview": "Follow Caroline's mother, Christine, as she investigates the truth about her daughter's final months - uncovering new shocking details, asking difficult questions, and exposing the misrepresentations, pressures, and failures from institutions and decision makers that shaped Caroline's final days.",
+            "popularity": 0.3792,
+            "poster_path": "/libvyWPKCL1OI0A5LsGIqSXNs3f.jpg",
+            "first_air_date": "2025-11-10",
+            "softcore": false,
+            "name": "Caroline Flack: Search for the Truth",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kCf0Ydkeue3vnRljYxMRhigU2nx.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 303173,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MARINES",
+            "overview": "Follow the 31st Marine Expeditionary Unit as they conduct high-stakes combat exercises in the Pacific.",
+            "popularity": 1.3674,
+            "poster_path": "/rpXGvTyNT6Crsu5ZzCy1h1SgRep.jpg",
+            "first_air_date": "2025-11-10",
+            "softcore": false,
+            "name": "MARINES",
+            "vote_average": 6.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yZJ6ecQCRsXg3rx7hJbwYPHuzD3.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 225361,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "BAT-FAM",
+            "overview": "Follow Batman, Alfred, and young Damian Wayne—who has taken on the mantle of Little Batman—alongside a few newcomers to Wayne Manor, as they navigate the fun and frustrations of life as a super family",
+            "popularity": 5.6,
+            "poster_path": "/8C34YTylNBt4DWM1a9oAAXqmTSr.jpg",
+            "first_air_date": "2025-11-10",
+            "softcore": false,
+            "name": "BAT-FAM",
+            "vote_average": 4.3,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4vCQ59DNvvyxABJa4Na7jJMkG6p.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 305874,
+            "origin_country": [
+                "DK"
+            ],
+            "original_language": "en",
+            "original_name": "Fedt mand! - Valg",
+            "overview": "The reality duo Knaldperlen and Dagger go on a road trip to experience what the municipalities are doing, and it will be anything but boring.",
+            "popularity": 0.1208,
+            "poster_path": "/3BAfVPhrlWtWrK7VoIkQOUyDKZp.jpg",
+            "first_air_date": "2025-11-09",
+            "softcore": false,
+            "name": "Nice man! - election",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3Wn2yzp5D1mKDhH3OLVsufCa3Kt.jpg",
+            "genre_ids": [],
+            "id": 305225,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Bullseye",
+            "overview": "Join Freddie Flintoff and official scorer 'Little' Richard Ashdown as the iconic gameshow returns. Knowers and throwers, who's got their eyes on the prize?!",
+            "popularity": 0.3843,
+            "poster_path": "/3PKlUnmnGc6haaYoFAxqsnyC1wz.jpg",
+            "first_air_date": "2025-11-09",
+            "softcore": false,
+            "name": "Bullseye",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hDCblIiT4olCMcGlIGV0zrwGPaM.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 303715,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Killer Grannies",
+            "overview": "Killer Grannies is a true-crime documentary series on Oxygen True Crime that profiles shocking real-life cases where grandmothers turn into cold-blooded killers. Hosted by June Squibb, each self-contained episode follows investigators as they unravel the sinister plots and dark deeds of a seemingly innocent, maternal matriarch of a family.",
+            "popularity": 0.515,
+            "poster_path": "/jOJC7RP0MMx6ZfDKwimH87W7sKA.jpg",
+            "first_air_date": "2025-11-09",
+            "softcore": false,
+            "name": "Killer Grannies",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ecTdWTANa1foVcFj08gUiURxVnX.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 301991,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Kingdom",
+            "overview": "Filmed across five years in a single spectacular location, the lives and fates of our four families - leopards, hyenas, wild dogs, and lions - are inextricably linked as they strive for a foothold in a remote and fertile river valley in Zambia.",
+            "popularity": 0.8595,
+            "poster_path": "/lyIc6t4kL04YctRFMyWL9CN8p1r.jpg",
+            "first_air_date": "2025-11-09",
+            "softcore": false,
+            "name": "Kingdom",
+            "vote_average": 7.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tFLSIouLM8b1qS0gh2I0k8jhuJF.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 260650,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Trespasses",
+            "overview": "When young Catholic teacher Cushla falls for a married Protestant man, their secret passion ignites a dangerous love that defies the Troubles divide.",
+            "popularity": 1.9839,
+            "poster_path": "/ucwjasSOz2pr4TsRycK7Muegsh2.jpg",
+            "first_air_date": "2025-11-09",
+            "softcore": false,
+            "name": "Trespasses",
+            "vote_average": 6.5,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/no53gOPp4hhfjt7ciY9Ux023uGl.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 305213,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Safe Space",
+            "overview": "An underqualified Dr. Fredericks does his best to help and therapize struggling couples back to a so-called “safe space.”",
+            "popularity": 1.1849,
+            "poster_path": "/yDyb8n5QFj4MeOnsRjyl0V5qsPE.jpg",
+            "first_air_date": "2025-11-07",
+            "softcore": false,
+            "name": "Safe Space",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dn7FrhmqsmQNuBuFzHBT5z1g7Xs.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 305099,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Empire with David Olusoga",
+            "overview": "How did a small island once rule over a quarter of the world's population? This shared history still shapes us today - and billions of people are part of its story.",
+            "popularity": 0.7109,
+            "poster_path": "/6LKKR14qoJ3ylaNGBYStML1yfyD.jpg",
+            "first_air_date": "2025-11-07",
+            "softcore": false,
+            "name": "Empire with David Olusoga",
+            "vote_average": 4.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nZKcaSSV7NaGfuPeE6N4Xt5St7E.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 303109,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fire and Water: Making the Avatar Films",
+            "overview": "This two-part documentary provides a fascinating glimpse into the making of the Oscar-winning box office phenomenon \"Avatar: The Way of Water\" and features exclusive behind-the-scenes footage, concept art, and interviews with cast and filmmakers.",
+            "popularity": 2.9553,
+            "poster_path": "/1Jv4WlLRA659DdZIXOR2f6hZGz8.jpg",
+            "first_air_date": "2025-11-07",
+            "softcore": false,
+            "name": "Fire and Water: Making the Avatar Films",
+            "vote_average": 6.9,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9f2CFQumW7kz9ARzxpkCH4o2JrO.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 296579,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Stumble",
+            "overview": "Courteney Potter is determined to rally her newly recruited junior college cheer squad to win her record-breaking 15th championship and improve their lives along the way.",
+            "popularity": 4.19,
+            "poster_path": "/yb9x05LNrgs06QjAYZE7A4UvSuj.jpg",
+            "first_air_date": "2025-11-07",
+            "softcore": false,
+            "name": "Stumble",
+            "vote_average": 7.067,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uv0LVwNM8mZcwhCa5pd6FJxvKDz.jpg",
+            "genre_ids": [
+                9648,
+                80
+            ],
+            "id": 246386,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "All Her Fault",
+            "overview": "In Chicago, Marissa Irvine arrives at 14 Arthur Avenue, expecting to pick up her young son Milo from his first playdate with a boy at his new school. But the woman who answers the door isn't a mother she recognizes. She isn't the nanny. She doesn't have Milo. And so begins every parent's worst nightmare.",
+            "popularity": 10.9981,
+            "poster_path": "/o8vZKZlc8H4OcgpbJuqP0iK4B2.jpg",
+            "first_air_date": "2025-11-07",
+            "softcore": false,
+            "name": "All Her Fault",
+            "vote_average": 8.0,
+            "vote_count": 242
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pMwpgzXcS6WYmazRGChUNjt2zyn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 303175,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Alex vs ARod",
+            "overview": "From the pinnacle of athletic success to the depths of scandal, Alex Rodriguez saw his prolific baseball career marred by a high-profile suspension for performance-enhancing drug use. Told through a series of intimate interviews with Rodriguez, explore the dualities of one of the most polarizing figures in sports.",
+            "popularity": 1.4149,
+            "poster_path": "/qZyWiRLcD2uuiyVKE2TukxLVMY.jpg",
+            "first_air_date": "2025-11-06",
+            "softcore": false,
+            "name": "Alex vs ARod",
+            "vote_average": 5.3,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

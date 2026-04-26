@@ -1,0 +1,402 @@
+{
+    "page": 285,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/39xYGvo1J7jD42SiEsghk1EbKuy.jpg",
+            "genre_ids": [
+                10752
+            ],
+            "id": 1466693,
+            "title": "A New War Film",
+            "original_language": "en",
+            "original_title": "A New War Film",
+            "overview": "A soldier struggles to reflect on his life while in the midst of war.",
+            "popularity": 0.0445,
+            "poster_path": "/akt9Q3BgLCWJSVEVT84BlmUoXNv.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tEXZ3l7JDoY0k5gIySpxaiPy4iI.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1466364,
+            "title": "A Study for a Head",
+            "original_language": "en",
+            "original_title": "A Study for a Head",
+            "overview": "A girl turns to a disturbing source to find truth.",
+            "popularity": 0.0766,
+            "poster_path": "/kmxrwXV3YonEoLuUS1gCtlkZxbF.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10751,
+                10749,
+                35,
+                18
+            ],
+            "id": 1450297,
+            "title": "Love Unleashed",
+            "original_language": "en",
+            "original_title": "Love Unleashed",
+            "overview": "After her dog runs away, Sarah learns he's been adopted by Mike. As she and Mike battle over custody, the pair fall in love. But a secret threatens to tear them apart. Can true love prevail?",
+            "popularity": 0.307,
+            "poster_path": "/eFnYBTPipVlVSowySzyVC3Q5o1b.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yw72Cl1GAYYGjcIEt4hHpUdsGSl.jpg",
+            "genre_ids": [
+                37,
+                28
+            ],
+            "id": 1443929,
+            "title": "Western Blood Never Sheds.",
+            "original_language": "en",
+            "original_title": "Western Blood Never Sheds.",
+            "overview": "An unknown sheriff gets a call from the man who killed his family years ago. The man tells the sheriff to meet him in a discreet location. Chaos brews.",
+            "popularity": 0.0143,
+            "poster_path": "/5QGGh2PxeNKlK3oyGLo10d970VH.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9MQQ6zqbQDnFWKFV6V7p77qwt0j.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1443064,
+            "title": "Woods of Ash",
+            "original_language": "en",
+            "original_title": "Woods of Ash",
+            "overview": "To honor their sister's dying wish, siblings must venture deep into the haunted woods to rescue their own kidnapped victim.",
+            "popularity": 0.2355,
+            "poster_path": "/wXi3HeTIfoBOBWK6RQKKGW44wuG.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dA8cak76khNuZM2o4XX1Dxez1Wv.jpg",
+            "genre_ids": [
+                16,
+                9648,
+                18
+            ],
+            "id": 1436188,
+            "title": "Dilution",
+            "original_language": "en",
+            "original_title": "Dilution",
+            "overview": "Dilution is an experimental short film that explores the transit between resistance and (di)ssolution, between holding and releasing and a path towards obsessive repetition. They are layers, exposed pores, matter that oscillates between remaining or disappearing. The sound is not a background, but a puncture: friction, tearing, water that drags what still persists. A sensorial testimony of what refuses to vanish completely.",
+            "popularity": 0.0784,
+            "poster_path": "/qwCOC25ZMKU6VVN6YKeKqYe7qN.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1427713,
+            "title": "Just a Man: Sam the Hotel",
+            "original_language": "en",
+            "original_title": "Just a Man: Sam the Hotel",
+            "overview": "The rise and fall of an American film icon. Premiered at ScannerDance 2025.",
+            "popularity": 0.0765,
+            "poster_path": "/zxvjO7DsNVH5pFEJ1MeWroS4NAP.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oErF090ij8My1qXxLdJRzgZkII8.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1427430,
+            "title": "Good Morning",
+            "original_language": "en",
+            "original_title": "Good Morning",
+            "overview": "ahh shit! its morning already?",
+            "popularity": 0.0613,
+            "poster_path": "/gg28bAUuaifKHTmgSKCn0KhF158.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ame9q7KgnnPjw83IHJseu4Zmynn.jpg",
+            "genre_ids": [
+                18,
+                12
+            ],
+            "id": 1426914,
+            "title": "The Devil's Road",
+            "original_language": "en",
+            "original_title": "The Devil's Road",
+            "overview": "When two friends embark on their yearly winter road trip, old memories come back to haunt them.",
+            "popularity": 0.0856,
+            "poster_path": "/sHhZlAc9t2mZZ1m7O5LAcSKoRlG.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ooOu1PiSJx5o0vOd59FIUqFydpt.jpg",
+            "genre_ids": [
+                35,
+                28
+            ],
+            "id": 1425528,
+            "title": "Detective Clint Madison - Part One",
+            "original_language": "en",
+            "original_title": "Detective Clint Madison - Part One",
+            "overview": "When detectives Clint Madison (Beckett Lundgren) and Adam Pierce (Zach Cooke) face the consequences of their actions and must temporarily give up their badges, they feel incomplete. That is until they meet Sketchy Guy (Francis Bolton), who gives them insight about a crime boss and asks for help. Clint and Adam must decide if disobeying the police department’s rules and risking their entire future is worth doing.",
+            "popularity": 0.1016,
+            "poster_path": "/szTWOKnNyVbJWDA6hnz658rlyr8.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v57kmAkpjL7fsJQ0GbJ7ucpjgLX.jpg",
+            "genre_ids": [
+                18,
+                14,
+                9648
+            ],
+            "id": 1422393,
+            "title": "A Bear Remembers",
+            "original_language": "en",
+            "original_title": "A Bear Remembers",
+            "overview": "Local boy, Peter, is trying to find the source of the metallic sound that haunts the village. When he shares his footage with an old woman it sparks memories of a bear that roamed the hills during her childhood.",
+            "popularity": 0.3975,
+            "poster_path": "/vyNW1UCnjMx0MkhxnV1kJkobqHx.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1421318,
+            "title": "HOMe",
+            "original_language": "en",
+            "original_title": "HOMe",
+            "overview": "HOMe is a four minute experimental video connecting the homoerotic with the land. Burton explores gay identity, Indigeneity, and rural living through images taken on his ancestral territory of God’s Lake Narrows, Manitoba.",
+            "popularity": 0.0143,
+            "poster_path": "/4UxZXWf6UR5vjnmg1r3NULKTHtz.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mua9NvHIujOzH5ImDyitkA9kJ5L.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1417841,
+            "title": "Barking in the Dark",
+            "original_language": "en",
+            "original_title": "Barking in the Dark",
+            "overview": "Marie Losier invites us into the world of The Residents, an iconic figure in American avant-garde music for over fifty years. Hidden behind their anonymity and iconic costumes, this San Francisco-based collective revolutionised the underground scene with their sound experiments and daring aesthetic.",
+            "popularity": 0.1663,
+            "poster_path": "/bwnc96MqWAd9QTuUUkkx7xX2MOL.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tzDc5WC2CmnW28JXKI62gzo6fck.jpg",
+            "genre_ids": [
+                10402,
+                36,
+                10770
+            ],
+            "id": 1416842,
+            "title": "Can You Feel the Beat: The Lisa Lisa Story",
+            "original_language": "en",
+            "original_title": "Can You Feel the Beat: The Lisa Lisa Story",
+            "overview": "15-year-old Puerto Rican Lisa Velez overcomes sexism, racism, and breast cancer to become Latin pop pioneer behind hits like \"Can You Feel The Beat,\" inspiring generations of Latina artists.",
+            "popularity": 0.2068,
+            "poster_path": "/6cNDnTegEehD90ro5yIbLed5O05.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kFKhSRHAQPWjqrflnSj4CMFOpEp.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1414160,
+            "title": "An Unexpected Valentine",
+            "original_language": "en",
+            "original_title": "An Unexpected Valentine",
+            "overview": "A chance encounter on Valentine's Day brings Hannah and Finn together as they race through New York City to return a lost engagement ring and save one couple's special day.",
+            "popularity": 0.8871,
+            "poster_path": "/7REWn0JCKF8ORdepVhdlqcrzj1C.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8OQHymoqYENoqwOlfNVTAevPa1E.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1407075,
+            "title": "UFC Fight Night 250: Adesanya vs. Imavov",
+            "original_language": "en",
+            "original_title": "UFC Fight Night 250: Adesanya vs. Imavov",
+            "overview": "UFC Fight Night 250: Adesanya vs. Imavov was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on February 1, 2025, at the anb Arena in Riyadh, Saudi Arabia. A middleweight bout between former two-time UFC Middleweight Champion Israel Adesanya and Nassourdine Imavov headlined this event.",
+            "popularity": 0.2019,
+            "poster_path": "/pQdyzQ6Ecu9AhGRQAN5Roww2c7r.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tXqxamozjqf76wKsB6mG501wwV4.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1395527,
+            "title": "Saale Aashiq",
+            "original_language": "hi",
+            "original_title": "साले आशिक",
+            "overview": "The story is about standing up to the hate politics, age-old traditions and an eventual death threats as a couple faces opposition from their respective families.",
+            "popularity": 0.2866,
+            "poster_path": "/aZG7N30kkZkJ5MANcX578B1D9tj.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.1,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7pL3zWsiDdEo8gdTuSmITzEmD23.jpg",
+            "genre_ids": [
+                27,
+                12
+            ],
+            "id": 1301333,
+            "title": "Lone Star Shark",
+            "original_language": "en",
+            "original_title": "Lone Star Shark",
+            "overview": "A group of virtual hunters unleash a deadly shark in a Texas lake, causing a young couple to fight for their lives during a peaceful fishing trip in a secluded cove.",
+            "popularity": 0.2544,
+            "poster_path": "/nFj2YlFzPtQKoXSWgajR1UBQQWw.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uCU6NFx5Vp6jLnlU2pKkMLIJjgZ.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1298316,
+            "title": "Amityville VR",
+            "original_language": "en",
+            "original_title": "Amityville VR",
+            "overview": "After moving into a mysterious rental house in Amityville, New York, Artificial intelligence programmer Stuart Birdsall encounters an evil force so vile and deadly that it kills his wife, his friends, and strips him of his sanity. But for Stuart Birdsall, the worst is yet to come. Released from a mental institution, Stuart is immediately kidnapped by federal agents. It appears that the deadly evil that infected his program has now infected government systems. Stuart is given an offer he cannot refuse. With the help of a VIRTUAL REALITY headset, Stuart must enter a simulation. A manufactured labyrinth of evil; populated by a nightmarish collection of demons and creatures hell bent on the annihilation of the human race. He must destroy the demon in charge, or die trying!",
+            "popularity": 0.1321,
+            "poster_path": "/zKQlmHg2uk8e5vrb01I7Uy2AKr1.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AlFhwClvpum7leYHygMEWbM0wUK.jpg",
+            "genre_ids": [
+                27,
+                99
+            ],
+            "id": 1294607,
+            "title": "The Grey Machine",
+            "original_language": "en",
+            "original_title": "The Grey Machine",
+            "overview": "In 1921, an untitled text reminiscent of Edgar Allan Poe's writings was discovered in Boston. It was made by unknown creators, perhaps a techno-spiritualist cult of enthusiasts, for an automaton, that would attempt to model Poe's mind.",
+            "popularity": 0.0811,
+            "poster_path": "/A3ZqsgzoBSxysQiVQ9RneSdDToK.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

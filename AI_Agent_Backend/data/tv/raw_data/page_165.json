@@ -1,0 +1,435 @@
+{
+    "page": 165,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ugMZl4Uhmy3IKKTgarKYemqbikH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 224482,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Thalia's Mixtape: El Soundtrack de Mi Vida",
+            "overview": "Thalia takes audiences on a musical journey, uncovering the classics that inspired generations of artists and created the current Latin music landscape seen today. Through a combination of interviews, found footage and modern renditions of classic hits by today’s biggest stars, the series revisits the history of Latin music and uncovers the future of the genre in an intimate way not yet seen before.",
+            "popularity": 0.4027,
+            "poster_path": "/pUiyEwFFCPwKYRXSo85oYDcqUv1.jpg",
+            "first_air_date": "2023-05-02",
+            "softcore": false,
+            "name": "Thalia's Mixtape: El Soundtrack de Mi Vida",
+            "vote_average": 8.2,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 282412,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "This Is Paradise",
+            "overview": "The lives of Keisha (Dana Deveaux) and Rachel (Julia Woolley Chatwin) are turned upside down - and forever intertwined - when they discover they're half-sisters and co-inheritors of a struggling Bahamian resort hotel.",
+            "popularity": 0.0168,
+            "poster_path": null,
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "This Is Paradise",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vtYXBnMciLjKRYE7k7CzibYqVUW.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 229493,
+            "origin_country": [
+                "DE"
+            ],
+            "original_language": "en",
+            "original_name": "Race for the Sky",
+            "overview": "An exploration of aviation history from the first test flights to new environmental challenges, including the impressive advances recorded during World War II.",
+            "popularity": 0.0974,
+            "poster_path": "/aUq23lrwj69HELFfUYnW1jYS23V.jpg",
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "Race for the Sky",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/heWrbP0xD4mI4lkhpQ2UHU9jfQE.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "id": 225829,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "100% Wolf: The Book of Hath",
+            "overview": "Freddy and the Howlington pack go paw to paw with ancient dark magic in an epic battle through time and space to save Milford, Werewolves, and the world as we know it.",
+            "popularity": 1.089,
+            "poster_path": "/Ac8RBBvN2sZbADha04EsfdjsWil.jpg",
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "100% Wolf: The Book of Hath",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n54H2a5A24cZMtQtuCOiYUDVX5r.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 225658,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Andrew: The Problem Prince",
+            "overview": "The inside story of Prince Andrew's infamous Newsnight interview of 2019, exploring the chain of events leading to a royal disaster on TV.",
+            "popularity": 0.165,
+            "poster_path": "/8b86kQHiNT670rI84xMZQ3mV1Vo.jpg",
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "Andrew: The Problem Prince",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/TIaOfRyG06qZOnSu5pvLz5MCTl.jpg",
+            "genre_ids": [
+                18,
+                37
+            ],
+            "id": 221391,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Casa Grande",
+            "overview": "Several families in the farmland of Northern California navigate universal themes of class, immigration, culture and family.",
+            "popularity": 1.4865,
+            "poster_path": "/ukPngH4U33SgRKQQQ50yXWvZ8VC.jpg",
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "Casa Grande",
+            "vote_average": 5.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rjsOYAPkz0SL6sjiASlaYkBdGiO.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 157160,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Small Light",
+            "overview": "Miep Gies didn't hesitate when her boss Otto Frank came to her and asked her to hide his family from the Nazis during World War II. For the next two years, Miep, her husband Jan, and the other helpers watched over the eight souls in hiding in the Secret Annex. And it was Miep who found Anne's Diary and kept it safe so Otto, the only one of the eight who survived, could later share it with the world as one of the most powerful accounts of the Holocaust.",
+            "popularity": 4.1925,
+            "poster_path": "/ksDDvTxUp07yu8FdOAXwJeyTilu.jpg",
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "A Small Light",
+            "vote_average": 7.9,
+            "vote_count": 115
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yJ3QpM6rFZOVObsqvKQOl4KOYWG.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 96237,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "White House Plumbers",
+            "overview": "The true story of how Nixon’s own political saboteurs and Watergate masterminds accidentally toppled the Presidency they were zealously trying to protect.",
+            "popularity": 5.3913,
+            "poster_path": "/z3OTxrOz0LdalxN62ejpeQfxWNN.jpg",
+            "first_air_date": "2023-05-01",
+            "softcore": false,
+            "name": "White House Plumbers",
+            "vote_average": 6.208,
+            "vote_count": 120
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vAQaPa1jwSEexCoILO9kh0831iH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 224897,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Real Crown: Inside the House of Windsor",
+            "overview": "Follow the personal experience of the Queen, as she navigated the events that shaped the fortune of the royal family and the history of the United Kingdom over the decades of her reign.",
+            "popularity": 0.3091,
+            "poster_path": "/l7py6tr5X1MSDFOEdJHh0nqWQjr.jpg",
+            "first_air_date": "2023-04-30",
+            "softcore": false,
+            "name": "The Real Crown: Inside the House of Windsor",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2lUNDiZynUYzxRncDSBMsBCprWR.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 205703,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Tom Jones",
+            "overview": "A reimagining of Henry Fielding's \"The History of Tom Jones, A Foundling,\" the tale of an illegitimate young man's love for an heiress and his attempts to find a place in the world.",
+            "popularity": 1.7439,
+            "poster_path": "/gnKqVlrJn1zKhcCT6euvu9dBXbM.jpg",
+            "first_air_date": "2023-04-30",
+            "softcore": false,
+            "name": "Tom Jones",
+            "vote_average": 5.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kD65OcLyMhvGJShWKqe4ILzpBOo.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 138455,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fatal Attraction",
+            "overview": "An affair threatens the lives of Dan Gallagher and his wife, Beth,  in this deep-dive reimagining of the classic psychosexual thriller which explores fatal attraction and the timeless themes of marriage and infidelity through the lens of modern attitudes toward strong women, personality disorders and coercive control.",
+            "popularity": 6.2127,
+            "poster_path": "/gXxY9JQOXFBmedggz2fu5YKjIm.jpg",
+            "first_air_date": "2023-04-30",
+            "softcore": false,
+            "name": "Fatal Attraction",
+            "vote_average": 6.1,
+            "vote_count": 57
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/65VnGsuofTkjQElzrGEYpJgDx1G.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 225982,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "en",
+            "original_name": "Staff Room – Teacheron Ka Adda",
+            "overview": "“Staff Room – Teacheron Ka Adda”, a unique dramedy series set in the fictitious Janaki Prakash Public School in Delhi. With a focus on emotional realism, the show highlights the challenges and situations faced by school teachers as they navigate their professional and personal lives while fulfilling their teaching responsibilities towards their students.",
+            "popularity": 0.4116,
+            "poster_path": "/aNzRFbbZ7bCtbYbLDUfhSlJ2R3Z.jpg",
+            "first_air_date": "2023-04-28",
+            "softcore": false,
+            "name": "Staff Room – Teacheron Ka Adda",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7yX7WyQlnOVZNXH0Ate7ERvhp6u.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 223663,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "King of Collectibles: The Goldin Touch",
+            "overview": "Ken Goldin and his smart team lead the action in this series that takes a look inside a leading auction house specializing in rare collectibles.",
+            "popularity": 1.2232,
+            "poster_path": "/uOZfsfI258IAIdlgnjLvCGaAYTT.jpg",
+            "first_air_date": "2023-04-28",
+            "softcore": false,
+            "name": "King of Collectibles: The Goldin Touch",
+            "vote_average": 5.958,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 225403,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Truth About Your Ready Meals",
+            "overview": "Alexis Conran flies the flag for an oft-maligned, but popular, sector of the food market.",
+            "popularity": 0.0327,
+            "poster_path": "/A7Pl4CRgRVJsJmcFOgZjUbH3h32.jpg",
+            "first_air_date": "2023-04-27",
+            "softcore": false,
+            "name": "The Truth About Your Ready Meals",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s4llx6iKU5PE0Zra2O4Y7fXHGVW.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 224278,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Gentle Art of Swedish Death Cleaning",
+            "overview": "Three Swedes: an Organizer, a Designer, and a Psychologist – known as the Death Cleaners - have come to America to help people face mortality and remind us all the ways we are alive.",
+            "popularity": 1.5171,
+            "poster_path": "/5zA8L0OEZPEbQROTKfSgzcSrhCc.jpg",
+            "first_air_date": "2023-04-27",
+            "softcore": false,
+            "name": "The Gentle Art of Swedish Death Cleaning",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a60I8E8lKufKOK44u4nSFv8B9Ws.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 220834,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "100 Days to Indy",
+            "overview": "An unprecedented behind the scenes look at the bold and brash personalities of the NTT INDYCAR SERIES as they start their epic quest for racing's greatest prize.",
+            "popularity": 0.6699,
+            "poster_path": "/gGUeaIr72oUSR5zTc8Xx6DdPobj.jpg",
+            "first_air_date": "2023-04-27",
+            "softcore": false,
+            "name": "100 Days to Indy",
+            "vote_average": 7.25,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nREexP7agNuDHWKJq2So9O1BPWG.jpg",
+            "genre_ids": [
+                10762,
+                16,
+                10751
+            ],
+            "id": 219056,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Frog and Toad",
+            "overview": "Frog and Toad are not at all alike. Frog likes new adventures. Toad likes the comforts of home. Yet despite their differences, Frog and Toad are always there for each other—as best friends should be.",
+            "popularity": 2.967,
+            "poster_path": "/jDWTTWNzieMiqNBVfXmTZG18J18.jpg",
+            "first_air_date": "2023-04-27",
+            "softcore": false,
+            "name": "Frog and Toad",
+            "vote_average": 8.4,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A1kULtnwc9v4gaYqIGyMu4YDOFu.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 124800,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Love & Death",
+            "overview": "Candy and Pat Montgomery and Betty and Allan Gore — two churchgoing couples — enjoy their small town Texas life... until an extramarital affair leads somebody to pick up an axe.",
+            "popularity": 7.3381,
+            "poster_path": "/8WchbT0UPQeo3PZ6G01fhccYaQB.jpg",
+            "first_air_date": "2023-04-27",
+            "softcore": false,
+            "name": "Love & Death",
+            "vote_average": 7.8,
+            "vote_count": 454
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n8BCA51w1u2CDmd3MDjSUvAcOlp.jpg",
+            "genre_ids": [
+                18,
+                80,
+                10759
+            ],
+            "id": 114922,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Citadel",
+            "overview": "What if you lost your memory? What if a spy didn’t know they were a spy? Years ago, the top agents of Citadel, Mason Kane and Nadia Sinh, had their minds wiped. But, they’re called back to action as sinister forces emerge from the past. With the help of spymaster Bernard Orlick, these former lovers must remember the past to save the future.",
+            "popularity": 11.4758,
+            "poster_path": "/rIuJpbBcZjROIqvu9OKr3psP0zv.jpg",
+            "first_air_date": "2023-04-27",
+            "softcore": false,
+            "name": "Citadel",
+            "vote_average": 6.808,
+            "vote_count": 481
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j7togHOel7hzcEvDsIAEeanxm5C.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 225784,
+            "origin_country": [
+                "AU",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Drug Lords: The Takedown",
+            "overview": "Cocaine kingpin Otoniel is the drug lord who scares all other drug lords.",
+            "popularity": 0.9709,
+            "poster_path": "/9SDCqMyekp9ZxapV7ThevezNVtf.jpg",
+            "first_air_date": "2023-04-26",
+            "softcore": false,
+            "name": "Drug Lords: The Takedown",
+            "vote_average": 9.7,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

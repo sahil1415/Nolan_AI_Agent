@@ -1,0 +1,405 @@
+{
+    "page": 476,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/whnFKx0Y54Ktg6o2TiwbnQfXdZf.jpg",
+            "genre_ids": [
+                14,
+                27,
+                9648
+            ],
+            "id": 1086747,
+            "title": "The Watchers",
+            "original_language": "en",
+            "original_title": "The Watchers",
+            "overview": "A young artist gets stranded in an extensive, immaculate forest in western Ireland, where, after finding shelter, she becomes trapped alongside three strangers, stalked by mysterious creatures each night.",
+            "popularity": 6.8231,
+            "poster_path": "/vZVEUPychdvZLrTNwWErr9xZFmu.jpg",
+            "release_date": "2024-06-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.352,
+            "vote_count": 1559
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3DPRFZmzyXfAoSEbUFQF4Vg5BYQ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1061636,
+            "title": "Adolfo",
+            "original_language": "en",
+            "original_title": "Adolfo",
+            "overview": "When Momo, Hugo and his cactus, Adolfo, meet one night, they are heading in opposite directions. Their peculiar encounter will not only magically change the course of their lives, but also encourage them to warmly embrace the beauty of the unexpected.",
+            "popularity": 0.3285,
+            "poster_path": "/w9cvUvgUCtKOoeg7iXU8f8auoCS.jpg",
+            "release_date": "2024-06-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c7RIYMxUE58DptlxuVFeTPLE0rb.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1056030,
+            "title": "In the Room Where He Waits",
+            "original_language": "en",
+            "original_title": "In the Room Where He Waits",
+            "overview": "A queer theatre actor waits in a hotel room before his father's funeral. Convinced there is someone or something in the room with him, he must come face-to-face with all that haunts him, in a fight for his life.",
+            "popularity": 0.1908,
+            "poster_path": "/36glGgdBcKD1FFKFJ0B32T1lAti.jpg",
+            "release_date": "2024-06-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y4ZLlJ3L89FZ8Ae4N53Jq7Sc2nu.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1046965,
+            "title": "The French Italian",
+            "original_language": "en",
+            "original_title": "The French Italian",
+            "overview": "Doug and Valerie have made a mistake. Their hate-fueled obsession with the jerks downstairs — who always seem to be singing karaoke in a brownstone, who even does that? — recently led them to flee the city for Doug’s parents’ place upstate, giving up a great deal on a rent-stabilized apartment. Their friends are horrified, and regret is setting in. They start plotting their revenge— and before they know it, they’re staging an off-Broadway play starring their nemesis.",
+            "popularity": 0.3451,
+            "poster_path": "/sf61lEudxQm6YsFtN7KfUOj4leH.jpg",
+            "release_date": "2024-06-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hu6bwaSRG8GZwH3yEVtRxrgAnjq.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                35,
+                10770,
+                878,
+                12
+            ],
+            "id": 929563,
+            "title": "Big City Greens the Movie: Spacecation",
+            "original_language": "en",
+            "original_title": "Big City Greens the Movie: Spacecation",
+            "overview": "When thrill-seeker Cricket tricks his family into taking a \"road trip\" in space, chaos in the cosmos quickly ensues. Despite growing frustrations between Cricket and his dad, Bill, the two must learn to appreciate each other's unique perspectives in order to prevent Big City from being destroyed by an interstellar disaster.",
+            "popularity": 2.5721,
+            "poster_path": "/kU84ws397tokaTEWgHxw2bPDAMY.jpg",
+            "release_date": "2024-06-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.8,
+            "vote_count": 42
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fKxGUfI09ubxe594Nl8Om2cMuxH.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                18
+            ],
+            "id": 641934,
+            "title": "Am I OK?",
+            "original_language": "en",
+            "original_title": "Am I OK?",
+            "overview": "Lucy and Jane have been best friends for most of their lives and think they know everything there is to know about each other. But when Jane announces she's moving to London, Lucy reveals a long-held secret. As Jane tries to help Lucy, their friendship is thrown into chaos.",
+            "popularity": 3.9763,
+            "poster_path": "/qKkaG7HVFVe7C1JuxTGwNz0eSyL.jpg",
+            "release_date": "2024-06-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.334,
+            "vote_count": 329
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d7dhTlUDQzKT9tEbSIEUL1MGUY4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1414300,
+            "title": "Walled in",
+            "original_language": "en",
+            "original_title": "Walled in",
+            "overview": "A microcosm of Beirut shown through a rage room.",
+            "popularity": 0.1181,
+            "poster_path": "/2P2qFSN2skxbZHtZrJr2G5Cc7hr.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749,
+                35,
+                10770
+            ],
+            "id": 1300799,
+            "title": "Royal Façade",
+            "original_language": "en",
+            "original_title": "Royal Façade",
+            "overview": "Princess Avali flees her early coronation to Utah, meeting Anderson, a star's lookalike; a viral video causes a comedic identity mix up with the star and his manager.",
+            "popularity": 0.1682,
+            "poster_path": "/82LQWu1YcI0sfPWaAGV3qw80FEc.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1300114,
+            "title": "Beware The Cameraman",
+            "original_language": "en",
+            "original_title": "Beware The Cameraman",
+            "overview": "A young man finds himself being stalked by a crazed killer wielding a movie-camera.",
+            "popularity": 0.0071,
+            "poster_path": "/s4nNjZVMxfr88KVtq6pwmAkdpFL.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1299096,
+            "title": "Corn Man Origin Theory",
+            "original_language": "en",
+            "original_title": "Corn Man Origin Theory",
+            "overview": "Corn Man was just a simple man. One day, his cornfield was invaded by ducks. He decided to chase them away, because he had a strong aversion to animals.",
+            "popularity": 0.0256,
+            "poster_path": "/k3lpn664LdpR6NWnDn5m9HA3YF2.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tbsCfCKhI8KAIwnRiZj1MUR8H8j.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1295892,
+            "title": "Witches' Well",
+            "original_language": "en",
+            "original_title": "Witches' Well",
+            "overview": "While travelling in Edinburgh to research her book on Scottish Witch trials, a best-selling Horror writer is hounded by both a stalker and a potentially paranormal threat, challenging her skepticism of the otherworldly in this suspenseful Found Footage horror film",
+            "popularity": 0.1099,
+            "poster_path": "/u6KJNqM3JEB98hck93ilzmNWcZO.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1291764,
+            "title": "MLM",
+            "original_language": "en",
+            "original_title": "MLM",
+            "overview": "When Sarah joins a multi-level marketing scheme, she must reach each of her sales goals or face a series of horrifying curses.",
+            "popularity": 0.4805,
+            "poster_path": "/65dGltBxUXQHk8O59iRGIxmL24g.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1290372,
+            "title": "Vines",
+            "original_language": "en",
+            "original_title": "Vines",
+            "overview": "A mad botanist experiments on an unwilling human subject to give plants a fighting chance against climate change.",
+            "popularity": 0.0791,
+            "poster_path": "/4jRLwQT7WUm2VytjlXaUjlylCjJ.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kmzBPG8nNx5O5L1NbDxTv1hu6yM.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1289970,
+            "title": "Wake",
+            "original_language": "en",
+            "original_title": "Wake",
+            "overview": "With a hurricane raging outside their hospital, two nurses have one last job before evacuating: stow the “dead-on-arrival” corpse of a young girl in the downstairs morgue before the building floods.",
+            "popularity": 0.0864,
+            "poster_path": "/lyMb9hct9PqPCTB0RFv9pw9FyPy.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1281861,
+            "title": "Roadkill",
+            "original_language": "en",
+            "original_title": "Roadkill",
+            "overview": "After causing a hit and run, a man must confront his role in the tragedy or suffer the same fate.",
+            "popularity": 0.0954,
+            "poster_path": "/xxOZjfjHMSw1As0bZkTvHMPKXOq.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tHVhaNTnJtkBd0mMUGkkxzjD1t2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1278229,
+            "title": "Diane von Furstenberg: Woman in Charge",
+            "original_language": "en",
+            "original_title": "Diane von Furstenberg: Woman in Charge",
+            "overview": "The story of the iconic trailblazer known by her initials DVF worldwide. Child of a Holocaust survivor, Princess by marriage, and founder of a fashion brand. Featuring interviews with Oprah Winfrey, Marc Jacobs, Hillary Rodham Clinton and more.",
+            "popularity": 0.5462,
+            "poster_path": "/82xOoJofwfcrBRsq9Cnvxc5kl0K.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sVuA09PJOf7gk9tp6bYd20PPhJC.jpg",
+            "genre_ids": [
+                35,
+                80
+            ],
+            "id": 1251616,
+            "title": "Jamie's Crying",
+            "original_language": "en",
+            "original_title": "Jamie's Crying",
+            "overview": "Two street thugs share work stories over breakfast.",
+            "popularity": 0.0963,
+            "poster_path": "/8H20tjYnuG3djHpe07Og8HXfecE.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1219902,
+            "title": "Return Ticket",
+            "original_language": "hi",
+            "original_title": "वापसी का टिकिट",
+            "overview": "Kunal endeavours indefatigably to win his mother's endearment but is stunned to know that he is a byproduct of a gang rape and he resembles one of the assailants. Now spruced up to take revenge against the savages who are now bigtime officials who remain assured that having no traces of a crime of yore can never stop them.",
+            "popularity": 0.2851,
+            "poster_path": "/aVTyag3TNJapXKFcClXzleAu1F1.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qxRRUG0LHrgTYqPS3g2dNrXSccx.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1186274,
+            "title": "Goldilocks and the Three Bears: Death & Porridge",
+            "original_language": "en",
+            "original_title": "Goldilocks and the Three Bears: Death & Porridge",
+            "overview": "A group of friends on a rural getaway must fight for their lives against vengeful masked versions of the fairy tale characters.",
+            "popularity": 1.2144,
+            "poster_path": "/42C0Yq0TwqMUIWOBPNJ53mwWqyh.jpg",
+            "release_date": "2024-06-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3q01ACG0MWm0DekhvkPFCXyPZSu.jpg",
+            "genre_ids": [
+                28,
+                35,
+                80
+            ],
+            "id": 573435,
+            "title": "Bad Boys: Ride or Die",
+            "original_language": "en",
+            "original_title": "Bad Boys: Ride or Die",
+            "overview": "After their late former Captain is framed, Lowrey and Burnett try to clear his name, only to end up on the run themselves.",
+            "popularity": 17.5657,
+            "poster_path": "/oGythE98MYleE6mZlGs5oBGkux1.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.326,
+            "vote_count": 3296
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

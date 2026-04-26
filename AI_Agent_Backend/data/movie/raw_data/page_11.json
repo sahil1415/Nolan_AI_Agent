@@ -1,0 +1,398 @@
+{
+    "page": 11,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1668693,
+            "title": "Montserrat",
+            "original_language": "en",
+            "original_title": "Montserrat",
+            "overview": "James Cunningham's short film MONTSERRAT offers a poignant and introspective portrait of the Australian immigrant experience, encapsulated through the daily life of a solitary tradesman. Featuring a delicate performance by actor and model Wilson Bazurto, the film reveals the quiet existence of Montserrat, a young man whose life is marked by routine and loneliness. Wearing his ubiquitous yellow or orange hi-vis tradesman's uniforms like a shell of his identity, Montserrat's days blend into one another as he navigates mundane tasks in his mostly empty house. The film's observational cinematography captures a rare glimpse into the life of a man overlooked by society.",
+            "popularity": 0.0143,
+            "poster_path": "/oB4PC5sIBCAUS1ix3zasTHMX7w5.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1662662,
+            "title": "THE VIBRATIONS WITHIN MY SKULL",
+            "original_language": "en",
+            "original_title": "THE VIBRATIONS WITHIN MY SKULL",
+            "overview": "The Following Of, Body. The Body. And The Space Around Her.",
+            "popularity": 0.0546,
+            "poster_path": "/klrRC481kxHD5APsbvsrH1MYNIj.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1661644,
+            "title": "Randy Feltface: First Banana",
+            "original_language": "en",
+            "original_title": "Randy Feltface: First Banana",
+            "overview": "Randy Feltface tells the story of the mysterious First Banana.",
+            "popularity": 0.1401,
+            "poster_path": "/ixbnWoJRXpgB2mtdVfU4SiguDPh.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1660733,
+            "title": "Elegy Apokalypto",
+            "original_language": "en",
+            "original_title": "Elegy Apokalypto",
+            "overview": "An experimental anthology about mental turmoil. Nine filmmakers from around the world lament over depression, alienation, loneliness, and heartbreak.",
+            "popularity": 0.1653,
+            "poster_path": "/etyLYyDD3vNT1Ie31k8Wt4dlLQ9.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                14,
+                12
+            ],
+            "id": 1660156,
+            "title": "No Strings Attached",
+            "original_language": "en",
+            "original_title": "No Strings Attached",
+            "overview": "After a night out, a college student’s curiosity leads him into a bizarre encounter with a mysterious “wizard” who accidentally transforms him into a puppet. Forced into an absurd and surreal journey, he meets other puppets and seeks out a powerful figure who may hold the key to reversing the curse. Along the way, he’s confronted with questions about identity, self-awareness, and what it truly means to be human.",
+            "popularity": 0.3282,
+            "poster_path": "/61YEj0PckgYqM3spaGMcR3HwyPZ.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qL9EEQyL2Ag9CkkDNAB6NzGQ6zN.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1532053,
+            "title": "Samhain",
+            "original_language": "en",
+            "original_title": "Samhain",
+            "overview": "THE SHAPE RETURNS ONE LAST TIME.  Directly after the events of Halloween: Resurrection, The shape tracks down his last remaining relatives the children of the late John Tate. Tommy Doyle, a survivor, Tracks down Myers in hopes of finally putting evil to rest.",
+            "popularity": 0.0596,
+            "poster_path": "/xNN4iJakOIfkitNiRcM22s6ISk5.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+            "genre_ids": [
+                10751,
+                35,
+                12,
+                14,
+                16
+            ],
+            "id": 1226863,
+            "title": "The Super Mario Galaxy Movie",
+            "original_language": "en",
+            "original_title": "The Super Mario Galaxy Movie",
+            "overview": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+            "popularity": 594.5416,
+            "poster_path": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+            "release_date": "2026-04-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.771,
+            "vote_count": 614
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8GJtI64ARwgmmFxLTzMlocl7cLf.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 1669748,
+            "title": "you are dead.",
+            "original_language": "en",
+            "original_title": "you are dead.",
+            "overview": "sit and enjoy the sunrise.",
+            "popularity": 0.0492,
+            "poster_path": "/edTEcOJrJzVKRw3MSrYh5RmTtEf.jpg",
+            "release_date": "2026-03-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j9Hmv7JyJNfGNKRWeo6o7aGdLtf.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1664566,
+            "title": "Megan Gailey: Live From My Driveway",
+            "original_language": "en",
+            "original_title": "Megan Gailey: Live From My Driveway",
+            "overview": "When comedian Megan Gailey set out to film her first hour long special the goal was to make it special! To Megan that meant shooting in her own driveway in front of fans, her husband and toddler. And being 8 months pregnant.",
+            "popularity": 0.0888,
+            "poster_path": "/o6sVozkl133CchpXVWR7xucbqEA.jpg",
+            "release_date": "2026-03-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2GlpDWCq0iGEgbfrKv7deLAxpCa.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1660968,
+            "title": "Aaron Chen: Funny Garden",
+            "original_language": "en",
+            "original_title": "Aaron Chen: Funny Garden",
+            "overview": "Aussie comic Aaron Chen riffs on the absurdities of life in the U.S., from New York City sidewalk riddles to unexpected news sources, with deadpan wit.",
+            "popularity": 0.6631,
+            "poster_path": "/gNKrgtuYPR3XeZtdzbDOaZXxGd8.jpg",
+            "release_date": "2026-03-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.563,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rthE430VvZbRaBsY1JSuB9UVMRR.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 1655323,
+            "title": "Exmare",
+            "original_language": "en",
+            "original_title": "Exmare",
+            "overview": "A student finds himself stuck reliving the same exam day, using fragments of memory to change his fate.",
+            "popularity": 0.0071,
+            "poster_path": "/3qnQiaRPT8L3Y3u6JBAYp1kBMzk.jpg",
+            "release_date": "2026-03-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sLHSspHOdkTdK30nZVigY4zxC8P.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1641961,
+            "title": "Untold: The Death & Life of Lamar Odom",
+            "original_language": "en",
+            "original_title": "Untold: The Death & Life of Lamar Odom",
+            "overview": "This documentary traces the life of Lamar Odom, from his rise to NBA fame and marriage to Khloé Kardashian to his near-fatal overdose in a Nevada brothel.",
+            "popularity": 2.3007,
+            "poster_path": "/9Go8VKSzJIzn65b9c9l02ymHRlv.jpg",
+            "release_date": "2026-03-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yLqo6bJVb6UBs7KLl3mjIe2ZndH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1661770,
+            "title": "Henry David Thoreau",
+            "original_language": "en",
+            "original_title": "Henry David Thoreau",
+            "overview": "Henry David Thoreau helped define modern environmentalism and nonviolent resistance, yet his life has been obscured by myth. The author of Walden and Civil Disobedience, he was brilliant but flawed, idealistic but opinionated. A writer, scientist and activist, his words resonate urgently with today’s challenges as humanity looks for ways to live in harmony with nature—and each other.",
+            "popularity": 1.4869,
+            "poster_path": "/aiBd2gOcqXTGDFDz4mc5OPjhFEp.jpg",
+            "release_date": "2026-03-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rzoa7Vs7aZmwm85ukepQIEzan1c.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1660419,
+            "title": "DEAD AND",
+            "original_language": "en",
+            "original_title": "DEAD AND",
+            "overview": "Xdinary Heroes’ DEAD AND Mood Film for their 8th Mini Album set to release 17.04.2026 1PM (KST). This Mood Film may explore topics of grief, troubled relationships, and the emotions that come with it. Some further interpretations include: rebirth, the afterlife, love, the idea that ‘pain’ and ‘fear’ are necessary to create music, as well as losing yourself during hardships.",
+            "popularity": 0.0524,
+            "poster_path": "/dr9JuQ6p74EOFL3pq9CH15fnycU.jpg",
+            "release_date": "2026-03-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5TStaEjQ21hqVrS5BOLWNieyRsV.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1660222,
+            "title": "Waterfall",
+            "original_language": "en",
+            "original_title": "Waterfall",
+            "overview": "A lonesome wanderer hikes for the day amongst a mass terrain of beautiful and hilly scenery, as night approaches, when the wanderer runs out of water, a man directs him to a waterfall. When  night falls, out of the dark, the same man appears at his camp.",
+            "popularity": 0.0445,
+            "poster_path": "/zIC8e4iCw0YuuwWXYAfZSIur3I3.jpg",
+            "release_date": "2026-03-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                53
+            ],
+            "id": 1658283,
+            "title": "Robot Girls",
+            "original_language": "en",
+            "original_title": "Robot Girls",
+            "overview": "When a robot girl companion fails to listen to its developer, the developer uses an advanced model to train the robot girl. But when the training turns deadly, the developer finds himself in trouble.",
+            "popularity": 1.2764,
+            "poster_path": "/iCDcyrxK42nitpbArEIcLCjNfxN.jpg",
+            "release_date": "2026-03-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jQAwiXPZa2H9w3jEQkcy9sIJ67k.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1646341,
+            "title": "Rory McIlroy: The Masters Wait",
+            "original_language": "en",
+            "original_title": "Rory McIlroy: The Masters Wait",
+            "overview": "Through years of heartbreak and resilience, Rory McIlroy's pursuit of the Green Jacket at the Masters becomes a reckoning with legacy and the final step toward completing golf's rarest achievement, the career Grand Slam.",
+            "popularity": 0.978,
+            "poster_path": "/q8xeCqe55zzb7aTJkEUKlTgByVn.jpg",
+            "release_date": "2026-03-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cPpYepmnm0YxrYHfEpge1hVaDdv.jpg",
+            "genre_ids": [
+                10752,
+                36,
+                53
+            ],
+            "id": 1274979,
+            "title": "The Wire Game",
+            "original_language": "en",
+            "original_title": "The Wire Game",
+            "overview": "Wounded and left for dead, a British soldier embarks on a daring escape from a booby-trapped German dugout.",
+            "popularity": 0.193,
+            "poster_path": "/h8fa8Lr3ZrElgBzxpKQNQv2Mq3Q.jpg",
+            "release_date": "2026-03-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l7HHv83hYQlnlt9hChBzTN76typ.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1662893,
+            "title": "Beautiful Fish",
+            "original_language": "en",
+            "original_title": "Kaunis Kala",
+            "overview": "This film is not art... it is something much.. much... much... More.",
+            "popularity": 0.0727,
+            "poster_path": "/rrwfDvGb97woRzy7OjRO6dwdGDX.jpg",
+            "release_date": "2026-03-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8PuaPVtwrqjO7ehSwLtSsX680j0.jpg",
+            "genre_ids": [
+                18,
+                27,
+                9648
+            ],
+            "id": 1662610,
+            "title": "Subliminal Baby",
+            "original_language": "en",
+            "original_title": "Subliminal Baby",
+            "overview": "A couple agrees to sacrifice their marriage to the devil in order to make it to Heaven. When the husband is confronted with the ultimate opportunity to ascend to Heaven, he defies the deal and descends into Hell forever.",
+            "popularity": 0.0338,
+            "poster_path": "/uEHviaVhaBquTfzFGOD0BF272wi.jpg",
+            "release_date": "2026-03-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

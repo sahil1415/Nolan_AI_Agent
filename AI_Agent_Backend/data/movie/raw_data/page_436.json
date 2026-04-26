@@ -1,0 +1,401 @@
+{
+    "page": 436,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/a5gLWRsMguH4MWxTfZJwRKYIGRZ.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1306542,
+            "title": "Pale Horse",
+            "original_language": "en",
+            "original_title": "Pale Horse",
+            "overview": "Art, Love, and Dark Magic come together in this gothic tale of an eccentric man who summons a vengeful spirit to manifest his desires and make him a great artist.",
+            "popularity": 0.3735,
+            "poster_path": "/1oZoi7bew4wgPNgGXqHnEsNycdf.jpg",
+            "release_date": "2024-07-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bjirKKKMkYB5I4ChaadEC8M3dhX.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10402
+            ],
+            "id": 1351126,
+            "title": "Lucky Dog",
+            "original_language": "en",
+            "original_title": "Lucky Dog",
+            "overview": "Dice, an Indian dog, dreams of immigrating to Canada to be reunited with his owner. But first, he needs a visa.",
+            "popularity": 0.0357,
+            "poster_path": "/ldpK15huw4ntenCqiq5wRhlevM.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y9kl0kJPAeCmRjn2VewScDc90nN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1324248,
+            "title": "TMZ Presents | Under Fire: The Trump Assassination Attempt",
+            "original_language": "en",
+            "original_title": "TMZ Presents | Under Fire: The Trump Assassination Attempt",
+            "overview": "TMZ explores the many shocking security failures that led to the attempt on Donald Trump's life at a Butler, Pennsylvania rally.",
+            "popularity": 0.2363,
+            "poster_path": "/1pS6NpksaYG65crXKim31FHTmb2.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h54hvX8Ea4uFzpA5KrHmokBuHF0.jpg",
+            "genre_ids": [
+                18,
+                35,
+                80
+            ],
+            "id": 1323809,
+            "title": "Donuts",
+            "original_language": "en",
+            "original_title": "Donuts",
+            "overview": "two kids plan to shoot out their school independently, show up at the same and end up debating on how to go on with the situation.",
+            "popularity": 0.0214,
+            "poster_path": "/qn9Wofgnk9ezOuEgFk92gcpBNY2.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1322592,
+            "title": "Friends playing pool",
+            "original_language": "en",
+            "original_title": "Friends playing pool",
+            "overview": "2 Friends are playing pool but something feels wrong",
+            "popularity": 0.0143,
+            "poster_path": null,
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e0nTta6nx70Z4yz3bU568qMsOCK.jpg",
+            "genre_ids": [
+                53,
+                27
+            ],
+            "id": 1281532,
+            "title": "Hard Home",
+            "original_language": "en",
+            "original_title": "Hard Home",
+            "overview": "A grieving mother lures her daughter's killer into her smart home in order to take revenge, becoming involved in a distorted game where life and death are at stake.",
+            "popularity": 1.3155,
+            "poster_path": "/a2zwexsQINEY2X3XQv6KCzBrvIH.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.434,
+            "vote_count": 38
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1263738,
+            "title": "One Note (单注)",
+            "original_language": "en",
+            "original_title": "One Note (单注)",
+            "overview": "A dark comedy about a neurotic but driven 17-year-old Chinese-American violinist on a mission to get admitted to Harvard at any cost. After spotting a mistake in her application at the last minute, she embarks on a midnight rampage through her magnet high school, blackmailing a socially-awkward teenage hacker to deliver the perfect audition for the elusive Dean of Admissions before the deadline.",
+            "popularity": 0.1046,
+            "poster_path": "/d7oeEx2QTLzW5anWCuuPPXj8Wlt.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pdjSpqlK6uOO1XcljEUywOo8p1p.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1235332,
+            "title": "Dear Kate,",
+            "original_language": "en",
+            "original_title": "Dear Kate,",
+            "overview": "After her father's death, a recluse runaway returns home to face her former life.",
+            "popularity": 0.1608,
+            "poster_path": "/cnicUcknz2DJzkUqILyZ8IJNEMF.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bug5MOwBOpeEhau4R1ktCvYoCWs.jpg",
+            "genre_ids": [
+                10751
+            ],
+            "id": 1180538,
+            "title": "Faith in the Family",
+            "original_language": "en",
+            "original_title": "Faith in the Family",
+            "overview": "Faith in the Family is a story about a woman who has suffered the devastating loss of her husband and, in the process the loss of her Christian faith. And how her family help her rediscover her faith and see a way forward through the darkness and into the light.",
+            "popularity": 0.2427,
+            "poster_path": "/6gPfKYXIqzOLdNClYx6Qh9nH8qe.jpg",
+            "release_date": "2024-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nl1T3Gj3AIziAYEZOcwOYTBs9ji.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1383202,
+            "title": "Kamala Harris:Making History",
+            "original_language": "en",
+            "original_title": "Kamala Harris: Making History",
+            "overview": "Vice President Kamala Harris has kicked her presidential campaign into high gear. CNN's Abby Phillip sat down with her to discuss her journey.",
+            "popularity": 0.0214,
+            "poster_path": null,
+            "release_date": "2024-07-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1340603,
+            "title": "SUBCULTURE",
+            "original_language": "en",
+            "original_title": "SUBCULTURE",
+            "overview": "A memoir and a memory from a nightclub in Los Angeles.",
+            "popularity": 0.0239,
+            "poster_path": "/AuHe7cNA9niHgCR9M4q5xS5TqkC.jpg",
+            "release_date": "2024-07-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4oMtKSFFrNAw21iBuRgf5rvEfM5.jpg",
+            "genre_ids": [
+                10770,
+                53,
+                9648
+            ],
+            "id": 1339748,
+            "title": "Murder for Mortgage: Secrets on Maple Street",
+            "original_language": "en",
+            "original_title": "Murder for Mortgage: Secrets on Maple Street",
+            "overview": "After the death of the local busybody, a young couple move into her house on the notorious Maple Street. But soon, strange events make them suspect that the woman's death concealed a deeper secret.",
+            "popularity": 0.3303,
+            "poster_path": "/z6gGj6WmxbEvr6ktZSQO6xMqvvN.jpg",
+            "release_date": "2024-07-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mzrZqaSCWXdJO0qQA3cpYPrSyov.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1316071,
+            "title": "Janus",
+            "original_language": "en",
+            "original_title": "Janus",
+            "overview": "When Miles, a biochemistry undergrad recovering from a great personal loss, learns that the most recent victim in a raft of missing persons is someone he knows, he unwillingly finds his way into the dungeon of the horrific and unstable Doctor Janus.",
+            "popularity": 0.1136,
+            "poster_path": "/2PADrwlt0DRKd13QbBooCPMxKRW.jpg",
+            "release_date": "2024-07-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/31a5l2IGa8hog5iJ0Ir7OWrNeY1.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                18,
+                28,
+                37
+            ],
+            "id": 1252990,
+            "title": "GRUFF",
+            "original_language": "en",
+            "original_title": "GRUFF",
+            "overview": "GRUFF is a handmade, paper short film that tells the story of a daughter, mother, and grandfather and how love is conveyed in different ways.",
+            "popularity": 0.1342,
+            "poster_path": "/zdAY7FJEztHh2ixuNpykUgA9K83.jpg",
+            "release_date": "2024-07-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fGUYOuedq9K9ys3sly0OIKxdedc.jpg",
+            "genre_ids": [
+                14,
+                12
+            ],
+            "id": 722941,
+            "title": "Man and Witch: The Dance of a Thousand Steps",
+            "original_language": "en",
+            "original_title": "Man and Witch: The Dance of a Thousand Steps",
+            "overview": "Three Mysterious Curses, two lost souls... and one incredibly difficult dance.  A lowly goatherd seeks out a reclusive witch to break the evil enchantment that has long kept him from taking a wife. When he completes the three impossible trials the witch prescribes, the man earns the hand of the legendary Princess, only heir of the Old King of the Cursed Kingdom. But when he arrives at the altar with a perfect fairytale ending hanging in the balance, both the goatherd and mysterious witch who helped transform him into the perfect eligible bachelor find that there is one enchantment they can't figure out how to break... true love.",
+            "popularity": 0.5425,
+            "poster_path": "/3nwGGdFfm2H1NsrdlFw6I5NhUYL.jpg",
+            "release_date": "2024-07-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p7MEQebHwPwWRtGcf5hWTbltnkt.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1374080,
+            "title": "Beyond the Homestead",
+            "original_language": "en",
+            "original_title": "Beyond the Homestead",
+            "overview": "Two lifelong friend's friendship is jeopardized after a new boy comes into town. Trapped on a farm with a drunken father breathing down his neck, Eden is forced to come face to face with feelings buried deep inside himself.",
+            "popularity": 0.0505,
+            "poster_path": "/tYxSjX5i5CTbhS9EvpsOxzkS9gA.jpg",
+            "release_date": "2024-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8pMZLJFIx4yNfTZSKzieLfnNJ83.jpg",
+            "genre_ids": [
+                35,
+                28
+            ],
+            "id": 1366442,
+            "title": "Cocaine Stepdad",
+            "original_language": "en",
+            "original_title": "Cocaine Stepdad",
+            "overview": "Former Stepdad, Terry Miller, on the run from the law after escaping prison. Along side his estranged Stepson, Kyle, they must learn to work together in order to evade the law and stop Kyle's mother from marrying a new man.",
+            "popularity": 0.0143,
+            "poster_path": "/wW8ZbucPQloo2QQ6NN3WYLhVUBl.jpg",
+            "release_date": "2024-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1QBcevSGXkAHNxpPXdinfsiGPJD.jpg",
+            "genre_ids": [],
+            "id": 1329960,
+            "title": "Chef's Kiss",
+            "original_language": "en",
+            "original_title": "Chef's Kiss",
+            "overview": "A boyfriend tries to save his relationship through food.",
+            "popularity": 0.0453,
+            "poster_path": "/6QqfL5FMBkcgR0b2EyG28MJdk49.jpg",
+            "release_date": "2024-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1323262,
+            "title": "Fruits and Veggies That Help Your Projections",
+            "original_language": "en",
+            "original_title": "Fruits and Veggies That Help Your Projections",
+            "overview": "In a Latine immigrant household, a single mother is forced to confront the relationship she has with food, her body, and her daughter.",
+            "popularity": 0.0429,
+            "poster_path": "/f9lu11RPRiDkhDuJddCWCiV5CP3.jpg",
+            "release_date": "2024-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jtPfUXTM4UkfhFGcbWtY4AuM3Zz.jpg",
+            "genre_ids": [
+                53,
+                10749,
+                9648
+            ],
+            "id": 1322011,
+            "title": "Blood, Beach, Betrayal",
+            "original_language": "en",
+            "original_title": "Blood, Beach, Betrayal",
+            "overview": "At a high end beach club, a female college lifeguard gets caught up in a secret affair with a wealthy housewife.",
+            "popularity": 0.1892,
+            "poster_path": "/lJrhmjdwT5CRgqKvtyRumpVX7yv.jpg",
+            "release_date": "2024-07-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.667,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

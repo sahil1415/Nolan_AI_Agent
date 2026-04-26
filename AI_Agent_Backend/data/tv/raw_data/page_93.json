@@ -1,0 +1,442 @@
+{
+    "page": 93,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rFqI8ElYJg3JK0RET31L0PQe7bR.jpg",
+            "genre_ids": [
+                10762,
+                10765
+            ],
+            "id": 256901,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Star Wars: Fun with Nubs",
+            "overview": "Star Wars: Fun with Nubs is an animated web series tied to Star Wars: Young Jedi Adventures.",
+            "popularity": 0.9636,
+            "poster_path": "/bOCicez67TjoGbV3PK3fCk5ZEIe.jpg",
+            "first_air_date": "2024-06-14",
+            "softcore": false,
+            "name": "Star Wars: Fun with Nubs",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bGdZ5at323kPAdw4QaU2fpNRtrv.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 256827,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Deb's House",
+            "overview": "Legendary music mogul Deb Antney returns to change the female rap game. Here, Antney proves that becoming a hip-hop superstar takes more than a hot 16 bars. Who will rise to the top, and who will crumble under the pressure of Deb’s House?",
+            "popularity": 0.5174,
+            "poster_path": "/oIiriDbM8SYlPRsRce0y5FvtqMQ.jpg",
+            "first_air_date": "2024-06-14",
+            "softcore": false,
+            "name": "Deb's House",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/flu9TTMN4J712Kv8h4l8AmON68I.jpg",
+            "genre_ids": [
+                18,
+                80,
+                10766
+            ],
+            "id": 274475,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "She's No Cinderella",
+            "overview": "The heiress starts working at one of her family's branch offices, only to unexpectedly encounter a student she had previously sponsored who falsely assumes her identity and even acts arrogantly in front of her. Concealing her true identity at first, the heiress eventually reveals herself and powerfully puts the impostor in their place.",
+            "popularity": 0.57,
+            "poster_path": "/1wFxU5uJeK8QnGjpYL16NwN1RsF.jpg",
+            "first_air_date": "2024-06-13",
+            "softcore": false,
+            "name": "She's No Cinderella",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5UEi405usWf3Ys9kG1K1v6d6q9Y.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 256538,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Sisterhood",
+            "overview": "Four radically different 9th-grade girls forge a bond within the walls of an all-girls convent school, embarking on a journey of friendship, self-discovery, and shared adventures that define their transformative school years.",
+            "popularity": 0.7884,
+            "poster_path": "/fwzGmfPOLB5Haww8KsT32QPWgK9.jpg",
+            "first_air_date": "2024-06-13",
+            "softcore": false,
+            "name": "Sisterhood",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3jnvayoUIoKUJauYRxUU0DnjOrN.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10751
+            ],
+            "id": 226745,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Camp Snoopy",
+            "overview": "After discovering their troop is in danger of disbanding, Snoopy and the Beagle Scouts set off to the great outdoors to earn their badges. Meanwhile, Charlie Brown and friends enjoy their summer at Camp Spring Lake.",
+            "popularity": 4.1569,
+            "poster_path": "/faRUuhkOVlh47z46DNgZ7EaYu0f.jpg",
+            "first_air_date": "2024-06-13",
+            "softcore": false,
+            "name": "Camp Snoopy",
+            "vote_average": 7.8,
+            "vote_count": 24
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3xmnORXjjorJ5J8ED90tfq3wsJg.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 256057,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Gaanth",
+            "overview": "Suspended Inspector Gadar Singh is summoned to a crime scene where the Chandel family is found hanging. One of them survives, leading to media frenzy and speculation of murder.",
+            "popularity": 1.5877,
+            "poster_path": "/rlljjwb4mU60xFEEjgnJ9dU6I5M.jpg",
+            "first_air_date": "2024-06-11",
+            "softcore": false,
+            "name": "Gaanth",
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gymeluq6IXRcrZnyYOSjkMy8UcC.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 255972,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Fall: Skydive Murder Plot",
+            "overview": "An in-depth look at Victoria Cilliers' apparent skydiving 'accident' during which both her main and reserve parachutes failed, sending her hurtling straight to the ground. The incident set in motion an investigation by a pair of dogged detectives, DC Maddy Hennah and DI Paul Franklin, who spent two years pulling at the threads of Emile's life - revealing affairs, debts, sex clubs, escorts and murderous intent.",
+            "popularity": 0.517,
+            "poster_path": "/7N9hGrDMo8MKD0CRYTeyKbJwjAj.jpg",
+            "first_air_date": "2024-06-11",
+            "softcore": false,
+            "name": "The Fall: Skydive Murder Plot",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6P9dQINxsripfOYlAErUQwDWX1b.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 255124,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "How Music Got Free",
+            "overview": "Details the fascinating, and often funny, inside story of the technology-driven disruption that changed music during the late-90s and early-2000s. File sharing technology, combined with the insatiable demand for new music, created both the means and the motive for millions of young people to participate in outright theft – and be celebrated for it.",
+            "popularity": 1.0119,
+            "poster_path": "/7v6hPstl6PJFKYwQiysxbMSBRQr.jpg",
+            "first_air_date": "2024-06-11",
+            "softcore": false,
+            "name": "How Music Got Free",
+            "vote_average": 7.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dzsg5Akwfw1lsVoaPmvLcLSrKkh.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 156933,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Presumed Innocent",
+            "overview": "A horrific murder upends the Chicago Prosecuting Attorney's Office when one of its own is suspected of the crime—leaving the accused fighting to keep his family together.",
+            "popularity": 12.4447,
+            "poster_path": "/7MXg0BxuSRWz2yKc03M40du2mrc.jpg",
+            "first_air_date": "2024-06-11",
+            "softcore": false,
+            "name": "Presumed Innocent",
+            "vote_average": 7.853,
+            "vote_count": 597
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qkqVVTlHxczPkSPzgnSx6jSVLbz.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 320597,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Unknown Threat",
+            "overview": "A kid was taken and the main character has to find him and find out why he was taken only to find that he isn't the only thing there",
+            "popularity": 0.3143,
+            "poster_path": "/cp3DeEPaGezNk1n8llkYYGBVyP5.jpg",
+            "first_air_date": "2024-06-10",
+            "softcore": false,
+            "name": "Unknown Threat",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rzaijiuLiDBXeu9BZ2bRiFEWnZX.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 256929,
+            "origin_country": [
+                "KE"
+            ],
+            "original_language": "en",
+            "original_name": "The Bahatis Empire",
+            "overview": "Hitmaker Bahati and his singer wife, Diana, navigate infidelity rumors, parenthood and the weight of fame while living the high life in Nairobi.",
+            "popularity": 0.0256,
+            "poster_path": "/uJzGXsVDhlSvaWz73SKFYX38RO1.jpg",
+            "first_air_date": "2024-06-10",
+            "softcore": false,
+            "name": "The Bahatis Empire",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/k0gYlSDpVnWet3hxS95B6echiuS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255968,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Six Schizophrenic Brothers",
+            "overview": "An account of the Galvin family of Colorado Springs, CO, and how schizophrenia ripped through their family, affecting six of 12 siblings.",
+            "popularity": 0.5669,
+            "poster_path": "/vkpp2YD2uA4HBERVt0bRFuDJex0.jpg",
+            "first_air_date": "2024-06-10",
+            "softcore": false,
+            "name": "Six Schizophrenic Brothers",
+            "vote_average": 7.0,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5kezaLs9UYhEoItgAiMl4qvgdL5.jpg",
+            "genre_ids": [
+                18,
+                99
+            ],
+            "id": 256657,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Pirates: Behind the Legends",
+            "overview": "From legendary John Ward, immortalized in fiction as Jack Sparrow, and English explorer Francis Drake; branded Pirates by their enemies but heroes by their comrades, to the notorious Pirates of the Caribbean shrouded in myth.",
+            "popularity": 1.7702,
+            "poster_path": "/ojxDHzrMSAmIdhsuOeYn62J14ig.jpg",
+            "first_air_date": "2024-06-09",
+            "softcore": false,
+            "name": "Pirates: Behind the Legends",
+            "vote_average": 7.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ccg8LecjMSPw2YrvCRWoo6NjHd2.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 256371,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Austin",
+            "overview": "A best-selling, but recently cancelled, children's author has a meltdown when approached by Austin, a neurodivergent 20-something claiming to be his son. He then realises that embracing the young man may be the path to redemption.",
+            "popularity": 1.9358,
+            "poster_path": "/hgDf5LOkJ9HS2egAitWT2AgEI5v.jpg",
+            "first_air_date": "2024-06-09",
+            "softcore": false,
+            "name": "Austin",
+            "vote_average": 6.3,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9QGInBw0zuO9xPZ0H92Izq0mwQI.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255704,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "On Thin Ice: Putin v Greenpeace",
+            "overview": "The story of a daring protest in 2013 on a Russian oil rig that goes terrifyingly wrong as Putin defends his oil at all costs. Shots are fired, and the protesters are thrown into a Russian jail.",
+            "popularity": 0.4387,
+            "poster_path": "/eqqmWuhDSxD86YE86xj4YjcU5gQ.jpg",
+            "first_air_date": "2024-06-09",
+            "softcore": false,
+            "name": "On Thin Ice: Putin v Greenpeace",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z7eM6RDnvUytBmeotsK4pqYryoN.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 306680,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "The S[ha(w/u)/ea]ns",
+            "overview": "When Shawn Hartley accidentally kills his great uncle with a drum solo, he doubles down on his lifelong dream to start a band. He meets two other guys with the same name as him (but with different spellings) and together the three of them create a band: The S[ha(w/u)/ea]ns. Through wacky shenanigans and family drama, Shawn, Sean, and Shaun take on the world- one song at a time.",
+            "popularity": 0.3557,
+            "poster_path": "/qyiV4bcM7JdOTbWwrAcTU5jsJIB.jpg",
+            "first_air_date": "2024-06-07",
+            "softcore": false,
+            "name": "The S[ha(w/u)/ea]ns",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uPxrgNt3Uy9Xd1CwHEfjxaDP0CV.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 256404,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fight Inc: Inside the UFC",
+            "overview": "Unlimited access to UFC CEO Dana White and his team: The documentary will also tell key stories featuring the UFC's biggest stars.",
+            "popularity": 0.2011,
+            "poster_path": "/cxJf0iXU4orrT8RGpbyWuhhQgRO.jpg",
+            "first_air_date": "2024-06-07",
+            "softcore": false,
+            "name": "Fight Inc: Inside the UFC",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rYpI2A8ZLcXMHN3OAsVyinBlciM.jpg",
+            "genre_ids": [
+                35,
+                10765
+            ],
+            "id": 253254,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fantasmas",
+            "overview": "Julio Torres spins a fantastical tale of when he lost a gold oyster earring. In his search to find the precious object, Julio reflects on the offbeat characters he encounters in introspective, often eerie, and always comedic vignettes set in a dreamy, alternate version of New York City.",
+            "popularity": 5.8779,
+            "poster_path": "/3aGkoKJLA0URkJHU7XDXB58C02G.jpg",
+            "first_air_date": "2024-06-07",
+            "softcore": false,
+            "name": "Fantasmas",
+            "vote_average": 6.3,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r7D9m7FwlIvJM7jHctDYSrvTu6r.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 269152,
+            "origin_country": [
+                "DE"
+            ],
+            "original_language": "en",
+            "original_name": "Schicksalsplanet - Katastrophen der Erdgeschichte",
+            "overview": "This 5-part documentary series reconstructs major events that shaped our world and shows how life evolved—despite apocalyptic catastrophes.",
+            "popularity": 0.3707,
+            "poster_path": "/lUXEgL8YiCrpjfHFrmO2DwHrnk3.jpg",
+            "first_air_date": "2024-06-06",
+            "softcore": false,
+            "name": "Schicksalsplanet - Katastrophen der Erdgeschichte",
+            "vote_average": 8.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8kSVo2loo5y50oTZrWHjl2eDWqk.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 255494,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Taskmasterclass",
+            "overview": "Greg Davies and his servile assistant Little Alex Horne narrate this show seeking to answer some of the most burning questions about their challenge series Taskmaster.  It's the weirdest and most wonderful competition on television. But is there method behind Taskmaster's madness? Greg Davies and Little Alex Horne reveal all, with the help of some willing victims.",
+            "popularity": 0.2733,
+            "poster_path": "/pLF9cP59iK01rsQvIr2wNZwPSkg.jpg",
+            "first_air_date": "2024-06-06",
+            "softcore": false,
+            "name": "Taskmasterclass",
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

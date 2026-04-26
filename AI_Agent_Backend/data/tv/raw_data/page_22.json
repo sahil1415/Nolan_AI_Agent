@@ -1,0 +1,438 @@
+{
+    "page": 22,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rzZJJBx5CsOP2uufAEWjaJYUkar.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 302969,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ed Gein: Original Psycho",
+            "overview": "Inspired by the chilling rediscovery of Ed Gein’s original three-day police interrogation transcripts, this extraordinary two-part series brings to life one of America’s most infamous true crime stories in a way never seen before. Ed Gein: Original Psycho is a chilling documentary that places viewers face-to-face with one of history’s most disturbing killers, the man whose crimes inspired Psycho, The Texas Chainsaw Massacre, and The Silence of the Lambs.",
+            "popularity": 0.1531,
+            "poster_path": "/xoB36DaDOqPhljIUZmyq2Za59V1.jpg",
+            "first_air_date": "2025-10-13",
+            "softcore": false,
+            "name": "Ed Gein: Original Psycho",
+            "vote_average": 9.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hNXEnTA4a0WeqhoahaBhJRB2G06.jpg",
+            "genre_ids": [
+                10762,
+                10759,
+                10765,
+                16
+            ],
+            "id": 301715,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Armorsaurs",
+            "overview": "Dinosaurs are back, and five teens are the only ones who can bond with them. It's up to these heroes to armor up and pilot their dinos to fight evil and save the world.",
+            "popularity": 1.5419,
+            "poster_path": "/hYevUT2EfhMaSayHenGRaiBU5i2.jpg",
+            "first_air_date": "2025-10-13",
+            "softcore": false,
+            "name": "Armorsaurs",
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4QXGZXHZlHhGJpoGLe8rBOPmX1D.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 289567,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "DMV",
+            "overview": "A single camera workplace comedy set at the place everyone dreads going most: the DMV. Our quirky and lovable characters are making minimum wage, doing a thankless job where customers are annoyed before they even walk in the door. Good thing they have each other.",
+            "popularity": 5.9329,
+            "poster_path": "/nLCpxH7BhFwP50lF0VFpxeeFjmM.jpg",
+            "first_air_date": "2025-10-13",
+            "softcore": false,
+            "name": "DMV",
+            "vote_average": 6.227,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xN7mu9YB74dyB4z4vyROkffDuVo.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 271938,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Riot Women",
+            "overview": "Five women along with two riotous backing singers come together to create a makeshift punk-rock band in order to enter a local talent contest, but in writing their first original song, soon discover that they have a lot to say - and this is their way to say it.",
+            "popularity": 1.9774,
+            "poster_path": "/6fy35XZoMEBBjw8Nl1fgPpfVe5e.jpg",
+            "first_air_date": "2025-10-12",
+            "softcore": false,
+            "name": "Riot Women",
+            "vote_average": 7.55,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jq9biQdGSL0GIUyDaLLl7x8rgzm.jpg",
+            "genre_ids": [
+                35,
+                18,
+                9648
+            ],
+            "id": 271267,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Chair Company",
+            "overview": "After an embarrassing incident at work, suburban family man William Ronald Trosper finds himself investigating a far-reaching conspiracy.",
+            "popularity": 5.6359,
+            "poster_path": "/2VktdoGvR0Pv6qj9P7vDsTIfw1l.jpg",
+            "first_air_date": "2025-10-12",
+            "softcore": false,
+            "name": "The Chair Company",
+            "vote_average": 7.11,
+            "vote_count": 82
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8XPuCvXRqmxge8fS0XBOFuRm7ii.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 252662,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Hamza's Hidden Wild Isles",
+            "overview": "Wildlife cameraman Hamza Yassin reveals hidden wildlife gems from across the four countries of the British Isles.",
+            "popularity": 0.4035,
+            "poster_path": "/kTzV5Vk6JEPxxsPXjUY8XxY5xbj.jpg",
+            "first_air_date": "2025-10-12",
+            "softcore": false,
+            "name": "Hamza's Hidden Wild Isles",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wmB2Cfv0dkc8jXe0LOTyPctKwyl.jpg",
+            "genre_ids": [],
+            "id": 302700,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Queen of Hearts",
+            "overview": "At Rosewood Academy, a prestigious elite school where power is everything, Andrea Riley — a brilliant but underprivileged scholarship student — enters with one goal: uncover the truth behind her sister's mysterious disappearance. But Rosewood plays by its own rules, governed by a dangerous card game that controls the social hierarchy. When Andrea is unexpectedly chosen as the new Queen of Hearts, she becomes entangled with Nathaniel Sinclair, the ruthless and magnetic King of Hearts.\n\nWhat starts as a strategic move quickly turns into a battle of secrets, power, and forbidden attraction. As Andrea navigates twisted mind games, hidden agendas, and a haunting past, she must decide: play the game and lose herself — or destroy it before it destroys her.\n\nA dark romance filled with suspense, betrayal, and high-stakes drama — where every card turned reveals a deeper lie.",
+            "popularity": 2.2287,
+            "poster_path": "/2BETtpwzHivnYxAb37SRr01YxVk.jpg",
+            "first_air_date": "2025-10-10",
+            "softcore": false,
+            "name": "Queen of Hearts",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/184cHTdiUXpf8VWUC2ipTygJfhc.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 301586,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Search: The Naina Murder Case",
+            "overview": "A veteran cop gets mired in a high-profile murder case when a girl is found dead in a politician's car. With multiple suspects, how will she unmask the killer?",
+            "popularity": 1.2559,
+            "poster_path": "/dsYE7oJoJ9sz93uXbAVHAuynre4.jpg",
+            "first_air_date": "2025-10-10",
+            "softcore": false,
+            "name": "Search: The Naina Murder Case",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u39VepT8l7cgDy9nsXG76t4av9n.jpg",
+            "genre_ids": [
+                10759,
+                18,
+                16
+            ],
+            "id": 300894,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Kurukshetra: The Great War of Mahabharata",
+            "overview": "An epic 18-day battle unfolds through the perspectives of 18 warriors, revealing their inner struggles and ethical challenges during a war between brothers.",
+            "popularity": 2.6077,
+            "poster_path": "/amNFukSD0hpj5omLkikfaNw42sp.jpg",
+            "first_air_date": "2025-10-10",
+            "softcore": false,
+            "name": "Kurukshetra: The Great War of Mahabharata",
+            "vote_average": 8.192,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pY5HhYqt71HCpEkuP7ucgvPjJNQ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 291361,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Knife Edge: Chasing Michelin Stars",
+            "overview": "Experience thrilling highs and crushing lows as the world's best chefs pursue the ultimate accolade: a Michelin Star. These anonymous inspectors have never let anyone in on their mysterious ways, until now.",
+            "popularity": 1.3288,
+            "poster_path": "/sCdkFjh3o1wW2Wd82IHG6gXBA3D.jpg",
+            "first_air_date": "2025-10-10",
+            "softcore": false,
+            "name": "Knife Edge: Chasing Michelin Stars",
+            "vote_average": 6.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m9uHnNTi8ic0kKMSmJryRk0rZY9.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 302255,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "O'ahu Shores",
+            "overview": "Hookups erupt, secrets explode and friendships flip fast in the island paradise of O'ahu for a group of beautiful 20-somethings.",
+            "popularity": 0.2328,
+            "poster_path": "/ekMMaqyofpTSGpZ749V23nw8dM4.jpg",
+            "first_air_date": "2025-10-09",
+            "softcore": false,
+            "name": "O'ahu Shores",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eO4cbYrbYIwn6uFZgpvdfD9eY9o.jpg",
+            "genre_ids": [
+                18,
+                10759
+            ],
+            "id": 284838,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "9-1-1: Nashville",
+            "overview": "Follow heroic first responders, as well as their family saga of power and glamour, in one of America's most diverse and dynamic cities: Nashville, Tennessee.",
+            "popularity": 12.9538,
+            "poster_path": "/4Dl0LysUOEWOhitzAfrKFkBeefu.jpg",
+            "first_air_date": "2025-10-09",
+            "softcore": false,
+            "name": "9-1-1: Nashville",
+            "vote_average": 8.2,
+            "vote_count": 46
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8yy8zWNVESHVcs0azqfDH4sLqk6.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262281,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Victoria Beckham",
+            "overview": "Step into Victoria Beckham's London atelier, as the Spice Girl-turned-powerhouse designer opens up about her life while preparing for Paris Fashion Week.",
+            "popularity": 1.4275,
+            "poster_path": "/dJjWMwWk86zMGPQlMvAsptVEDYm.jpg",
+            "first_air_date": "2025-10-09",
+            "softcore": false,
+            "name": "Victoria Beckham",
+            "vote_average": 6.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7a78G7fisRp9N9upjyX5b3GNRNI.jpg",
+            "genre_ids": [
+                35,
+                18,
+                10768
+            ],
+            "id": 225647,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Boots",
+            "overview": "After impulsively joining the U.S. Marine Corps, a bullied teen finds new purpose — and unexpected brotherhood — with his motley team of fellow recruits.",
+            "popularity": 6.9941,
+            "poster_path": "/eEwe68oPFFDU4ehZ3sXiETE44Rt.jpg",
+            "first_air_date": "2025-10-09",
+            "softcore": false,
+            "name": "Boots",
+            "vote_average": 7.906,
+            "vote_count": 181
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pzxIAuKHqQqCFOxh2ALmHUgXkOD.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 221079,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Last Frontier",
+            "overview": "When a prison transport plane crashes in the remote Alaskan wilderness—freeing dozens of violent inmates—the region's lone marshal must protect the town he's vowed to keep safe.",
+            "popularity": 15.9605,
+            "poster_path": "/4S2gS1mECZ5wDRBVAZE6KWmJHI3.jpg",
+            "first_air_date": "2025-10-09",
+            "softcore": false,
+            "name": "The Last Frontier",
+            "vote_average": 7.126,
+            "vote_count": 182
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5EvbtFjTTMfwjiN4X2ZKsluHz0m.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 309759,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Data Sources",
+            "overview": "Investigative Journalism from ARTE\n\nData Sources goes beyond the official version in search of the truth: human rights violations, institutional failures, affairs of state, abuses of power and the criminal exploitation of the planet... ARTE’s digital investigative magazine takes you beyond the headlines.",
+            "popularity": 0.1757,
+            "poster_path": "/18PD0mcp3VaSZx5e3hAbztlnT0b.jpg",
+            "first_air_date": "2025-10-08",
+            "softcore": false,
+            "name": "Data Sources",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qyj4vs8223qaaWRoa5V37NMKTYt.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 302696,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "KPop Demon Hunters Lyric Videos",
+            "overview": "Some of the smash film's hottest hits come to life as lyric videos in a line-up featuring \"How It's Done,\" \"Golden,\" \"Soda Pop,\" \"Takedown\" and \"Free.\"",
+            "popularity": 0.5868,
+            "poster_path": "/dTqYRhRzKayrCcDVqIS3bXOiRR5.jpg",
+            "first_air_date": "2025-10-08",
+            "softcore": false,
+            "name": "KPop Demon Hunters Lyric Videos",
+            "vote_average": 9.182,
+            "vote_count": 132
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xoVGUFmYJqTrTHhcqSpLOjAQjqv.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 301963,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Celebrity Traitors: Uncloaked",
+            "overview": "Ed Gamble is joined by the latest murdered and banished players to unpack all the drama from The Celebrity Traitors.",
+            "popularity": 0.3498,
+            "poster_path": "/7REvtCaBsq2HruO0Z20FprNoTXC.jpg",
+            "first_air_date": "2025-10-08",
+            "softcore": false,
+            "name": "The Celebrity Traitors: Uncloaked",
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hWPLvmYb8jvkSHrlfgvw29HmwUW.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 300594,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Is It Cake? Halloween",
+            "overview": "Cake or fake? Trick or treat? Skilled bakers whip up hyperrealistic Halloween cakes in this seasonal special edition of the hit competition series.",
+            "popularity": 1.6097,
+            "poster_path": "/msfCGuLiZwLV8O5JZ3EoY6aeiim.jpg",
+            "first_air_date": "2025-10-08",
+            "softcore": false,
+            "name": "Is It Cake? Halloween",
+            "vote_average": 6.625,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fhQHVGX3DlLtxCvwXmH3hlaWmCx.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 291431,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Celebrity Traitors",
+            "overview": "An all-star cast play the ultimate game of deceit and betrayal.",
+            "popularity": 1.5112,
+            "poster_path": "/rm1GHElZeE7CmVIVeVZMVJG3qp5.jpg",
+            "first_air_date": "2025-10-08",
+            "softcore": false,
+            "name": "The Celebrity Traitors",
+            "vote_average": 8.1,
+            "vote_count": 18
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

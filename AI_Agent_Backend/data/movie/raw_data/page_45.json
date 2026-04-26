@@ -1,0 +1,404 @@
+{
+    "page": 45,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1614649,
+            "title": "Cracked",
+            "original_language": "en",
+            "original_title": "Cracked",
+            "overview": "The film explores the reflective relationship between one's surroundings and identity. The protagonist's self-neglect manifests as flickering lights, invasive roaches, and accumulated grime, which become increasingly difficult to ignore and ultimately push her to her breaking point.",
+            "popularity": 0.0453,
+            "poster_path": "/9iMFVNjnOapgX5jvWEJnydosemk.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/61vQeLRSFzqmtSlhpDvMyyRoCJL.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1584260,
+            "title": "Learning You",
+            "original_language": "en",
+            "original_title": "Learning You",
+            "overview": "When an architect embarks on a Christmas road trip with his autistic son, their journey of struggle and hope inspires a billionaire developer who has an autistic son of his own.",
+            "popularity": 0.1131,
+            "poster_path": "/a42JeuwMNYCQjwObnV6ZXTILGjW.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                53,
+                27
+            ],
+            "id": 1532688,
+            "title": "Leave",
+            "original_language": "en",
+            "original_title": "Leave",
+            "overview": "Architect Jesse Hughes uproots his wife and their two kids to an old house in the countryside, in the middle of nowhere, to try to piece back together an almost broken marriage. But Keith later finds that sometimes a change is not always the best solution when they get some unexpected visitors in their new home.",
+            "popularity": 0.2322,
+            "poster_path": "/7HjVWBntzWRdNu8GudupAQGQYoB.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p6RXoveMLzMGrmfCsRgARNRIYHZ.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1480025,
+            "title": "How to Lose a Popularity Contest",
+            "original_language": "en",
+            "original_title": "How to Lose a Popularity Contest",
+            "overview": "A rebellious student and a perfectionist overachiever form an unlikely alliance in their race for student body president, discovering unexpected feelings along the way.",
+            "popularity": 1.235,
+            "poster_path": "/9lmyPaz7yTabWW2yiAkw952CvRQ.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qTwn0p318YB4oXvQSIhSrhuTcpj.jpg",
+            "genre_ids": [
+                12,
+                35,
+                14
+            ],
+            "id": 1457939,
+            "title": "Rahu Ketu",
+            "original_language": "hi",
+            "original_title": "राहु केतु",
+            "overview": "In the magical world of writer Churu Lal Sharma, his unlucky creations Rahu and Ketu spring to life, causing hilarious chaos instead of fighting corruption. When the mischievous Meenu Taxi steals Churu's mystical notebook, the bumbling duo are dragged into absurd adventures that land them in the middle of a drug mafia.",
+            "popularity": 1.1665,
+            "poster_path": "/zjgWWOIsEqYNSa1fGRr82mBo3gv.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ykigHs1OIyqqV04zfFqIlSHp546.jpg",
+            "genre_ids": [
+                53,
+                27,
+                28,
+                9648,
+                878
+            ],
+            "id": 1412598,
+            "title": "Killer Whale",
+            "original_language": "en",
+            "original_title": "Killer Whale",
+            "overview": "Follows best friends Maddie and Trish as they find themselves trapped in a remote lagoon with the dangerous killer whale named Ceto.",
+            "popularity": 19.3036,
+            "poster_path": "/xC6zdIoIHjhOIFmjNyGgtzhuhiF.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 79
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x1pcI1HUbTOwBh607NnTOKboue6.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1398904,
+            "title": "Ghost Buddies: The Gathering",
+            "original_language": "en",
+            "original_title": "Ghost Buddies: The Gathering",
+            "overview": "A group of friends gather for a birthday weekend in a \"rented\" house that's haunted. Their ghost-hunting friend, Connor, secretly seeks a possessed plush toy, causing chaos. He must find and exorcise the toy without alerting his friends.",
+            "popularity": 0.0646,
+            "poster_path": "/b9SgJq8BljZCtPK8pnPsSlmaTCv.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d9BMvmi9GAOz7bQ1nTE3cm7B0V7.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1359462,
+            "title": "Sheepdog",
+            "original_language": "en",
+            "original_title": "Sheepdog",
+            "overview": "A decorated combat Veteran is court ordered into treatment when an ex-convict shows up on his doorstep and reveals that he must put himself back together again.",
+            "popularity": 0.7557,
+            "poster_path": "/gk8avaQIP5iZ8oCkFIPcp0c6je4.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vHvVt2Lovn4G6of9u3pHEQE2CxI.jpg",
+            "genre_ids": [
+                27,
+                9648,
+                28
+            ],
+            "id": 1323625,
+            "title": "Night Patrol",
+            "original_language": "en",
+            "original_title": "Night Patrol",
+            "overview": "An L.A. cop discovers a local task force is hiding a secret that puts the residents of his childhood neighborhood in danger.",
+            "popularity": 4.3861,
+            "poster_path": "/rNqLzACU9ez2ehDalTFDPjZiC4G.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.122,
+            "vote_count": 49
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gsLYR8uALrt2p33iOpqReNW6XyQ.jpg",
+            "genre_ids": [
+                35,
+                28,
+                10749
+            ],
+            "id": 1282440,
+            "title": "Happy Patel: Khatarnak Jasoos",
+            "original_language": "hi",
+            "original_title": "हैप्पी पटेल: ख़तरनाक जासूस",
+            "overview": "Chronically unsuccessful MI7 operative Happy Patel is finally assigned a mission in Goa, where he uncovers his Indian roots and must rescue a high-profile scientist from crime lord Mama. Unaware of his Indian heritage and armed with a comically British accent, Happy’s blunders trigger a string of chaotic mishaps that could lead him to expose a criminal network.",
+            "popularity": 2.0014,
+            "poster_path": "/tZJBXGNyDanSne6a2TLRU45Uhwu.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.45,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 424853,
+            "title": "B-Roll",
+            "original_language": "en",
+            "original_title": "B-Roll",
+            "overview": "A disgraced local TV news reporter enlists the help of a wannabe journalist and a career film student to produce a documentary to revive his career.",
+            "popularity": 0.397,
+            "poster_path": "/qlNM5aMJebqqi2Qx1AVtBAw1c.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rychEUVFYZZtodbNo3S9UPzcaqf.jpg",
+            "genre_ids": [
+                53,
+                27,
+                9648
+            ],
+            "id": 1619720,
+            "title": "Lab Rat",
+            "original_language": "en",
+            "original_title": "Lab Rat",
+            "overview": "A terminally ill young man is recruited for a secret government experiment, but during an interrogation he encounters an unknown force that turns scientific research into a deadly ritual.",
+            "popularity": 0.0379,
+            "poster_path": "/ir4775Cmqy5kIOjS8t28mcXjRXv.jpg",
+            "release_date": "2026-01-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rugUejUyBcQct1t6b2ysz3rrsjm.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 1616578,
+            "title": "Delivery Boy Pizza On Time",
+            "original_language": "hi",
+            "original_title": "Delivery Boy Pizza On Time",
+            "overview": "When Riya’s husband is away, an ordinary evening takes an unexpected turn. Out of boredom, she begins chatting online with a stranger — someone charming yet mysterious. But soon, a pizza delivery boy shows up at her door with an order she never placed. As the night progresses, strange events begin to unfold. The delivery boy insists she accept the pizza, and the online stranger seems to know more about her than she ever shared. Caught between reality and suspicion, Riya must uncover who is behind the web of deceit — the delivery boy, the man on the cam, or someone else entirely. A gripping mystery–thriller where every message, every knock, and every face hides a secret.",
+            "popularity": 0.2437,
+            "poster_path": "/iy7UrpXGCcSpBqpY4yM9a0oU1Gm.jpg",
+            "release_date": "2026-01-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1615664,
+            "title": "A F--in Sunny Day",
+            "original_language": "en",
+            "original_title": "A F--in Sunny Day",
+            "overview": "After their friends are discharged from the psych ward, a hot tempered teen must learn to be a role model to a new patient, a sweet lost soul in dire need of uplifting, despite facing roadblocks in their own recovery.",
+            "popularity": 0.0953,
+            "poster_path": "/nG8B8iJdBeiVRV7VqWKIIMeYheH.jpg",
+            "release_date": "2026-01-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ppvuChG1TLvAZkl67tRpCy9zycK.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1301270,
+            "title": "Skate to Hell",
+            "original_language": "en",
+            "original_title": "Skate to Hell",
+            "overview": "A group of teenagers steal a supernatural skateboard owned by Satan's son. Now the devil wants it back.",
+            "popularity": 0.9821,
+            "poster_path": "/9zYFqmxCklduprBNkAKvTBtH7TQ.jpg",
+            "release_date": "2026-01-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vOSJt6aCoYYlJEQ9fxxLwtjWg8i.jpg",
+            "genre_ids": [
+                53,
+                10752,
+                18
+            ],
+            "id": 1211005,
+            "title": "Vindicta",
+            "original_language": "en",
+            "original_title": "Vindicta",
+            "overview": "In just one moment 19-year-old Hannah's world shatters when her parents are murdered in front of her. After fleeing, she seeks refuge with family friends before becoming the embodiment of rage and revenge towards those responsible for destroying her life. An unexpected connection with a handsome young Nazi Officer generates a moment of respite, but she is consumed by vengeance at any cost, no matter what or when. The story is inspired by the true events of women who helped defeat the Nazis during WWII.",
+            "popularity": 0.5294,
+            "poster_path": "/th08SAioaln3UBVigtCbpbd3JkC.jpg",
+            "release_date": "2026-01-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8rAEufwZ9EQyNrvA1scf9nzakaU.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1679959,
+            "title": "The Second Skeleton",
+            "original_language": "en",
+            "original_title": "The Second Skeleton",
+            "overview": "A reclusive ghost hunter finds something different in an old tunnel one night.  A woman with a video camera is lured into a game of cat and mouse with someone who comes from the forest.  A young singer still adjusting to her fame is preyed upon by a sadistic talent agency managed by someone from beyond this world.  Three loosely connected ghost stories are drawn together as mysterious forces attempt a ritual which might open a gap between our world and another.",
+            "popularity": 0.1,
+            "poster_path": "/rnTdhv2478LQXuTHDWpwXeabeG.jpg",
+            "release_date": "2026-01-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4gCf5Z0PEH5dkBtVySYnU2uVN77.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1659806,
+            "title": "Rabisu",
+            "original_language": "en",
+            "original_title": "Rabisu",
+            "overview": "A group of paranormal hunters chase a lead for an urn holding an ancient spirit. In an abandoned warehouse, the group quickly realizes that what was supposed to be just another one of their videos, could end up having deadly consequences.",
+            "popularity": 0.5932,
+            "poster_path": "/humREhRcM1ahsuoW7WPyNFhZn5i.jpg",
+            "release_date": "2026-01-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749
+            ],
+            "id": 1638465,
+            "title": "Tutoring My Rival Boy",
+            "original_language": "en",
+            "original_title": "Tutoring My Rival Boy",
+            "overview": "Life isn't easy for Chris Blanning, valedictorian at a snobby private school. It's hard enough dealing with bullies already, but when his scholarship isn't enough to cover tuition, he's got to tutor his worst enemy — Lucien Alaric, the spoiled bad boy he just saw trying to seduce their teacher into changing his grades! Even worse, Lucien's figured out his deepest, dirtiest secret in return. All he can do is keep his friends close, and enemies closer — but maybe Chris is getting a little too close...",
+            "popularity": 0.2027,
+            "poster_path": "/duoUJdHYp3QOHLld1T6nWtzT33E.jpg",
+            "release_date": "2026-01-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sWauu8zONgkhVpfZ3jxUsjIlYVP.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1616292,
+            "title": "Crosswire",
+            "original_language": "en",
+            "original_title": "Crosswire",
+            "overview": "A young teen girl (Mia) gets a mysterious phone call from who appears to be herself, who gives her a strange warning. Follow Mia as she must makes vital decisions including whether or not she believes the caller.",
+            "popularity": 0.0839,
+            "poster_path": "/tUjBbKSs7xH1BK7Bv87NlmRwMbh.jpg",
+            "release_date": "2026-01-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

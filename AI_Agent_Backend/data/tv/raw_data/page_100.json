@@ -1,0 +1,438 @@
+{
+    "page": 100,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/sMxOqjwaHHXuBnHkvVyzqcOPMVF.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759
+            ],
+            "id": 251091,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Star Wars: Tales of the Empire",
+            "overview": "A journey into the fearsome Galactic Empire through the eyes of two warriors on divergent paths.",
+            "popularity": 6.2886,
+            "poster_path": "/qA28nLteurVboSSzltuyYt1lvlC.jpg",
+            "first_air_date": "2024-05-04",
+            "softcore": false,
+            "name": "Star Wars: Tales of the Empire",
+            "vote_average": 7.359,
+            "vote_count": 216
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/grfzR8tyjHo5tVcWZ7gruluIgWs.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 253572,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The UnXplained: Mysteries of the Universe",
+            "overview": "William Shatner explores our earth, and beyond, in search of the universe’s most fascinating, strange and inexplicable mysteries. Each episode features contributions from scientists, historians, astronauts and other experts—each seeking to shed light on how the seemingly impossible actually can happen. Seeking answers to age-old questions that have mystified mankind for centuries. Things like, how was our earth born? Will we go back to the moon—or venture even farther? What dangers might lurk in the deep expanse of outer space? And perhaps the biggest of all—are we alone?",
+            "popularity": 0.8724,
+            "poster_path": "/oDjDEP8wP5PO8UnOd7lVtxZUoXR.jpg",
+            "first_air_date": "2024-05-03",
+            "softcore": false,
+            "name": "The UnXplained: Mysteries of the Universe",
+            "vote_average": 5.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pyHYUbRD6HYffdnON8IWVIll2cI.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 253252,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Zillow Gone Wild",
+            "overview": "Jack McBrayer tours some of America's wackiest and wildest homes that have recently been on the real estate market, sharing their history while learning more about the sellers and buyers who call these wonderfully quirky abodes home.",
+            "popularity": 1.0006,
+            "poster_path": "/fYZx3EMUlndGEX2MWHeERhYOSs5.jpg",
+            "first_air_date": "2024-05-03",
+            "softcore": false,
+            "name": "Zillow Gone Wild",
+            "vote_average": 7.5,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tiJE3tPLysqVZvft7sLTOcrvlEE.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 252100,
+            "origin_country": [
+                "NG"
+            ],
+            "original_language": "en",
+            "original_name": "Postcards",
+            "overview": "When a Nigerian single mother travels to India for a medical checkup, her journey will end up touching the lives of everyone she meets.",
+            "popularity": 0.4141,
+            "poster_path": "/PFwqLDF2n5q62kDW37qP59ZHCv.jpg",
+            "first_air_date": "2024-05-03",
+            "softcore": false,
+            "name": "Postcards",
+            "vote_average": 6.0,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aO8n6eSKyFyy46Fy5lebz2viQXa.jpg",
+            "genre_ids": [
+                35,
+                10767
+            ],
+            "id": 251414,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "John Mulaney Presents: Everybody's in L.A.",
+            "overview": "In six live installments, John Mulaney explores Los Angeles during a week when pretty much every funny person is in town.",
+            "popularity": 2.8813,
+            "poster_path": "/hPMKS5wwAIdh6SFcJKq2J2likTx.jpg",
+            "first_air_date": "2024-05-03",
+            "softcore": false,
+            "name": "John Mulaney Presents: Everybody's in L.A.",
+            "vote_average": 5.8,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/boACAJVmCNBuktewI9IScR78hUf.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 250590,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Selena + Restaurant",
+            "overview": "Selena Gomez heads out of her home kitchen and into the kitchens of some of LA’s hottest restaurants, with chefs teaching and testing Gomez to see how quickly she can learn the ropes with the ultimate goal of creating a dish good enough to make each restaurant’s menu.",
+            "popularity": 1.2152,
+            "poster_path": "/jhfeLMnjGQY7CDp1QEoLFz3aINT.jpg",
+            "first_air_date": "2024-05-02",
+            "softcore": false,
+            "name": "Selena + Restaurant",
+            "vote_average": 9.0,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kyXWvG24MurOMed9ij2KrcgWOkG.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 225120,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Man in Full",
+            "overview": "Facing relentless foes and sudden bankruptcy, an Atlanta real estate tycoon must claw his way back to the top when his empire begins to crumble.",
+            "popularity": 3.5217,
+            "poster_path": "/o6iM2JDs15CwEGEcNMUU8HtLivE.jpg",
+            "first_air_date": "2024-05-02",
+            "softcore": false,
+            "name": "A Man in Full",
+            "vote_average": 6.306,
+            "vote_count": 85
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mxs62JGInE5pQcWa7keHmEpY87P.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 222405,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Tattooist of Auschwitz",
+            "overview": "The powerful real-life story of Lali Sokolov, a Jewish prisoner who was tasked with tattooing ID numbers on prisoners' arms in the Auschwitz-Birkenau concentration camp during World War II.",
+            "popularity": 6.4457,
+            "poster_path": "/nAdgX2CmkrNaRTJelFlBkpRQO0b.jpg",
+            "first_air_date": "2024-05-02",
+            "softcore": false,
+            "name": "The Tattooist of Auschwitz",
+            "vote_average": 7.9,
+            "vote_count": 146
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lpePMEIC1IdvviOfqrfdSOYhhRb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 290670,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Not Your Butter Chicken",
+            "overview": "With her mother losing her memory to dementia, food and wine expert Shiva Reddy travels to South Asian farms and homes in search of her roots. A four-part documentary series set in Western Canada that demystifies Indian food and culture.",
+            "popularity": 0.0984,
+            "poster_path": "/7ucRWOvZpX0sHA4a2xlZ5vbsLjW.jpg",
+            "first_air_date": "2024-05-01",
+            "softcore": false,
+            "name": "Not Your Butter Chicken",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 278012,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Scripts",
+            "overview": "A pharmacist unwittingly creates a drug epidemic when he produces a specialized formula to help with a loved one’s cancer treatment.",
+            "popularity": 0.0379,
+            "poster_path": null,
+            "first_air_date": "2024-05-01",
+            "softcore": false,
+            "name": "Scripts",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mqZsYVIX2DkbaIvXHoyfdJZMCnG.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 253292,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Amber Girls School",
+            "overview": "Ojaswini, a 15-year-old, sincere, sanskaari student of 9th grade chases her dream to be the Head Girl of Amber Girls School with focus and passion. This puts her ambition in direct conflict with her desire to explore all things ‘teenage’ and 'grown up' while dealing with the financial crisis her family is going through. Will she pursue her Head Girl dream or find her voice through this journey?",
+            "popularity": 1.1357,
+            "poster_path": "/p2gj2krojhuPDWFqF2hs7Y3uDg1.jpg",
+            "first_air_date": "2024-05-01",
+            "softcore": false,
+            "name": "Amber Girls School",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kgtzilP9gvAsZufpbNH1uEIiR7v.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 250935,
+            "origin_country": [
+                "SE"
+            ],
+            "original_language": "en",
+            "original_name": "Ace of Base: All That She Wants",
+            "overview": "The untold journey of the chart-topping band through intimate diaries and unseen footage, chronicling their unexpected ascent to stardom and the highs and lows that came with it.",
+            "popularity": 0.3962,
+            "poster_path": "/9EOsrvUtdQ53KE6RxOVAcQpTfCR.jpg",
+            "first_air_date": "2024-05-01",
+            "softcore": false,
+            "name": "Ace of Base: All That She Wants",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iVQxfdihQJifL2gVEnwEnH0G51C.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 223599,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Shardlake",
+            "overview": "The year is 1536. Lawyer Matthew Shardlake finds his life turned upside down when Thomas Cromwell sends him to investigate a suspicious death at the remote monastery of Scarnsea. Deception, deceit, and corruption are rife as it soon becomes clear that the murder is not the first. Shardlake is drawn into a web of lies that threatens not only his integrity but his life.",
+            "popularity": 2.6977,
+            "poster_path": "/2sGolleKPiX4gCAuFWR2Yp7KZ1L.jpg",
+            "first_air_date": "2024-05-01",
+            "softcore": false,
+            "name": "Shardlake",
+            "vote_average": 6.8,
+            "vote_count": 51
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z0F11p7HBaIUizZHGzyZ32FLm7O.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 156716,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "हीरामंडी: द डायमंड बाज़ार",
+            "overview": "The scheming Mallikajaan rules over an elite house of courtesans — but a new rival threatens her reign as rebellion brews in British-ruled India.",
+            "popularity": 3.9623,
+            "poster_path": "/fRhzhaWlFyypV12APz8EcMPRKa9.jpg",
+            "first_air_date": "2024-05-01",
+            "softcore": false,
+            "name": "Heeramandi",
+            "vote_average": 5.905,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xrUzqxyGEgXDSreNT7iup8gMU01.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 251794,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Green Veil",
+            "overview": "Gordon Rogers attempts to save an unraveling secret mission that threatens to reveal an unthinkable conspiracy.",
+            "popularity": 1.2773,
+            "poster_path": "/jvW0eWMavb2DyP6K2huGlSui8RE.jpg",
+            "first_air_date": "2024-04-30",
+            "softcore": false,
+            "name": "The Green Veil",
+            "vote_average": 7.8,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qi5Yx4ndmuKanufiRfTMG6x9cjL.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 249600,
+            "origin_country": [
+                "PH",
+                "KR"
+            ],
+            "original_language": "en",
+            "original_name": "Secret Ingredient",
+            "overview": "It follows the story of a Korean social elite Hajoon finding his lost love Maya.",
+            "popularity": 1.8793,
+            "poster_path": "/chMvoWc24Jd5yv33FAO5ZpvCp3Z.jpg",
+            "first_air_date": "2024-04-30",
+            "softcore": false,
+            "name": "Secret Ingredient",
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/im2F02rDRz9CcMrlKuroeNBVyPu.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 207334,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Veil",
+            "overview": "Two women play a deadly game of truth and lies on the road from Istanbul to Paris and London. One woman has a secret, the other a mission to reveal it before thousands of lives are lost. In the shadows, mission controllers at the CIA and French DGSE must put differences aside and work together to avert potential disaster.",
+            "popularity": 4.5399,
+            "poster_path": "/6aM5Lyp3zUtPyc0WVofES6UrV06.jpg",
+            "first_air_date": "2024-04-30",
+            "softcore": false,
+            "name": "The Veil",
+            "vote_average": 6.518,
+            "vote_count": 110
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5CWcCTuRf3TPkxkS09JB5ljBF30.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 253264,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Outback Crystal Hunters",
+            "overview": "A new generation of fearless Australian treasure hunters are on a quest to unearth some of the world's rarest & ancient crystals. Five teams scour the oldest geology on earth, fueled by an eight-billion-dollar a year global crystal industry.",
+            "popularity": 0.756,
+            "poster_path": "/5o7FFHgYlb0cgZYUU8SGw2QBiAb.jpg",
+            "first_air_date": "2024-04-29",
+            "softcore": false,
+            "name": "Outback Crystal Hunters",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q6eF7t6VkyH2OEBqSn2aLWBG0PM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 253195,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Miriam: Death of a Reality Star",
+            "overview": "In 2003, a British reality show firebombed the life of beautiful model Miriam Rivera, a young, transgender model from smalltown Mexico. This is the story of one of the most controversial TV events of the last 25 years and the questions that remain unanswered.",
+            "popularity": 0.114,
+            "poster_path": "/eAouwDzsAa3AIqCmB2SbKYQy0ad.jpg",
+            "first_air_date": "2024-04-29",
+            "softcore": false,
+            "name": "Miriam: Death of a Reality Star",
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/90hgFRAoajJc52OWoJEGwHIbgOO.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 252728,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Jamie Oliver Seasons",
+            "overview": "Jamie Oliver goes through the year, celebrating seasonal ingredients and what can be made with them as they come into season in the UK. He goes on a delicious journey through the kitchen calendar, highlighting weird, wonderful and wonky produce with inspiring recipes for when they're at their best.",
+            "popularity": 0.1744,
+            "poster_path": "/oabpRnWnhf7S07tG1SdeCxfstC6.jpg",
+            "first_air_date": "2024-04-29",
+            "softcore": false,
+            "name": "Jamie Oliver Seasons",
+            "vote_average": 6.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

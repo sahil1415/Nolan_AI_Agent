@@ -1,0 +1,405 @@
+{
+    "page": 491,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                35
+            ],
+            "id": 1288228,
+            "title": "Clocking Out",
+            "original_language": "en",
+            "original_title": "Clocking Out",
+            "overview": "“Clocking Out” is a dark comedy about a spineless worker named Derek, who is wrongly fired by his boss Sarah. In an unfortunate turn of events, the meeting takes a turn for the worst, resulting in the death of Sarah. Derek has no choice but to dispose of her body through one method only: rolling her up in a carpet…",
+            "popularity": 0.0193,
+            "poster_path": "/qAJVIdaGWkf239ILEdz0c3hw02W.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pTynPlndooLBf2ysBkwtCeLQuWb.jpg",
+            "genre_ids": [
+                28,
+                12,
+                878
+            ],
+            "id": 1288104,
+            "title": "Road Wars: Max Fury",
+            "original_language": "en",
+            "original_title": "Road Wars: Max Fury",
+            "overview": "In a post-apocalyptic wasteland, two sisters leave their stronghold to save their wounded mother. Armed only with a muscle car and limited ammo, they race against time and ruthless raiders to secure life-saving supplies from a distant outpost.",
+            "popularity": 0.7445,
+            "poster_path": "/2Zeoj60KpLlGDn4VEyvypsB3GUW.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.4,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2fgXXxvv4O9KaGLtmda2jp3Jyb9.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1275958,
+            "title": "Rainier: A Beer Odyssey",
+            "original_language": "en",
+            "original_title": "Rainier: A Beer Odyssey",
+            "overview": "Crack open a cold one with the epic story of Rainier Beer and the world-famous 1970s advertising campaign—designed by a small, up-and-coming agency with everything to prove—that put the Seattle-based brewing company on the map.",
+            "popularity": 0.0382,
+            "poster_path": "/jSwb0RG3TflNLBpvY0LGMenfEmx.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f2BcJi1zmGjZSypAVgfWnVtDtxw.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1265257,
+            "title": "Adze the African Vampire",
+            "original_language": "en",
+            "original_title": "Adze the African Vampire",
+            "overview": "When a viral video ignites whispers of an African Vampire, a myth-busting YouTuber teams up with three social media icons in a perilous hunt for the truth.",
+            "popularity": 0.0979,
+            "poster_path": "/91FsWtLXVL9tZfiG1p2rCdfCDid.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5p9NcWc8M9VSplFfYv5B5FJR6EO.jpg",
+            "genre_ids": [
+                878,
+                28,
+                27
+            ],
+            "id": 1256380,
+            "title": "Jurassic Exorcist",
+            "original_language": "en",
+            "original_title": "Jurassic Exorcist",
+            "overview": "A hooded monk appears and massacres an army unit. In a secret facility researchers unlock time and pull a dinosaur into the present. The cult leader merges with the beast to create a fiery hot killing machine. A local priest's faith is tested in trying to defeat it.",
+            "popularity": 0.2383,
+            "poster_path": "/s26Ji5Ded07S10MAcYAAajTCACE.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/np91KGDl6zRUygvjXnGpV9n6fRg.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1253553,
+            "title": "Echoes Of Ivory",
+            "original_language": "en",
+            "original_title": "Echoes Of Ivory",
+            "overview": "Deep in the frigid valleys of northern rural Canada, two survivors atop a desolate peak run thin on supplies and hope. The only remaining from their group, they wait naively for help to come. Fighting long days of paranoia and an unidentifiable entity lurking in the darkness of night, their situation grows bleaker by the minute. What follows are the last 24 hours spent on their mountaintop campsite.",
+            "popularity": 0.1319,
+            "poster_path": "/72DPnqg8wt5RKYausPBxZGVaruW.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xsUWusB7y6GPuofWbtK3YjeHBru.jpg",
+            "genre_ids": [
+                80,
+                28,
+                53,
+                35
+            ],
+            "id": 1239131,
+            "title": "Bermondsey Tales: Fall of the Roman Empire",
+            "original_language": "en",
+            "original_title": "Bermondsey Tales: Fall of the Roman Empire",
+            "overview": "London crime boss Mick Roman is deathly ill, and time is running out to find a successor. With deceit, ambition and infighting on the rise, this Roman empire may be about to fall.",
+            "popularity": 0.3399,
+            "poster_path": "/lEEYFRVcEB2AuzzK4jEoPgz77MV.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v5V2PLZmDMZPFOVdvXpbMTsrxk3.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1205384,
+            "title": "Cruel: The Cross Village Encounter",
+            "original_language": "en",
+            "original_title": "Cruel: The Cross Village Encounter",
+            "overview": "The case of a young couple allegedly attacked by the Michigan Dog Man, and the crew who interviewed everyone involved. Inevitably the gang of four travel across state from Detroit to Cross Village to find out what actually happened.",
+            "popularity": 0.0286,
+            "poster_path": "/dmbWCfL5gE6din4wi9pM2gJ4iHR.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7vXHA3P9KSkAb0IbOTFgBuTay4e.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1198595,
+            "title": "The Irritable Heart",
+            "original_language": "en",
+            "original_title": "The Irritable Heart",
+            "overview": "After his last tour, decorated Marine Travis Twiggs and his brother Willard embark on a tragic, final road trip. This is their story: service and sacrifice, the bonds of brotherhood at a breaking point, and their mysterious final days.",
+            "popularity": 0.0071,
+            "poster_path": "/2PdBwc2K8bSPhkQDXmJ5tmdznWc.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4FmJYpRg4vNcXNNkdjqRqRrYsc0.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1113224,
+            "title": "Wrong Numbers",
+            "original_language": "en",
+            "original_title": "Wrong Numbers",
+            "overview": "A beautiful twenty-something subsequently strikes up an essential conversation with Jack, a happily married, middle-aged and very successful businessman who is seated at another table, having just finished up a business dinner. The pair thereafter stumble into an intense one-night stand that turns into something more complicated and destructive than either of them could have expected.",
+            "popularity": 0.3215,
+            "poster_path": "/5pk1YiwaAHvdTjEc37Hy2ZnkEh6.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1ZK2KHkxvPrVFdYLqS6s2cW8dZy.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1073027,
+            "title": "Periodical",
+            "original_language": "en",
+            "original_title": "Periodical",
+            "overview": "Tells the unexpected story of the human body by exploring the marvel and mystery of the menstrual cycle, from the first period to the last.",
+            "popularity": 0.396,
+            "poster_path": "/j7LWpUCW5zzDX4d4zQZeq7sOZel.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c0tZsK1WouPqKIgREuTcjDuy5K0.jpg",
+            "genre_ids": [
+                18,
+                10749,
+                14
+            ],
+            "id": 996087,
+            "title": "Hoard",
+            "original_language": "en",
+            "original_title": "Hoard",
+            "overview": "The story follows Maria – a teenager whose mother used to be a hoarder. Now (set in the 90s) she lives in a foster home where a previous resident, Michael, inspires her to revisit the childhood memories and passions that she has repressed.",
+            "popularity": 1.051,
+            "poster_path": "/81VQOyGSnyMxE2SWf0bgnHAAKeT.jpg",
+            "release_date": "2023-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xgotqsHt0x23gs6pC6wM0IGQjYR.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 879412,
+            "title": "You Can't Run Forever",
+            "original_language": "en",
+            "original_title": "You Can't Run Forever",
+            "overview": "A teenage girl suffering from anxiety due to a tragic event from her past finds herself hunted through the woods by a sociopath on a murderous rampage.",
+            "popularity": 1.4002,
+            "poster_path": "/mkQEa3W4UbkAaL8kwv7pj7AiM0u.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.729,
+            "vote_count": 96
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3r9aPVVNuCXNOFFXsL03abZs9xF.jpg",
+            "genre_ids": [
+                16,
+                14,
+                10751
+            ],
+            "id": 739547,
+            "title": "Thelma the Unicorn",
+            "original_language": "en",
+            "original_title": "Thelma the Unicorn",
+            "overview": "Thelma dreams of being a glamorous unicorn. Then in a rare pink and glitter-filled moment of fate, Thelma's wish comes true. She rises to instant international stardom, but at an unexpected cost. After a while, Thelma realizes that she was happier as her ordinary, sparkle-free self. So she ditches her horn, scrubs off her sparkles, and returns home, where her best friend is waiting for her with a hug.",
+            "popularity": 3.041,
+            "poster_path": "/yutiEZ7taGDNau2jGjKIdDwQpDw.jpg",
+            "release_date": "2024-05-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.909,
+            "vote_count": 193
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7joJtFh5Zq3N9s9KPDBWBWynjIN.jpg",
+            "genre_ids": [
+                35,
+                14,
+                53
+            ],
+            "id": 1631316,
+            "title": "Pip Van Winkle",
+            "original_language": "en",
+            "original_title": "Pip Van Winkle",
+            "overview": "Inspired by Washington Irving’s 1819 work, “Rip Van Winkle,” it follows the tale of three high school students, a mysterious man, an under appreciated AP US History teacher, and all the mishaps that follow.",
+            "popularity": 0.0524,
+            "poster_path": "/NPkcHZ4zaKY5kudVfvKMrjqYzh.jpg",
+            "release_date": "2024-05-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hW6YtbIIswUq744FCb3ZyZ6czHR.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1610832,
+            "title": "Merrymakers",
+            "original_language": "en",
+            "original_title": "Merrymakers",
+            "overview": "Two friends spend the night out, soon they realise they’ve walked into a killer party",
+            "popularity": 0.0214,
+            "poster_path": "/coeFlSMzI7wkkcatBZZt6ODnLYe.jpg",
+            "release_date": "2024-05-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ke4JFWiBvUheiEqO5ORzTnS91Mi.jpg",
+            "genre_ids": [
+                27,
+                35,
+                14
+            ],
+            "id": 1397562,
+            "title": "Coreys",
+            "original_language": "en",
+            "original_title": "Coreys",
+            "overview": "Corey goes to Las Vegas to meet the other Corey.",
+            "popularity": 0.6433,
+            "poster_path": "/fdf1lGbUtMXkCNUVEoPjbSz6W8.jpg",
+            "release_date": "2024-05-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iXJSRj0yHGy8ouGrUE5Pvb7jXMx.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1394394,
+            "title": "The Last Stop",
+            "original_language": "en",
+            "original_title": "The Last Stop",
+            "overview": "A young woman begins the night time walk home after a party to reach the bus until she encounters a figure of enigmatic nature.",
+            "popularity": 0.0214,
+            "poster_path": "/fHfgccjFWWWvBm2x5nhX0nbvBdk.jpg",
+            "release_date": "2024-05-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tyboznVnsbMsawekQKcpM3UF3O8.jpg",
+            "genre_ids": [
+                12,
+                35
+            ],
+            "id": 1359869,
+            "title": "Film Verse: Endgame",
+            "original_language": "en",
+            "original_title": "Film Verse: Endgame",
+            "overview": "The fate of the entire multiverse lies in Paul Pullman’s hands! He, and his team, must defeat the low budget green screened villain, Galactose Intolerance…",
+            "popularity": 0.0143,
+            "poster_path": "/d6msYdRsWuUsUIFRs4K9g48PyTL.jpg",
+            "release_date": "2024-05-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hPHDHuuIZ5wHtuGqXEB6r0sEOZc.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1336979,
+            "title": "Spy Capital",
+            "original_language": "en",
+            "original_title": "Spy Capital",
+            "overview": "Spy Capital is a documentary exploring Vienna's deep-rooted espionage history, establishing the city as a key hub for international spy operations over the past 150 years. Directed by espionage expert Boris Volodarsky and produced by Dennis Dewall, the film spans from Vienna's 1873 World Exhibition to espionage tied to the 2023 Russia-Ukraine conflict.  Featuring interviews with prominent figures like Christo Grozev and Gert Polli, it also includes dramatic reenactments of historical events. Notorious cases such as Colonel Alfred Redl, a Russian double agent, are highlighted. The film delves into Vienna's pivotal role in intelligence during the World Wars and the Cold War.  With striking visuals and advanced technology, Spy Capital: Vienna immerses viewers in a blend of history and drama, offering a thorough look into the covert world of spies that has shaped the city.",
+            "popularity": 0.2278,
+            "poster_path": "/4mvVYtLz9AmKtpYN8ftiJegH4RD.jpg",
+            "release_date": "2024-05-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

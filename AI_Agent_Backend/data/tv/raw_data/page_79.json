@@ -1,0 +1,435 @@
+{
+    "page": 79,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/red324eRaa3ea1u8RfTIsHTRWig.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 270364,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Blood Legacy",
+            "overview": "After years of estrangement, Khanyi Adesina returns home to fight for her family's business empire as it threatens to collapse under corruption.",
+            "popularity": 1.4851,
+            "poster_path": "/59jB3ECurFN3iz61Bs9zhq5p6ad.jpg",
+            "first_air_date": "2024-09-20",
+            "softcore": false,
+            "name": "Blood Legacy",
+            "vote_average": 7.2,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hyLJcq4k8puP8J6sBuTxa6Z1ZNH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262869,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Jamali Maddix: Follow the Leader",
+            "overview": "The comedian and documentary maker spends time with leaders and key figures in growing communities on the fringes of the mainstream to find out just why they inspire such devotion among followers.",
+            "popularity": 0.3988,
+            "poster_path": "/5fbxvoVYDGtVoWdQJgCTUWJvwTI.jpg",
+            "first_air_date": "2024-09-20",
+            "softcore": false,
+            "name": "Jamali Maddix: Follow the Leader",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bWjvQIP6qw8CpQb9nEfhKrsDlgK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261223,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "The Tragically Hip: No Dress Rehearsal",
+            "overview": "A love story between a band and the country they call home. Canadian rock'n'roll legends The Tragically Hip share the story of their unique, complicated and wildly successful musical brotherhood. 40-years of hits and misses, friendship and frustration, triumph and tragedy. Featuring never-before-seen performances, unreleased music and unprecedented access to The Hip.",
+            "popularity": 0.6344,
+            "poster_path": "/xWlQDwZLdC1qZZJSf66YWCAt7Fv.jpg",
+            "first_air_date": "2024-09-19",
+            "softcore": false,
+            "name": "The Tragically Hip: No Dress Rehearsal",
+            "vote_average": 8.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uVoFanWZev0SMspGnMycQuUFuJi.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 244326,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "A Very Royal Scandal",
+            "overview": "Follow Emily Maitlis' professional and personal journey as a Newsnight journalist, leading up to her acclaimed interview with Prince Andrew, in which he explained his friendship with Jeffrey Epstein.",
+            "popularity": 2.2439,
+            "poster_path": "/wM9BZ7sEkl4n7r6qeaPCeMctzyX.jpg",
+            "first_air_date": "2024-09-19",
+            "softcore": false,
+            "name": "A Very Royal Scandal",
+            "vote_average": 6.587,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/idnog5IYzIbch6Z7HgDt0YXyf9F.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 231000,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "La Maison",
+            "overview": "High fashion meets high drama in this behind-the-curtain look at an iconic French haute couture house. When the family dynasty behind the house falls into scandal, they must find a way to reinvent themselves—or be destroyed by their rivals.",
+            "popularity": 3.8999,
+            "poster_path": "/2pZVYs4UQIpCFRLoO8mgZXVr5Yj.jpg",
+            "first_air_date": "2024-09-19",
+            "softcore": false,
+            "name": "La Maison",
+            "vote_average": 6.8,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jqZb8jhyo45jvP7VxZCuHLj4oVK.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 225634,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Monsters: The Lyle and Erik Menendez Story",
+            "overview": "The story of the Menéndez brothers, who were convicted in 1996 of murdering their parents José and Mary Louise “Kitty” Menéndez.",
+            "popularity": 12.3212,
+            "poster_path": "/x9YC2rpXHUFMqI1hCekKDm9UE4w.jpg",
+            "first_air_date": "2024-09-19",
+            "softcore": false,
+            "name": "Monsters: The Lyle and Erik Menendez Story",
+            "vote_average": 7.611,
+            "vote_count": 497
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 194764,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Penguin",
+            "overview": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
+            "popularity": 14.9347,
+            "poster_path": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+            "first_air_date": "2024-09-19",
+            "softcore": false,
+            "name": "The Penguin",
+            "vote_average": 8.361,
+            "vote_count": 1299
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qSdvfhaDhFhNbfU3A6ukJgJrGLQ.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759
+            ],
+            "id": 97333,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Twilight of the Gods",
+            "overview": "Zack Snyder unleashes a bold and bloody vision of Norse mythology in this adult animated series about a warrior with an ax to grind against the gods.",
+            "popularity": 5.6948,
+            "poster_path": "/n0rqWDT1oYGcNIuLydZD4J4JpwK.jpg",
+            "first_air_date": "2024-09-19",
+            "softcore": false,
+            "name": "Twilight of the Gods",
+            "vote_average": 7.662,
+            "vote_count": 148
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zT2kNxDoogGoSPQTl4dHsXpoKFf.jpg",
+            "genre_ids": [],
+            "id": 272349,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "ＳＨＯＷ激！今夜もドル箱",
+            "overview": "Konya mo Dol Bako (Tonight's Dollar Box) is a program that began as a renamed version of Pachinko Stadium, which aired from October 1995 to March 1998, and was broadcast every Thursday night from 24:09 to 24:50 on TV Tokyo from April 1998 until October 6, 2005, Until September 2004, the program was called “Tonari mo Senryo Bako” (meaning “Thousand-Ryou Bako” in Japanese). When it first began broadcasting, it was in monaural, but later switched to stereo.",
+            "popularity": 0.0338,
+            "poster_path": "/6dvuZK3LdE1Y5T7qbPrELQU8BOj.jpg",
+            "first_air_date": "2024-09-18",
+            "softcore": false,
+            "name": "ＳＨＯＷ激！今夜もドル箱",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cRLp4PsE2O1vFvRSYjkUIh4R7yW.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261646,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "What's Next? The Future with Bill Gates",
+            "overview": "Join visionary philanthropist Bill Gates as he delves into pressing global issues and uncovers cutting-edge technologies that will transform the world.",
+            "popularity": 3.3425,
+            "poster_path": "/s2uNbATWA2qZTVgsrJeqWmQPb4V.jpg",
+            "first_air_date": "2024-09-18",
+            "softcore": false,
+            "name": "What's Next? The Future with Bill Gates",
+            "vote_average": 5.2,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tYLXJW1sZQU09VWY1BhSVPKGIwc.jpg",
+            "genre_ids": [
+                10765,
+                9648
+            ],
+            "id": 138501,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Agatha All Along",
+            "overview": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
+            "popularity": 12.0239,
+            "poster_path": "/mGsxKwXUjojitRv2E9qMTbxbBRd.jpg",
+            "first_air_date": "2024-09-18",
+            "softcore": false,
+            "name": "Agatha All Along",
+            "vote_average": 7.454,
+            "vote_count": 934
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ggiJZRnjzplGQ61MsWm8oR47Kc0.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 272356,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "M&S: Dress The Nation",
+            "overview": "10 of Britain’s best amateur designers compete to win a dream job as a fashion designer at high street giant M&S hosted by AJ Odudu and Vernon Kay.",
+            "popularity": 0.9625,
+            "poster_path": "/2FdNdiRptpdxUKwNXGy4n8svedi.jpg",
+            "first_air_date": "2024-09-17",
+            "softcore": false,
+            "name": "M&S: Dress The Nation",
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s4xIK1qyBKKwR3WWKzzROPVpUkV.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 270493,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "World's Most Notorious Killers",
+            "overview": "Discover the chilling stories of five renowned international murder cases, featuring firsthand accounts from individuals close to each case and those seeking justice.",
+            "popularity": 0.4521,
+            "poster_path": "/tUiisi05FZ92kCCqxkLVz1NUJ7F.jpg",
+            "first_air_date": "2024-09-17",
+            "softcore": false,
+            "name": "World's Most Notorious Killers",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9YPUhIXQOXGgvO4NgNKr4OAgtBb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262193,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Nöthin' but a Good Time: The Uncensored Story of '80s Hair Metal",
+            "overview": "A fresh and shockingly candid behind-the-scenes look at one of music's most iconic eras. Each episode showcases the insanity and blazing ambition that has enthralled generations of music lovers and continues to influence culture to this day.",
+            "popularity": 0.9426,
+            "poster_path": "/An1iU6e7hdN6xDiTAIxv8RT6z7U.jpg",
+            "first_air_date": "2024-09-17",
+            "softcore": false,
+            "name": "Nöthin' but a Good Time: The Uncensored Story of '80s Hair Metal",
+            "vote_average": 7.6,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s7yBOtHb2XM353oE6aTDeYNMSGy.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 261510,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Live from the Other Side with Tyler Henry",
+            "overview": "World-renowned medium Tyler Henry gives celebrity guests hope, healing and long-sought answers through emotional readings.",
+            "popularity": 3.162,
+            "poster_path": "/vGOhtOHVJD63JPcw7lc9ACkq6Z7.jpg",
+            "first_air_date": "2024-09-17",
+            "softcore": false,
+            "name": "Live from the Other Side with Tyler Henry",
+            "vote_average": 7.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fGZH7czsIFgf291AI0RLkHnGsRY.jpg",
+            "genre_ids": [
+                18,
+                80,
+                9648
+            ],
+            "id": 226637,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "High Potential",
+            "overview": "Morgan is a single mom with an exceptional mind, whose unconventional knack for solving crimes leads to an unusual and unstoppable partnership with a by-the-book seasoned detective.",
+            "popularity": 54.0453,
+            "poster_path": "/xCtaUDBUP1iKqtoqpHfeH1T2pWF.jpg",
+            "first_air_date": "2024-09-17",
+            "softcore": false,
+            "name": "High Potential",
+            "vote_average": 7.993,
+            "vote_count": 475
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gY9rL1ci8UF7NSNYxEgshzvZe4c.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 131141,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Sports Story: Aaron Hernandez",
+            "overview": "Charts the rise and fall of NFL superstar Aaron Hernandez and explores the disparate strands of his identity, his family, his career, his suicide and their legacy in sports and American culture.",
+            "popularity": 9.3489,
+            "poster_path": "/5gn5D2RX4aOSE4iAwjdSSudlNR0.jpg",
+            "first_air_date": "2024-09-17",
+            "softcore": false,
+            "name": "American Sports Story: Aaron Hernandez",
+            "vote_average": 7.067,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q6DzzgdsvGErgrWtt8Or0KRTHmI.jpg",
+            "genre_ids": [
+                10768,
+                99
+            ],
+            "id": 271677,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Defending Europe",
+            "overview": "Exploring defensive strategies, weapons and structures used across Europe over 2,000 years, shedding light on forgotten histories that shaped modern borders.",
+            "popularity": 0.2664,
+            "poster_path": "/5QMgDeRmOLPqsXG21k8BwJwaZRy.jpg",
+            "first_air_date": "2024-09-16",
+            "softcore": false,
+            "name": "Defending Europe",
+            "vote_average": 5.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h57uhCIKNh5UNRDqbWO5XcNhnSM.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 271243,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Wives",
+            "overview": "Mystery drama following the explosive unravelling of a family during one hot summer in the Med.",
+            "popularity": 1.8754,
+            "poster_path": "/lLOWpPC66xSOISzzDeYLZ6kvzUe.jpg",
+            "first_air_date": "2024-09-16",
+            "softcore": false,
+            "name": "The Wives",
+            "vote_average": 7.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b8HmzYA2bnJfncFP3TGg1cm8OUo.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 270539,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Mozart: Rise of a Genius",
+            "overview": "The story of Wolfgang Amadeus Mozart - a child prodigy, a flawed human being and one of the greatest composers to have ever lived.",
+            "popularity": 0.8022,
+            "poster_path": "/wzzbTiABftCOBSMHXeMxdwriGjP.jpg",
+            "first_air_date": "2024-09-16",
+            "softcore": false,
+            "name": "Mozart: Rise of a Genius",
+            "vote_average": 7.7,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

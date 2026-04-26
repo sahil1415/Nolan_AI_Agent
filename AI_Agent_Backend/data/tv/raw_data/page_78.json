@@ -1,0 +1,438 @@
+{
+    "page": 78,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/tUdqnpN03fQFWAe5O7d61O2lNkr.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                80
+            ],
+            "id": 247518,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Grotesquerie",
+            "overview": "A series of heinous crimes have unsettled a small community, and Detective Lois Tryon feels they are eerily personal, as if someone—or something—is taunting her.",
+            "popularity": 7.8394,
+            "poster_path": "/vu7X19nHIJ9HOXhES3DIhO9N99c.jpg",
+            "first_air_date": "2024-09-25",
+            "softcore": false,
+            "name": "Grotesquerie",
+            "vote_average": 7.268,
+            "vote_count": 253
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sc6ZplU2o6xtqmxPZojFlbUa5uE.jpg",
+            "genre_ids": [
+                9648,
+                80,
+                18,
+                35
+            ],
+            "id": 243360,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ludwig",
+            "overview": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+            "popularity": 9.216,
+            "poster_path": "/pzLfjlJHXGsEqtaCwBLFekRSH0q.jpg",
+            "first_air_date": "2024-09-25",
+            "softcore": false,
+            "name": "Ludwig",
+            "vote_average": 7.699,
+            "vote_count": 108
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sQW1zQChtQcGt33gNTytcBMfcKm.jpg",
+            "genre_ids": [
+                35,
+                16
+            ],
+            "id": 207318,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Everybody Still Hates Chris",
+            "overview": "A re-imagined animated version of Chris Rock's beloved autobiographical family comedy Everybody Hates Chris.",
+            "popularity": 5.1672,
+            "poster_path": "/rQPfd11QelonAL333AiL0hbl0np.jpg",
+            "first_air_date": "2024-09-25",
+            "softcore": false,
+            "name": "Everybody Still Hates Chris",
+            "vote_average": 7.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lmyrfeo2HgkIYDg2IzW222hGfUZ.jpg",
+            "genre_ids": [],
+            "id": 291308,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "UFO Encounters UK",
+            "overview": "Never before broadcast, UFO and Alien stories are told directly by the people who experienced them. As we are taken through the events as they unfolded, UFO experts and ‘debunkers’ offer their opinion as to what they may have seen or experienced. From individuals with corroborating stories, people with photographic evidence of their encounters, and hypnotic regression to unlock lost memories of missing time, this series will explore convincing accounts of one of the world's biggest questions... are we alone?",
+            "popularity": 0.0193,
+            "poster_path": "/rfTWWZyBSrQ5vNlXrNIwKixd0oi.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "UFO Encounters UK",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/im0UKIXbZ8dJ1ZxxIZ583KHLWVq.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 273094,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Missing, Presumed Dead",
+            "overview": "In ‘Missing, Presumed Dead’, we hear the fascinating, shocking stories of real people’s disappearances - how they have survived their experiences and how they were found or rescued - from their own points of view.",
+            "popularity": 0.4873,
+            "poster_path": "/m7MqApLK0qDotA8SZfVwnz0EAsv.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "Missing, Presumed Dead",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pS2uYaBlo5IpuzRbHXvf3ubUDAh.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 271131,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Last Bite Hotel",
+            "overview": "Eight of the most talented chefs in the country receive a mysterious invitation to stay and cook at a spooky, isolated hotel. In the end, only the most talented, strategic and resourceful chef will end their stay at the hotel $25,000 richer",
+            "popularity": 0.7955,
+            "poster_path": "/hxsvg4vl6qmKbnKEaB7OyASw0Az.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "Last Bite Hotel",
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oAmzyABFmgj9pQZMfTgt4DDdguf.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 270492,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "OUT THERE: Crimes of the Paranormal",
+            "overview": "Go inside eight true crime cases with shocking encounters with the paranormal world - through eyewitness accounts, expert interviews, and all-new investigations. In each case, amidst an agonizing search for answers, one rumor emerges from the pack: something inhuman is afoot.",
+            "popularity": 1.0987,
+            "poster_path": "/Zk5IF6ZRunDn8NAbzSuw99mn8X.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "OUT THERE: Crimes of the Paranormal",
+            "vote_average": 6.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wOaab55k1dtaVt07D7DjFtW9JJy.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 270464,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Evolution of the Black Quarterback",
+            "overview": "In celebration of how Black quarterbacks have changed the game of professional football, Michael Vick travels across America learning about the pioneers who fought for acceptance, the players who cemented their spot, and what the future of the game can hold.",
+            "popularity": 0.802,
+            "poster_path": "/4vWMJXkgUpjhJPDMs6SyjxOvKLv.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "Evolution of the Black Quarterback",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wKiv3MzPT0CtEKLGMluDLjvy4OK.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 241773,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Penelope",
+            "overview": "A restless teenager who questions her place in the world embarks on a soul-searching journey into the remote wilderness of the Pacific Northwest.",
+            "popularity": 1.8497,
+            "poster_path": "/97y29UZBzw4V5G4xMZahOyAzAhq.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "Penelope",
+            "vote_average": 5.9,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5puZfo53LmwAkqOGObg59X3qmC7.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 241549,
+            "origin_country": [
+                "CA",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murder in a Small Town",
+            "overview": "Karl Alberg moves to a quiet coastal town to soothe a psyche that has been battered by big-city police work but finds himself needing to call upon all his skills to solve the murders that continue to wash up on his shore.",
+            "popularity": 11.2263,
+            "poster_path": "/r8rdmK4vSIhNDQAtbamEFL2kLhG.jpg",
+            "first_air_date": "2024-09-24",
+            "softcore": false,
+            "name": "Murder in a Small Town",
+            "vote_average": 6.92,
+            "vote_count": 50
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9jm5ZQjEqoRs10d6fAWZ96Homgk.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 272538,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "West End Murders",
+            "overview": "West End Murders is the story of three murdered women: their lives, their deaths and two failed police investigations. Following former Met Police DCI Colin Sutton and his team, this investigation examines the historic cold case of the ‘Bunny Girl’ murders, uncovering a key link between the murders of Eve Stratford, Lynda Farrow and the seemingly unconnected case of murdered schoolgirl Lynne Weedon, revealing the pattern of a potential serial killer gone unnoticed for decades in the process. With this new revelation, can Sutton and his team finally bring justice and close the book on a 40-year-old case once and for all?",
+            "popularity": 0.6836,
+            "poster_path": "/3y9oVmMo2c1HmNEJsgl2EcZ7PWz.jpg",
+            "first_air_date": "2024-09-23",
+            "softcore": false,
+            "name": "West End Murders",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qV6tQhqNyb3NXCx8MWELOf9glTu.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 237748,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Brilliant Minds",
+            "overview": "A rare condition — face blindness — gives an eccentric yet incredibly gifted neurologist a unique perspective on care, fueling his mission to change the way people see his patients. Alongside a team of brilliant young interns, he solves some of the world's most puzzling psychological cases while navigating the complicated relationships that come with the job.",
+            "popularity": 11.1209,
+            "poster_path": "/vG6Bw2IwDf1DVkPd7nZwMExp0U5.jpg",
+            "first_air_date": "2024-09-23",
+            "softcore": false,
+            "name": "Brilliant Minds",
+            "vote_average": 7.189,
+            "vote_count": 61
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1c11axocRRijNhVgrJRulKMJ4Oc.jpg",
+            "genre_ids": [],
+            "id": 270721,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Airline Wars",
+            "overview": "Airline drama is at an all-time high and we've got the viral videos to prove it. See what happens when people are caught on camera acting up and acting out. So, fasten your seatbelts--we're headed for the not-so-friendly skies.",
+            "popularity": 0.2209,
+            "poster_path": "/lFHqkpMEOqGgKXFnaoTiQvZJ4zL.jpg",
+            "first_air_date": "2024-09-22",
+            "softcore": false,
+            "name": "Airline Wars",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/klq1iR68MIsGPv1vUxFlouYuvZ0.jpg",
+            "genre_ids": [
+                10759,
+                18
+            ],
+            "id": 227854,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rescue: HI-Surf",
+            "overview": "Follow the dedicated, heroic, and adrenaline-seeking lifeguards of the North Shore of O'ahu as they save people's lives in the difficult and often life-threatening conditions of Hawaii's Seven Mile Miracle.",
+            "popularity": 5.4346,
+            "poster_path": "/sSJzFmxU2kG3qU9fLkEJFiQQHPS.jpg",
+            "first_air_date": "2024-09-22",
+            "softcore": false,
+            "name": "Rescue: HI-Surf",
+            "vote_average": 6.757,
+            "vote_count": 37
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 226174,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Matlock",
+            "overview": "After achieving success in her younger years, the brilliant septuagenarian Madeline Matlock rejoins the workforce at a prestigious law firm where she uses her unassuming demeanor and wily tactics to win cases and expose corruption from within. Inspired by the classic television series of the same name.",
+            "popularity": 36.436,
+            "poster_path": "/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+            "first_air_date": "2024-09-22",
+            "softcore": false,
+            "name": "Matlock",
+            "vote_average": 7.039,
+            "vote_count": 127
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ef8ZQYtgK3t6ojRIAUuPc1YsUu4.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10765,
+                35
+            ],
+            "id": 204136,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Zombies: The Re-Animated Series",
+            "overview": "Every day is a surprise at Seabrook High—whether you’re a cheerleader, a zombie, a werewolf or even a vampire! The series invites us into the daily lives of Zed, Addison, Eliza, Willa and the entire Seabrook crew.",
+            "popularity": 4.461,
+            "poster_path": "/g1HFT8cbdCkQ5CnbW3MDfqFGKon.jpg",
+            "first_air_date": "2024-09-22",
+            "softcore": false,
+            "name": "Zombies: The Re-Animated Series",
+            "vote_average": 7.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6BSaMBFxDPD57tGarMGz8NHouOr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 271260,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Battle for Black Music: Paid in Full",
+            "overview": "Charting the shocking story of how some of music’s most loved artists - from Louis Armstrong to Prince - were exploited by the music industry on the basis of their race.",
+            "popularity": 0.6327,
+            "poster_path": "/bZkjbmOlHxJ0GTyJ1JXhW9ODb3W.jpg",
+            "first_air_date": "2024-09-21",
+            "softcore": false,
+            "name": "The Battle for Black Music: Paid in Full",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2dYZl6yvceOOkrKRWjnSdgo2Ja4.jpg",
+            "genre_ids": [],
+            "id": 272036,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Katy Tur Reports",
+            "overview": "The latest breaking news, reporting and live coverage of the day's important stories; hosted by trusted NBC News journalists, these dynamic hours offer discussions with newsmakers, journalists and politicians.",
+            "popularity": 0.1487,
+            "poster_path": "/uX9UnMIuXtGcKPewWjN7XPZ1nKz.jpg",
+            "first_air_date": "2024-09-20",
+            "softcore": false,
+            "name": "Katy Tur Reports",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/or3EIaGO6BUWmjV6Mqn72QqN3cS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 271924,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Little Miss Innocent: Passion. Poison. Prison.",
+            "overview": "Speaking for the first time since her conviction for the killing of her ex-boyfriend's mother, Kaitlyn Conley goes on camera to assert her innocence.",
+            "popularity": 0.2331,
+            "poster_path": "/m5Wpd5wEDdvu6tiVrfAu4Abb2kw.jpg",
+            "first_air_date": "2024-09-20",
+            "softcore": false,
+            "name": "Little Miss Innocent: Passion. Poison. Prison.",
+            "vote_average": 6.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nIMdiLhXXsOKI0FyxPBh0RehkoX.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 271839,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Ishq in the Air",
+            "overview": "A chance encounter collides the fates of Naman and Kavya on a flight propelling them on an unforeseen journey of love. But as time unfolds, will they surpass the turbulent complexities of their contrasting worlds and backgrounds to embrace the love that’s in the air?",
+            "popularity": 0.5985,
+            "poster_path": "/rW0qxZA8W96NOVfw09cM6us0t50.jpg",
+            "first_air_date": "2024-09-20",
+            "softcore": false,
+            "name": "Ishq in the Air",
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

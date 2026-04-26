@@ -1,0 +1,400 @@
+{
+    "page": 422,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/c05kFefOWP9gTxqOA89WaCLTSDB.jpg",
+            "genre_ids": [
+                9648,
+                10402
+            ],
+            "id": 1488521,
+            "title": "Ambient Dread, Cosmic Indifference",
+            "original_language": "en",
+            "original_title": "Ambient Dread, Cosmic Indifference",
+            "overview": "An abstract mood piece that aims to cultivate existential anxiety, exploring the shape and purpose of both man-made and natural objects, while observing how they intersect and overlap.",
+            "popularity": 0.0878,
+            "poster_path": "/lCaGLtVS0RAQWqnnnGe1qspcqnu.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/w8lk05Dd1rpbuRhhHlRZN3Ys1lf.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1418183,
+            "title": "All Cigarettes and No Smoke",
+            "original_language": "en",
+            "original_title": "All Cigarettes and No Smoke",
+            "overview": "The journey of a man who runs out of matches to light his cigarette.",
+            "popularity": 0.0552,
+            "poster_path": "/8Le6nHLwhSGJaF7UTcvGYSbGVpt.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/phMgJQFwJEs3uWDOwli3H1YE3Vs.jpg",
+            "genre_ids": [
+                878,
+                53,
+                35,
+                28
+            ],
+            "id": 1337898,
+            "title": "Venus Effect",
+            "original_language": "en",
+            "original_title": "Venus Effect",
+            "overview": "After a mysterious event, a small community of neighbors erupts into chaos as they suspect hostile aliens are invading. Leo, the reluctant HOA president, takes the lead and guides his fellow neighbors on a quest for answers. However, they must grapple with their inner demons while fighting for their lives against those from another world.",
+            "popularity": 0.1027,
+            "poster_path": "/4zqAVDuFvTxAqJXIK9HJXWHqZ2s.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lFHqAKOWkwejAUoU9MVpxuIAXVi.jpg",
+            "genre_ids": [
+                878,
+                9648,
+                53
+            ],
+            "id": 1337312,
+            "title": "There Is No Antimemetics Division",
+            "original_language": "en",
+            "original_title": "There Is No Antimemetics Division",
+            "overview": "Marion Wheeler is called in to a routine meeting with her boss, a high ranking suit at the shadowy SCP Foundation, only to end up with a gun to her head and her identity in question. These are the perils of being the organization's Chief of Antimemetics, a division dedicated to fighting memory consuming entities. Marion must convince her superior and his trigger happy assistant that she's not a spy before getting dragged off to Xi-3.",
+            "popularity": 0.3625,
+            "poster_path": "/8otrMm5Fkl0HWYNlRVTsosQJCql.jpg",
+            "release_date": "2025-02-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/52Bx6HkgDID7fnb8ZqlKoyv8zDQ.jpg",
+            "genre_ids": [
+                28,
+                35,
+                27
+            ],
+            "id": 1337109,
+            "title": "Freaky Movie",
+            "original_language": "en",
+            "original_title": "Freaky Movie",
+            "overview": "4 friends recreate 6 popular movie scenes in honour of their friends upcoming 17th birthday.",
+            "popularity": 0.0539,
+            "poster_path": "/aUpBBoX7qBFKJV0A7PxvQJIMp3Z.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tRGdt0gATJMtVTr7miwC1dnni6k.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1329951,
+            "title": "My Sister Is a Butterfly",
+            "original_language": "en",
+            "original_title": "My Sister Is a Butterfly",
+            "overview": "17-year-old Giddy spends a week in England seeking reconnection with her queer and estranged sister, Julie. On the night of Julie’s 24th birthday, Giddy faces a tumultuous transition into adulthood. The sisters clash as old patterns and memories remerge.",
+            "popularity": 0.0413,
+            "poster_path": "/sb94yRSEDbnZj57Qpglh77rFQS9.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f5341JLopCce2gWDfyWFlzM9mbR.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1329550,
+            "title": "Langston Kerman: Bad Poetry",
+            "original_language": "en",
+            "original_title": "Langston Kerman: Bad Poetry",
+            "overview": "Comedian Langston Kerman talks parenting a top-tier baby, teaching mean teens and managing his mother-in-law's dating apps in this hilarious special.",
+            "popularity": 0.1709,
+            "poster_path": "/4Y6uYc2Yfmi24rPMc3bk5N51yOF.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/afbaWyWf65ky7ynyPfC7dUHAfuo.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1323686,
+            "title": "Underdog: The Andy Swallow Story",
+            "original_language": "en",
+            "original_title": "Underdog: The Andy Swallow Story",
+            "overview": "From hooliganism and violence through to the ecstasy and the rise of rave culture, Andy Swallow, co-founder of West Ham's ICF and later Centreforce 883, opens up about his life for the very first time.",
+            "popularity": 0.2332,
+            "poster_path": "/ldlA7ZylwyCS78tW7ww6emSDYTz.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kr8gB3uyeaUYiKAug4ky6iWcC2T.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1321451,
+            "title": "InDIEpendence Day",
+            "original_language": "en",
+            "original_title": "InDIEpendence Day",
+            "overview": "As the 4th of July comes fast approaching, a group of teens find themselves to be the targets of a patriotic killer.",
+            "popularity": 0.1346,
+            "poster_path": "/svNG7echl3R9pVDiTNrzHI5ru5d.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z78YBXLi19oE27UGPFfwYZb27K8.jpg",
+            "genre_ids": [
+                27,
+                53,
+                9648
+            ],
+            "id": 1317442,
+            "title": "Water Horse",
+            "original_language": "en",
+            "original_title": "Water Horse",
+            "overview": "A paranormal investigator links a bizarre string of seemingly unrelated events to the disappearance of her mother.",
+            "popularity": 0.4879,
+            "poster_path": "/iFVqWC8GiT6HvaXESAiihCZEKpO.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/moE6cTjpjXxKjbgVg9eT3RRGJTF.jpg",
+            "genre_ids": [
+                10402,
+                53,
+                27
+            ],
+            "id": 1224146,
+            "title": "Art of a Hit",
+            "original_language": "en",
+            "original_title": "Art of a Hit",
+            "overview": "With their careers on the line, a late-90s rock band journeys to a French chateau to record with an elusive super-producer. But as tensions rise and tempers flare, they realize they're up against more than just the pressure to succeed.",
+            "popularity": 0.3601,
+            "poster_path": "/daElRjtxG2bcg0CfqlEZABU6YTq.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kXPCUNo7ALN0S03AbmTY9Ln6Fbc.jpg",
+            "genre_ids": [
+                27,
+                878,
+                53
+            ],
+            "id": 1201734,
+            "title": "Algea: God of Pain",
+            "original_language": "en",
+            "original_title": "God of Pain",
+            "overview": "A man wakes up in the middle of the street with no idea where he is or how he ended up there. Soon he is forced to confront the demons he is battling within before a gateway to the underworld unlocks the secret of Algea the God of Pain.",
+            "popularity": 1.2439,
+            "poster_path": "/nil688jt57wIE1baE9aMCkK8PGZ.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.681,
+            "vote_count": 83
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/trD8Th2ZfkpZLSvZwZu4q7bf1Z6.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 393897,
+            "title": "EFC",
+            "original_language": "en",
+            "original_title": "EFC",
+            "overview": "In this adrenaline-fueled story, the world of women's mixed martial arts is rocked by an explosive showdown between reigning champion Cassady Jones and rising star Alexa Star. The clash of these two titans sends shockwaves through the EFC, as the future of the sport hangs in the balance.",
+            "popularity": 0.8858,
+            "poster_path": "/jPtZmN2GYTgUtnO33CLIkuI13tg.jpg",
+            "release_date": "2024-08-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1611069,
+            "title": "A Long Break",
+            "original_language": "en",
+            "original_title": "A Long Break",
+            "overview": "On a rainy afternoon, David moves through another ordinary day at his office, answering emails, taking calls, eating lunch, watching the clock. Everything around him functions as it should, yet something inside him remains strangely still.  When the rain begins to fall, David drifts toward the window, choosing the outside world over the relentless demands of his screen. A phone rings. Emails arrive. Paper stirs in the air. He ignores it all, suspended in a moment that feels heavier than time itself.  A Long Break is a minimalist portrait of emotional absence, of a man who continues to work, breathe, and exist, yet has quietly stepped out of his own life. Told through silence, routine, and the gentle intrusion of rain, the film explores how grief, longing, or unresolved memory can freeze a person in place, even as the world moves on without them.",
+            "popularity": 0.0143,
+            "poster_path": "/zjQpnrPlZ2CzRWLvTQHUeKc8yuU.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aIkYukGsRsWJAbZSr8aV0qGBNuw.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1595678,
+            "title": "I LOVE SOMEONE BUT THAT SOMEONE ISN'T THE ONE SO I ONLY LOVE SOME",
+            "original_language": "en",
+            "original_title": "I LOVE SOMEONE BUT THAT SOMEONE ISN'T THE ONE SO I ONLY LOVE SOME",
+            "overview": "A high school student endures nonsense through reasonable means and efficiency.",
+            "popularity": 0.0662,
+            "poster_path": "/iCltHyBPdcLcoq6lzGnyYACTTYN.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8e5T8CPI3Yq5FZjHeUC2nxNktmS.jpg",
+            "genre_ids": [],
+            "id": 1401176,
+            "title": "Break Clause",
+            "original_language": "en",
+            "original_title": "Break Clause",
+            "overview": "This is a classic love story - proper Jane Austen, boy-meets-girl stuff. Except boy and girl break up the day they move in together and are stuck in a six-month contract...",
+            "popularity": 0.2473,
+            "poster_path": "/8YzZElXcrHendZ1UaiJaPT3kFbZ.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1364046,
+            "title": "Living Creature",
+            "original_language": "en",
+            "original_title": "Living Creature",
+            "overview": "A man has to come to terms with the lessons of wanting, dreaming and needing.",
+            "popularity": 0.0,
+            "poster_path": "/dECTF4qlhq4vmqPUlo7fupVNGAr.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1cfQxNAWdpNmP1jPcg6mh73zQ2C.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1336241,
+            "title": "ATAVISM",
+            "original_language": "en",
+            "original_title": "ATAVISM",
+            "overview": "Within the video, two screens coexist. On the primary screen, a repetitive action takes place - the photo in the hands is periodically blurred. The focus of the viewer's attention is shifted to the secondary screen, which is more dynamic. The face in front of the camera, resembling clay, tries to take on images from archival photographs and video recordings.",
+            "popularity": 0.1158,
+            "poster_path": "/mOdSPiKIxlskqHtl247nFKgdap9.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1v7l2FmsfOeZcoOC4pXk3AIyckJ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1331505,
+            "title": "*smiles and kisses you*",
+            "original_language": "en",
+            "original_title": "*smiles and kisses you*",
+            "overview": "The relationship between a man and his life-size AI-animated doll is explored in this moving documentary. A clear eyed and open hearted take on machine learning and loneliness, in an age of algorithmic dating apps.",
+            "popularity": 0.2059,
+            "poster_path": "/l8S2uxx630qgxG657Pdj4BIgHvT.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uM6AGRODppu237qnuNlusJYd2E4.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 1324987,
+            "title": "Untold: The Murder of Air McNair",
+            "original_language": "en",
+            "original_title": "Untold: The Murder of Air McNair",
+            "overview": "Steve McNair was an NFL legend whose life was seemingly cut short by a crime of passion. Is there more to this chilling tragedy than meets the eye?",
+            "popularity": 0.5298,
+            "poster_path": "/wCsl9VrGGfcWqoe8A1VD1mo0cIs.jpg",
+            "release_date": "2024-08-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.653,
+            "vote_count": 36
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

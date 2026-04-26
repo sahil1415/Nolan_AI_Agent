@@ -1,0 +1,405 @@
+{
+    "page": 24,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/b5lRGtaMvAUa3AAVn45rMYmPzql.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1572669,
+            "title": "Elimination Chamber: Post-Show",
+            "original_language": "en",
+            "original_title": "Elimination Chamber: Post-Show",
+            "overview": "WWE Superstars and analysts break down the results from Elimination Chamber 2026, including highlights and reactions.",
+            "popularity": 0.1345,
+            "poster_path": "/wGgjed63xkGX4SvZ9peZ9DeBKZS.jpg",
+            "release_date": "2026-02-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1644025,
+            "title": "UDEG SPACE SAR 2026",
+            "original_language": "en",
+            "original_title": "UDEG SPACE SAR 2026",
+            "overview": "University Rover Challenge 2026",
+            "popularity": 0.0214,
+            "poster_path": "/kuQ7pmumqxgpsRKDof4BIzKGazL.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qY5LD4Zt86y982iuSSLXx1bySOy.jpg",
+            "genre_ids": [
+                16,
+                12
+            ],
+            "id": 1644015,
+            "title": "Nighty Knight",
+            "original_language": "en",
+            "original_title": "Nighty Knight",
+            "overview": "A lady bug knight ventures out to find a stinkbug, going on a grueling journey to capture him.",
+            "popularity": 0.0687,
+            "poster_path": "/qlCEnnw9Ykir8BpI2tbwPGZlxUA.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2ngDBaae0KKbqIGtDCcu3jN8TSz.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1643339,
+            "title": "High Heels",
+            "original_language": "en",
+            "original_title": "High Heels",
+            "overview": "A girl makes a new friend on the first day of school, but life is not always as it seems.",
+            "popularity": 0.0214,
+            "poster_path": "/yfAQW9749WlYJm8ug6m7qMUtwh4.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                9648
+            ],
+            "id": 1642693,
+            "title": "The Silhouettes Soul",
+            "original_language": "en",
+            "original_title": "The Silhouettes Soul",
+            "overview": "The Silhouette Soul, created for the Fearscreen 48 Hours Later Winter Challenge 2026, follows Kali as she slowly begins to lose herself, confronting a dark presence that may not be separate from her at all.",
+            "popularity": 0.1376,
+            "poster_path": "/pC0Pq02kbx7xVKxPZliptlVhwSM.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/exFOrjLRFYcRnrLkuix4cB3qOrT.jpg",
+            "genre_ids": [
+                27,
+                10402
+            ],
+            "id": 1642656,
+            "title": "Desight",
+            "original_language": "en",
+            "original_title": "Desight",
+            "overview": "If you believe in parallel worlds, please pray that they will take us in.",
+            "popularity": 0.0,
+            "poster_path": "/tASOygxs8VdNVQ69hf4HuTdiA5d.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eMdETOxZ6oRiPRe66IT7AHyySJW.jpg",
+            "genre_ids": [
+                27,
+                10402,
+                35
+            ],
+            "id": 1642649,
+            "title": "The Fulgid Ordeal",
+            "original_language": "en",
+            "original_title": "The Fulgid Ordeal",
+            "overview": "Are your arms glowing bright colors? We are unsure of the symptom's danger...",
+            "popularity": 0.0143,
+            "poster_path": "/pD0IWqCUTFX0DUjW2C5kEU9ZkpN.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eTqz7LrnOPsAFPOfIoAJaAsXFGW.jpg",
+            "genre_ids": [
+                53,
+                18,
+                10770
+            ],
+            "id": 1642486,
+            "title": "Sinister Secret Ingredient",
+            "original_language": "en",
+            "original_title": "Sinister Secret Ingredient",
+            "overview": "When dentist Mel buys a small-town clinic to start a new life, she meets Ruth, a beloved baker and neighbor with a tragic past. But when Mel’s 12-year-old daughter Abby goes missing, Mel uncovers Ruth’s horrifying secret.",
+            "popularity": 0.6042,
+            "poster_path": "/2eyZJNiCkQKpD4CrcXeaHZQdQkp.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vc69rIcninLB8FhKkty7fFKWw93.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1640825,
+            "title": "The Prisoner",
+            "original_language": "hi",
+            "original_title": "The Prisoner",
+            "overview": "Daksh deals with his mental battles relying on only the two people he talks to, however, a new admirer enters into his life, bringing chaos. Daksh deals with the three of them but the final, mind-bending realization changes him completely.",
+            "popularity": 0.0214,
+            "poster_path": "/zmccCzbfTaYLbBNmHdApNbsWId8.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kRlYXEFORGxWlqfNPOrGvUqeDLw.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1632879,
+            "title": "Chris Fleming: Live at The Palace",
+            "original_language": "en",
+            "original_title": "Chris Fleming: Live at The Palace",
+            "overview": "From the Cadillac Palace Theatre in Chicago, comedian Chris Fleming bursts onto the screen with a fun and lighthearted blend of skillful storytelling and wild physicality in his first HBO stand-up special. A high-energy performer who seamlessly pivots from one everyday topic to another – from Trader Joe’s to Oreos, NPR, and dog breeds – Fleming bounds across the stage as he shares his unique takes on masculinity, conga lines, and more.",
+            "popularity": 1.3654,
+            "poster_path": "/uFLfgsKrdGJGny3i2nZ5ECBn4ZS.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2UO0hFKCrSMvYFF7R6TB4pBan9g.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1517305,
+            "title": "The Napa Boys",
+            "original_language": "en",
+            "original_title": "The Napa Boys",
+            "overview": "Jack Jr, Miles Jr and the whole gang are back for one last wine-soaked journey prompted by the mysterious \"Sommelier.\" Joined this time by Puck, a fan of The Napa Boys comics, the group will learn about love, loss, friendship and viticulture.",
+            "popularity": 3.9186,
+            "poster_path": "/obz8GzUBqQLlyc9kFryIkt5Deu8.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.25,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lz2LQtEw8aFKR24sw9xPZn5czkX.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1465591,
+            "title": "Billy Idol Should Be Dead",
+            "original_language": "en",
+            "original_title": "Billy Idol Should Be Dead",
+            "overview": "Punk legend turned pop sensation Billy Idol bares it all in this electrifying documentary, revealing his rise to fame, battle with addiction and triumphant comeback that captivated millions of fans worldwide.",
+            "popularity": 1.3785,
+            "poster_path": "/oYfRopdjpP6HdtBs4vDJDKemDmy.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qEqvcwXH5skWfed1rgZq45FL36G.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1451867,
+            "title": "Ghost Elephants",
+            "original_language": "en",
+            "original_title": "Ghost Elephants",
+            "overview": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory.",
+            "popularity": 3.2205,
+            "poster_path": "/h2zN5Oo89DjwY9Q4F8zto5MlnNb.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.091,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9gBWv7nDp1oiB9GqNk14ajZ8IG7.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1428857,
+            "title": "On the Hunt",
+            "original_language": "en",
+            "original_title": "On the Hunt",
+            "overview": "An ex-special forces operative discovers her daughter has been abducted by a ruthless human trafficking ring. She launches 'hunt mode', an all-out mission to bring her home. Aided by a former military comrade, she navigates the criminal underworld, unearthing a web of corruption extending from the streets of Los Angeles to high-powered officials.",
+            "popularity": 0.7849,
+            "poster_path": "/ilwhekC338Pj8xnTqDnO3HhVZGs.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kIEuiMepZ8gPjxQdplwZ7vf3pNG.jpg",
+            "genre_ids": [
+                18,
+                35,
+                10749
+            ],
+            "id": 1422117,
+            "title": "For Worse",
+            "original_language": "en",
+            "original_title": "For Worse",
+            "overview": "Lauren, a newly divorced, sober mom, feels like she has a new lease on life after joining her first acting class and starting a fling with her hot, young scene partner. However, when they attend their Gen Z classmate's wedding together, things begin to fall apart, and Lauren finds herself behaving like a drunk 25-year-old bridesmaid. Luckily after a disastrous night she stumbles into a new day and a new beginning.",
+            "popularity": 1.4296,
+            "poster_path": "/4ZvIRyfGADA3x5RnankHEtTMLE7.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8QRMlkCMFNKZM2ApnIaut5t4snf.jpg",
+            "genre_ids": [
+                53,
+                9648,
+                18
+            ],
+            "id": 1389149,
+            "title": "Accused",
+            "original_language": "hi",
+            "original_title": "अक्यूज़्ड",
+            "overview": "When a celebrated queer doctor in London is accused of sexual misconduct, her life unravels. Now under a storm of suspicion and scrutiny, her marriage fractures and the truth blurs. Her wife must decide whether to walk away, or fight for the woman the world is turning against.",
+            "popularity": 4.8205,
+            "poster_path": "/e0YNWPVJBs9wUkcB6a1kCMF4LO7.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.172,
+            "vote_count": 64
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg",
+            "genre_ids": [
+                28,
+                80
+            ],
+            "id": 1327690,
+            "title": "One Mile: Chapter Two",
+            "original_language": "en",
+            "original_title": "One Mile: Chapter Two",
+            "overview": "Former special forces operative Danny is forced back onto a remote island when a violent, secretive community takes revenge by abducting his daughter Alex, launching a relentless hunt against enemies prepared for his every move.",
+            "popularity": 3.7213,
+            "poster_path": "/3sjc9qXXmQoUWKQ3qIjS1nZaUJy.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 57
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iibib9kLskmOodcsOMedXXxRju5.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1270041,
+            "title": "Bring the Law",
+            "original_language": "en",
+            "original_title": "Bring the Law",
+            "overview": "A disgraced LA cop is chosen to lead a task force against a local crime syndicate and uncovers a conspiracy of corruption in his own department.",
+            "popularity": 1.1958,
+            "poster_path": "/xFungFRJrEF9ehC6qGpunpCCQUw.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ivtVqVvbN9QBiEIoVUyMQyfnXyo.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1247729,
+            "title": "Amityvillenado",
+            "original_language": "en",
+            "original_title": "Amityvillenado",
+            "overview": "In the wake of a devastating storm that destroys the infamous DeFeo house, a paranormal entity merges with a malevolent tornado, unleashing an otherworldly force upon the town of Amityville.",
+            "popularity": 1.3081,
+            "poster_path": "/gG6fPTz1Dg2KnVNBv6PwdLC152z.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pqfqN3DAjDASlYxqW0R295aXjRW.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1245084,
+            "title": "Undercard",
+            "original_language": "en",
+            "original_title": "Undercard",
+            "overview": "After abandoning her son, a female boxing trainer rises from the ashes to coach him in the biggest fight of his career.",
+            "popularity": 1.3276,
+            "poster_path": "/5QRH0zH0rCYHuEkwz5vAVORfSji.jpg",
+            "release_date": "2026-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

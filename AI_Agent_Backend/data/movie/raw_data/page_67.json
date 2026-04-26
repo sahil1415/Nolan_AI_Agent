@@ -1,0 +1,405 @@
+{
+    "page": 67,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rJ7PB78ZcBaCPxQRLrZxh4M2Z0N.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 339849,
+            "title": "Not Without Hope",
+            "original_language": "en",
+            "original_title": "Not Without Hope",
+            "overview": "A group of friends' fishing boat capsizes off the coast of Mexico and they're left alone stranded at sea and struggling for survival.",
+            "popularity": 3.5393,
+            "poster_path": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.152,
+            "vote_count": 56
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28,
+                35
+            ],
+            "id": 1639168,
+            "title": "Flint-Friction (Short-Film)",
+            "original_language": "en",
+            "original_title": "Flint-Friction (Short-Film)",
+            "overview": "Torn between love and justice, a young charismatic superhero must choose to focus on his girl friend and arch nemesis.",
+            "popularity": 0.0452,
+            "poster_path": "/zwxF9NsPWUk1zTNuBXyyc6v5rWB.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eqxKuXIPGhaw4BvfZrAH0BZoqia.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1592446,
+            "title": "The GlueMan Show",
+            "original_language": "en",
+            "original_title": "The GlueMan Show",
+            "overview": "Four contestants are forced to partake in a sketchy game show run by a glue obsessed madman.",
+            "popularity": 0.0322,
+            "poster_path": "/lTfPo3UDOVlRuOcfQqDhZLCh875.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749
+            ],
+            "id": 1592028,
+            "title": "Rewind",
+            "original_language": "en",
+            "original_title": "Rewind",
+            "overview": "As we wrap up the year, the sultry Zsara Laxamana takes us through a sizzling lookback at 2025’s hottest movies. Stick around to see if your favorites made it!",
+            "popularity": 0.051,
+            "poster_path": "/86UF9dMQEmPBHfbe40BOBMTAn61.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kt20FMH2W6qSw6R8N5MI50GbXgZ.jpg",
+            "genre_ids": [
+                35,
+                878,
+                18
+            ],
+            "id": 1591233,
+            "title": "Money Tree",
+            "original_language": "en",
+            "original_title": "Money Tree",
+            "overview": "While on a walk through the woods, Daniel, an overwhelmed college student, wishes for something that he believes will solve all of his problems.",
+            "popularity": 0.0818,
+            "poster_path": "/oOHWRoOoot3lP2NCkCx9Hva63he.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 1589653,
+            "title": "Bongga Ka Day: Ang Sagala Sa Barangay Niño",
+            "original_language": "en",
+            "original_title": "Bongga Ka Day: Ang Sagala Sa Barangay Niño",
+            "overview": "In Barangay Niño, a Santacruzan got cancelled after all the queer staff finds out that their own chairwoman is unsupportive to the aspirations of her one and only gay son.",
+            "popularity": 0.0659,
+            "poster_path": "/xUvuuEE7XxewC3PqDZnWPzm1jTJ.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i7aXudlUyoWl4h5rc1k8XNSlzmw.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1587180,
+            "title": "Truth and Lies: Who Killed JFK?",
+            "original_language": "en",
+            "original_title": "Truth and Lies: Who Killed JFK?",
+            "overview": "An exploration of the historical event and the culture of conspiracy surrounding the assassination of former President John F. Kennedy.",
+            "popularity": 0.2847,
+            "poster_path": "/93MYst2Ze6Ih7esraRn3lI6qZ3e.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/acSWIUZnLkg4k3BefFLzASJNF4e.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1586368,
+            "title": "Corey Feldman vs. the World",
+            "original_language": "en",
+            "original_title": "Corey Feldman vs. the World",
+            "overview": "With unprecedented access, this years-in-the-making vérité documentary embeds with Corey Feldman as he mounts a surreal rock tour with a band of lingerie-clad \"angels\". The tour goes horribly awry, forcing Feldman to confront his long-held allegations about abuse in Hollywood and his own darkest secrets.",
+            "popularity": 1.0018,
+            "poster_path": "/mvvu7W5m0f4KCgWoH3M5dPolLXY.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/59fc8P81KRnsnmrC2LWFw0u4EvT.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                10770
+            ],
+            "id": 1564000,
+            "title": "The Christmas Cookbook",
+            "original_language": "en",
+            "original_title": "The Christmas Cookbook",
+            "overview": "Newly single at Christmas, Veronica Cearley finds unexpected comfort in The X-Mas Club — a festive group of food lovers who cook, give back, and celebrate the season solo. But when sparks fly with the club’s warm-hearted founder, Cullen Murdock, she realizes that the best part of Christmas might not be the food or the traditions—but the people who feel like home.",
+            "popularity": 0.8422,
+            "poster_path": "/5nV0rOR4s2Yhk1mAYK2yfIWkOEh.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sNGMFyGnr11CyZ81Fa1q7PRyA5q.jpg",
+            "genre_ids": [
+                36,
+                18
+            ],
+            "id": 1292123,
+            "title": "Mother",
+            "original_language": "en",
+            "original_title": "Mother",
+            "overview": "The film follows seven consecutive days at a pivotal moment in Mother Teresa’s life, the period where she decides to leave the Loreto Entally convent in Calcutta and launch her own order.",
+            "popularity": 1.5349,
+            "poster_path": "/AcDw2c0HlCMb8GHIDu11PC8x8Xv.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/haAekI7zBtffqILr90DkviTe9fk.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1261825,
+            "title": "Oh. What. Fun.",
+            "original_language": "en",
+            "original_title": "Oh. What. Fun.",
+            "overview": "Claire Clauster is the glue that holds her chaotic, lovable family together at the holidays. But this year, after planning a special outing for them, they make a crucial mistake and leave her home alone. Fed up and feeling under appreciated, she sets off on an impromptu adventure of her own. As her family scrambles to find her, Claire discovers the unexpected magic of a Christmas gone off-script.",
+            "popularity": 2.4659,
+            "poster_path": "/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
+            "release_date": "2025-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.589,
+            "vote_count": 246
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/54BOXpX2ieTXMDzHymdDMnUIzYG.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1228246,
+            "title": "Five Nights at Freddy's 2",
+            "original_language": "en",
+            "original_title": "Five Nights at Freddy's 2",
+            "overview": "One year since the supernatural nightmare at Freddy Fazbear's Pizza, the stories about what transpired there have been twisted into a campy local legend, inspiring the town's first ever Fazfest. With the truth kept from her, Abby sneaks out to reconnect with Freddy, Bonnie, Chica, and Foxy, setting into motion a terrifying series of events that will reveal dark secrets about the real origin of Freddy's, and unleash a decades-hidden horror.",
+            "popularity": 27.6625,
+            "poster_path": "/udAxQEORq2I5wxI97N2TEqdhzBE.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.664,
+            "vote_count": 892
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1593427,
+            "title": "Making a Killing",
+            "original_language": "en",
+            "original_title": "Making a Killing",
+            "overview": "OneBC Caucus is proud to present Making a Killing: Reconciliation, Genocide, and Plunder in Canada. Making a Killing is a feature documentary film exposing the massive scandal behind the taking of wealth, land, and power from the Canadian public to benefit indigenous tribes. It debunks the worst lie in Canadian history: the lie that 215 bodies were found at the Kamloops Residential School and that Canadians committed a mass murder against indigenous children. Making a Killing is the first documentary film produced by an elected caucus.",
+            "popularity": 0.1409,
+            "poster_path": "/gW1c8lFjPAqKBNcYQNxEG6jb23s.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z6nYzND2ly6gjPK49rBWcjVY7xv.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1591893,
+            "title": "The Vindicator",
+            "original_language": "en",
+            "original_title": "The Vindicator",
+            "overview": "A serial killer disrupts a live streaming true crime podcast and challenges the hosts to nightmarish tasks, that expose their darkest transgressions, for the chance to uncover their identity.",
+            "popularity": 0.7045,
+            "poster_path": "/tGlVLr2A7TIgVUxCsFd9aHDWwaQ.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ufDagdLBhv5J2cFekkt67ysLzDe.jpg",
+            "genre_ids": [
+                27,
+                35,
+                53,
+                9648
+            ],
+            "id": 1591831,
+            "title": "Daddy",
+            "original_language": "en",
+            "original_title": "Daddy",
+            "overview": "An apt interpretation of second hand trauma through the eyes of the conveyor.",
+            "popularity": 0.0828,
+            "poster_path": "/dr33IDyOaEtxrm32uPZMTCbgmcU.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1591670,
+            "title": "Nail In The Coffin (For The Love Of Theatre)",
+            "original_language": "en",
+            "original_title": "Nail In The Coffin (For The Love Of Theatre)",
+            "overview": "All things go wrong in an acclaimed playwrite's newest show.",
+            "popularity": 0.0609,
+            "poster_path": "/bkcyLPdGKFCaOHjnxtwOX1IfdCn.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1591335,
+            "title": "George Civeris: A Sense of Urgency",
+            "original_language": "en",
+            "original_title": "George Civeris: A Sense of Urgency",
+            "overview": "In this sharp and surreal stand-up special, George Civeris riffs on the child he'll never raise, the Shakespearian nature of straight weddings, and our equine savior. It's hilariously personal, fully absurdist, and oddly poetic.",
+            "popularity": 0.75,
+            "poster_path": "/9pdpUK9H37h1MT6QV8w3Ix95eev.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402,
+                10770
+            ],
+            "id": 1587722,
+            "title": "CMA Country Christmas 2025",
+            "original_language": "en",
+            "original_title": "CMA Country Christmas 2025",
+            "overview": "Ring in “CMA Country Christmas” with hosts Lauren Daigle and Jordan Davis this holiday season with a night full of festive classics and one-of-a-kind musical performances. Now in it's 16th year, the 2025 special is filmed in Nashville, Tennessee and airs each holiday season on ABC Television Network.",
+            "popularity": 0.5073,
+            "poster_path": "/owWpFf6jkoyXe03Mqga0kwtFK17.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vwBNzECb3gA4TyCZJdR5151WpzW.jpg",
+            "genre_ids": [
+                27,
+                53,
+                14
+            ],
+            "id": 1586941,
+            "title": "Herman",
+            "original_language": "en",
+            "original_title": "Herman",
+            "overview": "Haunted by a dark force, a mountain recluse confronts late-night visitors who threaten his sanity and awaken his past.",
+            "popularity": 1.0377,
+            "poster_path": "/c7QxpoTCyGG39daxFCFzF2z084Q.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y0cXfdAAiYPP71oaZ4CGORvYDBn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1578631,
+            "title": "With Love, Meghan: Holiday Celebration",
+            "original_language": "en",
+            "original_title": "With Love, Meghan: Holiday Celebration",
+            "overview": "'Tis the season! Meghan shares her favorite holiday traditions, seasonal crafts and family recipes with friends old and new in this festive special.",
+            "popularity": 0.5632,
+            "poster_path": "/jHEgYm0zSlqAduZy86Bf9Qg7v7.jpg",
+            "release_date": "2025-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.6,
+            "vote_count": 9
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

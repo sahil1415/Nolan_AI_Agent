@@ -1,0 +1,450 @@
+{
+    "page": 11,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/eVEbRtSOrczWlYnVmwM195AnX86.jpg",
+            "genre_ids": [
+                9648,
+                80,
+                18
+            ],
+            "id": 250505,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Agatha Christie's Seven Dials",
+            "overview": "England, 1925. At a lavish country house party, a practical joke appears to have gone horribly, murderously wrong. It will be up to the unlikeliest of sleuths—the fizzingly inquisitive Lady Eileen 'Bundle' Brent—to unravel a chilling plot that will change her life, cracking wide open the country house mystery.",
+            "popularity": 7.7593,
+            "poster_path": "/3uRQi9HDEAGSadoKee1UHoFCaU9.jpg",
+            "first_air_date": "2026-01-15",
+            "softcore": false,
+            "name": "Agatha Christie's Seven Dials",
+            "vote_average": 6.295,
+            "vote_count": 178
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rXtSdCGmG07zjAg5h7GR1v52ogX.jpg",
+            "genre_ids": [
+                10765,
+                10759
+            ],
+            "id": 223530,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Star Trek: Starfleet Academy",
+            "overview": "A young group of cadets come together to pursue a common dream of hope and optimism. Under the watchful and demanding eyes of their instructors, they will discover what it takes to become Starfleet officers as they navigate blossoming friendships, explosive rivalries, first loves and a new enemy that threatens both the Academy and the Federation itself.",
+            "popularity": 10.946,
+            "poster_path": "/m4JnADIJkF5ck6jq7GUEcPBKxd0.jpg",
+            "first_air_date": "2026-01-15",
+            "softcore": false,
+            "name": "Star Trek: Starfleet Academy",
+            "vote_average": 5.387,
+            "vote_count": 182
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oQvvBCuezddxsIkjq7iwrum7AqU.jpg",
+            "genre_ids": [
+                16,
+                18,
+                10765
+            ],
+            "id": 315923,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Uncanny Kingdom",
+            "overview": "In a world of powerful Wielders a young prince finds himself cast astray from his throne and must claw back his grip to power while facing off against an ancient darkness... threatening to reemerge.",
+            "popularity": 0.0071,
+            "poster_path": "/3H9YLbPkggdnmdUXDll8wJywgyt.jpg",
+            "first_air_date": "2026-01-14",
+            "softcore": false,
+            "name": "Uncanny Kingdom",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m0c2KKxNuyJtHMR8PZTwop514YU.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 311022,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+            "overview": "A look back at the rise, fall and lasting impact of the most sensational era in TV talk show history. By exploring the psychological forces that shaped the talk TV genre, the series reveals how these shows transformed from trusted confessional spaces into lightning rods of controversy, leaving a lasting impact on culture, media and the people caught in the chaos.",
+            "popularity": 1.0482,
+            "poster_path": "/5qkOUvkWGqWTROzGTP4IOikGMA9.jpg",
+            "first_air_date": "2026-01-14",
+            "softcore": false,
+            "name": "Dirty Talk: When Daytime Talk Shows Ruled TV",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5WOikKpCZ5H0zEzVDeE6eJwA8BH.jpg",
+            "genre_ids": [
+                80,
+                9648,
+                18
+            ],
+            "id": 308482,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "तस्करी: द स्मगलर्स वेब",
+            "overview": "A dedicated customs officer and his team take on a notorious smuggler leading a powerful syndicate, but unexpected obstacles threaten their mission.",
+            "popularity": 4.9507,
+            "poster_path": "/25fKRXvQLBq4nXu9vjOVJcvCiiD.jpg",
+            "first_air_date": "2026-01-14",
+            "softcore": false,
+            "name": "Taskaree: The Smuggler's Web",
+            "vote_average": 7.1,
+            "vote_count": 19
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                18,
+                10765,
+                35
+            ],
+            "id": 317364,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "East Coast It Notes",
+            "overview": "A comic series created in 2019 by artist Clint Loonier. All drawn on post-it notes talking about everything and anything. Still cheeky, still satirical, still irrelevant but now with sound effects and voices.",
+            "popularity": 0.2656,
+            "poster_path": "/wAVY1mwF56C39sItItB2ocdNHtx.jpg",
+            "first_air_date": "2026-01-13",
+            "softcore": false,
+            "name": "East Coast It Notes",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mGtmzCSJWP77RVJ4yKYpfG32kFm.jpg",
+            "genre_ids": [
+                10765,
+                35,
+                10759
+            ],
+            "id": 311911,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Daggerheart: Azerim",
+            "overview": "Baradun and the Dickheads return, and this time they have landed in Daggerheart!  What begins as a light-hearted adventure in the Beast Feast campaign frame, filled with bizarre creatures & questionable cooking, soon reveals a much darker mystery.",
+            "popularity": 0.3233,
+            "poster_path": "/AqXOuleGMp9cHSznKfqezA6NaSp.jpg",
+            "first_air_date": "2026-01-13",
+            "softcore": false,
+            "name": "Daggerheart: Azerim",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ldC7ONX4H2DfaeresNFzhgscnQN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 309877,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Saving Country Houses with Penelope Keith",
+            "overview": "From cafes to craft fairs, glamping to ghosts, join Dame Penelope Keith as she meets the owners of Britain’s historic country houses struggling to keep their homes intact. Featured properties include Ashby Manor in Northamptonshire, Chillingham Castle in Northumberland, and Mapperton House in Dorset. As these estates turn to innovative ventures to stay afloat, Keith offers insight into the challenges of maintaining these grand homes in 2025. Will their creative solutions be enough to save their history?",
+            "popularity": 0.6277,
+            "poster_path": "/ttnnhfzGQCVpsuaAeb2ZCkPxwro.jpg",
+            "first_air_date": "2026-01-13",
+            "softcore": false,
+            "name": "Saving Country Houses with Penelope Keith",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f3hGHscY81LcyTwKQEovMcbjdhQ.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 309732,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Killer Confessions: Case Files of a Texas Ranger",
+            "overview": "Texas Ranger James Holland doesn’t play by the rules. He’s known as a serial killer whisperer because of his unique brand of interrogation tactics in cases once considered unsolvable. Watch as killers reveal the disturbing truth behind their crimes.",
+            "popularity": 0.8869,
+            "poster_path": "/aurSOkkKxD7QXs2uGc6aO7N5qu1.jpg",
+            "first_air_date": "2026-01-13",
+            "softcore": false,
+            "name": "Killer Confessions: Case Files of a Texas Ranger",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/midERzvfQKdYs6fO4lMtTmPLGrx.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 308359,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Suddenly Amish",
+            "overview": "Six non-Amish individuals on a rare journey leave behind their modern \"English\" lifestyle and step into a deeply traditional Amish community in Lancaster, Pennsylvania.",
+            "popularity": 0.3491,
+            "poster_path": "/2oKurmdjblWDq7gIompMHVHqjHw.jpg",
+            "first_air_date": "2026-01-13",
+            "softcore": false,
+            "name": "Suddenly Amish",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 157194,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Pole to Pole with Will Smith",
+            "overview": "Inspired by his late mentor, Will Smith spends 100 days facing extreme challenges, venturing from pole to pole with scientists, explorers and experts.",
+            "popularity": 3.966,
+            "poster_path": "/74zSvHdqFoCfQdXc8ZFqhkrbrPj.jpg",
+            "first_air_date": "2026-01-13",
+            "softcore": false,
+            "name": "Pole to Pole with Will Smith",
+            "vote_average": 6.571,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bT7oXIqix88UPEHGqbWIoZUPYey.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 310727,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Jamie's Feasts for a Fiver",
+            "overview": "Want budget-friendly bites bursting with flamboyant flavour? Jamie Oliver's got us sorted, as he shows us how to deliver crowd-pleasing dishes without the hefty price tag.",
+            "popularity": 0.1524,
+            "poster_path": "/nrvPz08uZFZK8JYpnuIcnfdXLSi.jpg",
+            "first_air_date": "2026-01-12",
+            "softcore": false,
+            "name": "Jamie's Feasts for a Fiver",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mJQecu1JY22jVEPfdw2R0hrBXAM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 310813,
+            "origin_country": [
+                "CA",
+                "KE"
+            ],
+            "original_language": "en",
+            "original_name": "Becoming Elephant: The Orphans Of Reteti",
+            "overview": "Fall in love with three generations of rescued elephants as they journey back to the wild.",
+            "popularity": 0.1134,
+            "poster_path": "/4Hc52jhLS10zxCMviKFhiWTMN3D.jpg",
+            "first_air_date": "2026-01-11",
+            "softcore": false,
+            "name": "Becoming Elephant: The Orphans Of Reteti",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oR6U9yt8HiEvGOWL9kcwWjBpPcG.jpg",
+            "genre_ids": [
+                18,
+                10751
+            ],
+            "id": 310767,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Iblees",
+            "overview": "God created humans to worship Him, yet some lose their way, letting ego and desires lead them toward darkness. Iblees tells the story of Anabiya, a young woman whose relentless pursuit of her desires and unchecked pride slowly transform her into a figure consumed by evil—human in appearance, but devilish in actions.\n\nAnabiya is the daughter of Shakeel, a well-known businessman. Maryam, a simple and devout girl, was raised by Shakeel after her father sacrificed his life to save him. Treated as his own daughter and placed on equal footing with Anabiya, Maryam’s quiet goodness sparks jealousy and resentment in Anabiya.\n\nWhat follows is a series of manipulative schemes, deceit, and ruthless actions by Anabiya, threatening the lives of everyone around her—including her own family.\n\nCan Maryam protect herself from Anabiya’s evil schemes? Will Shakeel discover the true nature of his daughter? Could Anabiya’s ego lead to her downfall?",
+            "popularity": 0.1648,
+            "poster_path": "/hMlM9OMWeYMBiuukxll0hTLIsxz.jpg",
+            "first_air_date": "2026-01-11",
+            "softcore": false,
+            "name": "Iblees",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3rfOHUwNCzUv9cDgTayny0dwUhK.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297024,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fear Factor: House of Fear",
+            "overview": "Strangers must coexist in a harsh, isolated place while facing extreme challenges and playing a devious social game where trust is scarce and fear becomes a strategic tool.",
+            "popularity": 0.5481,
+            "poster_path": "/t9U95eNaip1vnmzfgj6kSiyVtAR.jpg",
+            "first_air_date": "2026-01-11",
+            "softcore": false,
+            "name": "Fear Factor: House of Fear",
+            "vote_average": 6.75,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1g4DKKcrMvx6bMxYeSp7innzRuQ.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                9648,
+                10768
+            ],
+            "id": 310789,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ersatz",
+            "overview": "When a nameless amnesiac wakes up in a bunker, they're immediately thrust into the trenches of an endless war. The Crown Army demands service from every soldier, regardless if you can remember your own name... or even how you got here at all.",
+            "popularity": 0.3315,
+            "poster_path": "/5BROZJPwY6y2v5UwT7RdG7Y1TX.jpg",
+            "first_air_date": "2026-01-10",
+            "softcore": false,
+            "name": "Ersatz",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/WP5cP2acjX45RxF2WZdBcbbjL.jpg",
+            "genre_ids": [
+                9648,
+                80,
+                99
+            ],
+            "id": 310392,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Honeymoon Se Hatya",
+            "overview": "A five-part true-crime docudrama uncovers real cases where wives kill their husbands. The series dives deep into how love, control, betrayal and hidden marital fractures can lead to fatal breakdowns",
+            "popularity": 0.4635,
+            "poster_path": "/wxi68hCKtlxg7zJSF9WWc2nUkYh.jpg",
+            "first_air_date": "2026-01-09",
+            "softcore": false,
+            "name": "Honeymoon Se Hatya",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jEWHG3cNF11qugUweFNiu9aoZzd.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 318415,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Traitors Official Podcast",
+            "overview": "Each week, Bob the Drag Queen and Boston Rob dive deep into \"The Traitors,\" breaking down gameplay, clues, betrayals and every unhinged twist.",
+            "popularity": 0.5354,
+            "poster_path": "/5sh8yipt9ujnbsZ5BVNaVZpcNm7.jpg",
+            "first_air_date": "2026-01-08",
+            "softcore": false,
+            "name": "The Traitors Official Podcast",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ykRzjaIq9guMEYUgHeElnvknEho.jpg",
+            "genre_ids": [
+                18,
+                35,
+                10751
+            ],
+            "id": 309679,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Roommate Contract",
+            "overview": "The Roommate Contract is a drama series that follows a group of young adults who move in together under a written agreement designed to maintain order and harmony in their shared living space. What begins as a practical solution to everyday conflicts soon becomes a source of tension as personal boundaries are crossed and unspoken expectations come to light. As relationships evolve and disagreements intensify, the contract is repeatedly tested, forcing each roommate to confront their own values, responsibilities, and understanding of trust.",
+            "popularity": 0.0994,
+            "poster_path": "/b0NBBsSiFuZfaDtN5viioVpc71y.jpg",
+            "first_air_date": "2026-01-08",
+            "softcore": false,
+            "name": "The Roommate Contract",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jznHHAp0pg68icC3b23bRAC8CoO.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 296523,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Girl Taken",
+            "overview": "Follow the story of twin sisters Lily and Abby, whose lives are shattered when Lily is abducted from their quiet rural English town by beloved local teacher Rick Hansen. After years of abuse in captivity, Lily escapes - only to discover that freedom brings its own challenges.",
+            "popularity": 5.5117,
+            "poster_path": "/upUOfPAMhjWDPu8R31r9YvYDfum.jpg",
+            "first_air_date": "2026-01-08",
+            "softcore": false,
+            "name": "Girl Taken",
+            "vote_average": 6.3,
+            "vote_count": 50
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

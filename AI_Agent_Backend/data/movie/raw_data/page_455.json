@@ -1,0 +1,405 @@
+{
+    "page": 455,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/4tO5CZU8rFG8RH9wqugDMvCaUcz.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1365730,
+            "title": "La Flia",
+            "original_language": "en",
+            "original_title": "La Flia",
+            "overview": "Carlos, Paula and their two teenage children, Juana and Fausto, gather for an eventful night. What seems like just another dinner turns into a duel of hurtful words, looks, and passive-aggressive comments. Over the course of dinner, the tensions and anxieties that arise between them will be revealed, collapsing into a fragmented family and a failed attempt at connection.",
+            "popularity": 0.0311,
+            "poster_path": "/qaKaMSiDsGkUZ0iiFG0ascGoM8M.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1314794,
+            "title": "Scars Unseen",
+            "original_language": "en",
+            "original_title": "Scars Unseen",
+            "overview": "Scars Unseen is a ‘triumph of the human spirit’ documentary following three women who have overcome domestic violence and are paying it forward. Due to the COVID-19 pandemic, the statistic of 1 in 4 women affected by domestic violence went up to 1 in 3 women. This inspiring documentary highlights each individual’s experience involving domestic violence, focusing not on the grim details of their trauma but rather on the tools and techniques that helped them to persevere on their healing journey. Scars Unseen aims to illuminate the power of healing, de-stigmatize victimhood, and encourage open communication about the causes, treatment, and prevention of abuse. This documentary focuses on the resiliency of three phenomenal women and encourages us all to be more trauma-informed. Scars Unseen is changing the conversation around domestic violence.",
+            "popularity": 0.0671,
+            "poster_path": "/iruadMI8DLK12VqFcwLPtwQMt7X.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/upntgglimfFl1GWXdcHPcmyieQQ.jpg",
+            "genre_ids": [
+                27,
+                878,
+                53
+            ],
+            "id": 1311926,
+            "title": "The Keeper's Diary",
+            "original_language": "en",
+            "original_title": "The Keeper's Diary",
+            "overview": "A faithful fan adaptation inspired by events documented in the 'Keepers Diary' from Resident Evil (1996).",
+            "popularity": 0.4732,
+            "poster_path": "/vdTa3oEg9jGl8sD5OP0nMAq87vU.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qjMXzYWFmbt9LtFsVHdQa3Fw7lw.jpg",
+            "genre_ids": [
+                53,
+                10770
+            ],
+            "id": 1311788,
+            "title": "Little Girl in the Window",
+            "original_language": "en",
+            "original_title": "Little Girl in the Window",
+            "overview": "When an amateur photographer notices \"HELP\" scrawled on a fogged window in a picture she took of an old house, she begins to suspect that the man living there isn't as mild-mannered as he seems.",
+            "popularity": 0.4088,
+            "poster_path": "/enDmbOS68TxvbIMbgOc9kWFiF4a.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1311030,
+            "title": "Shades of Sapphire",
+            "original_language": "en",
+            "original_title": "Shades of Sapphire",
+            "overview": "After building a lucrative criminal empire in Las Vegas, a feared crime boss with an infamous family legacy must outwit relentless rivals and law enforcement to protect her hard-won kingdom from those seeking to take her down.",
+            "popularity": 0.119,
+            "poster_path": "/3obcxRZ4aeu4K1aW3fqAsLaxmDc.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kMxfIYVsxptZUMKJsqjbtFCFeBn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1310161,
+            "title": "Attack of the Red Sea Sharks",
+            "original_language": "en",
+            "original_title": "Attack of the Red Sea Sharks",
+            "overview": "Attack of the Red Sea Sharks investigates why sharks killed three people in less than a year in the coastal waters of Red Sea resorts. Multiple witnesses captured the gruesome attacks, with the videos quickly going viral, sparking confusion and hysteria. Are these attacks part of a growing trend that is becoming more common worldwide? A team of scientists launches a global pursuit to answer that question and find ways to prevent future attacks.",
+            "popularity": 0.1772,
+            "poster_path": "/liNu8CL7VBGA1A3pOyn1lwc3HFg.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/611Oec5E2vJsT685ibSpLHD3NXI.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1310157,
+            "title": "Sharks Gone Viral",
+            "original_language": "en",
+            "original_title": "Sharks Gone Viral",
+            "overview": "It’s a social media feed frenzy as comedians Helen Hong, Keon Polee and the Sklar Brothers deep dive into the internet’s wildest shark videos — from lightning-fast shark attacks to sharks living on a golf course — while a panel of experts explore the science behind social media’s most influential fish.",
+            "popularity": 0.09,
+            "poster_path": "/xoXpVmdBuo9oPCcCEGfeqHNsET5.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/25PLE3shXYs1GTdjUNnmu8ppnl8.jpg",
+            "genre_ids": [
+                878,
+                27,
+                53
+            ],
+            "id": 1296753,
+            "title": "Remnant",
+            "original_language": "en",
+            "original_title": "Remnant",
+            "overview": "Grace is a young woman whose life has been turned upside down by tragedy. When she returns home to the family farm to rebuild her shattered life, her world begins to unravel as a series of strange events haunt her, pushing Grace to the edge of madness. A mysterious figure lurks in the shadows and a ghostly woman appears in the darkness of night. Is Grace imagining these apparitions, or are they a warning of a nightmare still to come?",
+            "popularity": 0.2595,
+            "poster_path": "/nsdnZqEVBhlNoBFy7iGBbtS9sbp.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.9,
+            "vote_count": 19
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Rsh1NIh9Xlwp6bTs4djjdDcZrb.jpg",
+            "genre_ids": [
+                18,
+                12,
+                9648,
+                36
+            ],
+            "id": 800513,
+            "title": "The Great Lillian Hall",
+            "original_language": "en",
+            "original_title": "The Great Lillian Hall",
+            "overview": "Lillian Hall, a Broadway actress, has never missed a performance throughout her long, illustrious career. Yet in rehearsals for a new play her confidence is challenged. People and events conspire to take away her ability to do what she loves most.",
+            "popularity": 0.9948,
+            "poster_path": "/8rbwcw8yQXEmSweaxDfyMRwXaVt.jpg",
+            "release_date": "2024-06-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4IFYsQgm4OPg6yXQH7sZLQ4PANO.jpg",
+            "genre_ids": [
+                80,
+                35,
+                28
+            ],
+            "id": 1457356,
+            "title": "Bad Knight In Gotham",
+            "original_language": "en",
+            "original_title": "Bad Knight In Gotham",
+            "overview": "In a post-batman Gotham City, a depressed and defeated Joker puts together a rag-tag group of retired and obscure supervillains in order to pull off the greatest heist of his career: kidnapping the District Attorney.",
+            "popularity": 0.0214,
+            "poster_path": "/1DGA1GIDhy8rQpAAr5J6hQnukoG.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 1357046,
+            "title": "What Men Do For Love",
+            "original_language": "en",
+            "original_title": "What Men Do For Love",
+            "overview": "An aging dentist kidnaps a young man with intentions of killing him because he's had an affair with his wife, but an unlikely connection starts to form between them.",
+            "popularity": 0.1016,
+            "poster_path": "/h3zZJkW2fhSgqdIyQ0RKnwxH2UE.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ppFqrJIe1ydJybCjJCsqVX8G2G2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1341215,
+            "title": "The Last Keeper",
+            "original_language": "en",
+            "original_title": "The Last Keeper",
+            "overview": "Scotland's history is romanticized for centuries of bloody feuds, warfare and forced displacement. In the glens today there is unfinished business, a war over control of the land.",
+            "popularity": 0.0338,
+            "poster_path": "/rMiRVP0oJMhiHlQTS9dhmgDyUnD.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xEqiLlvVAmxWY85W1bUKT6zmCcM.jpg",
+            "genre_ids": [
+                878,
+                27,
+                14,
+                10749
+            ],
+            "id": 1311491,
+            "title": "Dreamscape",
+            "original_language": "en",
+            "original_title": "Dreamscape",
+            "overview": "A tired writer lacks the energy or ambition to keep writing. The writer then gets transported into a DREAMSCAPE where he travels to his dreams and has an adventure of a lifetime...",
+            "popularity": 0.1316,
+            "poster_path": "/n8MfWEZD5ru4Rz4GlRJCYooW9PC.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1311026,
+            "title": "Rare Medium",
+            "original_language": "en",
+            "original_title": "Rare Medium",
+            "overview": "Dave is a seemingly normal man whose girlfriend has passed away. He hires Gus, a spiritual medium, to contact his deceased lover Maggie. Worried that Gus is a scam at first, Dave soon realizes that Gus can very much channel the dead.",
+            "popularity": 0.0538,
+            "poster_path": "/6aou8tCy1sZBg1oPVGVMjKYvLlo.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eM2THyhiv8R6zGaDwmswK1p2Xpz.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1310926,
+            "title": "Asshole Demon Baby",
+            "original_language": "en",
+            "original_title": "Asshole Demon Baby",
+            "overview": "Roommates Janus and DelRoy aren't getting along. A baby doll is thrust into their situation.",
+            "popularity": 0.0474,
+            "poster_path": "/lXrzRAI59CbqV5Ztsc4bpHeek7O.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1310370,
+            "title": "Ephemeral",
+            "original_language": "en",
+            "original_title": "Ephemeral",
+            "overview": "Two inseparable girls forge a friendship that seemed unbreakable. But as time leads them to the crossroads of adulthood, their paths diverge, testing the bonds they thought were unshakeable.",
+            "popularity": 0.1814,
+            "poster_path": "/g7ckZy0AAspHT5DDBxPQ0YHaf2A.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pKIs8IPSoSxAPTDxvXqhePCnDB.jpg",
+            "genre_ids": [
+                53,
+                10770
+            ],
+            "id": 1303144,
+            "title": "The Killer Inside: The Ruth Finley Story",
+            "original_language": "en",
+            "original_title": "The Killer Inside: The Ruth Finley Story",
+            "overview": "After her husband's close call with a heart attack, his wife feels haunted by a serial slayer and struggles to determine whether this stalker is imagined or real.",
+            "popularity": 0.3233,
+            "poster_path": "/uFI4GqDY01YQGQYc4geLKggLUdW.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nFTZSLycMXJh6nX3NMZmzeYqBi9.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1298472,
+            "title": "Falling Like Snowflakes",
+            "original_language": "en",
+            "original_title": "Falling Like Snowflakes",
+            "overview": "A photographer determined to complete her exhibit by capturing a rare photo of a 12-sided snowflake, enlists the help of a childhood friend and they go on a mission they’ll never forget.",
+            "popularity": 0.3495,
+            "poster_path": "/8cvvrXqR5OBovGJpDRVqZpQrVNI.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/okYyH1A9rIrEFYJYiCDnXU9yENp.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1063829,
+            "title": "Hauntology",
+            "original_language": "en",
+            "original_title": "Hauntology",
+            "overview": "An older sister takes her fearless runaway sibling on a road trip, to share the most chilling tales surrounding their hometown.",
+            "popularity": 0.6774,
+            "poster_path": "/npfj4JNPL7LEq6xRQn32nUnFzpb.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bBSEkSZG7gUyUqoOjuF1JhWX2yk.jpg",
+            "genre_ids": [
+                35,
+                28,
+                80
+            ],
+            "id": 773428,
+            "title": "The Mick and the Trick",
+            "original_language": "en",
+            "original_title": "The Mick and the Trick",
+            "overview": "A captivating neo-noir film set in the gritty urban landscape of 1990s New York City. The story revolves around an unlikely partnership between Pat, an aging hitman betrayed by his gang, and Sugar, a drag queen sex worker mourning the loss of a friend to the same gang. Both characters find themselves with a common enemy and must rely on each other for survival.",
+            "popularity": 0.3216,
+            "poster_path": "/h1pyvA7PcGP1fYz5GkKlAIv55DE.jpg",
+            "release_date": "2024-06-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.3,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

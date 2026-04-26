@@ -1,0 +1,435 @@
+{
+    "page": 150,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/fCY4E2J7grHY1RBRtflHcLiFQTN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 229516,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Superpowered: The DC Story",
+            "overview": "This docuseries takes an unprecedented look at the enduring and influential legacy of DC, allowing fans to rediscover the universe of characters, as well as the iconic comic book company’s origins, its evolution and its nearly nine-decade cultural impact across every artistic medium.",
+            "popularity": 6.0677,
+            "poster_path": "/2MKY8LIUIXPNUHIWneadd5dqPXF.jpg",
+            "first_air_date": "2023-07-20",
+            "softcore": false,
+            "name": "Superpowered: The DC Story",
+            "vote_average": 7.4,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hyotY7ae793XoJJ7adAptVennBD.jpg",
+            "genre_ids": [
+                10759,
+                16,
+                10762
+            ],
+            "id": 205070,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Supa Team 4",
+            "overview": "Four teens are just trying to survive secondary school when an ex-spy recruits them for her superhero team. Their newest assignment? Saving the world.",
+            "popularity": 1.3804,
+            "poster_path": "/9jIMuVgWE5VJ0v6iSgGWPOYjC8d.jpg",
+            "first_air_date": "2023-07-20",
+            "softcore": false,
+            "name": "Supa Team 4",
+            "vote_average": 6.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m4XRxZu4c0ImDwpRB2vPtsMdypd.jpg",
+            "genre_ids": [
+                80,
+                99,
+                10764
+            ],
+            "id": 231034,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Body in the Basement",
+            "overview": "These chilling stories of murder hit terrifyingly close to home -- each a real-life tale about the last thing anyone wants to find in their basement, a dead body. Every episode will make one think twice before ever stepping foot in the basement again.",
+            "popularity": 0.5257,
+            "poster_path": "/nNH7bdHp6oEfqQLbpKqJTKz0yAj.jpg",
+            "first_air_date": "2023-07-19",
+            "softcore": false,
+            "name": "A Body in the Basement",
+            "vote_average": 8.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/arPVASZKfE3JGRzu2aqdP5n4DVk.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 231019,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "My Strange Addiction: Still Addicted?",
+            "overview": "Unusual cravings and strange obsessions consume these addicts' lives. Hear brand new addiction stories and catch up with fan favorites from the past.",
+            "popularity": 0.2023,
+            "poster_path": "/3D7Br8qYiUSBYXgt8hxxhbnLgsm.jpg",
+            "first_air_date": "2023-07-19",
+            "softcore": false,
+            "name": "My Strange Addiction: Still Addicted?",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sBLPLlpwI72g56Fs1GKpLBvsV9s.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 230271,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "I Wanna Rock - The '80s Metal Dream",
+            "overview": "While '80s metal is sweeping the U.S., five metal rockers aim to succeed in the world of hairspray and spandex.",
+            "popularity": 0.4121,
+            "poster_path": "/oLROksPg8fCwQQeqMxPIX6JXPNy.jpg",
+            "first_air_date": "2023-07-18",
+            "softcore": false,
+            "name": "I Wanna Rock - The '80s Metal Dream",
+            "vote_average": 7.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hkLqbuyei5w57sLhPD1h39y64Ov.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 228649,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dark Side of the 2000s",
+            "overview": "This documentary series delves into the unseen histories of the 2000s decade, revealing dark secrets and personal insights from the people who witnessed all the train wrecks and triumphs first-hand.",
+            "popularity": 0.4644,
+            "poster_path": "/3t0TWYOwA9A44hIySM50bbpxmRS.jpg",
+            "first_air_date": "2023-07-18",
+            "softcore": false,
+            "name": "Dark Side of the 2000s",
+            "vote_average": 5.7,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q2dljJjmUBfpI0z5VC17z9S3rSD.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 201304,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Justified: City Primeval",
+            "overview": "Having left the hollers of Kentucky 15 years ago, Raylan Givens is now based in Miami, balancing life as a marshal and part-time father of a 15-year-old girl. A chance encounter on a Florida highway sends him to Detroit and he crosses paths with Clement Mansell, aka The Oklahoma Wildman, a violent sociopath who’s already slipped through the fingers of Detroit’s finest once and wants to do so again.",
+            "popularity": 3.9779,
+            "poster_path": "/uTp9cMxFMCk5b7alKb2m5wHaGxb.jpg",
+            "first_air_date": "2023-07-18",
+            "softcore": false,
+            "name": "Justified: City Primeval",
+            "vote_average": 6.895,
+            "vote_count": 162
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uGd77EIoizhn4jeDOQNJrUvlOu4.jpg",
+            "genre_ids": [
+                35,
+                10765
+            ],
+            "id": 231031,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Command Z",
+            "overview": "A scientist tasks his employees with a \"historic\" mission to travel back in time to revise history and save the world.",
+            "popularity": 2.8023,
+            "poster_path": "/UcceEjd9safxW7sxHpaAqcflrz.jpg",
+            "first_air_date": "2023-07-17",
+            "softcore": false,
+            "name": "Command Z",
+            "vote_average": 6.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8Ttk7Jh86k0CqbjosNClmgbGsLK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 230803,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Earth",
+            "overview": "There's nothing else like it. Chris Packham reveals the epic, four-billion-year story of our home - from its dramatic creation to the arrival of human life... and whatever's next.",
+            "popularity": 2.6517,
+            "poster_path": "/3GSn1jeR1qhDDjs14l5ub4Y4TDQ.jpg",
+            "first_air_date": "2023-07-17",
+            "softcore": false,
+            "name": "Earth",
+            "vote_average": 8.4,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a2V547ZPfMqwK8eTcvT5QMuPxcd.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 229876,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Sixth Commandment",
+            "overview": "A series that dramatises the shocking story of the true-life murder of former Stowe schoolmaster and deeply closeted evangelical Christian, 69-year-old Peter Farquhar  by his 28-year-old student and young churchwarden Ben Field in October 2015.",
+            "popularity": 1.8782,
+            "poster_path": "/lwZCPn0oXrceUhzfguz9jlIROJY.jpg",
+            "first_air_date": "2023-07-17",
+            "softcore": false,
+            "name": "The Sixth Commandment",
+            "vote_average": 6.7,
+            "vote_count": 47
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y1OqshZqRCPVQdYtn61q3D4YgxF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 229671,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Surf Girls",
+            "overview": "The next generation of Native Hawaiian female surfers compete at elite levels to earn a coveted spot on the World Tour of professional Surfing. This 4 part series offers behind the scenes access as they train, navigate family responsibilities and battle against the highest ranking surfers to get to the top of the podium.",
+            "popularity": 0.933,
+            "poster_path": "/jzBmGhS3L5CiwoDdEzVSK0K65vj.jpg",
+            "first_air_date": "2023-07-17",
+            "softcore": false,
+            "name": "Surf Girls",
+            "vote_average": 8.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2jDBc40ylQ8qMA0AgSPfDlsW62a.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 230494,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Barbie Dreamhouse Challenge",
+            "overview": "Watch as eight all-star teams turn a house in Southern California into a real-life Barbie Dreamhouse. One lucky Barbie lover will ultimately get the chance to stay in the house.",
+            "popularity": 0.9673,
+            "poster_path": "/wy9SHFhK2kjynXyx90CmpZTvwg7.jpg",
+            "first_air_date": "2023-07-16",
+            "softcore": false,
+            "name": "Barbie Dreamhouse Challenge",
+            "vote_average": 7.2,
+            "vote_count": 19
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xdrtz0eryEjVgJW7ZALneUZbxtF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 229691,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Goliath",
+            "overview": "Three-part documentary series examining the historic life, career and impact of Wilt Chamberlain. One of the greatest and most misunderstood athletes of all time, Chamberlain changed the game of basketball, breaking records and racial barriers along the way while conforming to his own standards on and off the court. From his unparalleled athleticism to his pioneering achievements, Wilt Chamberlain was an icon who lived his life on an epic scale.",
+            "popularity": 0.4215,
+            "poster_path": "/mosADl5bv48B5aQ5swflDWXmr7I.jpg",
+            "first_air_date": "2023-07-16",
+            "softcore": false,
+            "name": "Goliath",
+            "vote_average": 6.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vqZG2RyScNuPiplW5WAzHtlsSk1.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 215512,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Bay of Fires",
+            "overview": "Stella is unexpectedly dropped into a small community with her children. It is the kind of place that's rife with simmering feuds, crime and sometimes, murder.",
+            "popularity": 2.4557,
+            "poster_path": "/mRH1bN5XEGNZ9gaGwIcEXhkElVH.jpg",
+            "first_air_date": "2023-07-16",
+            "softcore": false,
+            "name": "Bay of Fires",
+            "vote_average": 5.889,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6IIqZJ69BkBhXzQLsdirq7aYpk7.jpg",
+            "genre_ids": [],
+            "id": 236207,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Morphle",
+            "overview": "",
+            "popularity": 0.1154,
+            "poster_path": "/mAjJ09o5ZOZ7T6Osa9PlfP9ZOYa.jpg",
+            "first_air_date": "2023-07-15",
+            "softcore": false,
+            "name": "Morphle",
+            "vote_average": 8.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bXXoR0UgauJaKePUWUXsBFsRSed.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 230034,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "कोहरा",
+            "overview": "When an NRI bridegroom is found dead days before his wedding in the countryside of Punjab, two cops must unravel the troubling case as turbulence unfolds in their own lives.",
+            "popularity": 1.6077,
+            "poster_path": "/oZbiASZweEKFOHsl56QTeNJ6a8R.jpg",
+            "first_air_date": "2023-07-15",
+            "softcore": false,
+            "name": "Kohrra",
+            "vote_average": 6.932,
+            "vote_count": 44
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/the26jXUzVRzXpyBS1k1W0Sc4rX.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 231465,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lincoln Log Masters",
+            "overview": "Follow Cody, Wilson, and the only building company in existence with the Lincoln Log stamp of approval, as they design, build, break down and rebuild epic log homes and structures across Oregon facing dangerous and epic weather conditions, unpredictable delays and demanding locations for their team and builds.",
+            "popularity": 0.0613,
+            "poster_path": "/t2JS13pXjh2j3iDdB4vrDiO6I7A.jpg",
+            "first_air_date": "2023-07-14",
+            "softcore": false,
+            "name": "Lincoln Log Masters",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9CiwdfOje1rKkTGSKACSxTkB7p7.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 230667,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Inside Greggs: 24/7",
+            "overview": "Food critic and food lover Grace Dent explores the phenomenon of Greggs.",
+            "popularity": 0.4787,
+            "poster_path": "/zc4gq5IpEUaEoEePciHKBJlecwE.jpg",
+            "first_air_date": "2023-07-14",
+            "softcore": false,
+            "name": "Inside Greggs: 24/7",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tEatIYJTZCUDLXEB0lZ3HnAQPBd.jpg",
+            "genre_ids": [],
+            "id": 230666,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Tuff n Uff 132",
+            "overview": "In the night’s main event bantamweight bout, UFC veteran fighter Leonardo “Chimmy” Morales (12-7) will travel to the Tuff-N-Uff cage from Torres MMA in Tucson, AZ to challenge 10th planet Jiu-Jitsu Las Vegas top prospect Jorge Acala (5-1)",
+            "popularity": 0.098,
+            "poster_path": "/xovMeJDaqsbY8bI4fFLPAkxXcE6.jpg",
+            "first_air_date": "2023-07-14",
+            "softcore": false,
+            "name": "Tuff n Uff 132",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uS7bsxxCn8XbAGsw1H6nQgw8QN8.jpg",
+            "genre_ids": [
+                18,
+                80,
+                9648
+            ],
+            "id": 228718,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Trial",
+            "overview": "A housewife is forced to take full responsibility of her family after her husband is imprisoned over a corruption and sex scandal.",
+            "popularity": 2.6789,
+            "poster_path": "/3IuvPJWRLDsqPjWZu02BLGG38tw.jpg",
+            "first_air_date": "2023-07-14",
+            "softcore": false,
+            "name": "The Trial",
+            "vote_average": 6.8,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

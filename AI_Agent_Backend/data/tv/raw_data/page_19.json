@@ -1,0 +1,438 @@
+{
+    "page": 19,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/pXdkJvhBcPf8oEj831ASMkLPXKT.jpg",
+            "genre_ids": [
+                16,
+                80,
+                35,
+                10751
+            ],
+            "id": 302540,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Bad Guys: The Series",
+            "overview": "How did the Bad Guys break into the bad guy business in the first place? Find out in this hilarious prequel series set before the hit films.",
+            "popularity": 10.2305,
+            "poster_path": "/1F19BFivPc2N3sXJ4461cWsrK33.jpg",
+            "first_air_date": "2025-11-06",
+            "softcore": false,
+            "name": "The Bad Guys: The Series",
+            "vote_average": 6.6,
+            "vote_count": 36
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l89mjyc8tGfhEalwDIeGqmXLR1N.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 245219,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Death by Lightning",
+            "overview": "The story of James Garfield, who rose from obscurity to become America's 20th President — and Charles Guiteau, the man who assassinated him.",
+            "popularity": 4.8954,
+            "poster_path": "/KyUrz3GA1FML3XnKkY795XxDxN.jpg",
+            "first_air_date": "2025-11-06",
+            "softcore": false,
+            "name": "Death by Lightning",
+            "vote_average": 7.388,
+            "vote_count": 76
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
+            "genre_ids": [
+                18,
+                10765
+            ],
+            "id": 225171,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Pluribus",
+            "overview": "The most miserable person on Earth must save the world from happiness.",
+            "popularity": 25.3966,
+            "poster_path": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
+            "first_air_date": "2025-11-06",
+            "softcore": false,
+            "name": "Pluribus",
+            "vote_average": 7.913,
+            "vote_count": 826
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lnsIT7lvT9n6eJCbRnpfKGg1rgL.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 305301,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Original Gangsters with Sean Bean",
+            "overview": "From Al Capone, to the real Peaky Blinders, from The Krays twins to the Queen of Harlem, each hour-long episode of Original Gangsters will see the legendary actor Sean Bean take a deep dive through a rogues gallery of some of the most notorious criminals in history to separate the fact from the fiction, as we find out what they mean to us today and just why they were the original gangsters.",
+            "popularity": 0.7224,
+            "poster_path": "/bqKG67StiHuGzijD3DEqn0yOh9X.jpg",
+            "first_air_date": "2025-11-04",
+            "softcore": false,
+            "name": "Original Gangsters with Sean Bean",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3uIqFl3e9jUD4VdXJ1QrBD01tiP.jpg",
+            "genre_ids": [],
+            "id": 304912,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "China's Wild Secrets",
+            "overview": "",
+            "popularity": 0.2394,
+            "poster_path": "/zRhYQjP2py6tfipqb56xukfP6rR.jpg",
+            "first_air_date": "2025-11-04",
+            "softcore": false,
+            "name": "China's Wild Secrets",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/apBeqJE69J0zueyZz7wfs3AFUD6.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 302679,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Who Hired the Hitman?",
+            "overview": "The mystery isn’t who pulls the trigger, but who pulls the strings. In these twisted whodunit investigations, solid alibis and crime scene forensics mean nothing when detectives are on the hunt for an evil mastermind.",
+            "popularity": 0.459,
+            "poster_path": "/n4Co9iJjG9YOM4qdN8FZuTEcMbj.jpg",
+            "first_air_date": "2025-11-04",
+            "softcore": false,
+            "name": "Who Hired the Hitman?",
+            "vote_average": 8.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xhqklQEaJ7xqsqnwCJZu7hTmTIK.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 258742,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "All's Fair",
+            "overview": "A team of female divorce attorneys leave a male-dominated firm to open their own powerhouse practice. Fierce, brilliant, and emotionally complicated, they navigate high-stakes breakups, scandalous secrets, and shifting allegiances—both in the courtroom and within their own ranks. In a world where money talks and love is a battleground, these women don't just play the game—they change it.",
+            "popularity": 7.538,
+            "poster_path": "/akJ3gusmlRGvKoFzLgJxsIBL4W4.jpg",
+            "first_air_date": "2025-11-04",
+            "softcore": false,
+            "name": "All's Fair",
+            "vote_average": 5.069,
+            "vote_count": 65
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r7cqOZ5XCnyNq0iNbRLmOudlA3Q.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 313129,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "How NOT to Hire a Hitman",
+            "overview": "Hiring hitmen may seem foolproof but leads to disaster. Failed plots and successful hits end in tragedy. Every mastermind faces justice in these true crime cases of murder-for-hire gone wrong.",
+            "popularity": 0.3495,
+            "poster_path": "/uz2KP65F3ofKZUFtVUTSMwQa9zI.jpg",
+            "first_air_date": "2025-11-03",
+            "softcore": false,
+            "name": "How NOT to Hire a Hitman",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7UqLJiWPTPGGXHi1MqszW6rxWi3.jpg",
+            "genre_ids": [],
+            "id": 304797,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Jasmine Harman's Renovation in the Sun",
+            "overview": "Jasmine Harman’s no stranger to helping others find their perfect place in the sun. Now she and her family take the plunge and transform a run-down villa into their new home on the Costa del Sol.",
+            "popularity": 0.2272,
+            "poster_path": "/tAHlJwPuxaCOGHC2UouBG3SQL4l.jpg",
+            "first_air_date": "2025-11-03",
+            "softcore": false,
+            "name": "Jasmine Harman's Renovation in the Sun",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5lFJVwFA2jtO1ygLoDLGPiT7UhI.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 253750,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Crutch",
+            "overview": "Francois 'Frank' Crutchfield or 'Crutch' to those who know him well, is a Harlem widower whose empty-nest plans are put on hold after his millennial son and free-spirited daughter move back home.",
+            "popularity": 2.5866,
+            "poster_path": "/9tDDG9mLfhJmqOyvolWneeF6Y1g.jpg",
+            "first_air_date": "2025-11-03",
+            "softcore": false,
+            "name": "Crutch",
+            "vote_average": 5.2,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e4C6LYzy24OEl9gGUbKpVMyWkQ7.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 303753,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Game of Wool: Britain's Best Knitter",
+            "overview": "Tom Daley hosts as amateur knitters knock needles to impress judges Di Gilpin and Shelia Greenwell. Who can stitch without a glitch to become the UK’s first TV knitting champion?",
+            "popularity": 0.5012,
+            "poster_path": "/yrJvwDBHBtnkhjKLWQqyjOY2Ae5.jpg",
+            "first_air_date": "2025-11-02",
+            "softcore": false,
+            "name": "Game of Wool: Britain's Best Knitter",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uoIOfRNmu47P2fET2KnrYHt3TH.jpg",
+            "genre_ids": [
+                18,
+                10759
+            ],
+            "id": 272418,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Robin Hood",
+            "overview": "A modern reimagining of the classic tale. After the Norman invasion of England, Rob, a Saxon forester’s son, and Marian, a Norman lord’s daughter, fall in love and unite to fight for justice, challenge corruption, and restore peace to the land.",
+            "popularity": 10.4287,
+            "poster_path": "/3teWChNzKJdbfen46IdeKTygdZa.jpg",
+            "first_air_date": "2025-11-02",
+            "softcore": false,
+            "name": "Robin Hood",
+            "vote_average": 7.438,
+            "vote_count": 136
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zqNCRVrKf6Y0MNHz5vIEJ95URZM.jpg",
+            "genre_ids": [
+                35,
+                10765
+            ],
+            "id": 271880,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Ghosts Australia",
+            "overview": "New lovebirds Kate and Sean are about to jump into the hellscape that is the inner-city rental market, until Kate inherits a huge mansion in the country. Moving in together for the first time the young couple are attempting domestic bliss, but unbeknown to them, the house is haunted by a collection of needy spirits who carked it in Ramshead Manor over the past 200 years.",
+            "popularity": 1.34,
+            "poster_path": "/2LQNn3kRU9xkgLbD6IfeQKkX4K7.jpg",
+            "first_air_date": "2025-11-02",
+            "softcore": false,
+            "name": "Ghosts Australia",
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/52h1FHwHLVG7oafzHTAJkmUKNMu.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 271053,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "I Love LA",
+            "overview": "A codependent friend group navigates life and love in Los Angeles. With aspirations of becoming a talent manager, Maia is stalled out as an assistant while living with her boyfriend...until her longtime best friend and frenzied influencer Tallulah returns.",
+            "popularity": 7.9579,
+            "poster_path": "/6xrLXEQABvoVwGka9KDDAOt4lFs.jpg",
+            "first_air_date": "2025-11-02",
+            "softcore": false,
+            "name": "I Love LA",
+            "vote_average": 6.9,
+            "vote_count": 37
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z0HHrV0t1NsnrHJK6dbkJbIu2Nb.jpg",
+            "genre_ids": [
+                35,
+                16,
+                10765,
+                10759
+            ],
+            "id": 304530,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fortnite x The Simpsons",
+            "overview": "Springfield and Fortnite universes converge. Chaos ensues as Homer sets out to transform the world, wielding a powerful alien energy.",
+            "popularity": 4.5848,
+            "poster_path": "/lr3gn5BN80kc2vkmTOlPuHZlLP.jpg",
+            "first_air_date": "2025-11-01",
+            "softcore": false,
+            "name": "Fortnite x The Simpsons",
+            "vote_average": 6.6,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fMf3NWtrii11KLPwTEtge7cWYde.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 303683,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Girlbands Forever",
+            "overview": "Girl power and killer harmonies. Stars from All Saints, Mis-Teeq and more take a trip through the highs and lows of 90s pop and beyond - from adoration to the flip side of fame.",
+            "popularity": 0.3537,
+            "poster_path": "/o4wo1DQgnByxTOUA1N5bHnsHmfV.jpg",
+            "first_air_date": "2025-11-01",
+            "softcore": false,
+            "name": "Girlbands Forever",
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lyFpYpjd5yj8PZ7HeoYRyQEhzt6.jpg",
+            "genre_ids": [
+                35,
+                16
+            ],
+            "id": 305694,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Strawberry Vampire",
+            "overview": "From the strawberry fields of Strawbania to the fluorescent halls of American middle school - meet Franny Fragaria, a young vampire trying to fit in America, which is awkward - because America is awkward.",
+            "popularity": 0.0281,
+            "poster_path": null,
+            "first_air_date": "2025-10-31",
+            "softcore": false,
+            "name": "Strawberry Vampire",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4fKKJVI8Bse4vXWSQPX1gYNyrm8.jpg",
+            "genre_ids": [
+                10765
+            ],
+            "id": 305003,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Tales from Woodcreek",
+            "overview": "Deborah Ann Woll leads an incredible cast through spooky mysteries and unscripted surprises in a completely unique D&D actual-play adventure.",
+            "popularity": 1.1419,
+            "poster_path": "/5nlWc38dz1UT3vPLXubXJxWAXvC.jpg",
+            "first_air_date": "2025-10-31",
+            "softcore": false,
+            "name": "Tales from Woodcreek",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jcrn60BZS9OuULulth6ipXdsJ1D.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 304172,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murder on Trial",
+            "overview": "Detectives chase leads, prosecutors face defense attorneys, and juries wrestle with decisions.",
+            "popularity": 0.3086,
+            "poster_path": "/SsUdC6oBlhr1DAlgS6dnxuM1of.jpg",
+            "first_air_date": "2025-10-31",
+            "softcore": false,
+            "name": "Murder on Trial",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4YogiuBRm9cU8EbvjjlQX5CgDiY.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 302854,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Bad Influencer",
+            "overview": "A single mother — and luxury bag counterfeiter — finds herself teaming up with a self-obsessed influencer to sell her bags and scrape her way out of debt.",
+            "popularity": 1.6224,
+            "poster_path": "/jexSSiOClrAddGm6PiuLmRvWpXg.jpg",
+            "first_air_date": "2025-10-31",
+            "softcore": false,
+            "name": "Bad Influencer",
+            "vote_average": 6.889,
+            "vote_count": 9
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

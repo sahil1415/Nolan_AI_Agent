@@ -1,0 +1,450 @@
+{
+    "page": 111,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/7ZAkNamQwDCukmsEm7szkAJwUEE.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261124,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Black Eagles",
+            "overview": "",
+            "popularity": 0.0561,
+            "poster_path": "/yW0cHEE1OWCcsLEbhP9KgokIFXO.jpg",
+            "first_air_date": "2024-03-02",
+            "softcore": false,
+            "name": "Black Eagles",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a0XHDSttmQldXVX8YEoMFXLZJdG.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 247092,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Kill or Be Killed",
+            "overview": "\"Kill or Be Killed\" reveals the stories of those who lost their lives at the hands of someone they knew, who then claimed it was self-defense. In these complex cases, the lines between murder and justifiable homicide are blurred, making them some of the hardest cases to solve. When the killer is the best and sometimes only witness, investigators must scrutinize every other detail. Law enforcement, prosecutors and defense attorneys unravel every detail, from the harrowing stories, forensics, interrogations and witness statements that led up to the gruesome event in order to find answers.",
+            "popularity": 0.9438,
+            "poster_path": "/9k8Jr67SMLlGyUcqZCuyy6CPGL7.jpg",
+            "first_air_date": "2024-03-02",
+            "softcore": false,
+            "name": "Kill or Be Killed",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sAXs7cRCLjHrve41XDM57Z9ehwh.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 251688,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rumors",
+            "overview": "Kat recounts the devastating experience of a reputation tainted, a career halted and relationships destroyed by rumors spread by a so-called friend.",
+            "popularity": 1.0835,
+            "poster_path": "/jt6gLb0D3ulOWQm1YHbSnG8suEN.jpg",
+            "first_air_date": "2024-03-01",
+            "softcore": false,
+            "name": "Rumors",
+            "vote_average": 9.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2tQ5jSU5ECydgJUJZjYyDDKUmsd.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 247569,
+            "origin_country": [
+                "NG"
+            ],
+            "original_language": "en",
+            "original_name": "Aníkúlápó: Rise of the Spectre",
+            "overview": "In a race against time to avoid a dismal fate, traveler Saro returns to Ojumo with orders to complete a nearly impossible task.",
+            "popularity": 0.5971,
+            "poster_path": "/3HO233WHsznGviXEVOGMozSa996.jpg",
+            "first_air_date": "2024-03-01",
+            "softcore": false,
+            "name": "Aníkúlápó: Rise of the Spectre",
+            "vote_average": 7.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2vWxGsPxoDYnnNqsq8jlv1wiFJj.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 246483,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "मामला लीगल है",
+            "overview": "Chaos collides with the letter of the law at District Court Patparganj, where quirky employees work to uphold justice — but not without a few objections.",
+            "popularity": 6.5928,
+            "poster_path": "/A9krYovvsiUXcQLOnQ2O53MHVwd.jpg",
+            "first_air_date": "2024-03-01",
+            "softcore": false,
+            "name": "Maamla Legal Hai",
+            "vote_average": 7.8,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uKpkhYcGCgyV8P7ZuZ7WPO35Xiu.jpg",
+            "genre_ids": [
+                9648,
+                18,
+                35
+            ],
+            "id": 245893,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Dead Hot",
+            "overview": "5 years ago, Elliot came home to find his soulmate Peter had vanished—with nothing left behind but his finger in a puddle of blood. Still living with Peter's twin Jess, they don't know if he ran away, was kidnapped or worse. Elliot tries moving on, and after a magical date with wonderful Will, that seems possible. But when shit hits the fan, Elliot and Jess know they need to find out the truth.",
+            "popularity": 1.2014,
+            "poster_path": "/8CExe21AQ7fNrZ0NJt2JmDkUITz.jpg",
+            "first_air_date": "2024-03-01",
+            "softcore": false,
+            "name": "Dead Hot",
+            "vote_average": 7.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/23rUL85G2GwSwesjsfuYR8O7Gq5.jpg",
+            "genre_ids": [
+                35,
+                10759
+            ],
+            "id": 197459,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Completely Made-Up Adventures of Dick Turpin",
+            "overview": "Legendary highwayman Dick Turpin sets out on a series of wildly absurd escapades when he's made the reluctant leader of a band of outlaws—and tasked with outwitting utterly corrupt lawman Jonathan Wilde.",
+            "popularity": 3.0669,
+            "poster_path": "/6UZwXEb6S6KYW7JmdYM17mNUTPv.jpg",
+            "first_air_date": "2024-03-01",
+            "softcore": false,
+            "name": "The Completely Made-Up Adventures of Dick Turpin",
+            "vote_average": 6.5,
+            "vote_count": 77
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ng3O6ngeFl56HaP2Ij8FU8JB2Gs.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10762,
+                10759,
+                10751,
+                10765
+            ],
+            "id": 157432,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Megamind Rules!",
+            "overview": "Megamind finds his footing as the new protector of Metro City and faces a legion of villains while becoming the world's first hero influencer.",
+            "popularity": 2.4382,
+            "poster_path": "/yI9Tus6ZpPlBmb1AsrOSkI9nGXj.jpg",
+            "first_air_date": "2024-03-01",
+            "softcore": false,
+            "name": "Megamind Rules!",
+            "vote_average": 5.333,
+            "vote_count": 54
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kNbQHruWm1oU1rcywlRehFFIehy.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 248603,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Mighty Mississippi with Nick Knowles",
+            "overview": "In Nick Knowles' latest adventure, he follows the mighty Mississippi River from Minneapolis in the north all the way south to New Orleans.",
+            "popularity": 0.1183,
+            "poster_path": "/iy2IikRjEo42mRPltyTCvx02toD.jpg",
+            "first_air_date": "2024-02-29",
+            "softcore": false,
+            "name": "The Mighty Mississippi with Nick Knowles",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yC1T9AFmj8R2ZPcgaboLhjPwhFR.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 247763,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Me Hereafter",
+            "overview": "A gripping true crime series following murder investigations. Combining investigative footage, interrogation videos, dramatic reenactments and interviews, it gives voice to victims as detectives uncover the truth.",
+            "popularity": 0.2507,
+            "poster_path": "/aX1ZqdBWyUpWC8j03jbdb8i28IV.jpg",
+            "first_air_date": "2024-02-29",
+            "softcore": false,
+            "name": "Me Hereafter",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yvOkd9GfmjN70Dlzmlxez2RLV6.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 246394,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Things You Should Have Done",
+            "overview": "Get a job! Pay the bills! Clueless Chi is forced to fend for herself when her parents die. To get her inheritance, the ultimate stay-at-home daughter has to step it up.",
+            "popularity": 1.8047,
+            "poster_path": "/tcp6ykLjtB4jW84XAsvCvZJZno5.jpg",
+            "first_air_date": "2024-02-29",
+            "softcore": false,
+            "name": "Things You Should Have Done",
+            "vote_average": 7.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/byNkLVZTesQ0i41K0lfUkN9iREJ.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 246178,
+            "origin_country": [
+                "IN",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Indrani Mukerjea Story: Buried Truth",
+            "overview": "Featuring new revelations and unprecedented access, this docuseries digs into the disappearance of 25-year-old Sheena Bora and the shocking aftermath.",
+            "popularity": 0.8008,
+            "poster_path": "/bnKsvPH5QnXofRHwO9AJiWhRDPO.jpg",
+            "first_air_date": "2024-02-29",
+            "softcore": false,
+            "name": "The Indrani Mukerjea Story: Buried Truth",
+            "vote_average": 5.8,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vH7khnJrm5NwwVEPWBDvOD2GtVS.jpg",
+            "genre_ids": [
+                35,
+                10767
+            ],
+            "id": 244996,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Rob Beckett's Smart TV",
+            "overview": "Hosted by the brilliant Rob Beckett alongside his team captains – TV fanatic Josh Widdicombe, and a lady who frankly is TV, Alison Hammond – the show is a hilarious celebration of the small screen and the shows we love (and some we don’t).",
+            "popularity": 2.715,
+            "poster_path": "/2DKSudwvLexiVv5u9yevduMxGpQ.jpg",
+            "first_air_date": "2024-02-29",
+            "softcore": false,
+            "name": "Rob Beckett's Smart TV",
+            "vote_average": 5.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ezQSOeu9uj4bWulxHR7D5CSNv3r.jpg",
+            "genre_ids": [
+                80,
+                18,
+                35,
+                9648
+            ],
+            "id": 226285,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Elsbeth",
+            "overview": "After her successful career in Chicago, Elsbeth Tascioni, an astute but unconventional attorney, utilizes her singular point of view to make unique observations and corner brilliant criminals alongside the NYPD.",
+            "popularity": 30.5379,
+            "poster_path": "/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
+            "first_air_date": "2024-02-29",
+            "softcore": false,
+            "name": "Elsbeth",
+            "vote_average": 6.886,
+            "vote_count": 110
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/miqJXBf8WUv9S9klUanjkO6BtsU.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 244616,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Conspiracy: The Octopus Murders",
+            "overview": "An investigative journalist pursuing a political conspiracy known as the Octopus is found dead in his hotel room. Decades later, new details emerge.",
+            "popularity": 1.0938,
+            "poster_path": "/lrcJuD9HPu5ZVcZaLk9cB0xufi5.jpg",
+            "first_air_date": "2024-02-28",
+            "softcore": false,
+            "name": "American Conspiracy: The Octopus Murders",
+            "vote_average": 7.037,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mHKgCddW1KuCKoTsSoQYdwFhPQY.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 240688,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Dead in the Water",
+            "overview": "A young British couple's dream trip through remote Central America, turns into a chilling nightmare when they are brutally murdered and the trail for their killer goes cold. Four decades later, failed by law enforcement, their family take up the manhunt and make a shocking discovery.",
+            "popularity": 0.1052,
+            "poster_path": "/29aakDL147k5PBAhXSPqIBp6IC5.jpg",
+            "first_air_date": "2024-02-28",
+            "softcore": false,
+            "name": "Dead in the Water",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cGbnK0qMvIhf9m5ZT29GTIAQhtE.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10765,
+                10751
+            ],
+            "id": 114481,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Iwájú",
+            "overview": "Two friends in a futuristic Nigeria discover secrets and dangers hidden in their different worlds.",
+            "popularity": 1.4301,
+            "poster_path": "/pu1J9Fn8gQW0JvTVB8CheQ0Tw3p.jpg",
+            "first_air_date": "2024-02-28",
+            "softcore": false,
+            "name": "Iwájú",
+            "vote_average": 6.853,
+            "vote_count": 51
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uBmH8rMExgXmVmlwLxonBf18RvB.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 247674,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lost U-Boats of WWII",
+            "overview": "During the second world war, the Nazis looted everything they could get their hands on, including an estimated 600 tons of gold, thousands of pieces of artwork, and millions of priceless artifacts. While some of these items have been found, much of it remains missing. Treasure hunter Darrell Miklos believes some of these stolen riches were loaded into specially modified U-Boats that are currently lying at the bottom of the Caribbean Sea. His evidence: two top-secret documents acquired over 40 years of research.",
+            "popularity": 0.4843,
+            "poster_path": "/jgFFJbsHAeEpJsiSU5WRZ7bFIkw.jpg",
+            "first_air_date": "2024-02-27",
+            "softcore": false,
+            "name": "Lost U-Boats of WWII",
+            "vote_average": 6.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uIr5fz3P5VkdP16Gk612AVqRxYZ.jpg",
+            "genre_ids": [
+                10765,
+                10764
+            ],
+            "id": 247603,
+            "origin_country": [
+                "NZ"
+            ],
+            "original_language": "en",
+            "original_name": "Tales of the Misfits",
+            "overview": "Welcome to the new Viva La Dirt League D&D campaign \"Tales of the Misfits\". We are excited to introduce, Britt, Ellie, Phoenix, and Rhiannon as they set out to explore some familiar, new, and spooky sides to Azerim.",
+            "popularity": 0.7879,
+            "poster_path": "/K3yD13m2kOt2JaHIFM10Ku28YJ.jpg",
+            "first_air_date": "2024-02-27",
+            "softcore": false,
+            "name": "Tales of the Misfits",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lW4GHVL5w1HWnAGGqZ6Jf1X9GMG.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 241231,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "God Save Texas",
+            "overview": "Returning to their hometowns, Texas filmmakers Richard Linklater, Alex Stapleton, and Iliana Sosa chronicle the complex history of each city, while examining the toll that the prison system, oil business, and border laws have on those communities.",
+            "popularity": 1.4305,
+            "poster_path": "/8dG4zXjHyUoLRwZDbNDgrhltsf4.jpg",
+            "first_air_date": "2024-02-27",
+            "softcore": false,
+            "name": "God Save Texas",
+            "vote_average": 6.8,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

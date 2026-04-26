@@ -1,0 +1,405 @@
+{
+    "page": 424,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/5s5A70jDYpNoMPJcoZNJLt40GxK.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1340590,
+            "title": "Happy Birthday",
+            "original_language": "en",
+            "original_title": "Happy Birthday",
+            "overview": "HAPPY BIRTHDAY follows Craig Smith, a young man grappling with trauma and grief - embodied in the form of a red backpack. Despite his efforts to rid himself of his hurt, the backpack keeps reappearing in his life. But when an advertisement for Hertz Pawn Emporium, a shop that buys trauma, comes on his TV, he finds a possible solution to forget it all. As he navigates his memories and emotions, Craig's journey culminates in a surprising confrontation that leads to a mix of release and acceptance, revealing the complexities of healing and letting go.",
+            "popularity": 0.2486,
+            "poster_path": "/nz43JkUtUHhVbnQXCaquJyajxx1.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jB6NdjY87brBp9ufiMhcN59cMI3.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1338106,
+            "title": "Bolero",
+            "original_language": "en",
+            "original_title": "Bolero",
+            "overview": "An assassin traveling through different dimensions is elated when she finds a lover, but grapples with trying to hide her secret life from him.",
+            "popularity": 0.3969,
+            "poster_path": "/hhJx7jklkcEHF3e9t1WdHLdg3VH.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                12,
+                35,
+                9648
+            ],
+            "id": 1336200,
+            "title": "Sea Dweller",
+            "original_language": "en",
+            "original_title": "Sea Dweller",
+            "overview": "Captain T-Bone, the clown of the town, who has made it his life long mission, decides to attempt to hunt down the Sea Dweller much to the dismay of the town, however he won't be going alone. He has found an elite group with varying qualities to hunt down the Mythical Monster.",
+            "popularity": 0.0261,
+            "poster_path": null,
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2W6ihIymHl9GvjnzkBwT26OfSPd.jpg",
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 1328183,
+            "title": "Jane is OK",
+            "original_language": "en",
+            "original_title": "Jane is OK",
+            "overview": "A young filmmaker navigates her transition while living in an abusive household. Personal videos document several years of isolation as she says goodbye to old friends and welcomes new ones she meets online.",
+            "popularity": 0.0739,
+            "poster_path": "/zquYD7WXNRL7vQ6K9YaXNlCcALZ.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qjZUL1ajr94Vax9KQJ3joD3C3qH.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1327530,
+            "title": "The Lockdown",
+            "original_language": "en",
+            "original_title": "The Lockdown",
+            "overview": "Siblings Charlie and Jack are trapped in Myanmar's toughest prison and accused of a crime they didn't commit. Forced into televised fights against other inmates, they must work together and fight for their freedom.",
+            "popularity": 0.7133,
+            "poster_path": "/78ZjjWtG2AxHMo9buTJbzXsbTJq.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xGbNoh7aWmU81oYuxJoFI07Rz5I.jpg",
+            "genre_ids": [
+                28,
+                53,
+                80
+            ],
+            "id": 1326878,
+            "title": "Strangers",
+            "original_language": "en",
+            "original_title": "Strangers",
+            "overview": "Seeking revenge on her abusive husband, a woman's life takes a dark turn when she meets a mysterious hitman. Drawn into a whirlwind romance, she spirals into a dangerous vigilante spree. As the body count rises, she begins to unravel the true nature of her partner and the secrets they both conceal.",
+            "popularity": 1.2315,
+            "poster_path": "/v6hYeC1asK2ZRU7Ygukn4tV1zlS.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.771,
+            "vote_count": 35
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8GTsXUYiKpjyumszNgHKDCqRSM8.jpg",
+            "genre_ids": [
+                18,
+                27,
+                9648
+            ],
+            "id": 1320728,
+            "title": "Wishes of the Blue Girl",
+            "original_language": "en",
+            "original_title": "Wishes of the Blue Girl",
+            "overview": "In the emptiness of her vacant house, a young woman encounters unsettling occurrences, leaving her bewildered and questioning their origin. What has transpired in her surroundings, and what mysteries lie concealed within her solitude?",
+            "popularity": 0.0362,
+            "poster_path": "/x5htBzPx4TtgDpmdmxuuQZx8MmT.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.4,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1311841,
+            "title": "The Sweater",
+            "original_language": "en",
+            "original_title": "The Sweater",
+            "overview": "Pressured into giving away his clothes, an emasculated young man obsessively attempts to reclaim his cherished sweater before it vanishes into the donation abyss.",
+            "popularity": 0.164,
+            "poster_path": "/5pvafmdQU1libPHrQakTrt5qER0.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1304103,
+            "title": "Yall Drawn",
+            "original_language": "en",
+            "original_title": "Yall Drawn",
+            "overview": "Two community activists Maurice and Darryl are targeted by the notorious drill rap gang called \"Park Apes. It all starts when Park Apes randomly attempts to carjack Maurice while on social media LIVE, the robbery was botched due to a mishap by one of the Ape members. Maurice, not knowing the violent reputation of the PARK APES, ends up with their gun during the botched robbery, Maurice quickly confiscates The Apes phone and begins to taunt and embarrass them directly before their fans causing The infamous Park Apes to declare Maurice and Darryl as primary targets. After a few hilarious failed attempts, The Apes resort to drastic measures and finally capture Maurice and Darryl which ultimately backfires.",
+            "popularity": 0.0143,
+            "poster_path": "/r7Xj44YDSYCQQmIsQOLkprOimtN.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h86FvOzLtDT1amBBQhtjC9bwecP.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1280990,
+            "title": "Consumed",
+            "original_language": "en",
+            "original_title": "Consumed",
+            "overview": "Married couple Jay and Beth take a celebratory camping trip a year after Beth's cancer remission but find themselves trapped between a wild madman and a skin-stealing monster.",
+            "popularity": 0.5973,
+            "poster_path": "/jMKc8AOyb7KWSzlKblstqjCXhvn.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nIqtfruif9XbCBo2KBIHPcCGkOB.jpg",
+            "genre_ids": [
+                80,
+                53,
+                9648
+            ],
+            "id": 1245708,
+            "title": "Crescent City",
+            "original_language": "en",
+            "original_title": "Crescent City",
+            "overview": "When a ruthless serial killer terrorizes a small Southern town, everyone becomes a suspect -- including local authorities. As the body count rises and the dark mystery deepens, the chief detective becomes haunted by the horrors of his past.",
+            "popularity": 2.4041,
+            "poster_path": "/kWwIkWextuqVUvAEM9DwJfEfkKe.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.039,
+            "vote_count": 76
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xCg7J2ZtIZeJuS020raTI28OvHG.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1242576,
+            "title": "Any Other Way: The Jackie Shane Story",
+            "original_language": "en",
+            "original_title": "Any Other Way: The Jackie Shane Story",
+            "overview": "Any Other Way: The Jackie Shane Story reveals the extraordinary rise, sudden disappearance, and resurgence of trailblazing Black trans soul singer Jackie Shane.",
+            "popularity": 0.3002,
+            "poster_path": "/sJ6P1TRj121CXvI4hGacnWomNi5.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rt4szTj0jnBgQoAS8vEFGF1q4Q9.jpg",
+            "genre_ids": [
+                10751,
+                16,
+                35,
+                14,
+                28
+            ],
+            "id": 1209058,
+            "title": "Ryan's World the Movie: Titan Universe Adventure",
+            "original_language": "en",
+            "original_title": "Ryan's World the Movie: Titan Universe Adventure",
+            "overview": "Ryan jumps into a mystical superhero comic book to save his younger sisters, Emma and Kate.",
+            "popularity": 0.3066,
+            "poster_path": "/4Eyzvc3NxaZZm7KWGNxlt69ZPdF.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cVzAhirOhKh91AB1TFcGn0Rh5c3.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1208561,
+            "title": "Art of Eight Limbs",
+            "original_language": "en",
+            "original_title": "Art of Eight Limbs",
+            "overview": "Four canisters of deadly VX nerve gas have fallen into the hands of an international arms dealer in Myanmar. A CIA recruit delivers a high-tech detection device to an agent already on the ground.",
+            "popularity": 2.2761,
+            "poster_path": "/tZRypLd2SU3Eeqg5tD5cwkk5CdL.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 42
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                35,
+                878
+            ],
+            "id": 1176106,
+            "title": "One More Round",
+            "original_language": "en",
+            "original_title": "One More Round",
+            "overview": "Past and present collide as an Irishman reconnects with an old friend to confess something he never could as a younger man.",
+            "popularity": 0.0414,
+            "poster_path": "/asbtOxVyuCviOUqU9T6ZEHNnPJw.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1163356,
+            "title": "Desire Path",
+            "original_language": "en",
+            "original_title": "Desire Path",
+            "overview": "Snatches from personal archives compiled during the month of forced slowness following a surgery. The dog died. Her oranges ripened. The horse unbridled. Cantering around Circle A.",
+            "popularity": 0.0143,
+            "poster_path": "/fz62xor7T8n4ZOsh9ilKDoBcMYI.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rBCPAGKysg22hUFOv8MA2c6oUsV.jpg",
+            "genre_ids": [
+                28,
+                27
+            ],
+            "id": 1147322,
+            "title": "12 to Midnight",
+            "original_language": "en",
+            "original_title": "12 to Midnight",
+            "overview": "A detective, despondent after the murder of his wife and forced to resign, is brought back to the force when a serial killer appears to be taunting him and turns out to be superhuman.",
+            "popularity": 0.4849,
+            "poster_path": "/wMaWQMN046O3Pxu2GlgpDG7staJ.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.1,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1NRdvblC1cGu9gkd4R0almqZ1F.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1139467,
+            "title": "Close to You",
+            "original_language": "en",
+            "original_title": "Close to You",
+            "overview": "A trans man returns to his hometown for the first time in years. On his journey, he confronts his relationship with his family, reunites with a first love, and discovers a newfound confidence in himself.",
+            "popularity": 0.7065,
+            "poster_path": "/9vCHM2IVdLI7dsamnrhPPGdcu9h.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.765,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ujkVmpItWDLSkDCc7flsPywJhle.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1128941,
+            "title": "The Demon Disorder",
+            "original_language": "en",
+            "original_title": "The Demon Disorder",
+            "overview": "The pasts of three brothers and their deceased father collide when a deep, dark family secret is unearthed, leading to a case of revenge from beyond the grave.",
+            "popularity": 0.8044,
+            "poster_path": "/Oqlmo1bhDQWWBPrMxMauuHL7y7.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 52
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rkcqxdZRWjfcEowHD6ZwtnFnNxp.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1115584,
+            "title": "Mountains",
+            "original_language": "en",
+            "original_title": "Mountains",
+            "overview": "While looking for a new home for his family, a Haitian demolition worker is faced with the realities of redevelopment as he is tasked with dismantling his rapidly gentrifying Miami neighborhood.",
+            "popularity": 0.2966,
+            "poster_path": "/pkNQUsk5ELNBaTov0ZgiPDjXwmb.jpg",
+            "release_date": "2024-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

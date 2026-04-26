@@ -1,0 +1,441 @@
+{
+    "page": 65,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/fgPojcpMqDkbha14L15JObkwtaB.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 261416,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ready, Set, Glow!",
+            "overview": "Wes Brown visits the most spectacular holiday light displays in the USA, and gets to know the families and communities behind them.",
+            "popularity": 0.4703,
+            "poster_path": "/cWCt7ze2vdVmkiaqIPUDiNHDw6u.jpg",
+            "first_air_date": "2024-12-12",
+            "softcore": false,
+            "name": "Ready, Set, Glow!",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4VKhaoO1rhPBVG2iTyFpyipmryG.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 241112,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "No Good Deed",
+            "overview": "The sale of Paul and Lydia's picture-perfect LA home forces them to face painful family secrets — and hide them from prying eyes and cutthroat buyers.",
+            "popularity": 16.6703,
+            "poster_path": "/4DHRgkvn8nY5yWBcFIu0urJr6bU.jpg",
+            "first_air_date": "2024-12-12",
+            "softcore": false,
+            "name": "No Good Deed",
+            "vote_average": 6.289,
+            "vote_count": 83
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c80QBrs2Ec0CiRcBTaUocXuSAyh.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 278535,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Guy Martin: Arctic Warrior",
+            "overview": "Guy Martin heads 200 miles above the Arctic Circle to embed with the Royal Marines. Does he have what it takes to operate in the harshest environments as a special operations commando?",
+            "popularity": 0.251,
+            "poster_path": "/ygBSEMx4V9uI7cUfTTXseJ3Bj0.jpg",
+            "first_air_date": "2024-12-11",
+            "softcore": false,
+            "name": "Guy Martin: Arctic Warrior",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s1NqerQGfvcUX6848PVAjwCmpk4.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 277789,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Kings of Tupelo: A Southern Crime Saga",
+            "overview": "An Elvis impersonator's conspiracy theory sets off a feud that spirals into an attempted presidential assassination.",
+            "popularity": 0.9774,
+            "poster_path": "/gsAMK2p6hzEvxQLHgkj0AGyl6RR.jpg",
+            "first_air_date": "2024-12-11",
+            "softcore": false,
+            "name": "The Kings of Tupelo: A Southern Crime Saga",
+            "vote_average": 5.923,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6sHfXN6sCzCcIJa3wwXPIJqFtuI.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751
+            ],
+            "id": 255868,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dream Productions",
+            "overview": "Riley is growing up and when her memories need some extra processing, Joy and the rest of the Core Emotions send them to Dream Productions.",
+            "popularity": 3.6487,
+            "poster_path": "/j9jz5wZlQoq65YuYPNauB72uvFJ.jpg",
+            "first_air_date": "2024-12-11",
+            "softcore": false,
+            "name": "Dream Productions",
+            "vote_average": 7.8,
+            "vote_count": 154
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3Y6pNY4vC742PrHaRUyLOQGjR0d.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 278841,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "999 Murderer Calling",
+            "overview": "Scheming killers dial 999, lying to evade justice, but their words ultimately betray them. Detectives decode their deception, uncover the truth, and bring them to justice.",
+            "popularity": 0.1322,
+            "poster_path": "/1S1nfgYwED09PgLEdtrKsCO7Omr.jpg",
+            "first_air_date": "2024-12-10",
+            "softcore": false,
+            "name": "999 Murderer Calling",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g8CVXIru5preo9rA9j79PqbXfCM.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 278090,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Richard Ramirez: The Night Stalker Tapes",
+            "overview": "Nearly 40 years after his summertime reign of terror on the streets of Los Angeles, the myth of the \"Night Stalker\" still looms large. Now, a series of prison recordings of Richard Ramirez unearths new truths",
+            "popularity": 0.1961,
+            "poster_path": "/fO3qrs7NofoXqZAjStEzwxRcbRe.jpg",
+            "first_air_date": "2024-12-10",
+            "softcore": false,
+            "name": "Richard Ramirez: The Night Stalker Tapes",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/liNMbMyad4c8HrwuNknYyIT7CnV.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 270976,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Polo",
+            "overview": "This rousing docuseries goes behind the scenes of professional polo, offering an unprecedented look into the players' lives on and off the field.",
+            "popularity": 0.8342,
+            "poster_path": "/umBSlL6mMiDcfQMnKuIfugiHzw0.jpg",
+            "first_air_date": "2024-12-10",
+            "softcore": false,
+            "name": "Polo",
+            "vote_average": 5.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5AvZxT1BtPyP9ua1SjcUyWUMIiz.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759
+            ],
+            "id": 261579,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Secret Level",
+            "overview": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
+            "popularity": 11.2145,
+            "poster_path": "/856MRq23grNxpeVl1PdFgmmLiT0.jpg",
+            "first_air_date": "2024-12-10",
+            "softcore": false,
+            "name": "Secret Level",
+            "vote_average": 7.406,
+            "vote_count": 520
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zEG4uHLM2j4DML2Lkc8C4wIcFVs.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 278172,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "PULISIC",
+            "overview": "A behind-the-scenes look at American soccer's biggest star Christian Pulisic, providing unprecedented access to his life and growing celebrity in Italy as he competes in UEFA Champions League and Serie A competitions. Cameras capture Pulisic's journey in meeting the demands of global stardom while he prepares for the biggest moment of his career – the 2026 FIFA Men's World Cup on home soil.",
+            "popularity": 0.338,
+            "poster_path": "/i2xMS76mgYGS8A5T1FoXAhPFzmy.jpg",
+            "first_air_date": "2024-12-09",
+            "softcore": false,
+            "name": "PULISIC",
+            "vote_average": 8.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6hAJeHJar8IiFTzn4nK8fJ9mp8y.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 271135,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Faces of Evil",
+            "overview": "Faces of Evil is a gripping new six-part true crime series in which we revisit the nefarious deeds of some of the world’s most infamous killers from the UK and America. From relentless serial killers to remorseless child murderers, this series uncovers the evil behind their often unassuming faces.",
+            "popularity": 0.328,
+            "poster_path": "/yzmDOpIqmI5CY62EW47o1p8qfyS.jpg",
+            "first_air_date": "2024-12-09",
+            "softcore": false,
+            "name": "Faces of Evil",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rV2gNifLRh6fsTsZXsxZmaVqL5H.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 281652,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Fan Celebration of Moana",
+            "overview": "Fans around the world celebrate Moana. This series features select fan videos.",
+            "popularity": 0.126,
+            "poster_path": "/9dyrriH74dFavsMbQIzZQ13uAwV.jpg",
+            "first_air_date": "2024-12-08",
+            "softcore": false,
+            "name": "A Fan Celebration of Moana",
+            "vote_average": 8.0,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kgGJF7Q002rOabDREmn78ReotiL.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 278878,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "You Bet!",
+            "overview": "Members of the public will use their unique abilities to pull off the most outrageous challenges imaginable, all for the chance of winning a big cash prize. But will a panel of celebrities be able to correctly place their bets on the outcome alongside the studio audience to avoid the final forfeit?",
+            "popularity": 1.1685,
+            "poster_path": "/z46W6ZNRbfPtAYIRvMlxkxN1xHP.jpg",
+            "first_air_date": "2024-12-07",
+            "softcore": false,
+            "name": "You Bet!",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aLms06oGNeyCwMUpBpVcltbNyWx.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 277825,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Inside the Enchanted Forests",
+            "overview": "Traverse the planet’s richest, most diverse woodlands, from the tropics to the poles and everywhere in between. Get to know the wild residents of these magical ecosystems and learn how forests connect and nurture the lives of countless species.",
+            "popularity": 0.1854,
+            "poster_path": "/iyyGOChJsbeXD1FP7UPws1gV2Cp.jpg",
+            "first_air_date": "2024-12-07",
+            "softcore": false,
+            "name": "Inside the Enchanted Forests",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/osvfsUZYkkkxQrdTbHwPZGvCvo5.jpg",
+            "genre_ids": [],
+            "id": 303904,
+            "origin_country": [
+                "CN"
+            ],
+            "original_language": "en",
+            "original_name": "Dua Lipa: Live from the Royal Albert Hall‌",
+            "overview": "",
+            "popularity": 0.0529,
+            "poster_path": "/iLt7HC0OnB2EkHzVDkBmoG0E0nK.jpg",
+            "first_air_date": "2024-12-06",
+            "softcore": false,
+            "name": "Dua Lipa: Live from the Royal Albert Hall‌",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sdSBcvd775oyZGjOStYFgwT8n8w.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 278587,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "मोहरे",
+            "overview": "In the heart of Mumbai’s underworld, gangster Bosco and ace cop Jabbar reignite their decades-old rivalry. As loyalty and betrayal collide, their deadly game sets the stage for a battle that will shake the city to its core.",
+            "popularity": 0.667,
+            "poster_path": "/dN10HVesglHe0dXpP9NE4sX14uo.jpg",
+            "first_air_date": "2024-12-06",
+            "softcore": false,
+            "name": "Mohrey",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1kqqJzJrAg74K7AoRI49lJVEOWm.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 278343,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Buddy's Holiday Recipe Rumble",
+            "overview": "Buddy Valastro hosts two families who battle by showcasing their most delicious, crowd-pleasing holiday dishes.",
+            "popularity": 0.1492,
+            "poster_path": "/zf1CEYqbrzlSEN2rIp4c1i7t3oQ.jpg",
+            "first_air_date": "2024-12-06",
+            "softcore": false,
+            "name": "Buddy's Holiday Recipe Rumble",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/56xUNGzDPIA2XUHqLOefMb9yQtv.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10762
+            ],
+            "id": 277587,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "DC Metal Force",
+            "overview": "A mysterious entity has brought the powers of good and evil together to participate in the ultimate super-powered showdown!",
+            "popularity": 3.4274,
+            "poster_path": "/9S2CtfSartZUFc0MX4h7aOPm1.jpg",
+            "first_air_date": "2024-12-06",
+            "softcore": false,
+            "name": "DC Metal Force",
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AiSepms3TJ4VRuBJHui3bbZdptb.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 277573,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mysteries Unearthed with Danny Trejo",
+            "overview": "From dangerous explosives and deadly curses that put everyday people at risk, to treasures found in the unlikeliest of ways, each episode digs into the people, the places and historical significance of these discoveries. And sometimes just being in the right place at the right time can make history…because nothing stays hidden forever.",
+            "popularity": 2.0172,
+            "poster_path": "/1750IyM9T78eMnnqdyISIcIoYP.jpg",
+            "first_air_date": "2024-12-06",
+            "softcore": false,
+            "name": "Mysteries Unearthed with Danny Trejo",
+            "vote_average": 8.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kwea8dg9l1JTTDjf48Iwf2bBEIA.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 197543,
+            "origin_country": [
+                "CA",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Sticky",
+            "overview": "Ruth Clarke, a tough, supremely competent middle-aged Canadian maple syrup farmer has had it with being hemmed in by the polite, bureaucratic conventions native to her country’s identity. With the help of Remy Bouchard, a pint-sized local blockhead and an aging Mike Byrne, a low-level mobster, Ruth changes her fate — and transforms the future of her community with the theft of millions of dollars’ worth of maple syrup.",
+            "popularity": 2.4625,
+            "poster_path": "/iNy4BMVVaAUt8S32fbotSOh4ka5.jpg",
+            "first_air_date": "2024-12-06",
+            "softcore": false,
+            "name": "The Sticky",
+            "vote_average": 7.191,
+            "vote_count": 68
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

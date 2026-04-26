@@ -1,0 +1,432 @@
+{
+    "page": 83,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/vLhxSMw5LhcIg9owT0U16VKm1Ek.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 263211,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Taste: The Flavor of Life",
+            "overview": "",
+            "popularity": 0.186,
+            "poster_path": "/gOgaBfWrRcTuACXNbOALMenL6vX.jpg",
+            "first_air_date": "2024-08-31",
+            "softcore": false,
+            "name": "Taste: The Flavor of Life",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oV6rNaJ5s9vS1yXPiAENJN5rRFR.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 262731,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Password",
+            "overview": "Alan Carr and Daisy May Cooper lead teams in a word association challenge. Packed with laughs and wild guesses, teams compete through multiple rounds, culminating in a thrilling Jackpot final with a cash prize on the line.",
+            "popularity": 0.601,
+            "poster_path": "/zKlxX3b4Bj9DSSBs34PGUJ9nLqO.jpg",
+            "first_air_date": "2024-08-31",
+            "softcore": false,
+            "name": "Password",
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ewqeflWo2R22PSEWGJYSoZeg8n2.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 262589,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Cadets",
+            "overview": "Set in 1998 before the historic Kargil war, four boys set foot in the prestigious Armed Forces Academy. Cadets is a coming-of-age story about a world where boys become men of honour.",
+            "popularity": 0.7273,
+            "poster_path": "/i2JEeHJecFPTOah6hyW1Az71CMf.jpg",
+            "first_air_date": "2024-08-30",
+            "softcore": false,
+            "name": "Cadets",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sWtllcfhlBsmKMgaVXgwcH5v0wC.jpg",
+            "genre_ids": [
+                80
+            ],
+            "id": 262154,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Murshid",
+            "overview": "Ex-don Murshid is forced out of exile when his former accomplice turned rival, Farid, traps his son in a gang war. Can Murshid reclaim his rule over the city as he saves his son?",
+            "popularity": 2.8298,
+            "poster_path": "/mlE61XHa1LlVTOdXn1hZvtlLoa7.jpg",
+            "first_air_date": "2024-08-30",
+            "softcore": false,
+            "name": "Murshid",
+            "vote_average": 6.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g3chKP6X6qQoQ9VWWWY0aSWjntp.jpg",
+            "genre_ids": [],
+            "id": 298878,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Osbournes: Basement Tapes",
+            "overview": "The Osbournes: Basement Tapes (sometimes referred to as The Basement Tapes) is a sequel series of the original MTV reality show, The Osbournes (2002–2005). Independent from MTV, it was initially made for The Osbournes Media House in 2024 and was later distributed to other streaming services in early 2025. The series is done in an interview format and moderated by Amy Miller. It captures the reactions and insights of Ozzy Osbourne and his family as they see their lives and antics on film in the original series from 19 to 22 years ago.",
+            "popularity": 0.0368,
+            "poster_path": "/1E8kCh15AwEzeh43METmK4TI8V2.jpg",
+            "first_air_date": "2024-08-29",
+            "softcore": false,
+            "name": "The Osbournes: Basement Tapes",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/txar6rM0gNpfDwBh6ML3AWuO8lF.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 261625,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Here Come the Irish",
+            "overview": "Documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
+            "popularity": 0.1627,
+            "poster_path": "/oyDMjRX1N27TQERoiAOVwLnNfXy.jpg",
+            "first_air_date": "2024-08-29",
+            "softcore": false,
+            "name": "Here Come the Irish",
+            "vote_average": 1.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sNkGCsDfLpYX1ZxsQMIIgJeS0y3.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 259811,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "K-Pop Idols",
+            "overview": "Glitz meets grit in this backstage pass to artists from around the world. Through trials and triumphs, Jessi, CRAVITY, and BLACKSWAN give everything they've got to an art form that demands nothing less than perfection.",
+            "popularity": 1.4377,
+            "poster_path": "/3z1gTejcRNohVCXMHEef55PDpiM.jpg",
+            "first_air_date": "2024-08-29",
+            "softcore": false,
+            "name": "K-Pop Idols",
+            "vote_average": 7.0,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fzq5QiEtx8MCtQ4yTZzWbJHnstr.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 247829,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "IC 814: द कंधार हाइजैक",
+            "overview": "When IC 814 gets hijacked on its way to Delhi, hundreds of lives are at stake as the country faces its longest and most alarming aviation crisis.",
+            "popularity": 1.9776,
+            "poster_path": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+            "first_air_date": "2024-08-29",
+            "softcore": false,
+            "name": "IC 814: The Kandahar Hijack",
+            "vote_average": 6.333,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oyKYPA1UXwwgrjmnM30sh33IRG5.jpg",
+            "genre_ids": [
+                35,
+                10765,
+                18
+            ],
+            "id": 102621,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "KAOS",
+            "overview": "As discord reigns on Mount Olympus and almighty Zeus spirals into paranoia, three mortals are destined to reshape the future of humankind.",
+            "popularity": 5.7391,
+            "poster_path": "/dDBTUSl3tRsOeKC1jZugBSFHy9I.jpg",
+            "first_air_date": "2024-08-29",
+            "softcore": false,
+            "name": "KAOS",
+            "vote_average": 7.236,
+            "vote_count": 352
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/izu0mLmQqyHboOMUsHW0JaaUbGD.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 259835,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Killer Lies: Chasing A True Crime Con Man",
+            "overview": "Tracks the rise and fall of serial killer expert Stéphane Bourgoin whose dark lies are exposed by sleuthing fans.",
+            "popularity": 0.2845,
+            "poster_path": "/lnhU38NW55Ebp9HvGH1sC67R1Ya.jpg",
+            "first_air_date": "2024-08-28",
+            "softcore": false,
+            "name": "Killer Lies: Chasing A True Crime Con Man",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lkCPSpeZUchf28h7q9ofZKNzX77.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 259259,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Worst Ex Ever",
+            "overview": "From chilling betrayals to murder plots, this true-crime docuseries dissects the dark side of love through eyewitness testimonies.",
+            "popularity": 1.3665,
+            "poster_path": "/s7D1qWOGSFyicpToIfXL0HRMCT7.jpg",
+            "first_air_date": "2024-08-28",
+            "softcore": false,
+            "name": "Worst Ex Ever",
+            "vote_average": 7.6,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qNZIMKjxisGvH5cUE2ys8d9gbTF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 258900,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "After Baywatch: Moment in the Sun",
+            "overview": "Featuring never before seen home videos and intimate interviews with \"Baywatch\" stars, this docu-series profiles the most-watched series on the planet and reveals the roller coaster ride of fame for its most iconic stars.",
+            "popularity": 0.5299,
+            "poster_path": "/71O2upin3iPXcPl9slM4OoCwKvL.jpg",
+            "first_air_date": "2024-08-28",
+            "softcore": false,
+            "name": "After Baywatch: Moment in the Sun",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jQIbMlQIXqDDC9A8qLoA8xErYps.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261224,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Horror's Greatest",
+            "overview": "A deep dive into everything we love about horror — from fresh looks at classics to unearthing scores of hidden gems, this series has something for every fright film enthusiast.",
+            "popularity": 2.5432,
+            "poster_path": "/hkGW3dZkTuRVG59xmw399SdBqPk.jpg",
+            "first_air_date": "2024-08-27",
+            "softcore": false,
+            "name": "Horror's Greatest",
+            "vote_average": 6.3,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/VKv9Ohqs2vHGkY0BcblC6wcL25.jpg",
+            "genre_ids": [],
+            "id": 296951,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Brazzers Exxtra",
+            "overview": "",
+            "popularity": 1.7158,
+            "poster_path": "/9P8wP5amje4nEYWph1DYzbLWunO.jpg",
+            "first_air_date": "2024-08-26",
+            "softcore": false,
+            "name": "Brazzers Exxtra",
+            "vote_average": 9.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6lNA1yRBxRAQMes6IqByC2VKFvq.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262911,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Love Cheats",
+            "overview": "Extraordinary stories of romance fraud, exposing the lies and jaw-dropping scams of heartless manipulators; and the fight to bring them to justice.",
+            "popularity": 0.4254,
+            "poster_path": "/h8DyzG4tPV8Z5wDoUHBfll3naeO.jpg",
+            "first_air_date": "2024-08-26",
+            "softcore": false,
+            "name": "Love Cheats",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iotXAisuNYPQX13nySJ5HzXNEB7.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 284685,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Twenty One Pilots: The Clancy World Tour Series",
+            "overview": "The Clancy World Tour Series is a documentary series by Twenty One Pilots that follows their world tour of their album Clancy. The series provides behind the scenes footage, live performances, and insights into the band's creative process.",
+            "popularity": 0.5948,
+            "poster_path": "/jQ8zhkDkDGI8KOLbe08cTmuCk2c.jpg",
+            "first_air_date": "2024-08-25",
+            "softcore": false,
+            "name": "Twenty One Pilots: The Clancy World Tour Series",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uPtx338eutj62MKdemAQsxc8zQY.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 262080,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Girl on the Milk Carton",
+            "overview": "Five days before Christmas in 1984, Jonelle Matthews went missing from her own living room in the small town of Greeley, Colorado. In an attempt to find Jonelle, her face appeared on milk cartons. Nearly 34 years after her disappearance, her remains were finally found about 20 miles away from her home.",
+            "popularity": 0.2104,
+            "poster_path": "/eOWSA1bFkbmfrs1wy8EspzWiul4.jpg",
+            "first_air_date": "2024-08-25",
+            "softcore": false,
+            "name": "The Girl on the Milk Carton",
+            "vote_average": 6.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ykQhWImwa6lImrpRjrRHR0t84P6.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 259261,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Big Cats 24/7",
+            "overview": "Follow the lives of lions, cheetahs and leopards in the Okavango Delta, Botswana, a place described as one of Africa's last wildernesses.",
+            "popularity": 0.6969,
+            "poster_path": "/hkds6NP0te5WYodROfUNelpAHi3.jpg",
+            "first_air_date": "2024-08-25",
+            "softcore": false,
+            "name": "Big Cats 24/7",
+            "vote_average": 8.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/665ME8nwH2RVtqHLzaFU1EAdjTx.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 263270,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Real History of Communism",
+            "overview": "",
+            "popularity": 0.4644,
+            "poster_path": "/7p7T3aHGHwm1fdNTcT18yGGYFi0.jpg",
+            "first_air_date": "2024-08-24",
+            "softcore": false,
+            "name": "The Real History of Communism",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/loNGQL8jIsv4m2Vq5XrFwkp3oC3.jpg",
+            "genre_ids": [
+                35,
+                10764,
+                10767
+            ],
+            "id": 280630,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bit City",
+            "overview": "The Smosh cast recreates late-night television in wacky, weird ways. From Shrimp: The Musical to the Tetris reunion, Angela Giarratana hosts a fever-dream of a show.",
+            "popularity": 2.147,
+            "poster_path": "/vtxLmu0WMQNsK2In9KeYOYjsWXF.jpg",
+            "first_air_date": "2024-08-23",
+            "softcore": false,
+            "name": "Bit City",
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

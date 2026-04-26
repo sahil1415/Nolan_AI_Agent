@@ -1,0 +1,439 @@
+{
+    "page": 365,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/8WwsIKZEGXhxhKpa4LwstfqgYxJ.jpg",
+            "genre_ids": [
+                18,
+                37,
+                10768
+            ],
+            "id": 87523,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Good Lord Bird",
+            "overview": "Told from the perspective of Henry 'Little Onion' Shackleford, a newly freed teenager who joins abolitionist John Brown on a holy crusade to end slavery. Onion encounters Frederick Douglass and Harriet Tubman, and he finds himself as a part of the famous 1859 raid at Harpers Ferry.",
+            "popularity": 3.9219,
+            "poster_path": "/bNFcWrxlnFXvrjJezId6bAoePzT.jpg",
+            "first_air_date": "2020-10-04",
+            "softcore": false,
+            "name": "The Good Lord Bird",
+            "vote_average": 6.7,
+            "vote_count": 102
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mXS3NWzCuCwade2x2jc3QfK1hVu.jpg",
+            "genre_ids": [
+                10762,
+                16,
+                18,
+                10751
+            ],
+            "id": 124331,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rainbow High",
+            "overview": "Legend says at the end of the rainbow, there's a pot of gold. But the truth is, it's something even more amazing. Only a chosen few with an eye for bold fashions can follow the rainbow to Rainbow High, the colorful fashion school where everyone learns to flaunt their true color.",
+            "popularity": 3.7155,
+            "poster_path": "/cQ3Mpj0MI4avOdpmGvonzjiVcmr.jpg",
+            "first_air_date": "2020-10-03",
+            "softcore": false,
+            "name": "Rainbow High",
+            "vote_average": 8.6,
+            "vote_count": 34
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nvkLxzHpU4QlXzrHHlpADbrvCnh.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 110982,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Spitting Image",
+            "overview": "The weekly puppet-based sketch show that skewers the politicians and celebrities who need it the most. With a cast of characters from Britain, America, and around the world, no one is safe from a satirical roasting.",
+            "popularity": 1.1055,
+            "poster_path": "/3k9nkXD8K4HvyBK3bkg6gQVWQd2.jpg",
+            "first_air_date": "2020-10-03",
+            "softcore": false,
+            "name": "Spitting Image",
+            "vote_average": 6.5,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 208033,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "World War 2 - The Call of Duty: A Complete Timeline",
+            "overview": "Track the main events of World War II with the help of remarkable archive footage and see exactly what happened, and when. Learn about Pearl Harbor, The Battle of Britain, D-Day, the dropping of the atomic bomb and more. From the early battles right through to the complexities of the endgame, this extensive 24 episode series shines a spotlight on a period of history that should never be forgotten.",
+            "popularity": 0.2886,
+            "poster_path": "/MUxg4UI6UXkQhILAfH8PBcRP3U.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "World War 2 - The Call of Duty: A Complete Timeline",
+            "vote_average": 6.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4DZjEnlvPQYh9JLEb59BZepX6Lr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 197530,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ted Bundy: The Survivors",
+            "overview": "Ted Bundy's a murderer masquerading as a charming law student. His murders are shocking, but the stories of women who survived are inspiring.",
+            "popularity": 0.4196,
+            "poster_path": "/yvZmhfWefgqAptzyTAA0sGDqI7r.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Ted Bundy: The Survivors",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kuLrgpe1J2r8d7QlE1wg4z36OK.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 154797,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Model",
+            "overview": "Model, is a 10 part series that delves into the world of the fashion industry. Talented models and wild cards from around SA audition in this year's competition to try and cement their place in the model mansion. 12 models are carefully selected from our expert judging panel consisting of Kholofelo Mabusela (industry professional) Coenraad De Mol (international fashion designer) and Pieter Black (International Model).",
+            "popularity": 0.4658,
+            "poster_path": "/cquK7O21AShQNDnd3cwGPAx2Pc3.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Model",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 127909,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Theatre Channel",
+            "overview": "With Musical Theatre hits streamed straight to your living room, grab your popcorn and watch a star-studded line up perform your West End favourites as you’ve never seen them before. If you’ve missed the magic of theatre this year, look no further!",
+            "popularity": 0.5778,
+            "poster_path": "/nHRpK3Bsb27RYVHRxoRBmh15g2l.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "The Theatre Channel",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tAawiISDYj0pZMPwaqwWnlsozDc.jpg",
+            "genre_ids": [
+                10759,
+                80
+            ],
+            "id": 110907,
+            "origin_country": [
+                "IO"
+            ],
+            "original_language": "hi",
+            "original_name": "Expiry Date",
+            "overview": "A married man discovers his wife cheating on him and accidentally kills her - what ensues is a series of unexpected plot twists.",
+            "popularity": 0.265,
+            "poster_path": "/jpHl4JODKL2MzL2Cdvr54ntKO69.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Expiry Date",
+            "vote_average": 1.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A9WcT5JlL7ARmhNBUmmyKUq8I54.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 110186,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Song Exploder",
+            "overview": "Get inspired as musicians dig deep into the creative process of songwriting and reveal their intimate thoughts in a series based on the hit podcast.",
+            "popularity": 1.7196,
+            "poster_path": "/1IfLej1qghyLZdhpgQtp1WbMm8v.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Song Exploder",
+            "vote_average": 7.4,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9ymb4gRtC8PFHHWtF8BsENKoym9.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 108303,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Tiny World",
+            "overview": "This docuseries showcases nature's lesser-known tiny heroes. Spotlighting small creatures and the extraordinary things they do to survive, each episode is filled with surprising stories and spectacular cinematography.",
+            "popularity": 3.4141,
+            "poster_path": "/cuU2GbEwRiOYDKMeHj4kmVgUogt.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Tiny World",
+            "vote_average": 7.986,
+            "vote_count": 176
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8l2Yww7XGCBXIXllloQin0zLhwR.jpg",
+            "genre_ids": [
+                10765,
+                18,
+                9648
+            ],
+            "id": 107119,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Monsterland",
+            "overview": "In this fantasy anthology series, encounters with mermaids, fallen angels and other strange beasts drive broken people to desperate acts in an attempt to repair their lives, ultimately showing there is a thin line between man and beast.",
+            "popularity": 4.109,
+            "poster_path": "/trfjxF8LN8NuXxSsmGToRCFMdoH.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Monsterland",
+            "vote_average": 6.489,
+            "vote_count": 94
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 82596,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Emily in Paris",
+            "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+            "popularity": 20.4442,
+            "poster_path": "/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+            "first_air_date": "2020-10-02",
+            "softcore": false,
+            "name": "Emily in Paris",
+            "vote_average": 7.584,
+            "vote_count": 1540
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                9648
+            ],
+            "id": 227669,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bloody Bites",
+            "overview": "Bloody Bites is a compilation of snack-sized horror films that will terrorize, astonish, and disturb.",
+            "popularity": 0.3047,
+            "poster_path": "/yBQQA1szv4ZWxwLlzkTzLxXyK11.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "Bloody Bites",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                35,
+                10751
+            ],
+            "id": 205656,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Chicken Girls: The Docuseries",
+            "overview": "Get a sneak peak behind the scenes of Chicken Girls with the Chicken Girls Docuseries.",
+            "popularity": 0.0214,
+            "poster_path": "/l9kozpkyWebXjvMXn9aWsdS5qwi.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "Chicken Girls: The Docuseries",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                10759,
+                35,
+                9648
+            ],
+            "id": 201129,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Axmo Deus",
+            "overview": "You have officially been marked. Axmo Deus is an anthology series composed of 1-Minute films that run the spectrum from paranormal horror, gore and every bloodcurdling thing in between. There is safety in fear.",
+            "popularity": 0.697,
+            "poster_path": "/hmNtPWbdzbtiKv4IOjKojOWOsXy.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "Axmo Deus",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qGDSbJwnzL3WlmOL3schxfvQfgq.jpg",
+            "genre_ids": [
+                10759
+            ],
+            "id": 114651,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Dark: Great Deceiver",
+            "overview": "It's the Seventh Year of the Tribulation. Christianity has practically been wiped off the face of the Earth, save for small bands of Believers just trying to survive until the Second Coming.",
+            "popularity": 0.9578,
+            "poster_path": "/rqE76eD6kit4yCg7oV2A6TKB2P2.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "The Dark: Great Deceiver",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xrkr2V6QhJEMbmFAKYoNS7MoLdW.jpg",
+            "genre_ids": [
+                18,
+                10765
+            ],
+            "id": 112226,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bite Size Halloween",
+            "overview": "A series of stand-alone horror shorts ranging from the terrifying to the ridiculous.",
+            "popularity": 2.2222,
+            "poster_path": "/3GqwZTmoZxliygFZE0VeWosKdh4.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "Bite Size Halloween",
+            "vote_average": 5.7,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vzMeDX4SDAwqttvXF86YYcS1DbD.jpg",
+            "genre_ids": [],
+            "id": 112174,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Fantasy Ireland",
+            "overview": "Fantasy Ireland is an outrageous post-watershed animated comedy series set in a fantastical version of contemporary Ireland (mixed with a dollop of Irish mythology). We follow three flatmates living in Rathmines who are flung together to form The Shamz – the new unwitting saviours of Ireland sent to save us from ourselves and more importantly a greedy priest hell-bent on setting us back fifty years!",
+            "popularity": 0.1962,
+            "poster_path": "/mMj1gM1XEZr5EUlESZXU5nJgtip.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "Fantasy Ireland",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/JiRMfGJQNpQUzVkA6bk36B5cq0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 106081,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A World of Calm",
+            "overview": "A timely antidote for our modern lives, this revolutionary series takes audiences on an immersive audiovisual journey designed to help you relax and transform how you feel. Each episode is brought to life by narration from some of the smoothest voices in Hollywood.",
+            "popularity": 3.155,
+            "poster_path": "/mAHwKoRDxL0ZeNdTIBBrzbVYcaA.jpg",
+            "first_air_date": "2020-10-01",
+            "softcore": false,
+            "name": "A World of Calm",
+            "vote_average": 6.7,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3W73glLBKpicnkOnOrR4S3L8Qjd.jpg",
+            "genre_ids": [
+                10765
+            ],
+            "id": 227078,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Godzilla Tales",
+            "overview": "Godzilla Tales is a series of short, often comedic interstitials created during 2020. The series takes a light-hearted look at the various eras of the Godzilla filmography, using clips to create short episodes for fans of all ages, both new and old.",
+            "popularity": 0.3656,
+            "poster_path": "/4yyVGSNI5wB301Czj0RAUd4WBK3.jpg",
+            "first_air_date": "2020-09-30",
+            "softcore": false,
+            "name": "Godzilla Tales",
+            "vote_average": 10.0,
+            "vote_count": 4
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

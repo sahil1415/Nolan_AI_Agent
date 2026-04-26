@@ -1,0 +1,404 @@
+{
+    "page": 100,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/k8p6fA6YPvEcqmvbCuBQKmbIT3l.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1554037,
+            "title": "Bhagwat - Chapter One: Raakshas",
+            "original_language": "hi",
+            "original_title": "Bhagwat - Chapter One: Raakshas",
+            "overview": "A seemingly simple case of a missing girl, Poonam, puts Inspector Vishwas Bhagwat on a chase to find the culprit behind a sinister trail of disappearing girls. What happens next?",
+            "popularity": 0.7002,
+            "poster_path": "/hXVDG74ykzadnIHtPpV8eZWwtZB.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.85,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z2gQCawVjLwilspPWF3WTNqdyJx.jpg",
+            "genre_ids": [
+                35,
+                10402
+            ],
+            "id": 1552027,
+            "title": "An Intimate Evening with Adam Pally",
+            "original_language": "en",
+            "original_title": "An Intimate Evening with Adam Pally",
+            "overview": "Equal parts stand-up, documentary, and rock concert, Adam Pally plays with the truth and his guitar in a one-time-only performance.",
+            "popularity": 0.6471,
+            "poster_path": "/bv7Q2DRC2eiOcaWB0ffvFH3mXRV.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lplhIdFpgi0KQJszI9pRgnj1feO.jpg",
+            "genre_ids": [
+                27,
+                14
+            ],
+            "id": 1551003,
+            "title": "R.L. Stine's Pumpkinhead",
+            "original_language": "en",
+            "original_title": "R.L. Stine's Pumpkinhead",
+            "overview": "When his brother disappears and everyone forgets he existed, Sam must unravel the mystery before Finn is gone forever.",
+            "popularity": 0.9595,
+            "poster_path": "/gRJFFA9lK9pLikEIMcetgkmOGTj.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gu1IG0R7dvMaYbtb4pRIwELdrTx.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1547540,
+            "title": "Nostalgie",
+            "original_language": "en",
+            "original_title": "Nostalgie",
+            "overview": "A 1980s popstar receives a surprising invitation to perform, pulling him out of musical retirement and into a moral dilemma.",
+            "popularity": 0.2311,
+            "poster_path": "/8GhHOJLS1NoUyqpVZZ14xosbASi.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4jaDzYs2f8bKNzlggv2Q5CqGYsK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1525147,
+            "title": "The Man Who Saves the World?",
+            "original_language": "en",
+            "original_title": "The Man Who Saves the World?",
+            "overview": "Resurrection, indigenous prophecies, and adventures around the globe — this is the story of Patrick McCollum. A spiritual leader and peace advocate, he finds himself at the very center of an ancient prophecy that could decide the fate of our planet. Pulled into McCollum’s world, acclaimed director Gabe Polsky will bring us across continents on a spiritual journey in which the absurd and profound merge.",
+            "popularity": 0.2852,
+            "poster_path": "/iBOdUw02yc5oQNODycDPrPWTBaw.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fcOLPEVpNJmSLElb0rAN0fek6Q6.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1518306,
+            "title": "Fuck My Son!",
+            "original_language": "en",
+            "original_title": "Fuck My Son!",
+            "overview": "An X-Rated descent into demented comedy and maniacal horror, as a desperate mother drags an innocent stranger into an absurd, filthy nightmare beyond comprehension. An unflinchingly loyal adaptation of transgressive artist Johnny Ryan’s joyfully disgusting comic book. Adults only.",
+            "popularity": 0.6308,
+            "poster_path": "/iLd0PFYNOCENDQBPXMwfVhjdtoW.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dvdZItPwnRukloJYOK9HQBPNYq9.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1517758,
+            "title": "Stiller & Meara: Nothing Is Lost",
+            "original_language": "en",
+            "original_title": "Stiller & Meara: Nothing Is Lost",
+            "overview": "Ben Stiller tells the story of his parents—comedy icons Jerry Stiller and Anne Meara—exploring their impact on popular culture and at home, where the lines between creativity, family, life, and art often blurred.",
+            "popularity": 1.3099,
+            "poster_path": "/zJuzuanxfc7D7Kqz4qYQqsDhRY3.jpg",
+            "release_date": "2025-10-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                27
+            ],
+            "id": 1498769,
+            "title": "Agoraphobia",
+            "original_language": "en",
+            "original_title": "Agoraphobia",
+            "overview": "What's out there trying to get inside isn't always as scary as you think. An adorably spooky and wild animation for the song Agoraphobia by Lillian.",
+            "popularity": 0.0071,
+            "poster_path": "/yMbJ41ZYvNQKjMzWm6ofmq8XeEp.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oEaNK8ikrgWRcJMdHX5kFMSDOLB.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1469384,
+            "title": "Scope",
+            "original_language": "en",
+            "original_title": "Scope",
+            "overview": "With the help of her therapist, Antonia must find out why she has developed an extreme obsession with circles before it's too late.",
+            "popularity": 0.3524,
+            "poster_path": "/eMCFy1D3EoZwPSYuyB9b2IUcWG8.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s4mPKNKhulqMLkLA4PHRAwZduMx.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1450730,
+            "title": "Blood Barn",
+            "original_language": "en",
+            "original_title": "Blood Barn",
+            "overview": "To celebrate the last summer before college, Josie invites 6 fellow camp counselors to her family's abandoned barn. As their presence stirs a supernatural malevolent force, Josie faces a shrouded history in order to save her friends.",
+            "popularity": 0.4274,
+            "poster_path": "/vPoP1GduWdsR4Ktdzno2Pq6Opo2.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A1Jg9bpPrntyGzIwz948CdUT0aj.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1430055,
+            "title": "River of Grass",
+            "original_language": "en",
+            "original_title": "River of Grass",
+            "overview": "An ode to the Florida Everglades, past and present, told through the prescient writings of Marjory Stoneman Douglas and those who today call the region home.",
+            "popularity": 0.153,
+            "poster_path": "/jPAQWmJnaOTJrqGDkuQOE7RP5Sh.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oAGVaGiS6yJtNYBFN9kPe40ISCv.jpg",
+            "genre_ids": [
+                53,
+                27
+            ],
+            "id": 1428990,
+            "title": "This Is Not a Test",
+            "original_language": "en",
+            "original_title": "This Is Not a Test",
+            "overview": "Sloane and four classmates take cover in Cortege High to escape a world plagued by the infected. As danger relentlessly pounds on the doors, Sloane begins to see the world through the eyes of those who actually want to live and takes matters into her own hands.",
+            "popularity": 2.646,
+            "poster_path": "/oZqxDDByIei1UVDgw7ZBXJCHHtI.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.878,
+            "vote_count": 45
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3QEsSnZXDeepQQh0IgKR9CKsky5.jpg",
+            "genre_ids": [
+                27,
+                878,
+                53
+            ],
+            "id": 1423721,
+            "title": "Jabberjaw",
+            "original_language": "en",
+            "original_title": "Jabberjaw",
+            "overview": "When a battered woman goes camping with a friend, a mysterious stalker in the woods makes her question if it's her abuser-or something more sinister.",
+            "popularity": 0.1583,
+            "poster_path": "/jWbnZDNv4nGbeFF0pJETzgnjP2t.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/28PLbMHktbX8TnuEWSiTrRbI4p8.jpg",
+            "genre_ids": [
+                10402,
+                36,
+                18,
+                35
+            ],
+            "id": 1299655,
+            "title": "Blue Moon",
+            "original_language": "en",
+            "original_title": "Blue Moon",
+            "overview": "On the evening of March 31, 1943, legendary lyricist Lorenz Hart confronts his shattered self-confidence in Sardi’s bar as his former collaborator, Richard Rodgers, celebrates the opening night of his ground-breaking hit musical, “Oklahoma!”",
+            "popularity": 15.0868,
+            "poster_path": "/dVU7SNc6dgStTVdtbPLQncWxsyZ.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.647,
+            "vote_count": 255
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wLftbqs1ZgM8byMhiimktt1sqhz.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1251749,
+            "title": "The Wilderness",
+            "original_language": "en",
+            "original_title": "The Wilderness",
+            "overview": "Kidnapped and abandoned in the Utah desert, a group of troubled boys are forced into a ruthless \"Wilderness Therapy\" program. Cut off from the world, they must survive both the elements and the mind games of a director who may not be trying to save them at all.",
+            "popularity": 0.5853,
+            "poster_path": "/gVyPY561PLSAROWsMuOcStVkyXn.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1242432,
+            "title": "If It Bleeds",
+            "original_language": "en",
+            "original_title": "If It Bleeds",
+            "overview": "Young and ambitious news reporter Diane Winters and her cameraman Simon uncover a mysterious series of gruesome murders that unfold throughout the course of a chaotic and violent day. As events unfold, the duo become players in a sinister situation even more menacing than either one could have imagined.",
+            "popularity": 0.402,
+            "poster_path": "/sW1map6UwhLcQ1kBlMSH7IsEgDx.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A7yTpiCFMWMZVf5kPXuga3WvfCH.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1127628,
+            "title": "The Thing with Feathers",
+            "original_language": "en",
+            "original_title": "The Thing with Feathers",
+            "overview": "After a tragic loss, a grieving father tries to raise his young sons whilst dealing with an unlikely, unpredictable, and uninvited houseguest.",
+            "popularity": 2.4116,
+            "poster_path": "/j3kM0tMW7EQaOrit0JW9NvoPPrp.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 35
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+            "genre_ids": [
+                18,
+                14,
+                27
+            ],
+            "id": 1062722,
+            "title": "Frankenstein",
+            "original_language": "en",
+            "original_title": "Frankenstein",
+            "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+            "popularity": 24.3385,
+            "poster_path": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+            "release_date": "2025-11-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.6,
+            "vote_count": 3343
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i4o2aPGlnsxfPmDPF5lmlgjScyv.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751,
+                14
+            ],
+            "id": 927254,
+            "title": "The Twits",
+            "original_language": "en",
+            "original_title": "The Twits",
+            "overview": "When the meanest, nastiest villains pull a trick to take over their town, two brave children team up with a family of magical animals to bring them down.",
+            "popularity": 7.1741,
+            "poster_path": "/zNP1nMRFqa9qAkpCkLeHa1V7kDR.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.909,
+            "vote_count": 99
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kzHRMaWT8FxIvFMEHfBUwgb0F83.jpg",
+            "genre_ids": [
+                35,
+                53
+            ],
+            "id": 553349,
+            "title": "Dead Giveaway",
+            "original_language": "en",
+            "original_title": "Dead Giveaway",
+            "overview": "Hungover Jill finds a dead stranger in her bed. Her morning gets worse: a bound man in her closet, unconscious roommate, and her friend at knifepoint. She must solve it all before her 3PM brunch.",
+            "popularity": 0.2557,
+            "poster_path": "/aJYoVdpL91DAzKu7TALG5sFI3i8.jpg",
+            "release_date": "2025-10-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

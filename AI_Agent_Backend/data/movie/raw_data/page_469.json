@@ -1,0 +1,405 @@
+{
+    "page": 469,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 990550,
+            "title": "Daughters",
+            "original_language": "en",
+            "original_title": "Daughters",
+            "overview": "Home for her birthday on the family farm, career-driven Sarah receives an unexpected call, revealing she landed her dream job and must leave for the city immediately. Anxiety builds, and the relationship with her beloved mom is tested when Sarah's forced to deal with their heartbreaking differences.",
+            "popularity": 0.0338,
+            "poster_path": "/zw7NltfH5xZ9LUkX9IjJn3s2nNU.jpg",
+            "release_date": "2024-06-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aa3m8w8o9gTz9hZU2eME9NJu82R.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1308405,
+            "title": "Children beyond the war",
+            "original_language": "en",
+            "original_title": "Children beyond the war",
+            "overview": "",
+            "popularity": 0.0677,
+            "poster_path": "/d0Lkpf0PD2BaIIOkxqDMwn4KjS.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4YvuWKvGKyI6z7kbK4kPJaFMZXk.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                18
+            ],
+            "id": 1304328,
+            "title": "Moonlight Valley",
+            "original_language": "en",
+            "original_title": "Moonlight Valley",
+            "overview": "Joe's search for his girlfriend leads him through a series of unexpected encounters.",
+            "popularity": 0.1377,
+            "poster_path": "/3Hm8AHP5xE1OsnTyJ3DUxlC7Dj7.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1303568,
+            "title": "Impulses",
+            "original_language": "en",
+            "original_title": "Impulses",
+            "overview": "A recovering woman with an impulse control disorder has to fight her impulses during a camera interview.",
+            "popularity": 0.0143,
+            "poster_path": "/vgU1oO60DUISxwBrap4wQLxs9RZ.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mDgyiT6eNaa58JLoDG5eM5WFNut.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1303181,
+            "title": "The One with Hope",
+            "original_language": "en",
+            "original_title": "The One with Hope",
+            "overview": "A moving documentary chronicling a Danish aid worker's journey to rescue abused and abandoned children who have been accused of witchcraft in Nigeria.",
+            "popularity": 0.1319,
+            "poster_path": "/u3VVAzKWmNcKI3NfsSyYZ9CY0S8.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kHLbsOlIaLR9VUJbz1H4JIxo4zl.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1291557,
+            "title": "Hannah Einbinder: Everything Must Go",
+            "original_language": "en",
+            "original_title": "Hannah Einbinder: Everything Must Go",
+            "overview": "Hannah Einbinder takes viewers on a psychedelic thrill ride of storytelling, characters, jokes, and more.",
+            "popularity": 0.5381,
+            "poster_path": "/7h9bmfx83freENcEEjzi9IHPT9n.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xieYqV2DRBAxI7X4IMKLMB9UtcW.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1278647,
+            "title": "Emergent City",
+            "original_language": "en",
+            "original_title": "Emergent City",
+            "overview": "When global developers purchase Industry City — a series of connected industrial buildings within a primarily immigrant, working class community in Brooklyn — conflicting views draw battlelines between residents, city officials and master planners as the fate of the city and contemporary urban development hangs in the balance.",
+            "popularity": 0.0429,
+            "poster_path": "/4Sp7nBBPcukmo3EUPLyDz7qPNCZ.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vdCFCvPXY7SZJs7NyMLeg32msOF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1255028,
+            "title": "Mysteries of the Terracotta Warriors",
+            "original_language": "en",
+            "original_title": "Mysteries of the Terracotta Warriors",
+            "overview": "Thousands of terracotta warriors guarded the first Chinese emperor's tomb. This is their story, told through archeological evidence and reenactments.",
+            "popularity": 1.1511,
+            "poster_path": "/snl9dddlnu2yKXXix2ua7G8UWoe.jpg",
+            "release_date": "2024-06-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.731,
+            "vote_count": 52
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zs2S0D4sZMNbOKgs4LyZAxiX9eY.jpg",
+            "genre_ids": [
+                27,
+                14,
+                18,
+                9648,
+                53
+            ],
+            "id": 1197830,
+            "title": "Wild Eyed and Wicked",
+            "original_language": "en",
+            "original_title": "Wild Eyed and Wicked",
+            "overview": "Lily Pierce is sick of being haunted. She decides to reconnect with her estranged father, a disgraced history professor, and learn how to draw upon a time of steel and blade when armor-clad knights rode out and dueled their monsters to the death.",
+            "popularity": 0.494,
+            "poster_path": "/xA0S3tLtLlCHD35f2ibonKerKaY.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.452,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+            "genre_ids": [
+                16,
+                12,
+                35,
+                10751
+            ],
+            "id": 1022789,
+            "title": "Inside Out 2",
+            "original_language": "en",
+            "original_title": "Inside Out 2",
+            "overview": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who’ve long been running a successful operation by all accounts, aren’t sure how to feel when Anxiety shows up. And it looks like she’s not alone.",
+            "popularity": 26.1267,
+            "poster_path": "/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.543,
+            "vote_count": 6607
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rzoOH3UTqwHbYqzCrUnK4rmZtme.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 839097,
+            "title": "Bigfoot Exorcist",
+            "original_language": "en",
+            "original_title": "Bigfoot Exorcist",
+            "overview": "A demonic cult has summoned the ultimate beast, Bigfoot, to prowl the mountains and slaughter innocent victims. But when Claude is attacked by the creature, the curse of Bigfoot is passed down to him. Now Claude turns into a hairy, fanged beast at night, thirsty for warm blood. Only the power of a nun trained in exorcism can hope to set Claude free from this nightmare. But it may already be too late.",
+            "popularity": 0.3213,
+            "poster_path": "/aXTyVVqiKvKvDMpObIQlKpOMYv3.jpg",
+            "release_date": "2024-06-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aEEZbBt0XNBj9FfrvEpKkmZRsMF.jpg",
+            "genre_ids": [
+                37,
+                28,
+                12
+            ],
+            "id": 1644226,
+            "title": "The Tragedy of the Encino Raiders",
+            "original_language": "en",
+            "original_title": "The Tragedy of the Encino Raiders",
+            "overview": "In 1874, three outlaws robbed a coach going though the peaceful village of Encino, New Mexico. Three days lost in the oasis of the unforgiving desert with pounds of unprecedented wealth, they must find a town to escape. Little did they know, they were being followed...",
+            "popularity": 0.0411,
+            "poster_path": "/58E13hVLoLn1yt3zqUNHBAsdRUl.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                878
+            ],
+            "id": 1403095,
+            "title": "Back Home",
+            "original_language": "en",
+            "original_title": "Back Home",
+            "overview": "Felix has leased his voice to an AI corporation and is not allowed to sing live ever again. Until he goes Back Home.",
+            "popularity": 0.1677,
+            "poster_path": "/Z6AoVpnLM3bZ95FcFhSxIdbgZD.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1329571,
+            "title": "Play Hard",
+            "original_language": "en",
+            "original_title": "Play Hard",
+            "overview": "Nate, a workaholic drummer, spends all his time practicing, always striving for perfection. After he meets Yazmine, a like-minded, dedicated modern dancer, he realizes that the key to success isn't just to work hard – sometimes it requires you to play hard.",
+            "popularity": 0.3046,
+            "poster_path": "/uAo7MenEheBIJLYeTCtgvVNYhaQ.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5SsqAM7odDYJ9VIu4ojf6d0aALu.jpg",
+            "genre_ids": [
+                53,
+                9648
+            ],
+            "id": 1329077,
+            "title": "The Curse of Bondville",
+            "original_language": "en",
+            "original_title": "The Curse of Bondville",
+            "overview": "Children in Bondville keep going missing, an aging monster hunter makes it his mission to find the cause of the disappearances. 48 Hours Furious Filmmaking 2024.",
+            "popularity": 0.0453,
+            "poster_path": "/uAv6FP4gHUTBomWqiK3cSKMvWeR.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1328339,
+            "title": "Cheat Meal",
+            "original_language": "en",
+            "original_title": "Cheat Meal",
+            "overview": "When his girlfriend, Ellie, gets involved with a Svengali-like health guru named Bo, Owen goes to confront her and discovers that there may be more to this health-cult than he first expected.",
+            "popularity": 0.1906,
+            "poster_path": "/75lvCGZiMlL2fKgGBjyyMGGAu6j.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/25Sjwm22KMST1gB6EjiTSbHdiuW.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1306028,
+            "title": "YIKES...",
+            "original_language": "en",
+            "original_title": "YIKES...",
+            "overview": "In this dark comedy, The Inventor- a neurotic, greasy haired man- is preparing to patent an invention that will put an end to gas vehicles. He is interrupted when a mysterious agent breaks into his garage to capture photos of his designs.",
+            "popularity": 0.0545,
+            "poster_path": "/5614iwHecc5YEt7uUSBcbmjNAzz.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gywbTb9zQ4TG7fzkCIcOD4FsU8o.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1302322,
+            "title": "Keith Robinson: Different Strokes",
+            "original_language": "en",
+            "original_title": "Keith Robinson: Different Strokes",
+            "overview": "From trying to order Popeyes after his stroke to popping Viagra on a plane, revered comedian Keith Robinson gets real in this hilarious stand-up special.",
+            "popularity": 0.0782,
+            "poster_path": "/6Am9b5fs5US8KumbXVewFoIlIsf.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1301515,
+            "title": "Endling",
+            "original_language": "en",
+            "original_title": "Endling",
+            "overview": "A documentary crew interviews the man responsible for taking care of the last surviving goldfish in the world.",
+            "popularity": 0.4936,
+            "poster_path": "/jp9EdwL5imm4Et8QmcdcMMEywKP.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a6WgwB7OwSRYgMmWF908Vv9W8w1.jpg",
+            "genre_ids": [
+                16,
+                35,
+                27
+            ],
+            "id": 1299094,
+            "title": "Stuffed",
+            "original_language": "en",
+            "original_title": "Stuffed",
+            "overview": "Olla decides to take a moment for herself. Her \"cheat meal,\" an instant noodle soup, is waiting for her on a little tray above a hot bath. However, nothing goes according to plan.",
+            "popularity": 0.1019,
+            "poster_path": "/e3x9SShHBDTiNpuqn4hB268POJy.jpg",
+            "release_date": "2024-06-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

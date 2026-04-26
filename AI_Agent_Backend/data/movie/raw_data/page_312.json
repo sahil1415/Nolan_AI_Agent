@@ -1,0 +1,406 @@
+{
+    "page": 312,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                27
+            ],
+            "id": 1405602,
+            "title": "The Bet",
+            "original_language": "en",
+            "original_title": "The Bet",
+            "overview": "A seemingly harmless bet degresses rapidly.",
+            "popularity": 0.0143,
+            "poster_path": "/mhprKCWhd8rxdcd0aUBfM3MCOl2.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v11z0NbgwzGRCAkm7Iy7ybD0U7R.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1405157,
+            "title": "My Epic Camel Adventure With Gordon Buchanan",
+            "original_language": "en",
+            "original_title": "My Epic Camel Adventure With Gordon Buchanan",
+            "overview": "Gordon Buchanan takes an epic journey across the Gobi Desert on one of the world’s most iconic, yet least understood, animals – camels. ",
+            "popularity": 0.0999,
+            "poster_path": "/10nXJyAqcHZ8tRbX7Kl2iDQO3bR.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2xGzrasuyGEnP3Z33j7CDSa46o2.jpg",
+            "genre_ids": [
+                878,
+                27
+            ],
+            "id": 1405156,
+            "title": "This Is My Home",
+            "original_language": "en",
+            "original_title": "This Is My Home",
+            "overview": "A STRANGE GLOW. A VIOLENT QUAKE. AND SOMETHING WATCHING FROM THE SHADOWS. AS JOE’S NIGHT UNRAVELS, REALITY SLIPS FURTHER OUT OF REACH.",
+            "popularity": 0.0441,
+            "poster_path": "/wU3AxOMruBQkDoXWbe1y3sedWZY.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dtRhv0gAUIHUqzwdOpGGwnONB8e.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1405091,
+            "title": "My Weston is My Hero",
+            "original_language": "en",
+            "original_title": "My Weston is My Hero",
+            "overview": "The final days before Weston mysteriously snaps and goes insane.",
+            "popularity": 0.1504,
+            "poster_path": "/98Ytghtcu2hggFCDqe08XpwfeqE.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9KntpeJmgupW7exoDYNx6kyS89G.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1404366,
+            "title": "Edith: Porsche's Volcano Ascent",
+            "original_language": "en",
+            "original_title": "Edith: Porsche's Volcano Ascent",
+            "overview": "The journey of a small team attempting to set a world altitude driving record on Chile’s Ojos del Salado, the highest active volcano on Earth, with a specially modified Porsche 911 named Edith.",
+            "popularity": 0.1424,
+            "poster_path": "/nsyC0IzxMfDcbmXPed9mo2YKJLm.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vhElmIEg4sN1oWRvrfZy93o3Flt.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1403678,
+            "title": "Metallica: Helping Hands Concert & Auction",
+            "original_language": "en",
+            "original_title": "Metallica: Helping Hands Concert & Auction",
+            "overview": "Filmed at YouTube Theater in Los Angeles, CA, on December 13, 2024, for the fourth biennial Helping Hands Concert and benefitting Metallica’s All Within My Hands Foundation.",
+            "popularity": 0.4399,
+            "poster_path": "/udLjaIe8NIkvi3vtGqTRCoisJtM.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/19S0TG5xy78ZHKQVNKlXPBejqgt.jpg",
+            "genre_ids": [
+                35,
+                10402,
+                10770
+            ],
+            "id": 1394505,
+            "title": "Nate Bargatze's Nashville Christmas",
+            "original_language": "en",
+            "original_title": "Nate Bargatze's Nashville Christmas",
+            "overview": "This highly anticipated holiday event, hosted by the beloved comedian Nate Bargatze, promises a night filled with laughter, heartwarming performances, and holiday spirit. Featuring a lineup of special guest appearances, live music, and comedic acts, the show brings the magic of Christmas to the iconic Grand Ole Opry in Nashville.",
+            "popularity": 0.6023,
+            "poster_path": "/33imMZfa08BbljeEEZborvVTrQD.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lZy8Ewy68CZkMRgPgLGrMDje2SS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1379286,
+            "title": "Steven Frayne: Miracles",
+            "original_language": "en",
+            "original_title": "Steven Frayne: Miracles",
+            "overview": "Steven Frayne, the magician formerly known as Dynamo, is back — with an epic new show which sees him return to his roots, and wow people like never before by taking his magic back to the streets – stunning huge crowds as he goes. After his dramatic rebirth in the epic conclusion of ‘Dynamo Is Dead’ last year, Britain’s greatest magician is setting out on a journey around the country, unearthing everyday heroes and delivering mind-blowing magic.",
+            "popularity": 0.0297,
+            "poster_path": "/9uKB47YJw4wR1P7T5YUV9GzOTOj.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pOW4uHWD8dyZAfUxkbvGll1NvxP.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1377226,
+            "title": "Queens of Christmas",
+            "original_language": "en",
+            "original_title": "Queens of Christmas",
+            "overview": "Lifelong friends become adversaries when they compete for the lead role in a new Christmas film, stirring up old family rivalries and threatening their yuletide joy.",
+            "popularity": 0.2339,
+            "poster_path": "/s309TaIdGQJSlTauEoJQnOoHAy5.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lfCcFJop7ORb10pvrBnTZsc0Bqo.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1371789,
+            "title": "Lick",
+            "original_language": "en",
+            "original_title": "Lick",
+            "overview": "Evelyn wakes up in Vegas married to rock star David after blacking out on her 21st birthday. Thrust into his fame, she questions if she can handle his lifestyle as they navigate if their marriage is real or a mistake.",
+            "popularity": 4.4594,
+            "poster_path": "/hpPG14pFqGMS2FLvAWDtzGL7sUr.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uBVbKghCI0F0bGKP9hVwrij6m4T.jpg",
+            "genre_ids": [
+                10770,
+                53
+            ],
+            "id": 1371002,
+            "title": "Controlling My Husband",
+            "original_language": "en",
+            "original_title": "Controlling My Husband",
+            "overview": "A woman realizes she’s pregnant and worries that the growing rift with her husband will mean she’s raising the child alone. Desperate, she enlists the aid of a local 'witch' to rekindle her husband’s passion for her. Things are great at first, but she soon notices him acting out of character and becoming violent when she questions him. Is the spell he’s under tainted? Or is something even more sinister going on?",
+            "popularity": 0.2404,
+            "poster_path": "/dmRvivSRrvflDh4kjDZDb8w8N8q.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gxgh9DYg0UnQT1f1JCl6zhngm05.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361255,
+            "title": "Trading Up Christmas",
+            "original_language": "en",
+            "original_title": "Trading Up Christmas",
+            "overview": "Michelle, a dreamer determined to help her sister, embarks on a journey to trade a Christmas stocking for a house, all while finding love and renewed hope with a local reporter who believes in her vision.",
+            "popularity": 0.2576,
+            "poster_path": "/gPVr3AjMvuWNzW8GyynIWNuXFyA.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jPrGlFVpKTdnu5rVUL6i6KGS2bB.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361232,
+            "title": "Happy Howlidays",
+            "original_language": "en",
+            "original_title": "Happy Howlidays",
+            "overview": "A webpage editor spending the holidays alone is drawn into an unusual encounter when she encounters a stray dog.",
+            "popularity": 0.3273,
+            "poster_path": "/c8XMz6oRI7RboHacGcS0s0jxdgy.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eEyksp6kYgn7fW1emdhtiEKgOx3.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1359236,
+            "title": "Deck the Halls on Cherry Lane",
+            "original_language": "en",
+            "original_title": "Deck the Halls on Cherry Lane",
+            "overview": "In 1966, single guy David’s plans for a simple Christmas are dashed when his neighbor Stephanie arrives with news that she won a contest to have Tommy Saunders’ Christmas Eve TV special broadcast live from her house – but used his address. In 1981, John and Lizzie learn that this will be their last Christmas on Cherry Lane after John receives a job offer in Michigan and Lizzie finds out she’s pregnant. In 2000, best friends Matt and Rebecca find unexpected feelings developing as they try to find out who is behind a series of Christmas-themed random acts of kindness.",
+            "popularity": 0.5478,
+            "poster_path": "/hlhoZwNZgq9L1Jip9BVvLtGDbdw.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mCiUse7oGfbLoKoK0wXLvwTHDRA.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1355030,
+            "title": "Ilana Glazer: Human Magic",
+            "original_language": "en",
+            "original_title": "Ilana Glazer: Human Magic",
+            "overview": "Ilana Glazer's unfiltered stand-up special dives into life's down and dirty truths, from painfully awkward high school years to navigating parenthood as a stoner mom.",
+            "popularity": 0.3023,
+            "poster_path": "/44Os1Qu4mrjtDbnzcSPLkFCiZJb.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/11CBYPBWNX4zvBPYlBP6VsSbDOj.jpg",
+            "genre_ids": [
+                10770,
+                10749,
+                35
+            ],
+            "id": 1341123,
+            "title": "Christmas Under the Northern Lights",
+            "original_language": "en",
+            "original_title": "Christmas Under the Northern Lights",
+            "overview": "Erin joins her dad Doug for a Christmas in the family’s former hometown of Aurora on a mission that is part business – selling the family home – and major bucket list item for Erin to see the Aurora Borealis light up the Northern sky. Realtor Lori and family friend and local tour guide Trevor create a Christmas inspired at every turn by faith, love, and hope, so much so that Christmas bells hung over decades in a forest grove ring an unbroken song, a harbinger of miracles to come.",
+            "popularity": 0.9161,
+            "poster_path": "/5GGWK9BTu3rMv4IxucJsvrELAXa.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.111,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iZ7OmopHUtQVzJfw2EkdOblJ0i2.jpg",
+            "genre_ids": [
+                10749,
+                35,
+                10770
+            ],
+            "id": 1311858,
+            "title": "Christmas in Alaska",
+            "original_language": "en",
+            "original_title": "Christmas in Alaska",
+            "overview": "Rival journalists competing for the same lucrative promotion get stuck together in snowy Alaska after their plane is forced to make an emergency landing. They find themselves caught up in a totally unexpected Christmas romance.",
+            "popularity": 0.3417,
+            "poster_path": "/fal4pSUNLoEA1SstqICyllKaFMQ.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3kprJr9fAmaLR8jYN5bPDkOY2by.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1250846,
+            "title": "The Painted",
+            "original_language": "en",
+            "original_title": "The Painted",
+            "overview": "When Evelyn Elster inherits her estranged cousin's fortune she thinks her family has finally gotten the break they've needed. Little do they know they've not only inherited her cousin's riches, but also a family curse, and must do whatever they can to avoid becoming its latest victims.",
+            "popularity": 1.3198,
+            "poster_path": "/ybQ7ZTkn83lZCy4wD9naOPIWVU4.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.543,
+            "vote_count": 35
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7xbAPWP9utLRecydyFSBaQ0PYGZ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1217690,
+            "title": "Homestead",
+            "original_language": "en",
+            "original_title": "Homestead",
+            "overview": "A nuclear bomb is detonated in Los Angeles, and the nation devolves into unprecedented chaos. Ex-Green Beret Jeff Eriksson and his family escape to The Homestead, an eccentric prepper’s fortress nestled in the mountains. As violent threats and apocalyptic conditions creep toward their borders, the residents of The Homestead are left to wonder: how long can a group of people resist both the dangers of human nature and the bloodshed at their doorstep?",
+            "popularity": 2.764,
+            "poster_path": "/fKts7WTTP7KWvI6N7WYIuEhmgXP.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.524,
+            "vote_count": 104
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vQT4Y4nbpmlysVi0u99VdIbK8de.jpg",
+            "genre_ids": [
+                10751,
+                12,
+                53
+            ],
+            "id": 997892,
+            "title": "The Island of Lost Girls",
+            "original_language": "en",
+            "original_title": "The Island of Lost Girls",
+            "overview": "Three young sisters live in a house waiting to be adopted, and more importantly, not to be separated. With nothing left to lose, they decide to take a day off and escape to the beach.",
+            "popularity": 0.4645,
+            "poster_path": "/eteV3jMCCXKuUSl4rgjATzu4GuO.jpg",
+            "release_date": "2024-12-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

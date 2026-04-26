@@ -1,0 +1,401 @@
+{
+    "page": 62,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/3vUjVzQbC0BoGsxm6pLk2TaUgAF.jpg",
+            "genre_ids": [
+                27,
+                16
+            ],
+            "id": 1596403,
+            "title": "Liturgy",
+            "original_language": "en",
+            "original_title": "Liturgy",
+            "overview": "A collective's journey through obstruction and illumination to join in fellowship.",
+            "popularity": 0.0071,
+            "poster_path": "/oYfmVUb2Vquhz3nSwBddI1QdbJH.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1595948,
+            "title": "Sierra Madre",
+            "original_language": "en",
+            "original_title": "Sierra Madre",
+            "overview": "Sierra Madre as a woman threatened by corruption, with a child symbolizing the small and vulnerable people affected by the damage done to the mountain.",
+            "popularity": 0.1339,
+            "poster_path": "/fqsaRkgdltgVX2tsfGB14zxnkMO.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6rEGdM4eYZPRHS8s3F2mFfkrlg7.jpg",
+            "genre_ids": [
+                27,
+                37,
+                18
+            ],
+            "id": 1589530,
+            "title": "A Town Called Purgatory",
+            "original_language": "en",
+            "original_title": "A Town Called Purgatory",
+            "overview": "In the ashes of the Civil War, two battered gunslingers-one Union, one Confederate, chase a gang into a ghost town with a blood-soaked past. But it ain't just outlaws lurking in Purgatory. Something ancient. Something evil. And it wants revenge. Saddle up, sinner-this ride is going straight to hell.",
+            "popularity": 1.3336,
+            "poster_path": "/atwNc6g35BVBJyYNYt04KaaBdtv.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1588890,
+            "title": "Dawn of the Dogman",
+            "original_language": "en",
+            "original_title": "Dawn of the Dogman",
+            "overview": "For decades, the Michigan Dogman has haunted the forests and backroads of the Great Lakes State-a towering, wolf-like creature said to walk on two legs, terrifying those who cross its path. This gripping documentary delves deep into the legend, exploring chilling eyewitness accounts, historical records, and never-before-seen interviews with the late cryptozoologist and author Linda Godfrey, whose research helped bring the Dogman into the public eye. Through expert analysis, and stunning reenactments, Dawn of the Dogman uncovers the truth behind one of America's most enduring cryptid mysteries.",
+            "popularity": 0.771,
+            "poster_path": "/1rgg0ER9SdO8YNQniC5bvgi2hqx.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1588408,
+            "title": "Jordan Klepper Fingers the Pulse: Give the Man a Prize",
+            "original_language": "en",
+            "original_title": "Jordan Klepper Fingers the Pulse: Give the Man a Prize",
+            "overview": "A comedian journeys through the US and Norway, meeting an eclectic mix of political supporters, activists, and experts while investigating Trump's Nobel Peace Prize aspirations.",
+            "popularity": 0.1011,
+            "poster_path": "/tiobPQJ55hzuWhjnCFfNWt23kXl.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zfN93jpbjqh08IUYKwQfDwJl5pE.jpg",
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 1585476,
+            "title": "Kevin Costner Presents: The First Christmas",
+            "original_language": "en",
+            "original_title": "Kevin Costner Presents: The First Christmas",
+            "overview": "Kevin Costner hosts this special exploring the extraordinary journey of Mary and Joseph as they navigate the hardships, trials and triumphs surrounding Jesus Christ's birth, offering an inspiring way to experience the true meaning of Christmas.",
+            "popularity": 2.3352,
+            "poster_path": "/yXPmDhPj26JqEekHIruDtENSrsj.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.063,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zVOAg4JDRB7SvhIBP7rZdYUMOZf.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1584468,
+            "title": "Down River",
+            "original_language": "en",
+            "original_title": "Down River",
+            "overview": "A sheriff and deputy probe a crime at an abandoned farmhouse in West Virginia's coal country. Their investigation uncovers dark secrets that endanger both the town and the sheriff's grip on reality.",
+            "popularity": 1.1288,
+            "poster_path": "/6nc1ovWJrJGOz3XQAuTlNm7ueki.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3yTQE1tmFZjUvfa0Lyae0N6sVIT.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1577007,
+            "title": "Amorosa",
+            "original_language": "en",
+            "original_title": "Amorosa",
+            "overview": "A bright yet reclusive psychic and four techie ghost hunters go to the rural estate of a fashion mogul to investigate the mysterious disappearance of her teen daughter and look into the urban legend of a ghost that kills phone addicts.",
+            "popularity": 0.7917,
+            "poster_path": "/9EnPGJAFYMxyspJn6UwdOpqqwb8.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hRg1E6Lf2x19t65vIKARVt4Grvz.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1363907,
+            "title": "Take A Friend",
+            "original_language": "en",
+            "original_title": "Take A Friend",
+            "overview": "It's the last night before college graduation, and Logan is determined to record it all. But as more chaos starts to descend, will he keep recording or learn to live in the moment?",
+            "popularity": 0.9445,
+            "poster_path": "/kBoh33JRnxvypU4wMmPQFRaNEsu.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3MphYnIcLOqy5oVkDTZUiaGfPtN.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1255775,
+            "title": "Merv",
+            "original_language": "en",
+            "original_title": "Merv",
+            "overview": "When their beloved dog Merv loses his spark after their split, Anna and Russ are forced into the world's most awkward co-parenting arrangement. Hoping to shake Merv out of his funk, Russ takes him to Florida for a much-needed getaway-only for Anna to show up unexpectedly. As Merv slowly gets his groove back, turns out fixing their dog's broken heart may lead to a few sparks of their own.",
+            "popularity": 2.8449,
+            "poster_path": "/nfGlYjINEcGtxV46viW4olwHHSz.jpg",
+            "release_date": "2025-12-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.848,
+            "vote_count": 115
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2kr0uR6n263JNPUYfl9YrY06PWp.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1608600,
+            "title": "String of Attachment",
+            "original_language": "en",
+            "original_title": "String of Attachment",
+            "overview": "String of Attachment follows Holden, a teen boy, as he receives a text from a past relationship. Memories of her linger as he goes about his daily life. He can't escape the flashbacks until one day, a new person appears in his life, and Holden must decide if he can let go of the past.",
+            "popularity": 0.0327,
+            "poster_path": "/koiEgdupTWKJDsGchCssDgBNlY5.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                10751
+            ],
+            "id": 1598040,
+            "title": "Bisonte",
+            "original_language": "en",
+            "original_title": "Bisonte",
+            "overview": "",
+            "popularity": 0.0071,
+            "poster_path": "/aMB0PKkdF7RcWR9owWXz7evZqbM.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                9648
+            ],
+            "id": 1595129,
+            "title": "Where Is Scott Leeker?",
+            "original_language": "en",
+            "original_title": "Where Is Scott Leeker?",
+            "overview": "In this film release from The Drop podcast, hosts Alayna and Andy have begun to dig into one of the greatest mysteries plaguing theme park enthusiasts today — Where Is Scott Leeker? In a world of many exciting and bizarre theme park stories and mysteries, this one might be the most unusual, and it’s unfolding before our eyes. Just one month ago, St. Louisan and theme park enthusiast Scott Leeker went missing after being spotted outside of Disney’s Animal Kingdom with a group of unidentified individuals. His friends and family have heard nothing and there is no trace or clue as to their whereabouts — or is there?",
+            "popularity": 0.0214,
+            "poster_path": "/eiVgRqGle8IAhWlWykKZbYg9I7e.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dmxojbxZKPiChiDY05pJHmLjtCY.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1594859,
+            "title": "Squirrelly Man",
+            "original_language": "en",
+            "original_title": "Squirrelly Man",
+            "overview": "Squirrelly Man follows the journey of Teddy Treadwell, a young Squirrel Enthusiast who stays in the local park district trying to protect the squirrels. Teddy finds himself spending many summers with the squirrels before he makes the mistake of sticking his head near a trash can. When this occurs, Teddy is attacked by a squirrel and needs to be taken to the hospital as soon as possible.",
+            "popularity": 0.0656,
+            "poster_path": "/jrOSh5BiEk565JubatLQIlxHw6A.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aQ3wQEupD9tZasLl9ZltRz6sUJq.jpg",
+            "genre_ids": [
+                99,
+                10770
+            ],
+            "id": 1591406,
+            "title": "The Coen Brothers - An American Story",
+            "original_language": "en",
+            "original_title": "Die Coen-Brüder - Eine amerikanische Geschichte",
+            "overview": "Tracing the careers of these two cinema enthusiasts, this documentary reveals the secrets behind the work of Ethan and Joel Coen, screenwriters and directors who are interchangeable within the same two-headed entity. It features fascinating, previously unseen interviews with some of the most iconic actors from their filmography.",
+            "popularity": 0.9481,
+            "poster_path": "/hltGBItyw9tqbVspvgD9lZKO2as.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l9Zw7G2xOIi8BVqAdqQPrl8Ms1X.jpg",
+            "genre_ids": [
+                10751,
+                10770
+            ],
+            "id": 1586820,
+            "title": "Elmo and Mark Rober's Merry Giftmas",
+            "original_language": "en",
+            "original_title": "Elmo and Mark Rober's Merry Giftmas",
+            "overview": "Elmo and his Sesame Street friends work with former NASA engineer turned YouTube star Mark Rober to make special presents for a Merry Giftmas exchange.",
+            "popularity": 0.3956,
+            "poster_path": "/gcFxbtsgyMMripGtUIxPmmFxQXT.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.571,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1lRisxBxNCQ5KMCUFEy2aGxIl2b.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1558356,
+            "title": "rest",
+            "original_language": "en",
+            "original_title": "rest",
+            "overview": "a boy narrates throughout his day, reminiscing on old memories and the love he and a girl once shared together.",
+            "popularity": 0.0693,
+            "poster_path": "/p0234gHXWAO2OOe2CA6wvK6fe9L.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zgKNlcPC3pfTikPOMQC1saywQ85.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1505013,
+            "title": "Masaka Kids, A Rhythm Within",
+            "original_language": "en",
+            "original_title": "Masaka Kids, A Rhythm Within",
+            "overview": "The story behind the Uganda-based YouTube dance sensations who have endured devastating personal loss from famine and war, and use the power of dance and song to overcome hardship.",
+            "popularity": 0.9581,
+            "poster_path": "/n4wndI9q3GTWprBaQXlYCqaDI9k.jpg",
+            "release_date": "2025-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5DozOnCB9z1lNUqTA3O9PAJzsds.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1605903,
+            "title": "Lady in the Urn",
+            "original_language": "en",
+            "original_title": "Lady in the Urn",
+            "overview": "After returning home from a funeral, a couple discovers that Sharon's late mother's urn is at the center of a series of haunting disturbances, unraveling a chilling connection to a murder and a vengeful spirit.",
+            "popularity": 0.9624,
+            "poster_path": "/rnRWNJo0g3eFcgX319kNZIsN3If.jpg",
+            "release_date": "2025-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nEOS20sl2jFM3rcYCtb2djF0qyH.jpg",
+            "genre_ids": [
+                10752,
+                878,
+                28
+            ],
+            "id": 1601042,
+            "title": "Envoys",
+            "original_language": "en",
+            "original_title": "Envoys",
+            "overview": "In the collapse of a second American civil war, two coalition envoys journey to a remote rebel encampment to deliver a ceasefire ultimatum to its reclusive, fanatical commander.",
+            "popularity": 0.0683,
+            "poster_path": "/kjtigi8V3BIDedqzXyrZSCYjLXz.jpg",
+            "release_date": "2025-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,405 @@
+{
+    "page": 467,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rTZKn63rSQYT5aHDywIPN2qA1ro.jpg",
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 1242947,
+            "title": "Yintah",
+            "original_language": "en",
+            "original_title": "Yintah",
+            "overview": "Wet’suwet’en leaders unite in a battle against the Canadian government, corporations, and militarized law enforcement to safeguard their territory from gas and oil pipelines.",
+            "popularity": 0.4615,
+            "poster_path": "/3aWqa7NZHU2b6VtfmsiJAbIcZ8t.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.2,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d1VBPJ6Blp0FlqJejjpvs20d0um.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1222606,
+            "title": "13th Summer",
+            "original_language": "en",
+            "original_title": "13th Summer",
+            "overview": "During their annual vacation at an isolated beach, Ben and Vee unexpectedly encounter a mysterious backpacker who draws them into a twisted web of lies, deceit and ultimately, revenge.",
+            "popularity": 0.1245,
+            "poster_path": "/21ayGrcRs82y7Sus8XgtCC2196k.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3VWKIfL8gEHxpsxf3zprxd57h0v.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1214469,
+            "title": "Ghostlight",
+            "original_language": "en",
+            "original_title": "Ghostlight",
+            "overview": "When a construction worker unexpectedly joins a local theater's production of Romeo and Juliet alongside his estranged teenage daughter, the drama onstage starts to mirror his own life.",
+            "popularity": 2.0926,
+            "poster_path": "/aqSuuJdNYmx1Gsd0J8lqfzMADfE.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 97
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/70IGSaWsOEaN2ReklyppeyDDZwy.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1172091,
+            "title": "Wilding",
+            "original_language": "en",
+            "original_title": "Wilding",
+            "overview": "A young couple battle entrenched tradition and hostile forces to bet on nature for the future of their failing, four-hundred-year-old estate. Ripping down the fences, they set the land back to the wild and entrust its recovery to a motley mix of animals both tame and wild, beginning a grand experiment.",
+            "popularity": 0.7828,
+            "poster_path": "/fiVjT0iojVNBL5wj1Peo9ivh7q1.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5czIa6TUyMrtldHGXVZNEjnjbjC.jpg",
+            "genre_ids": [
+                27,
+                9648,
+                18
+            ],
+            "id": 1155095,
+            "title": "The Moor",
+            "original_language": "en",
+            "original_title": "The Moor",
+            "overview": "Claire is approached by the father of her murdered childhood friend to help investigate the haunted moor he believes is his son's final resting place.",
+            "popularity": 1.1938,
+            "poster_path": "/5l3MJjjCWl8GXXNWC7rCMmaB71g.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.731,
+            "vote_count": 52
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iPDiz5fGKKv2yG4R7EEVnGQIQFl.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1130858,
+            "title": "Summer Solstice",
+            "original_language": "en",
+            "original_title": "Summer Solstice",
+            "overview": "Leo, a trans man, and his cis and straight friend, Eleanor, go away for an impromptu weekend trip, during which they uncover old secrets, new challenges, and find the answer to the age-old question: can bad sex and good friends mix?",
+            "popularity": 0.3326,
+            "poster_path": "/orAoZ7g3hUqTFBetOIjILewIrNt.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zLVdxDRsHBZ3aGV0Typg2WsLL7B.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1090267,
+            "title": "Love in the Long Run",
+            "original_language": "en",
+            "original_title": "Love in the Long Run",
+            "overview": "A young runner adventures solo from LA to Denver seeking answers and healing following a special love lost.",
+            "popularity": 0.1309,
+            "poster_path": "/7NzCMvaOsnNxpvkCT2I8ZYXHnZG.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vc0sr2g7geu063cBcUQKl3kVDtE.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 1062198,
+            "title": "Fresh Kills",
+            "original_language": "en",
+            "original_title": "Fresh Kills",
+            "overview": "Rose Larusso, an inquisitive young girl in 1980s Staten Island, discovers her father is an emerging mafia kingpin. Rose's growing desire to break free from the path set before her soon threatens her existence and alienates her from her closest allies: her mother Francine, her sister Connie, and her aunt Christine.",
+            "popularity": 1.0697,
+            "poster_path": "/iDdDnFvxAVTHQLgzWos03lcFDvd.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.214,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uyOJv1xmC4zN3arAPhU4EXPWpU4.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1043870,
+            "title": "Reverse the Curse",
+            "original_language": "en",
+            "original_title": "Reverse the Curse",
+            "overview": "Follows Ted, an aimless thirtysomething who moves in with his father Marty when he develops a fatal illness. Marty’s health suffers every time the Boston Red Sox lose, so to keep him happy and alive, Ted enlists Marty’s grief counselor Mariana and friends to fake a Red Sox winning streak.",
+            "popularity": 0.6408,
+            "poster_path": "/yvKMYcUKcN9U6XE9SUYJtDoGgl4.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9GzQ4bT6gdeq4fKMrzpJLwx40sI.jpg",
+            "genre_ids": [
+                878,
+                53,
+                27
+            ],
+            "id": 1042657,
+            "title": "Latency",
+            "original_language": "en",
+            "original_title": "Latency",
+            "overview": "When professional gamer Hana, who suffers from acute agoraphobia, receives new equipment that enhances her game, she begins to wonder if it is reading her mind – or controlling it.",
+            "popularity": 2.5258,
+            "poster_path": "/yNBDVUFmvgCgxzpEl5ZJ9TUSc8t.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 69
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b21xN1TVcFeuEKdSGxEjGKfOYhE.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1020951,
+            "title": "Chandu Champion",
+            "original_language": "hi",
+            "original_title": "चंदू चैंपियन",
+            "overview": "9 bullet wounds (one still in the body), three different sports and an unshakable determination to fulfill the dream of an Olympic Gold later, Muralikant Petkar, India's first Paralympian to finish at the top of the podium, got the recognition by his own country 45 years after he achieved what no athlete from his country could.",
+            "popularity": 1.7898,
+            "poster_path": "/AprEYzaWgMuSQtJXMxz1P5Z3e3P.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.172,
+            "vote_count": 32
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4wFHDwDQd76cRIHCZfDAo8nmnwj.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1013776,
+            "title": "The Grab",
+            "original_language": "en",
+            "original_title": "The Grab",
+            "overview": "An investigative journalist uncovers the money, influence, and alarming rationale behind covert land grabs by some of the world’s most powerful countries.",
+            "popularity": 0.7659,
+            "poster_path": "/eZ4cQJuKLAaWVS39BZ2PJUNYqes.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.9,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7p80p2EcTpZohos8FFYpbIuxOGl.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 976226,
+            "title": "Cora Bora",
+            "original_language": "en",
+            "original_title": "Cora Bora",
+            "overview": "Cora senses her open relationship is on the rocks. When the struggling musician and messy millennial goes home to Portland to win her girlfriend back, she realizes it’s much more than her love life that needs salvaging.",
+            "popularity": 1.1048,
+            "poster_path": "/ulgczyiS9s41CoyeDIKGkyF8Azr.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wdUnHg8bOmTkHzkvxSY9sCeqJ6q.jpg",
+            "genre_ids": [
+                16,
+                878,
+                10751,
+                28
+            ],
+            "id": 829402,
+            "title": "Ultraman: Rising",
+            "original_language": "en",
+            "original_title": "Ultraman: Rising",
+            "overview": "A star athlete reluctantly returns home to take over his father's duties as Ultraman, shielding Tokyo from giant monsters as he becomes a legendary hero.",
+            "popularity": 4.2407,
+            "poster_path": "/j886YEkIUsiImY53px5VHKD4lRa.jpg",
+            "release_date": "2024-06-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 381
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/moTgTQYc5x6lWz1JI8foQhCNNTM.jpg",
+            "genre_ids": [],
+            "id": 1542586,
+            "title": "Deadmate",
+            "original_language": "en",
+            "original_title": "Deadmate",
+            "overview": "In a quiet small town, a shocking murder sets the board, and every resident is a piece in a dangerous game. As a determined investigator maneuvers through secrets and lies, each move reveals hidden motives, forcing the town’s players into a high-stakes match where one wrong step could be fatal.",
+            "popularity": 0.0239,
+            "poster_path": "/oOPHS2WmEm27gKWJ1dMghkftFTb.jpg",
+            "release_date": "2024-06-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                27,
+                53
+            ],
+            "id": 1354844,
+            "title": "Rejected",
+            "original_language": "en",
+            "original_title": "Rejected",
+            "overview": "In \"Rejected,\" a short horror parody, three twisted tales of macabre horror unfold, all linked by an antiquated digital camera from 1997. The tales intertwine, creating a narrative that is both terrifying and hilariously absurd.",
+            "popularity": 0.0143,
+            "poster_path": "/wevMrz2J5RbXK3OPnDrhDheSImN.jpg",
+            "release_date": "2024-06-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1305587,
+            "title": "Spiritum",
+            "original_language": "en",
+            "original_title": "Spiritum",
+            "overview": "Ramiro, a young addict runs away from his problems until he discovers the true meaning of freedom in a rehab center",
+            "popularity": 0.2435,
+            "poster_path": "/h0UVEjErDVc2C9vCs1FZ5icwAhm.jpg",
+            "release_date": "2024-06-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iQdklg4pxPLatJWq9xcr5vlcALM.jpg",
+            "genre_ids": [
+                27,
+                18
+            ],
+            "id": 1305312,
+            "title": "Inside",
+            "original_language": "en",
+            "original_title": "Inside",
+            "overview": "\"INSIDE\" is a short film that explores the internal struggle of a young man battling depression and self-doubt. The Protagonist, exhausted and overwhelmed, retreats to his chaotic room, where echoes of past criticisms torment him. He drifts into a surreal nightmare world where he confronts a shadowy figure, the Antagonist, representing his inner demons. Urged to give up and end his life, the Protagonist ultimately finds the strength to resist, symbolically defeating his negative thoughts. Awakening with renewed determination, he begins to clean his room, reflecting his journey towards mental clarity and positivity. The film ends on a hopeful note, showcasing the Protagonist's resilience and transformation.",
+            "popularity": 0.0214,
+            "poster_path": "/sCuVPDEx47veHOQ7k1pW4sAkZwq.jpg",
+            "release_date": "2024-06-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lPVzhPosdxnkqSbjWxPAorZW4RW.jpg",
+            "genre_ids": [
+                53,
+                80,
+                10770
+            ],
+            "id": 1303315,
+            "title": "Death Down the Aisle",
+            "original_language": "en",
+            "original_title": "Death Down the Aisle",
+            "overview": "Malorie is torn apart to see her fiancé die on their wedding day before they can say “I do”. The autopsy report shows foul play, and she no longer knows who she can trust. After someone else who is close to Malorie is killed, she begins to fear that the murderer is closer to her than ever and she is left to wonder if she could be the next target.",
+            "popularity": 0.3404,
+            "poster_path": "/8SQUYeqpcgMLFJ1CPdqPe4fA0G4.jpg",
+            "release_date": "2024-06-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b2lx54oHX32HRlcRpOHrgBjn6yL.jpg",
+            "genre_ids": [
+                99,
+                16
+            ],
+            "id": 1300314,
+            "title": "Inside, the Valley Sings",
+            "original_language": "en",
+            "original_title": "Inside, the Valley Sings",
+            "overview": "Trapped in the never-ending horror of prolonged solitary confinement, three prisoners seek comfort and escape in the boundless vistas of their own imaginations.",
+            "popularity": 0.0143,
+            "poster_path": "/rjVvhEoejJr8p5n8lZV1u0bGNxb.jpg",
+            "release_date": "2024-06-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

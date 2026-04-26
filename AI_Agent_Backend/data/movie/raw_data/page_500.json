@@ -1,0 +1,388 @@
+{
+    "page": 500,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/vH35t0irDhDVzM3EbwVXKWE2Yjw.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1277207,
+            "title": "For Sale",
+            "original_language": "en",
+            "original_title": "For Sale",
+            "overview": "When his life hits rock bottom, a shady salesman finds a last-ditch gig selling a haunted house.",
+            "popularity": 0.1586,
+            "poster_path": "/jecBxbxoVE71fkiTU5lR3Hk6SK9.jpg",
+            "release_date": "2024-05-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.8,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ao6UU1y1fctSgcRg818W9DiBYJ0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1263766,
+            "title": "The Final: Attack on Wembley",
+            "original_language": "en",
+            "original_title": "The Final: Attack on Wembley",
+            "overview": "As England reach the final of the Euros at last, 6,000 ticketless football fans storm Wembley stadium, leaving destruction in their wake.",
+            "popularity": 1.6763,
+            "poster_path": "/6XQ1WAbqhBMrEB1UAEiB8Hpy5Ge.jpg",
+            "release_date": "2024-05-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.369,
+            "vote_count": 42
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qzAHUTbNO0pamHja4c3OVmfPFV9.jpg",
+            "genre_ids": [
+                27,
+                9648,
+                53
+            ],
+            "id": 1259417,
+            "title": "Campton Manor",
+            "original_language": "en",
+            "original_title": "Campton Manor",
+            "overview": "An author tries to investigate a decades old mystery and finds himself stuck in his own ghost story.",
+            "popularity": 0.5697,
+            "poster_path": "/4kNStbGiTHGFemAMaOLfUi9WSVO.jpg",
+            "release_date": "2024-05-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                27,
+                35
+            ],
+            "id": 1258205,
+            "title": "Pandasaurus",
+            "original_language": "en",
+            "original_title": "Pandasaurus",
+            "overview": "An egg discovered on an island hatches and becomes a new breed of cuddly ... and deadly. The now fully grown Pandasaurus is the star attraction of a failing zoo until it escapes and goes on a rampage of destruction in an attempt to return home. Now it's up to two zookeepers to track down and capture the beast in hopes of stopping the most bizarre beast the earth has ever known.",
+            "popularity": 0.1863,
+            "poster_path": "/3czrsgDKWHLEllACMNzD0k4UpDl.jpg",
+            "release_date": "2024-05-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hJ2RXpOa8D3DxkMoe9JtNMqxELa.jpg",
+            "genre_ids": [
+                35,
+                18,
+                53
+            ],
+            "id": 1231273,
+            "title": "Final Wager",
+            "original_language": "en",
+            "original_title": "Final Wager",
+            "overview": "Former sports gambling addict Chance needs $60,000 to save his mother from nursing home eviction. So he falls back into his old habits, only to learn he's never lost a bet on Christmas. Is this the Christmas miracle he's been waiting for? Or just an addict who can't control himself?",
+            "popularity": 0.7981,
+            "poster_path": "/7fA3Ms1KvTjvMIjsKy1de9ACjvN.jpg",
+            "release_date": "2024-05-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uRYiWrycgrFFWg6tHWg62BBVdw9.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1206989,
+            "title": "Teddiscare",
+            "original_language": "en",
+            "original_title": "Teddiscare",
+            "overview": "A killer mutated teddy bear film from Mark Polonia.",
+            "popularity": 0.5068,
+            "poster_path": "/5LJOZyxxa4hDAREen1ZJYFeyJqP.jpg",
+            "release_date": "2024-05-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1416344,
+            "title": "Good Day",
+            "original_language": "en",
+            "original_title": "Բարի Օր",
+            "overview": "Taxi driver Hendo is trapped in a time loop, reliving the same day endlessly. Hoping to escape the time trap, he rethinks his actions and choices.",
+            "popularity": 0.0722,
+            "poster_path": "/5vh4KVY3LH1lcW3a6ttDhgBbji7.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tjsWndjBKyE4mURD16aqIsnzgfx.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 1330269,
+            "title": "Upstream",
+            "original_language": "en",
+            "original_title": "Upstream",
+            "overview": "Upstream is the fully developed version of the short original song featured in the credits of my animated short film “Noose” (2016)",
+            "popularity": 0.0362,
+            "poster_path": "/zh878WBy7ovKuZiUdvD34CcpOSo.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1318826,
+            "title": "Squeegee Boy",
+            "original_language": "en",
+            "original_title": "Squeegee Boy",
+            "overview": "In a quest to find belonging and acceptance, a young trans Asian American teenager yearns to become part of a tight-knit group of squeegee boys in the Baltimore city. But as he navigates the challenges of this gritty urban landscape and grapples with the complexities of his own identity, he discovers that the job demands more than just physical labor – it requires a strength of character and a resilience that he must cultivate from within.",
+            "popularity": 0.0404,
+            "poster_path": "/pXBXUMGJihdfvPwj2puVRdNMB7F.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jUDGdRRzTRdFl5gEI3HSaEuVKRi.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1289395,
+            "title": "The Murder of Sandra Rivett",
+            "original_language": "en",
+            "original_title": "The Murder of Sandra Rivett",
+            "overview": "While the hunt for Lord Lucan has dominated the media for half a century, the name of the victim, Sandra Rivett, has been forgotten.",
+            "popularity": 0.0807,
+            "poster_path": "/yzALelVt5515nNh2XkXtssGGUEc.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2PoUqyhhSYGVwLZM8mRsPTYbnwE.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1285982,
+            "title": "Let me In!",
+            "original_language": "en",
+            "original_title": "No Country For Mickey Pham",
+            "overview": "Short silent film made for Tv & Video Production class, follows a high-school tramp as he attempts to eliminate a creepy intruder.",
+            "popularity": 0.0261,
+            "poster_path": "/52jYoDs0EZ9sBsxVVER995fvuEv.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1285536,
+            "title": "Thriver: A Survivor Story",
+            "original_language": "en",
+            "original_title": "Thriver: A Survivor Story",
+            "overview": "Thriver: A Survivor Story is an intimate documentary that follows the inspiring journey of Brittney Beadle and her diagnosis of Stage IV Metastatic Breast Cancer. Brittney's story serves as a beacon of hope for those touched by cancer.",
+            "popularity": 0.0993,
+            "poster_path": "/3mP0GKeOmLV5OOMQNQW3lC01Vf.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nr5UQbIwN6nvNUSAJIFG0HT2bEx.jpg",
+            "genre_ids": [
+                16,
+                35,
+                878
+            ],
+            "id": 1266068,
+            "title": "Red vs. Blue: Restoration",
+            "original_language": "en",
+            "original_title": "Red vs. Blue: Restoration",
+            "overview": "When the universe's greatest villain returns in a terrifying new form, old adversaries, the Reds and Blues of Blood Gulch, will have to set aside their differences to save the galaxy one last time.",
+            "popularity": 0.438,
+            "poster_path": "/6NqsWAedQu3MsREhQlB0SyFobQR.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Adg8r9Ssp7loj5bgkcAjz718STX.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1262715,
+            "title": "Babydoll",
+            "original_language": "en",
+            "original_title": "Babydoll",
+            "overview": "Meet Babydoll. She's desperate to spend her birthday with the man she loves. It just so happens that he's also her boss.",
+            "popularity": 0.2134,
+            "poster_path": "/62fHBtzIuzn0F2c4dJGlee0z2c6.jpg",
+            "release_date": "2024-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1402470,
+            "title": "Dope News: RELOADED",
+            "original_language": "en",
+            "original_title": "Dope News: RELOADED",
+            "overview": "Washed up news anchor attempts a comeback after total career failure.",
+            "popularity": 0.0071,
+            "poster_path": "/zJCr4la99hd90lj5ezSLMu7OcsM.jpg",
+            "release_date": "2024-05-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1388779,
+            "title": "Pentatarmex Rabitular",
+            "original_language": "en",
+            "original_title": "Pentatarmex Rabitular",
+            "overview": "A woman mourning her grandmother takes a job luring an entity from a hole.",
+            "popularity": 0.0214,
+            "poster_path": "/rpc3ENh57zj60XQRr6ZQfQYSs7r.jpg",
+            "release_date": "2024-05-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1341530,
+            "title": "Erasure",
+            "original_language": "en",
+            "original_title": "Erasure",
+            "overview": "Sam, a timid young college student goes in to the doctors for a routine check up to refill and continue their HRT treatment. In an unexpected turn of events, the system flags their medical profile after nearly a year with no major setbacks. What ensues thereafter leads to a spiraling turn of events and a risk of being erased completely.",
+            "popularity": 0.1917,
+            "poster_path": "/ye2JLZ58oufaw9FwUlC4aVCOSxe.jpg",
+            "release_date": "2024-05-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1323346,
+            "title": "Renew",
+            "original_language": "en",
+            "original_title": "Renew",
+            "overview": "Emma is challenged by her gay brother after catching him kissing her husband, to come out as gay and disregard her father's conservative beliefs in the middle of his funeral.",
+            "popularity": 0.0457,
+            "poster_path": "/qK35zCG1kOWBYFFNuQ7AXtGcZil.jpg",
+            "release_date": "2024-05-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1312790,
+            "title": "The Doer",
+            "original_language": "en",
+            "original_title": "The Doer",
+            "overview": "A down-on-his-luck middle-aged man reinvents himself as a personal success strategist. When a woman and her son visit, he has an opportunity to present his \"ultimate system\" to them.",
+            "popularity": 0.0539,
+            "poster_path": "/dwbDX0znh2aYGpERmz9i4txejSy.jpg",
+            "release_date": "2024-05-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1292788,
+            "title": "Short Cuts : Titane de Julia Ducournau",
+            "original_language": "en",
+            "original_title": "Short Cuts : Titane de Julia Ducournau",
+            "overview": "Titane by Julia Ducournau (Palme d'Or at Cannes in 2021) reviewed in one minute by Lola Lefèvre.",
+            "popularity": 0.0071,
+            "poster_path": "/vgCkWCJZ9qBsvbQfKASqEp1vvyL.jpg",
+            "release_date": "2024-05-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

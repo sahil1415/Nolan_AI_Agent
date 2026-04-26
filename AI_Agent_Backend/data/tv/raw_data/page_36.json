@@ -1,0 +1,439 @@
+{
+    "page": 36,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/t2V11Ts0Gi2D6rKOS78ViGu94Ud.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295258,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Live Aid at 40: When Rock ’n’ Roll Took on the World",
+            "overview": "A look at the legacy of Band Aid, Live Aid and Live 8 in reshaping global charity and politics. Featuring interviews with Bob Geldof, Bono, Sting, and African and western leaders of the time.",
+            "popularity": 0.9234,
+            "poster_path": "/x1MCZ1jooWgCuzPHDYQzT7XrC6x.jpg",
+            "first_air_date": "2025-07-06",
+            "softcore": false,
+            "name": "Live Aid at 40: When Rock ’n’ Roll Took on the World",
+            "vote_average": 6.9,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qecZMyJw51zHP5vMmEvOmJx7FoU.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 294679,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Shark Quest: Hunt For The Apex Predator",
+            "overview": "Through a series of jaw-dropping stories, survivors recount harrowing encounters with massive sharks around the world. Video evidence provides an understanding of how these incredible predators lean on their highly evolved skills to hunt and how we can minimize our risks when we enter their domain.",
+            "popularity": 0.1875,
+            "poster_path": "/fzNrKNhNImWLU35iP1FS4TB2ls6.jpg",
+            "first_air_date": "2025-07-06",
+            "softcore": false,
+            "name": "Shark Quest: Hunt For The Apex Predator",
+            "vote_average": 9.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uvyv8FSI2jOjw59KS9aw7RaGsRt.jpg",
+            "genre_ids": [
+                10759,
+                10765,
+                35,
+                16
+            ],
+            "id": 297289,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Skifters",
+            "overview": "Indie animated series created by wafellmaker.",
+            "popularity": 0.0168,
+            "poster_path": "/tSTKixjyewDIpwr1Qq0pp21dD2y.jpg",
+            "first_air_date": "2025-07-05",
+            "softcore": false,
+            "name": "Skifters",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jPLVKTzo1StdpWomeOc8bhH5Lgw.jpg",
+            "genre_ids": [
+                10764,
+                10767
+            ],
+            "id": 294057,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Happy Endings with Bruno",
+            "overview": "RuPaul’s Drag Race Pit Crew member and long-time masseur Bruno Alcantara lays down special guests on his table for a full body massage interwoven with intimate and emotional conversations which answer the question: \"What does my Happy Ending look like?\" Combining the soothing elements of massage ASMR with thoughtful and often vulnerable interviews, and a rare glimpse into the personal journeys of its guests.",
+            "popularity": 0.3935,
+            "poster_path": "/cHRGimpvZ5A2oS5iB4dMITSgWn9.jpg",
+            "first_air_date": "2025-07-05",
+            "softcore": false,
+            "name": "Happy Endings with Bruno",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kK9UFoTOFtELEWJCJv8CRODOvxD.jpg",
+            "genre_ids": [
+                80,
+                9648
+            ],
+            "id": 294187,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Hunt: The Rajiv Gandhi Assassination Case",
+            "overview": "Follows the events leading up to the tragic 1991 assassination of former prime minister Rajiv Gandhi and the intense manhunt that unfolded after , unraveling a complex web of espionage, intelligence failures, shifting allegiances, and the profound human cost involved in the pursuit of justice.",
+            "popularity": 0.6919,
+            "poster_path": "/2Jz3O43oDAJZIlzfmgmbvxjRuH3.jpg",
+            "first_air_date": "2025-07-04",
+            "softcore": false,
+            "name": "The Hunt: The Rajiv Gandhi Assassination Case",
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cwPutYXhFLpbHvvozcZMAnAdDDp.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 294011,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "All the Sharks",
+            "overview": "Four teams of shark experts and enthusiasts travel the globe trying to find the most elusive shark species in this fin-tastic reality competition.",
+            "popularity": 0.6047,
+            "poster_path": "/cUdDyEnpS27HhxkUeAsDWEJnRH4.jpg",
+            "first_air_date": "2025-07-04",
+            "softcore": false,
+            "name": "All the Sharks",
+            "vote_average": 7.8,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 293501,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Miami Kingpins",
+            "overview": "Miami Kingpins is a gripping documentary series that dives into the untold true story of three of Miami’s most powerful and feared drug lords. Set against the backdrop of the 1980s and 1990s — when Miami became a global epicenter for narcotics and street empires — this series explores the rise, reign, and inevitable fall of men who built their kingdoms outside the law but inside the hearts and memories of the city.\n\nThrough never-before-seen interviews, archival footage, and raw storytelling, Miami Kingpins exposes the inner workings of a lifestyle driven by money, loyalty, betrayal, and survival. But beyond the headlines and hustles, it also reveals the human stories — the families, the communities, and the cultural legacy that still lingers in Miami today and ultimately impacted pop culture.",
+            "popularity": 0.102,
+            "poster_path": "/75yzWkLnxnY897YB6dnbPA0sSDr.jpg",
+            "first_air_date": "2025-07-04",
+            "softcore": false,
+            "name": "Miami Kingpins",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6aGtsGO0ZT6KsUZMVgv8OYucim4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295290,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Supercruising: Life at Sea",
+            "overview": "A peek through the portholes onboard two of Holland America's luxurious cruise ships, as we take an exclusive look at what it takes to provide 3000 passengers with the holiday of a lifetime",
+            "popularity": 0.294,
+            "poster_path": "/xuLvHkpcT9Z0OikCriatCsjkpZe.jpg",
+            "first_air_date": "2025-07-03",
+            "softcore": false,
+            "name": "Supercruising: Life at Sea",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aiYSuHyuPVVOxsdVhWecFDD0HS0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295144,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Rubiales Vs Hermoso: The World Cup Kiss",
+            "overview": "",
+            "popularity": 0.1527,
+            "poster_path": "/lyyvHEJT5r5jUgPaGu9O9zF0Z8N.jpg",
+            "first_air_date": "2025-07-02",
+            "softcore": false,
+            "name": "Rubiales Vs Hermoso: The World Cup Kiss",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vfqQ3KGcxfcVZBiQBAXYplAYoyw.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 294678,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Investigation Shark Attack",
+            "overview": "A team of scientists examine these apex predators from a shark’s point of view, revealing triggers, behaviors, and high-risk zones from Shark HQ.",
+            "popularity": 0.1634,
+            "poster_path": "/w3Kxj4i7FQ2tUcTdIJzolE3cqE6.jpg",
+            "first_air_date": "2025-07-02",
+            "softcore": false,
+            "name": "Investigation Shark Attack",
+            "vote_average": 9.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8mmNYxz1OrgmPxQAe2HYsthVPWc.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 262277,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Attack on London: Hunting the 7/7 Bombers",
+            "overview": "Insider accounts and never-seen-before footage tell the story of the 7/7 bombings on London's transport network in 2005 — and its explosive aftermath.",
+            "popularity": 1.2189,
+            "poster_path": "/rJGFiBuLAr8wZRL4u6esqeZivNm.jpg",
+            "first_air_date": "2025-07-01",
+            "softcore": false,
+            "name": "Attack on London: Hunting the 7/7 Bombers",
+            "vote_average": 7.9,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10764
+            ],
+            "id": 296824,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Nintendo Daily Life",
+            "overview": "Austin uses the Wii and DS's weird peripherals and games to improve his life",
+            "popularity": 0.0535,
+            "poster_path": null,
+            "first_air_date": "2025-06-30",
+            "softcore": false,
+            "name": "Nintendo Daily Life",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7OEexJWQTrTYBrRdH30Uj8vBr2b.jpg",
+            "genre_ids": [
+                80,
+                10768,
+                10759
+            ],
+            "id": 295478,
+            "origin_country": [
+                "PT"
+            ],
+            "original_language": "en",
+            "original_name": "The Knife and the King",
+            "overview": "Kenny Ackerman believes the world is ruled by the strong, and survival is the top priority. He goes from the underground city to eventually working for the government, all while seeking the deeper truth of himself and the world he lives in.",
+            "popularity": 0.1779,
+            "poster_path": "/8ktb3SzRbdxXlB9hHfC1hnEQTH2.jpg",
+            "first_air_date": "2025-06-30",
+            "softcore": false,
+            "name": "The Knife and the King",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uz8KFDNG0TY7adtIRRKnT1qAcFh.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 295086,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Vibe Check",
+            "overview": "A powerhouse ESPN panel delivers bold perspectives across sports and culture.",
+            "popularity": 0.1383,
+            "poster_path": "/3mS878YSMdF3SxDHHBU9Gh19kcP.jpg",
+            "first_air_date": "2025-06-30",
+            "softcore": false,
+            "name": "Vibe Check",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Ad3V3XWcrPi7qDHO5E5obYtwwp7.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 294757,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Crime Scene Cleaners",
+            "overview": "Documentary following the work of crime scene cleaners of Britain and the USA. Once police have finished their investigations and the bodies have been removed, these highly trained specialists are called in to clean up the devastation left behind.",
+            "popularity": 0.4347,
+            "poster_path": "/2eP8gRR1T04zMJwi88WdpXBqLdw.jpg",
+            "first_air_date": "2025-06-30",
+            "softcore": false,
+            "name": "Crime Scene Cleaners",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Aew3YB7kKXRo0Dw9PeeMnfm10c7.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 294140,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "7/7: Homegrown Terror",
+            "overview": "On 7 July 2005, terrorist attacks shook London. Twenty years on, this series reveals not just what happened on 7/7, but how and why.",
+            "popularity": 0.3979,
+            "poster_path": "/o3qtm5DCIFfcuoJkxumjfgA1ROW.jpg",
+            "first_air_date": "2025-06-29",
+            "softcore": false,
+            "name": "7/7: Homegrown Terror",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/grReOkIuYCrBsdi4LYGvAUXsJ5M.jpg",
+            "genre_ids": [
+                35,
+                9648
+            ],
+            "id": 294409,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Mistry",
+            "overview": "Armaan Mistry is a brilliant ex-cop, who can solve the toughest of cases with no qualms. Just one problem: he has extreme OCD.",
+            "popularity": 0.8357,
+            "poster_path": "/7f6E0EcFcWNWgsUXrKo379iSo4S.jpg",
+            "first_air_date": "2025-06-27",
+            "softcore": false,
+            "name": "Mistry",
+            "vote_average": 6.2,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nfJn8jKigx5WVYRRyUqBGPCDjt8.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 293313,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Nelly & Ashanti: We Belong Together",
+            "overview": "A couple rekindles their romance while handling marriage, parenthood, and careers. They face challenges together, showing how love gets a second chance.",
+            "popularity": 0.2044,
+            "poster_path": "/mu0EJ27Wecrcw0AJUoiZr2aXxaA.jpg",
+            "first_air_date": "2025-06-26",
+            "softcore": false,
+            "name": "Nelly & Ashanti: We Belong Together",
+            "vote_average": 7.7,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7qXflAk5pxb24jEwnhkCsfCGIq3.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 293155,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Butchers of L.A.",
+            "overview": "As 131 bodies were discovered across 1970s Los Angeles, panic spread and police chased a lone suspect-only to uncover three killers, each with a different method, preying on the same community.",
+            "popularity": 0.4265,
+            "poster_path": "/uAmatmFd4eksxHWuHa76J56Z6GU.jpg",
+            "first_air_date": "2025-06-26",
+            "softcore": false,
+            "name": "Butchers of L.A.",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4F7IE2OEcHsWZwIu1OvXDyiRD84.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 215995,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Smoke",
+            "overview": "When an arson investigator begrudgingly teams up with a police detective, their race to stop two arsonists ignites a twisted game of secrets and suspicions.",
+            "popularity": 8.4421,
+            "poster_path": "/c6xRvQCL07MVNamjfVU2an600q9.jpg",
+            "first_air_date": "2025-06-26",
+            "softcore": false,
+            "name": "Smoke",
+            "vote_average": 5.977,
+            "vote_count": 109
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

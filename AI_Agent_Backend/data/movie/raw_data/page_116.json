@@ -1,0 +1,396 @@
+{
+    "page": 116,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1584558,
+            "title": "Braids",
+            "original_language": "en",
+            "original_title": "Braids",
+            "overview": "A young Native American boy, Raven, grapples with identity, tradition, and societal pressures in a world that often misunderstands his heritage causing him to balance cultural integrity and conforming to societal expectations.",
+            "popularity": 0.0071,
+            "poster_path": null,
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cpmI1wzbBD1MTPu5wo8RuxdMAdY.jpg",
+            "genre_ids": [
+                10749,
+                35,
+                10751
+            ],
+            "id": 1578605,
+            "title": "3 Wishes for Christmas",
+            "original_language": "en",
+            "original_title": "3 Wishes for Christmas",
+            "overview": "While spending Christmas with her best friend’s family, Tessa falls for her friend’s brother and faces potential heartache when his ex arrives.",
+            "popularity": 0.1161,
+            "poster_path": "/9AjuO0trn2JHd1I1GhUVg0XTGyQ.jpg",
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1555854,
+            "title": "Final Act",
+            "original_language": "en",
+            "original_title": "Final Act",
+            "overview": "Aspiring actor Beth performs a gore-inspiring final show to prove she's worthy of stardom.",
+            "popularity": 0.0281,
+            "poster_path": "/i1YbjXEQ9NMypGaORseT5GygFqq.jpg",
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1552524,
+            "title": "Mother Tongue",
+            "original_language": "en",
+            "original_title": "Mother Tongue",
+            "overview": "A Sri Lankan food documentary, chronicling the journey of Ōtepoti collective members to their suppliers and growers on the island.",
+            "popularity": 0.0143,
+            "poster_path": "/uiMXN9QhRrOfeH76S7cErbxR3CT.jpg",
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cYVsaYElvjEBujsziQq9gFADsuK.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1552196,
+            "title": "Becoming Me",
+            "original_language": "en",
+            "original_title": "Becoming Me",
+            "overview": "A group of three girls meet up after not seeing each other throughout summer break, but one comes back ‘different’. This short film explores breaking away from social expectations and expressing yourself unapologetically.",
+            "popularity": 0.0869,
+            "poster_path": "/fJhOrZ48y19YTKgeixhZKM5x4ed.jpg",
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wJhCrNK7Kb7bXCIjKn2vtNLHJXO.jpg",
+            "genre_ids": [
+                27,
+                35,
+                53
+            ],
+            "id": 1551952,
+            "title": "The Shape",
+            "original_language": "en",
+            "original_title": "The Shape",
+            "overview": "A short horror comedy thriller about a mysterious shape terrorizing two college roommates.",
+            "popularity": 0.136,
+            "poster_path": "/lETCwIfla7SEOZ8Tof3R0NhOFnm.jpg",
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/91NKG8jCkHiD5qAoUL3Ttunc6N5.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1551819,
+            "title": "Executions: The Rise and Fall of Capital Punishment",
+            "original_language": "en",
+            "original_title": "Executions: The Rise and Fall of Capital Punishment",
+            "overview": "From ancient practices such as death by a thousand cuts and hanging, drawing and quartering to the modern scientific era of lethal injection, we ask the question: do the most horrific crimes deserve the most horrific of punishments?",
+            "popularity": 0.1099,
+            "poster_path": "/aAK0UXiNXNyC1ZoXcNnJVfsdZD8.jpg",
+            "release_date": "2025-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1651570,
+            "title": "15 Days: The Real Story of America's Pandemic School Closures",
+            "original_language": "en",
+            "original_title": "15 Days: The Real Story of America's Pandemic School Closures",
+            "overview": "A documentary revealing why America's school closures lasted longer than almost any other nation. Framed as a forensic analysis of what happened to children during school closures, it blends director Natalya Murakhver's perspective as a Soviet immigrant with voices of children and families nationwide, exposing devastating learning loss, mental health crises, and inequality.",
+            "popularity": 0.0671,
+            "poster_path": "/eMKf2NFZ00AJk4pxtjlEF8ajAUf.jpg",
+            "release_date": "2025-09-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p4yMY2vlziQrG1dlcj86UrWx7WX.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1561953,
+            "title": "The Handyman",
+            "original_language": "en",
+            "original_title": "The Handyman",
+            "overview": "A washed-up handyman is thrust into a violent showdown when he takes a stand to protect a secluded mansion-and its fierce young niece, Molly-from a ruthless gang of home-invading thugs",
+            "popularity": 0.7939,
+            "poster_path": "/bJSQ3GwhiadDWhEPbhz62enm3um.jpg",
+            "release_date": "2025-09-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jtVndEZkarJVQ4y3qA8WguAL9Cm.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1552134,
+            "title": "The Phone",
+            "original_language": "en",
+            "original_title": "The Phone",
+            "overview": "After cheating on his girlfriend, a teenage boy finds himself caught up in a web of lies - told entirely over phone calls.",
+            "popularity": 0.0379,
+            "poster_path": "/j5ioowGYjExAHxIkzJZV2Z4uCSS.jpg",
+            "release_date": "2025-09-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/81T9IcPK3bF2RbJyKURa4rF4sxM.jpg",
+            "genre_ids": [
+                53,
+                28
+            ],
+            "id": 1235746,
+            "title": "Dead of Winter",
+            "original_language": "en",
+            "original_title": "Dead of Winter",
+            "overview": "A widowed fisherwoman, travelling alone through snowbound northern Minnesota, interrupts the kidnapping of a teenage girl. Hours from the nearest town and with no phone service, she realizes that she is the young girl's only hope.",
+            "popularity": 8.2534,
+            "poster_path": "/5DcrN62sGAiRJxt8rXSRlSRLwIE.jpg",
+            "release_date": "2025-09-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.304,
+            "vote_count": 308
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+            "genre_ids": [
+                53,
+                80,
+                35
+            ],
+            "id": 1054867,
+            "title": "One Battle After Another",
+            "original_language": "en",
+            "original_title": "One Battle After Another",
+            "overview": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
+            "popularity": 27.016,
+            "poster_path": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+            "release_date": "2025-09-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.365,
+            "vote_count": 3540
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1668518,
+            "title": "Circular",
+            "original_language": "en",
+            "original_title": "Circular",
+            "overview": "While you're on a nighttime stroll, who knows what type of Circles you will find....",
+            "popularity": 0.0286,
+            "poster_path": "/b3Qdb26J5QbfgbYQb88diK7jjSx.jpg",
+            "release_date": "2025-09-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sXorbfGt7Ab7u1Jkg7jutmWMgl1.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1552527,
+            "title": "Disease X: Hunting the Next Pandemic",
+            "original_language": "en",
+            "original_title": "Disease X: Hunting the Next Pandemic",
+            "overview": "Virologist Dr Chris van Tulleken embarks on a global investigation into the hunt for the pathogen that could trigger the next pandemic and the cutting-edge science developed to tackle it. Known only as ‘Disease X’, it is shrouded in uncertainty. Its origin is unknown, how it could spread is unclear, but its impact could be much more severe than Covid-19. To uncover what Disease X might be, where it could emerge and what traits it needs to spread, Chris follows the paths of past deadly viruses. He visits the ground zero of the Nipah virus in Malaysia, which inspired the film Contagion. He also heads to the front line of the ongoing bird flu outbreak in US dairy cattle in California.",
+            "popularity": 0.0327,
+            "poster_path": "/20WhNZZHnyRxkBu3aywkeGUWuLN.jpg",
+            "release_date": "2025-09-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fECwQQGdxQkm5ZqFsHFytVNd0yl.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1533898,
+            "title": "Cristela Alonzo: Upper Classy",
+            "original_language": "en",
+            "original_title": "Cristela Alonzo: Upper Classy",
+            "overview": "Cristela seeks joy through various experiences - outdoing her old bully, overdoing spa treatments, and taking her first family vacation - while teaching everyone to embrace life's pleasures.",
+            "popularity": 0.2925,
+            "poster_path": "/fCJmbhhLOGeZIftbYBjWZ4VrU3o.jpg",
+            "release_date": "2025-09-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/inKUBNaKZqYfe182kdBIOKs1ZQj.jpg",
+            "genre_ids": [
+                53,
+                27,
+                10749
+            ],
+            "id": 1532406,
+            "title": "Dinner to Die For",
+            "original_language": "en",
+            "original_title": "Dinner to Die For",
+            "overview": "When two true-crime obsessed friends turn a dinner party into a dangerous role-playing game, fantasy and reality collide, and one deadly mistake leaves no one at the table innocent.",
+            "popularity": 0.4397,
+            "poster_path": "/4eumYYv8WTglqE2aoGj03ffPYSR.jpg",
+            "release_date": "2025-09-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fe6kkxaxn0mCU2gl1vfU44IYWsy.jpg",
+            "genre_ids": [
+                18,
+                36
+            ],
+            "id": 1317149,
+            "title": "I Swear",
+            "original_language": "en",
+            "original_title": "I Swear",
+            "overview": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
+            "popularity": 18.9352,
+            "poster_path": "/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
+            "release_date": "2025-09-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.259,
+            "vote_count": 247
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tEU9FaND5BpmkdRSDaC9QGLkcEP.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1630800,
+            "title": "My Dinner with Skinner",
+            "original_language": "en",
+            "original_title": "My Dinner with Skinner",
+            "overview": "An unlikely parody mixing The Simpsons’ 1996 episode, 22 Short Films About Springfield—featuring a dinner of “steamed hams” between Principal Skinner and Superintendent Chalmers, with Louis Malle’s 1981 drama, My Dinner with Andre. Skinner delivers deadpan anecdotes from The Simpsons canon.",
+            "popularity": 0.0214,
+            "poster_path": "/3qcKiUWh2gUT46jKevrXj2lkKQ4.jpg",
+            "release_date": "2025-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gYraSvDa4jVtrD23YmzsDpodldJ.jpg",
+            "genre_ids": [],
+            "id": 1558503,
+            "title": "After School",
+            "original_language": "en",
+            "original_title": "After School",
+            "overview": "A young teenager winds down after coming home from a long day at school.",
+            "popularity": 0.0214,
+            "poster_path": "/UzSr9dNSAhKvvmj6JXfyPvez4v.jpg",
+            "release_date": "2025-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/44tlvAQB8q0BME4YaXZsf57VpCy.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1551370,
+            "title": "Color of God",
+            "original_language": "en",
+            "original_title": "Color of God",
+            "overview": "Smar, a young Indian immigrant, is thrust into a harsh American city after a freak accident. Caught between vivid memories of home and the brutal present, he's haunted by a childhood myth of a 10-headed demon. As memories, myth, and reality intertwine, Smar scavenges to survive and clings to his fading art. He spirals into a surreal journey through identity, faith, and the complexity of the American dream.",
+            "popularity": 0.0631,
+            "poster_path": "/wQRJAjIeL4wt74F5qwPOgpJeu32.jpg",
+            "release_date": "2025-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

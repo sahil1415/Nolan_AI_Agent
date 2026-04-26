@@ -1,0 +1,401 @@
+{
+    "page": 48,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ulw8SrKbDeDrsSVNKPb5211AseI.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 1263012,
+            "title": "Dead Man's Wire",
+            "original_language": "en",
+            "original_title": "Dead Man's Wire",
+            "overview": "In 1977, former real estate developer Tony Kiritsis puts a dead man's switch on himself and the mortgage banker who did him wrong, demanding $5 million and a personal apology.",
+            "popularity": 5.0102,
+            "poster_path": "/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
+            "release_date": "2026-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 109
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/51DuQIvBRw8QyFQEsfou97npcE6.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1247993,
+            "title": "ToxiCity",
+            "original_language": "en",
+            "original_title": "ToxiCity",
+            "overview": "An up-and-coming app developer with a troubled past struggles to break free from childhood trauma as he attempts to balance work, family, and a chaotic love life.",
+            "popularity": 0.1442,
+            "poster_path": "/2LxL2lt7547okufhXjsrbT7icwM.jpg",
+            "release_date": "2026-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/77aCeoWOA5toCWk67lTAzrfW92Y.jpg",
+            "genre_ids": [
+                14,
+                12,
+                27
+            ],
+            "id": 1212461,
+            "title": "OBEX",
+            "original_language": "en",
+            "original_title": "OBEX",
+            "overview": "Conor Marsh lives a secluded life with his dog, Sandy, until one day he begins playing OBEX, a new, state-of-the-art computer game. When Sandy goes missing, the line between reality and game blurs and Conor must venture into the strange world of OBEX to bring her home.",
+            "popularity": 0.6046,
+            "poster_path": "/989voQxc9qAJKuBaoBHngqnpLsD.jpg",
+            "release_date": "2026-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/53Ey8CIdc9jeS7fB4TCyxQTCjm6.jpg",
+            "genre_ids": [
+                18,
+                36
+            ],
+            "id": 1078581,
+            "title": "Giant",
+            "original_language": "en",
+            "original_title": "Giant",
+            "overview": "Follows Prince Naseem Hamed from his humble beginnings on the tough working-class streets of Sheffield and his discovery by Ingle, himself a steel industry worker turned boxing trainer. Their unlikely partnership, Naz’s unorthodox style, cocky persona, and sheer dominance in the ring propelled them to the top of boxing’s elite and unprecedented levels of global superstardom, all in the face of the rampant Islamophobia and racism of ’80s and 90’s Britain.",
+            "popularity": 1.9524,
+            "poster_path": "/1KKmUdFulYDVSV31nQt9LVm3Oue.jpg",
+            "release_date": "2026-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bUuKw3TwrPMyaLNBxLf8rXjqRVn.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1032081,
+            "title": "Hunter Among Us",
+            "original_language": "hi",
+            "original_title": "Hunter Among Us",
+            "overview": "A group video call unhinges when one friend threatens suicide online. Next - hijacking their feed, a masked hacker turns the group’s desperate attempts to save their friend into a sadistic mind game.",
+            "popularity": 0.2758,
+            "poster_path": "/eqwbFneAjq0FWojBBPF9RRU1VuP.jpg",
+            "release_date": "2026-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kUtr1b9CgAmR6bty0XBG1tqjfRv.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1618569,
+            "title": "Hands",
+            "original_language": "en",
+            "original_title": "Hands",
+            "overview": "In a world of elite underground fighters, a couple tries to prove they are the best against a greedy rival and a merciless hired gun. They soon have to choose between winning and vengeance.",
+            "popularity": 0.2473,
+            "poster_path": "/f23tQmbHtSTjOXuENgOjNbtk7Fi.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.333,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lkRrhBOsE3AioDri8wqoQ9cUrlD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1611818,
+            "title": "Chaos in The City",
+            "original_language": "en",
+            "original_title": "Chaos in The City",
+            "overview": "A documentary film seen through a paranoid gaze, where a chaotic city appears strangely lifeless, cruel and dead.",
+            "popularity": 0.0071,
+            "poster_path": "/q7z10uepl6FadSIcuiaVTfSIiVJ.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                35
+            ],
+            "id": 1551881,
+            "title": "Becoming Victoria Wood",
+            "original_language": "en",
+            "original_title": "Becoming Victoria Wood",
+            "overview": "A feature length documentary celebrating the life of Britain’s beloved comedy icon Victoria Wood delving into the complex inner world of this national treasure nearly ten years after her passing. Victoria Wood remains one of Britain’s most cherished entertainers – a northern comic genius whose work reshaped the landscape of British humour. But behind the joyous persona – the singer, the satirist, the sharp-witted writer – lay a young woman navigating insecurity, anger, and self-doubt. Told in her own words and through the voices of those who knew her best, the film uncovers the formative experiences and personal battles that powered Victoria’s unmatched ability to make the nation laugh. The film will explore never-before-seen archive material and previously unheard audio recordings, to paint a vivid portrait of the woman behind the fame.",
+            "popularity": 0.4075,
+            "poster_path": "/doQ7aDUx7jAQGR1QlWjSwTBMTTV.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cKCaKebdNipXRBOaqSjLXapjDgm.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1548155,
+            "title": "Mamochka",
+            "original_language": "en",
+            "original_title": "Mamochka",
+            "overview": "An heirloom doll made in a Nazi factory during World War II brings its dark past into the present, terrorizing a quiet suburban family.",
+            "popularity": 0.499,
+            "poster_path": "/yjX4j4kGkkxpr56Q2cBlPqt0WhR.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nm5vZuq6jkRZPo5nLHuzt6qOLT2.jpg",
+            "genre_ids": [
+                10751,
+                12
+            ],
+            "id": 1508779,
+            "title": "Dolphin Summer",
+            "original_language": "en",
+            "original_title": "Dolphin Summer",
+            "overview": "Aspiring marine biologist, Sarah, seizes a chance to intern at the Abaco Island Marine Sanctuary. Sarah, her friends, and the town launch a live-streaming 'Dolphin Discovery' show to save the sanctuary.",
+            "popularity": 0.1282,
+            "poster_path": "/mu2TiOnVgG2TqHxrRNGV5Wj2E6v.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lALfCsv7YMNrqpWzIaxjS81JKOm.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1454741,
+            "title": "The Confession",
+            "original_language": "en",
+            "original_title": "The Confession",
+            "overview": "A woman finds her late father’s tape confessing to murder tied to an evil force—now her son shows the same darkness, and she must fight to stop it.",
+            "popularity": 6.3439,
+            "poster_path": "/7tmMQwSVVbijKV4lquYpBld3P9K.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h0KBDzOhL8RYSszvDjkktgnQ1hR.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1374985,
+            "title": "Parable",
+            "original_language": "en",
+            "original_title": "Parable",
+            "overview": "Six strangers awake inside a loft with no memory of how they got there and no escape. A seventh individual lies lifeless on a bed. Hourglasses count down the minutes as they fight to find a way out.",
+            "popularity": 0.2628,
+            "poster_path": "/z9JgMuNcTIyU6VwEJkj2Zr6IfrK.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4MOJwSblMQNhTl4NkKHv2cJDKaf.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1125043,
+            "title": "The Shepherd and the Bear",
+            "original_language": "en",
+            "original_title": "The Shepherd and the Bear",
+            "overview": "High in the French Pyrenees, the reintroduction of wild bears in a traditional shepherding community provokes deep conflict. An aging shepherd struggles to find a successor as bears prey on his flock, and a teenage boy becomes obsessed with tracking the bear.",
+            "popularity": 0.2872,
+            "poster_path": "/j2QuoCkwrUm646RrzaAxDkS0His.jpg",
+            "release_date": "2026-01-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2Mr3Cx1msc3yyDXYykGZAoo0b02.jpg",
+            "genre_ids": [
+                80,
+                9648,
+                53
+            ],
+            "id": 1680048,
+            "title": "THE WRATH OF SURYA",
+            "original_language": "en",
+            "original_title": "THE WRATH OF SURYA",
+            "overview": "A sleep-deprived college student attempts to fix his life through lucid dreaming, only to find himself hunted within his own subconscious. As dream-world injuries begin to bleed into reality, he is forced to confront a chilling truth: his peaceful academic life is the actual dream, and the cold-blooded hitman is the one who needs to wake up.",
+            "popularity": 0.0593,
+            "poster_path": "/bBwRo8z9szHlyYKMdgRcdchEkrm.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aqSHNBBSumLQj9XcME2MdTWbSnA.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1613087,
+            "title": "Backroad Genesis",
+            "original_language": "en",
+            "original_title": "Backroad Genesis",
+            "overview": "A young man wakes up in the middle of nowhere with no memory of who he is or how he got there. He walks down barren country roads, looking for answers and a sense of identity.",
+            "popularity": 0.0168,
+            "poster_path": "/iuejOmwHCqkXba0cIMi3OPZgGkF.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3oXI59KLLQYbrIMvoM4g3tCNCOE.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1609305,
+            "title": "Rage en Ukraine : des vétériaires en première ligne",
+            "original_language": "en",
+            "original_title": "Rage en Ukraine : des vétériaires en première ligne",
+            "overview": "",
+            "popularity": 0.0779,
+            "poster_path": "/hmUmH0P4Owr2jMNyOfr1jYs8VTW.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1606885,
+            "title": "BOOGEYMAN",
+            "original_language": "en",
+            "original_title": "BOOGEYMAN",
+            "overview": "A lone child must survive against the supernatural entity known as...",
+            "popularity": 0.0286,
+            "poster_path": "/4RK02gWqmzMQzHGf3VgA2Z19SU3.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                37,
+                35
+            ],
+            "id": 1604182,
+            "title": "The Payback: A Bloodthirsty Story",
+            "original_language": "en",
+            "original_title": "The Payback: A Bloodthirsty Story",
+            "overview": "Taking place a year after Vlad's escapades in This Here Town, Gideon and Dick Focker are pit against each other by a new threat and a familiar face from beyond the grave...",
+            "popularity": 0.1049,
+            "poster_path": "/bAYtRhzk7XUIprrYidtVzs7UKnG.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b2qSURjTrHTJRKYEJ0gIKOACZdC.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1599078,
+            "title": "Marcello Hernández: American Boy",
+            "original_language": "en",
+            "original_title": "Marcello Hernández: American Boy",
+            "overview": "Filmed in Miami, Hernández's special features his comedic take on his first-generation American upbringing before a local audience.",
+            "popularity": 0.7287,
+            "poster_path": "/qPTc7XVWYHldMn7UmYvGXWXv4I9.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.625,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6bPyzYyjXoiBQPNiJqcW4VmRCcq.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1453422,
+            "title": "Lucky Lu",
+            "original_language": "en",
+            "original_title": "Lucky Lu",
+            "overview": "A delivery driver in New York City discovers his e-bike has been stolen. With his family en route after many years apart, Lu must contend with a community that has turned its back on him while he tries to replace the only thing promising to keep his family afloat.",
+            "popularity": 0.8994,
+            "poster_path": "/rNE3tyOvNP3q2MH4bgdPFHkHCcI.jpg",
+            "release_date": "2026-01-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 4
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

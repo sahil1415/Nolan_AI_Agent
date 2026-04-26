@@ -1,0 +1,441 @@
+{
+    "page": 262,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/6NPI2c00GPS8lSCyy1IzxvimVsV.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 157232,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Bestseller",
+            "overview": "A novelist who is facing writer's block, meets a budding writer. Desperate, he decides to use her story for his next novel. At the same time, a film assistant is planning something vicious to destroy him and his close ones.",
+            "popularity": 0.7223,
+            "poster_path": "/vIU4GLVjti8s0PMFpijFqbPsnZN.jpg",
+            "first_air_date": "2022-02-18",
+            "softcore": false,
+            "name": "Bestseller",
+            "vote_average": 5.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jCx5I8kivok8NEIx63XSXYlJq8L.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 157082,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "LOL: Last One Laughing Canada",
+            "overview": "Jay Baruchel hosts this epic first season, where he’s assembled 10 of Canada’s best comedians in the ‘Late Night’-themed studio for 6 hours in a warped competition where laughing gets you eliminated and being the Last One Laughing gets you $100k for charity.",
+            "popularity": 1.3573,
+            "poster_path": "/62Jz1O9vbBnVQtkafSzEOzlMPd8.jpg",
+            "first_air_date": "2022-02-18",
+            "softcore": false,
+            "name": "LOL: Last One Laughing Canada",
+            "vote_average": 5.3,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f3BFhOPLUp6r7wGaBmIt8C8kDAb.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 156903,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "मिथ्या",
+            "overview": "A tale of two women who are at odds with each other over allegations of plagiarism, which sparks a series of hostilities and shocking revelations spun around a murder for which they both are suspects.",
+            "popularity": 0.9806,
+            "poster_path": "/36aeKw3ZzzHZJlXDJ4JIJzEPPfJ.jpg",
+            "first_air_date": "2022-02-18",
+            "softcore": false,
+            "name": "Mithya",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dSkyjmJNDIv6meBKHBH1CLfnZLB.jpg",
+            "genre_ids": [],
+            "id": 111971,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Life Size Toys",
+            "overview": "Professional stunt performer Travis Pastrana and his team take classic childhood toys, build them huge, and turn them into extreme stunts. Don’t try this at home!",
+            "popularity": 0.201,
+            "poster_path": "/qiGjtSHhmfBPVrxkpE3dNO9HU8E.jpg",
+            "first_air_date": "2022-02-18",
+            "softcore": false,
+            "name": "Life Size Toys",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hdA9Tz16tfwfW1k7x66APoLrkdk.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751
+            ],
+            "id": 103786,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Cuphead Show!",
+            "overview": "Follow the misadventures of the impulsive Cuphead and his cautious but persuadable brother Mugman in this animated series based on the hit video game.",
+            "popularity": 10.7597,
+            "poster_path": "/l6nGUyxKCi7ODvyfc8qQShliVEd.jpg",
+            "first_air_date": "2022-02-18",
+            "softcore": false,
+            "name": "The Cuphead Show!",
+            "vote_average": 7.97,
+            "vote_count": 369
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Zxgy6K2HyNcc1qDzAcx8umrUo2.jpg",
+            "genre_ids": [
+                18,
+                37,
+                99
+            ],
+            "id": 202402,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Into the Wild Frontier",
+            "overview": "As America expands westward, intrepid explorers and rugged mountain men risk their lives to blaze new trails into the wild frontier.",
+            "popularity": 0.5698,
+            "poster_path": "/sJtwjem7zJfDDHEP9QEoCb276zQ.jpg",
+            "first_air_date": "2022-02-17",
+            "softcore": false,
+            "name": "Into the Wild Frontier",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/18ak0ZqtirJJKXOaIs0raZqwxiA.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 155714,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lincoln's Dilemma",
+            "overview": "Discover a side of Abraham Lincoln you've never seen before. In this four-part docuseries, a diverse panel of historians and rare archival materials offer a more nuanced look into the man dubbed the Great Emancipator.",
+            "popularity": 1.2969,
+            "poster_path": "/9l0AZEhCNdhlipjTaxnEnwF1UpO.jpg",
+            "first_air_date": "2022-02-17",
+            "softcore": false,
+            "name": "Lincoln's Dilemma",
+            "vote_average": 6.9,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eYCX1LDRhTiqHFmbxkVFgksJpF5.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10751,
+                35
+            ],
+            "id": 153528,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Big Nate",
+            "overview": "Sixth-grader Nate Wright has a never-ending need to prove his awesomeness to the world. Whether he’s dealing with disasters at home or detention at school, Nate is no stranger to a challenge. Luckily, he’s able to express himself through the world of cartoons that he creates. Charming, mischievous and a magnet for misadventure – trouble is always fun when Nate is around.",
+            "popularity": 4.1372,
+            "poster_path": "/mvo5zgYvcvH0XscuSu4MLg6UlCw.jpg",
+            "first_air_date": "2022-02-17",
+            "softcore": false,
+            "name": "Big Nate",
+            "vote_average": 8.1,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                10765
+            ],
+            "id": 95396,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Severance",
+            "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+            "popularity": 33.7234,
+            "poster_path": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+            "first_air_date": "2022-02-17",
+            "softcore": false,
+            "name": "Severance",
+            "vote_average": 8.4,
+            "vote_count": 2592
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/npvaVatMLTwk7TpIMfUADKG1hbd.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 60314,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Uprooted",
+            "overview": "When Keith Warren, a Black man, was found hanging in the woods of Silver Spring, MD, police ruled it a suicide. For 35 years, the family attempted to find the truth, and his sister, Sherri Warren, now has one goal -- to get his death certificate changed.",
+            "popularity": 0.0883,
+            "poster_path": "/8WHjCIxqLOYQhQR0IFhitQ5uMYD.jpg",
+            "first_air_date": "2022-02-17",
+            "softcore": false,
+            "name": "Uprooted",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/30enNtyMmkxnY3VXkBoSJrG4FOz.jpg",
+            "genre_ids": [
+                10764,
+                10759,
+                80
+            ],
+            "id": 273921,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Half as Interesting’s Crime Spree",
+            "overview": "Half as Interesting put the 34 weirdest laws in America on a map and gave Sam 72 hours and $5,000 to break eight of them. But the HAI writers got $3,000 and a live tracker on Sam—and if they tag him, he loses a point. None of the rules require anyone to go to sleep at any point. What could possibly go wrong?",
+            "popularity": 0.3257,
+            "poster_path": "/lQHfPL3f6VMcy6ecZOR2InwWqmN.jpg",
+            "first_air_date": "2022-02-16",
+            "softcore": false,
+            "name": "Half as Interesting’s Crime Spree",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4Hqdm3iv5qEgF5yPUnxgT5eydB1.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 205080,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Inside the Mind of a Con Artist",
+            "overview": "Unearths the human truths behind some of the most extraordinary cases in con artistry.",
+            "popularity": 0.2259,
+            "poster_path": "/kuWgViJ31b0r0aDPe2dARuGTJXh.jpg",
+            "first_air_date": "2022-02-16",
+            "softcore": false,
+            "name": "Inside the Mind of a Con Artist",
+            "vote_average": 6.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sar8hUm7uutwt4JX08cnmpFOLZJ.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 157852,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Gassed Up",
+            "overview": "Rapper Mist takes on celebrity contestants head to head in high octane driving challenges. Mentored and judged by specialists, the contestants will learn tricks of the trade and commandeer crazy vehicles to compete in.",
+            "popularity": 0.1695,
+            "poster_path": "/bEiCWaDRfi5abV2qk2vNfjflQFW.jpg",
+            "first_air_date": "2022-02-16",
+            "softcore": false,
+            "name": "Gassed Up",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lnS6VC4PawJeA0S3WhuZXRqVJYy.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 157851,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Stuck",
+            "overview": "Doctors try to pry out objects that have invaded patient's bodies in places they should very clearly not be stuck, along with interviews with patients, who will reveal details behind how did it happen.",
+            "popularity": 0.2227,
+            "poster_path": "/71HllOFwGpJCxKghiR9JWFwu6BH.jpg",
+            "first_air_date": "2022-02-16",
+            "softcore": false,
+            "name": "Stuck",
+            "vote_average": 6.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8Yc4SMqWs6fvTrjUBhK3YJgVB5e.jpg",
+            "genre_ids": [
+                16,
+                10765
+            ],
+            "id": 157812,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Exodite",
+            "overview": "Follows the struggle of a T'au Empire expeditionary force to bring the Greater Good to a new planet. However, there are many opponents to this notion, willing to take a stand.",
+            "popularity": 0.7713,
+            "poster_path": "/jaPX8IbKwGbvNhFduDi6sACOwaA.jpg",
+            "first_air_date": "2022-02-16",
+            "softcore": false,
+            "name": "The Exodite",
+            "vote_average": 6.1,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mnAY51TaVOtfi7WkFI5qczVhu9W.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 155094,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "jeen-yuhs: A Kanye Trilogy",
+            "overview": "The lives of an emerging superstar and a filmmaker intertwine in this intense, intimate docuseries charting Kanye West's career, filmed over two decades.",
+            "popularity": 2.9554,
+            "poster_path": "/pDrZvecNSRHGU8Wma6KsBi4DdAX.jpg",
+            "first_air_date": "2022-02-16",
+            "softcore": false,
+            "name": "jeen-yuhs: A Kanye Trilogy",
+            "vote_average": 7.1,
+            "vote_count": 69
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wmLi6rDodHSYkoXvRirFBjA7g5P.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 194727,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Devil's Advocate: The Mostly True Story of Giovanni Di Stefano",
+            "overview": "A look at the life of Giovanni Di Stefano, a fraudster who pretended to be a lawyer so that he could defend the likes of Manuel Noriega, Saddam Hussein, Slobodan Milosevic, Charles Manson and others.",
+            "popularity": 0.1595,
+            "poster_path": "/dISDT5zXuA1T5FEpySQdPP2vE8A.jpg",
+            "first_air_date": "2022-02-15",
+            "softcore": false,
+            "name": "Devil's Advocate: The Mostly True Story of Giovanni Di Stefano",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 257929,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "en",
+            "original_name": "Final Draft",
+            "overview": "The web series is about Aditya and Vani. Two young writers, met by destiny who eventually fell in love with each other in an old-school romantic manner.",
+            "popularity": 0.0377,
+            "poster_path": "/4QCwUGodBj8vZidlVapg9JsUXSZ.jpg",
+            "first_air_date": "2022-02-14",
+            "softcore": false,
+            "name": "Final Draft",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fQDlbvx8lY97oT0yvXHCJ0WdW2C.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10751
+            ],
+            "id": 247938,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Alphablocks & Numberblocks",
+            "overview": "Two worlds collide as the Alphablocks meet the Numberblocks!",
+            "popularity": 0.232,
+            "poster_path": "/r09QKJDdPnhsQN4Y2wOdnQNuPdF.jpg",
+            "first_air_date": "2022-02-14",
+            "softcore": false,
+            "name": "Alphablocks & Numberblocks",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4ZpqU7pyEIhHCPSwQqGAf8OALAE.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 196981,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Secret Nazi Expeditions",
+            "overview": "WWII. The Nazis create an elite team of scientists to scour the globe and mount expeditions to extreme and harsh locations. Their mission: rewrite history and collect ancient artifacts in the name of the thousand-year Reich.",
+            "popularity": 0.1652,
+            "poster_path": "/8fXNNmntFJqm0vfhb5Y9VXnOq5z.jpg",
+            "first_air_date": "2022-02-14",
+            "softcore": false,
+            "name": "Secret Nazi Expeditions",
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

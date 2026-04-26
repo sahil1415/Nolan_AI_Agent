@@ -1,0 +1,404 @@
+{
+    "page": 402,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1258839,
+            "title": "Clownfish",
+            "original_language": "en",
+            "original_title": "Clownfish",
+            "overview": "Frank and Elle decide to finally meet in person after only talking on a dating app - things get weird.",
+            "popularity": 0.1415,
+            "poster_path": "/dGbHReGCR190lizlNB31a8wvunB.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gyOKVvTjUiJhVUvNK4oVD2Tw5xn.jpg",
+            "genre_ids": [
+                10770,
+                9648,
+                35
+            ],
+            "id": 1247785,
+            "title": "The Cases of Mystery Lane: Death is Listening",
+            "original_language": "en",
+            "original_title": "The Cases of Mystery Lane: Death is Listening",
+            "overview": "As Birdie and Alden's relationship grows, they share a love of true crime podcasts. But when their favorite host dies, they help Officer Newton investigate sinister suspects.",
+            "popularity": 0.3018,
+            "poster_path": "/hsLWVoJ2YdKhJEuZnP8qCjLVqk0.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gynX5j4nmZDLBmnRj4ts3EHtLPv.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1242765,
+            "title": "Wynonna Earp: Vengeance",
+            "original_language": "en",
+            "original_title": "Wynonna Earp: Vengeance",
+            "overview": "Wynonna Earp is coming home to battle her greatest foe yet: a psychotic seductress hellbent on revenge against her... and everyone she loves.",
+            "popularity": 0.6357,
+            "poster_path": "/xobQ2MsXEoKcs3OdWNvY4vdFeVy.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.6,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dr8S3OTva5xbdbiXrc4H7boIyhn.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1233269,
+            "title": "Reawakening",
+            "original_language": "en",
+            "original_title": "Reawakening",
+            "overview": "John and Mary have lived with desolating grief and the agony of uncertainty for the past ten years. Their only child, Clare, ran away from home when she was fourteen and no trace of her whereabouts has ever been found. When Clare returns, now a young woman of twenty-four, Mary is overjoyed. But John comes to believe that Clare is not who she claims to be. As old tensions resurface, a gripping search for the truth unfolds.",
+            "popularity": 0.6438,
+            "poster_path": "/y2iwfZmNoaZRnNMhPusLOG7rXYD.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1216411,
+            "title": "Big Bad CGI Monsters",
+            "original_language": "en",
+            "original_title": "Big Bad CGI Monsters",
+            "overview": "Two Scientists are tasked with finding a way to destroy giant mutant Murder Hornets during an invasion. Soon the local snakes begin to enlarge too so they unleash the Cocaine Cougar and Ebola Rex in what results in an all-out battle in LA.",
+            "popularity": 0.2527,
+            "poster_path": "/yTi4028C5qHQMfmKBmAzgEtx2IC.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1211413,
+            "title": "Trilogy: New Wave",
+            "original_language": "en",
+            "original_title": "Trilogy: New Wave",
+            "overview": "Three elite surfers travel to eight remote destinations searching for pristine waves and an escape from the stress of competition as they balance their careers with a desire to rediscover the joy of surfing free from contest scores. From pastime to mainstream sport, the film charts a fresh take on surfing’s present.",
+            "popularity": 0.1131,
+            "poster_path": "/bhKaR4Hm4gIAf5kPlBLROK9C255.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3PYw39rTjwRJVcgHUk4FU7qwOiv.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1209719,
+            "title": "Failed State",
+            "original_language": "en",
+            "original_title": "Failed State",
+            "overview": "Dale spends the majority of his time transporting various goods to people while attempting to carve out a social life in-between. Eventually the weight of work, his declining health, pressure from his manager and decaying social relations become too heavy to bear.",
+            "popularity": 0.1724,
+            "poster_path": "/wccJ5gcGiQoxeWjBqUKyWHlv816.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sPZcvygiIWuq8douju9PQcibfrq.jpg",
+            "genre_ids": [
+                28,
+                35,
+                878,
+                53
+            ],
+            "id": 1181214,
+            "title": "Guy Manley: Super Spy",
+            "original_language": "en",
+            "original_title": "Guy Manley: A Real Movie",
+            "overview": "Guy Manley, formerly the world’s most preeminent secret agent, who, while drowning in his alcohol-filled retirement, is brought back for one last mission by his former boss Buck Cash. His mission? Kill Buck's brother, Rich Cash, keeping him from being elected the city's new mayor, thereby stopping him from becoming the most powerful person in the world!",
+            "popularity": 0.4143,
+            "poster_path": "/sQIElGaXYAnQZKt5FzGSLl4P4Kh.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fv3xytKUqDc0GLfYcsg3HddvR85.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1148040,
+            "title": "Booger",
+            "original_language": "en",
+            "original_title": "Booger",
+            "overview": "After the death of her best friend Izzy, Anna focuses all her attention on Booger, the stray cat which she and Izzy took in. When Booger bites her, she begins to undergo a strange transformation.",
+            "popularity": 0.5665,
+            "poster_path": "/b9I2lAvCyuUyjLg3fIwg8zzw4IQ.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ptnpsXfZSbNtBHayFXqqW4hV8UL.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1146556,
+            "title": "The 4:30 Movie",
+            "original_language": "en",
+            "original_title": "The 4:30 Movie",
+            "overview": "In the summer of 1986, three sixteen year old friends spend their Saturdays sneaking into movies at the local multiplex. But when one of the guys also invites the girl of his dreams to see the latest comedy, each of the teens learn more about life and love.",
+            "popularity": 3.4062,
+            "poster_path": "/u6VkCZExHhQ55N24exaqXQmsOL4.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 71
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e6IztE47Cny8nsa2Wcg62C7Hgi7.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1128299,
+            "title": "Trivial",
+            "original_language": "en",
+            "original_title": "Trivial",
+            "overview": "Five strangers are forced to play an online game show by an unhinged hostess. Get the answers right, they move to the next level. Get the answers wrong, it's lights out. But the reason they're selected is as shocking as the game itself.",
+            "popularity": 0.4283,
+            "poster_path": "/iuNNZ9ctx84aP91gOP8MPiAjsQP.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ad3104YBNNLKsJydwf2hMh1UEjh.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1078806,
+            "title": "In Camera",
+            "original_language": "en",
+            "original_title": "In Camera",
+            "overview": "A young man spends most of his time recording self-tapes for parts he never gets. After multiple rejections for a series of nightmarish commercial auditions, he takes it upon himself to find a new part to play.",
+            "popularity": 0.6429,
+            "poster_path": "/w3kHhg2wnvlRTH4hRpm5y2c7w3Z.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lCLU5qZIbqduKQ3jMGWEeTrAiOV.jpg",
+            "genre_ids": [
+                80,
+                9648,
+                53
+            ],
+            "id": 1053348,
+            "title": "The Buckingham Murders",
+            "original_language": "en",
+            "original_title": "The Buckingham Murders",
+            "overview": "Fresh wounds are reopened when Jasmeet Bhamra, a cop and a single mother who recently lost her child in a shooting spree, transfers to High Wycombe and is assigned a case of a missing child.",
+            "popularity": 0.4416,
+            "poster_path": "/opWu2Qf1g5OfAWP4HdmH4ildwuV.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.63,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qS2rFOmMD6ExjMqDun96efA2MIa.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1039659,
+            "title": "Winner",
+            "original_language": "en",
+            "original_title": "Winner",
+            "overview": "Winner is a brilliant young misfit from Texas who finds her morals challenged while serving in the U.S. Air Force and working as an NSA contractor. A fresh take on the traditional whistleblower thriller, the coming-of-age story follows an idealistic young woman persecuted for standing by her principles.",
+            "popularity": 2.0147,
+            "poster_path": "/wvTlXCh0XKukjsQtFGC4qtnO6Cz.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 67
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qbpnSHkDtAA0DCMd2GO2ZAb3yOr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1014895,
+            "title": "Maya and the Wave",
+            "original_language": "en",
+            "original_title": "Maya and the Wave",
+            "overview": "After a brush with death, Maya Gabeira makes history in the male-dominated world of big wave surfing.",
+            "popularity": 0.1646,
+            "poster_path": "/22rLBCAD9shRNK6gooWugaJxRKy.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t07GHagzBuqJiMDFocMKWEraHYl.jpg",
+            "genre_ids": [
+                53,
+                80,
+                18,
+                9648
+            ],
+            "id": 992940,
+            "title": "The Critic",
+            "original_language": "en",
+            "original_title": "The Critic",
+            "overview": "Jimmy Erskine is the most feared theatre critic of the age. He lives as flamboyantly as he writes and takes pleasure in savagely taking down any actor who fails to meet his standards. When the owner of the Daily Chronicle dies, and his son takes over, Jimmy quickly finds himself at odds with his new boss and his position under threat. In an attempt to preserve the power and influence he holds so sacred, Jimmy strikes a Faustian pact with a struggling actress, entangling them and the boss in a thrilling but deadly web of desire, blackmail, and betrayal.",
+            "popularity": 2.0445,
+            "poster_path": "/kVdN99IPZgQSUKVkAPWb9ZnCkhz.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 106
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iPHsjvbFyGbeCEDC7u8Ib8U1zS6.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 947891,
+            "title": "My Old Ass",
+            "original_language": "en",
+            "original_title": "My Old Ass",
+            "overview": "An 18th birthday mushroom trip brings free-spirited Elliott face-to-face with her wisecracking 39-year-old self. But when Elliott’s \"old ass\" starts handing out warnings about what her younger self should and shouldn't do, Elliott realizes she has to rethink everything about family, love, and what's becoming a transformative summer.",
+            "popularity": 5.0867,
+            "poster_path": "/yUs4Sw9AyTg2sA1qWBkNpD2mGSj.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 463
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zbhs099mZdsQheqnpgSpANfFDFU.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 887180,
+            "title": "Matt and Mara",
+            "original_language": "en",
+            "original_title": "Matt and Mara",
+            "overview": "Mara is a young creative writing professor struggling with problems in her marriage to an experimental musician. One day, she runs into Matt, a charismatic, free-spirited author from her past, when he wanders onto her university campus. Bonded by their shared interests, the two gradually become closer. When Mara’s husband unexpectedly cancels plans to drive her to an out-of-town conference, Matt accompanies Mara on the trip instead. Along the way, the tension surrounding their undefined relationship slowly grows.",
+            "popularity": 0.5512,
+            "poster_path": "/qeyNyRSCwgXgRAg9cwoYr4qN1EY.jpg",
+            "release_date": "2024-09-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.446,
+            "vote_count": 37
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1585435,
+            "title": "Shanda Sung: Pickles",
+            "original_language": "en",
+            "original_title": "Shanda Sung: Pickles",
+            "overview": "From the absurdities of bra shopping and working out to dealing with aging and fashion trends, Shanda's self-deprecating humor and relatable anecdotes will have you laughing at at the everyday challenges of motherhood and life.",
+            "popularity": 0.0286,
+            "poster_path": "/snVjr2TOzHuSNOz3XhrSQLlSnIq.jpg",
+            "release_date": "2024-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1367554,
+            "title": "Bi-Nocular Panic",
+            "original_language": "en",
+            "original_title": "Bi-Nocular Panic",
+            "overview": "Cass and Jane spend their afternoon doing what every normal teenager does on a sunny day: spying on boys. But when the captivating Melody appears, Cass realises she might be interested in more than just boys.",
+            "popularity": 0.0505,
+            "poster_path": "/ziARC0qxazDYl9Nhed12AQPSHkK.jpg",
+            "release_date": "2024-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

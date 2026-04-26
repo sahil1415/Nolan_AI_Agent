@@ -1,0 +1,391 @@
+{
+    "page": 112,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1558426,
+            "title": "Brawl-O-Ween is coming!",
+            "original_language": "en",
+            "original_title": "Brawl-O-Ween is coming!",
+            "overview": "A Brawl Stars animation.",
+            "popularity": 0.0,
+            "poster_path": "/90KAUJMiSDBaPqw0QvkT99pnDKd.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/40Cyy2G4l5nvDdmd8soPvOePL8A.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 1555371,
+            "title": "Surp.",
+            "original_language": "en",
+            "original_title": "Surp.",
+            "overview": "\"Surp.\" is an animated short in which we follow a man watching TV with his trees.",
+            "popularity": 0.0193,
+            "poster_path": "/sDzRUdfSORwOEmx93KLNI7Qfzp9.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nGuxAvrVQ379yRMW1NSEVEguGgL.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1554565,
+            "title": "Evil Nun",
+            "original_language": "en",
+            "original_title": "Evil Nun",
+            "overview": "When a Catholic youth ministry is invited to spend the night in a vacant Mexican church, they're suddenly trapped by the ghostly apparition of a vengeful nun. Now their only hope is to break the curse before she claims them all, one deadly sin at a time.",
+            "popularity": 0.3858,
+            "poster_path": "/yqELELkxkqBcfjZSYhvfPwCA4Q7.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1552089,
+            "title": "Bachelors Handbag",
+            "original_language": "en",
+            "original_title": "Bachelors Handbag",
+            "overview": "During a laid-back Aussie barbecue, Damien returns to find the roast chicken missing. As suspicion spreads among his mates, accusations fly and chaos erupts in this comedic suburban whodunit.",
+            "popularity": 0.105,
+            "poster_path": "/n02RNVQ3TkJpSXxoo57llQqfFc8.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8K8bJQAuOu3W6UYPpZHgNGQE0Js.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1541955,
+            "title": "The Good Canadian",
+            "original_language": "en",
+            "original_title": "The Good Canadian",
+            "overview": "The world knows the image of the good Canadian. But what if there was a dark secret behind a national identity? THE GOOD CANADIAN exposes the truth behind the idea of a True North strong and free. In this unflinching and eye-opening documentary, directors Leena Minifie and David Paperny move us through the corridors of systemic inequity, from the Indian Act to residential schools, to modern-day family separation. Fusing shocking footage with detailed interviews with experts, advocates, whistleblowers and politicians, THE GOOD CANADIAN challenges national myth-making, while offering Canadians the chance to forge a new identity from the truth.",
+            "popularity": 0.358,
+            "poster_path": "/aOPgvBFPR9n5ZgKomKKHzsMUM0j.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1539161,
+            "title": "I Want My D&D",
+            "original_language": "en",
+            "original_title": "I Want My D&D",
+            "overview": "A found footage exploration of the Dungeons & Dragons witch hunt.",
+            "popularity": 0.0457,
+            "poster_path": "/6euHnIaVwdy0B5XmKFIH4EPqdxs.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                27
+            ],
+            "id": 1539159,
+            "title": "A Ghost",
+            "original_language": "en",
+            "original_title": "A Ghost",
+            "overview": "A found footage exploration of a childhood haunting.",
+            "popularity": 0.0362,
+            "poster_path": "/gLRmUtJWraSQQhpGADeZDnIl8xb.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tof8ovnN0CIwi2I6qIa5zE0LHfm.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751
+            ],
+            "id": 1529648,
+            "title": "Krypto Saves the Day!: Halloween Havoc",
+            "original_language": "en",
+            "original_title": "Krypto Saves the Day!: Halloween Havoc",
+            "overview": "When a black cat crosses Krypto's path, he's determined to catch it before Halloween night is through!",
+            "popularity": 0.3279,
+            "poster_path": "/xVQgm5rZxmvRW8ttngCsnqmmitY.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1403280,
+            "title": "Spider",
+            "original_language": "en",
+            "original_title": "Spider",
+            "overview": "A teenage flautist finds refuge from his father's controlling expectations by exploring sexual arachnophilia.",
+            "popularity": 0.0214,
+            "poster_path": "/zqoU1RMfK8rHkXmL2gvErHXUqCK.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/k6tdiMTO39RQj3dhfspuzprfoe0.jpg",
+            "genre_ids": [
+                80,
+                28,
+                53
+            ],
+            "id": 941109,
+            "title": "Play Dirty",
+            "original_language": "en",
+            "original_title": "Play Dirty",
+            "overview": "Expert thief Parker gets a shot at a major heist, but to pull it off he and his team must outsmart a South American dictator, the New York mob, and the world's richest man.",
+            "popularity": 12.3803,
+            "poster_path": "/ovZ0zq0NwRghtWI1oLaM0lWuoEw.jpg",
+            "release_date": "2025-09-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.6,
+            "vote_count": 601
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/11a6U8R1m1UxbkmMmnFOBKWY3pR.jpg",
+            "genre_ids": [
+                53,
+                10749,
+                18,
+                9648,
+                27
+            ],
+            "id": 1580391,
+            "title": "Only Feet",
+            "original_language": "en",
+            "original_title": "Only Feet",
+            "overview": "A couple comes into more money than they could ever dream, but the cost takes them on a ride that is unthinkable.",
+            "popularity": 0.3082,
+            "poster_path": "/nFFPhnqxHkKTOlsXnmYAFvLMSgX.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1569006,
+            "title": "The Fair",
+            "original_language": "en",
+            "original_title": "The Fair",
+            "overview": "Ferris Wheel",
+            "popularity": 0.0,
+            "poster_path": "/pwMaM2iuMYyfjHzgPSoD0evhFTy.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878
+            ],
+            "id": 1554985,
+            "title": "Aphelion",
+            "original_language": "en",
+            "original_title": "Aphelion",
+            "overview": "Alone on a desolate planet, a crash-landed astronaut wanders the wasteland, searching for hope as his oxygen depletes.",
+            "popularity": 0.0389,
+            "poster_path": "/p1qa1X3SVRgVCTtO2h8nbrGUSgS.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1554554,
+            "title": "How I Met Your Masi",
+            "original_language": "en",
+            "original_title": "How I Met Your Masi",
+            "overview": "The epic tale of an extraordinary South Asian sisterhood. This sort of two-person, sort of auto-biographical show loosely parodies its namesake sitcom, as Arasha & Lily journey through a series of flashbacks to reveal the unexpected story of how their friendship turned from icy to spicy.",
+            "popularity": 0.4021,
+            "poster_path": "/Aa1IAdN1KlfA0EOf5lyHnmcvj2z.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lCcWde0Hba1F2LUAoGBhKCaJQ7D.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1554464,
+            "title": "In a Silent Way",
+            "original_language": "en",
+            "original_title": "In a Silent Way",
+            "overview": "A man comes home from long day, he lies on his bed and slowly goes to sleep. He is transported into a surreal world that he dreams, exposing his views on the world around him.",
+            "popularity": 0.0872,
+            "poster_path": "/ggt9ImgTPPTnc2i6CuvkbaD1OSf.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402
+            ],
+            "id": 1554406,
+            "title": "The Hope of Tomorrow",
+            "original_language": "en",
+            "original_title": "The Hope of Tomorrow",
+            "overview": "A man spends the day frolicking. What is there not to be happy about?",
+            "popularity": 0.0774,
+            "poster_path": "/mFQQaM4AgtSBTgCDIWCOk78AJG7.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wiwqYoYQ7I9mHOAoJ5QWvpC5bbG.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1552428,
+            "title": "Closing Time",
+            "original_language": "en",
+            "original_title": "Closing Time",
+            "overview": "A young, starving artist is on the brink of giving up - that is until he gets an offer that could change his life. But as the pressure continues to build, he must decide if chasing a dream that is slowly killing him is worth it.",
+            "popularity": 0.0,
+            "poster_path": "/gnaN1TVH6PQVoenPggiFE3iG6Jo.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/chEIVxhi5eKs5CxH2hrHMlFz5p3.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1538258,
+            "title": "Earthquake: Joke Telling Business",
+            "original_language": "en",
+            "original_title": "Earthquake: Joke Telling Business",
+            "overview": "From unpacking celebrity scandals to hot takes on love, legendary comic Earthquake shakes things up in this explosive stand-up set.",
+            "popularity": 0.7312,
+            "poster_path": "/l3jVHS7xjeSbC69DFc0EQwWMJHs.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u5k5BULqwE23Q9oBoieZBG5xPl1.jpg",
+            "genre_ids": [
+                99,
+                27,
+                53
+            ],
+            "id": 1522779,
+            "title": "Satan, Get Thee Behind Me",
+            "original_language": "en",
+            "original_title": "Satan, Get Thee Behind Me",
+            "overview": "Travis Peagler, the youngest of seven, has always known demons exist. Witnessing their cruel torment of his former Marine father and troubled older sister, Travis has fought his own fierce battles against these relentless forces. Over four decades of pain and trauma are unearthed as Travis and his loved ones navigate the chilling interplay between mental illness and demonic possession. Together, they seek to unravel the mysterious connection between these afflictions and find a path to healing and redemption.",
+            "popularity": 0.0261,
+            "poster_path": "/2w4OqZEHyEveAKC17yJRcF5KPqz.jpg",
+            "release_date": "2025-09-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1641797,
+            "title": "The Reason to Begin Again",
+            "original_language": "en",
+            "original_title": "The Reason to Begin Again",
+            "overview": "Between the hospital walls and the heartbeat of hope, lies a hidden devotion. This atmospheric short follows a man's journey back from the brink of death, unaware that the anchor to his survival was the woman waiting patiently in the silence. A cinematic meditation on resilience, sacrifice, and the profound beauty of starting over.",
+            "popularity": 0.0404,
+            "poster_path": "/oZL6NZGpnQtK9cntYnW11KA8npk.jpg",
+            "release_date": "2025-09-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

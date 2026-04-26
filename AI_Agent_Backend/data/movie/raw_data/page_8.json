@@ -1,0 +1,406 @@
+{
+    "page": 8,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/lsNYBdtXxmCjm9zZ4jrJtKmMNJZ.jpg",
+            "genre_ids": [
+                10402,
+                35,
+                18
+            ],
+            "id": 1193550,
+            "title": "California Schemin'",
+            "original_language": "en",
+            "original_title": "California Schemin'",
+            "overview": "In the late 1990s, Gavin Bain and Billy Boyd had their musical ambitions consistently ridiculed for having the 'wrong' accents, so they went for broke and reinvented themselves as Californian rappers. The duo re-recorded their own tracks with fake accents and turned up in London claiming to be an established duo on the Cali scene as well as childhood friends with Eminem. They quickly bagged themselves a record deal, a hefty sum in advances, and an appearance on MTV... until it all came crashing down.",
+            "popularity": 1.7639,
+            "poster_path": "/2tYRbCPZVQD1AjZ6YGMRx71lbDU.jpg",
+            "release_date": "2026-04-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dbn9NfGWKw8eHJFjzkm4VC72odt.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 855435,
+            "title": "Faces of Death",
+            "original_language": "en",
+            "original_title": "Faces of Death",
+            "overview": "A woman, employed as a website content moderator, comes across a series of violent videos reproducing death scenes from a film.",
+            "popularity": 2.7658,
+            "poster_path": "/vPVY3S57lEooBLJCg6KGdMHkUxm.jpg",
+            "release_date": "2026-04-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/skyvaf7uhxMrQNIy3NZSN77SswS.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 787844,
+            "title": "Newborn",
+            "original_language": "en",
+            "original_title": "Newborn",
+            "overview": "After serving seven years in solitary confinement, Chris Newborn seeks to rebuild his life and reconnect with his family only to find that freedom has become a terrifying psychological battleground.",
+            "popularity": 2.2424,
+            "poster_path": "/g3fTSiQ19uIpYDHVAHLHvgLwzPD.jpg",
+            "release_date": "2026-04-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                18
+            ],
+            "id": 1668962,
+            "title": "Hell Yes",
+            "original_language": "en",
+            "original_title": "Hell Yes",
+            "overview": "After failing to kill herself, a teenage girl with a celebrity crush on the devil must dodge her well-intentioned yet clueless loved ones' intervention efforts as she pursues her mission to go to hell.",
+            "popularity": 0.0281,
+            "poster_path": "/9M5HcLaqbSXghCYpOzSfWmHD1sF.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nWWjQuDRmhqT4GnZo0h2afyL7s6.jpg",
+            "genre_ids": [
+                28,
+                12
+            ],
+            "id": 1668278,
+            "title": "DRAGON BALL Z: BUU, GOD OF DESTRUCTION",
+            "original_language": "en",
+            "original_title": "DRAGON BALL Z: BUU, GOD OF DESTRUCTION",
+            "overview": "Majin Buu is back… and this time, he has the power of a God of Destruction.  When a terrifying cosmic disturbance shakes the universe and Beerus suddenly disappears, Goku realizes the nightmare is real: Majin Buu has returned, stronger and more dangerous than ever. As entire worlds begin to go silent, Earth becomes the next target, forcing Goku, Vegeta, Gohan, and Piccolo into a desperate battle against a power that should never exist.  Dragon Ball Z: Buu, God of Destruction is a live-action fan film inspired by classic DBZ, built around god-level stakes, brutal fights, emotional character moments, and a terrifying “What if Buu Absorbed Beerus” premise: what happens when Buu evolves beyond anything the Z Fighters have faced before?",
+            "popularity": 0.1167,
+            "poster_path": "/xH2zyTHYlhrLVRz6rsyXlfBp7jA.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qWAwiFkD1AD7FDz4FXRnFpLNBAK.jpg",
+            "genre_ids": [
+                12,
+                14
+            ],
+            "id": 1667063,
+            "title": "Trees, exist",
+            "original_language": "en",
+            "original_title": "Trees, exist",
+            "overview": "A man sets out on a journey to discover his true self, only to encounter an unexpected companion who guides him toward the answers he’s looking for.",
+            "popularity": 0.1261,
+            "poster_path": "/7ZWs7H4oGi4AuRauGvG5C88fKF1.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.25,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                35,
+                36
+            ],
+            "id": 1661946,
+            "title": "Watching Mr. Pearson",
+            "original_language": "en",
+            "original_title": "Watching Mr. Pearson",
+            "overview": "When a once famous actor can no longer decipher the past from the present, two devoted caretakers discover that imagination and performance may be the only way to help him reconnect with the world that's left him behind.",
+            "popularity": 0.7506,
+            "poster_path": "/3tF0EtWiTRk8nWglKdHtnO7esYV.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2TWIlmhE06ghspeQLEX1VmnEBiE.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1455079,
+            "title": "You, Me & Tuscany",
+            "original_language": "en",
+            "original_title": "You, Me & Tuscany",
+            "overview": "When a woman crashes at an empty Italian villa, posing as the owner's fiancée, she discovers an unexpected romance that could transform her life.",
+            "popularity": 12.522,
+            "poster_path": "/mJS0IF7Af3WpPRhSTDT6rGpiLzw.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.9,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                27
+            ],
+            "id": 1400929,
+            "title": "From The Wilderness",
+            "original_language": "en",
+            "original_title": "From The Wilderness",
+            "overview": "A nostalgic vision of pure wilderness sharpens into focus—only to reveal it was never wild at all.",
+            "popularity": 0.1918,
+            "poster_path": "/7MhTbxaevP9EOQ5c9V0p1kH1nQ7.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.667,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg",
+            "genre_ids": [
+                36,
+                28,
+                12,
+                10752
+            ],
+            "id": 1207162,
+            "title": "Rise of the Conqueror",
+            "original_language": "en",
+            "original_title": "Rise of the Conqueror",
+            "overview": "In the 14th-century, as the Silk Road crumbles and rival factions tear the land apart, fearless warrior Timur emerges from exile. Stripped of everything, he fights to unite the fractured kingdoms, using strategy and sheer will to carve an empire from chaos. Undefeated in battle and widely regarded as one of history’s greatest military leaders and tacticians, not to mention one of its most brutal, Timur would found the Timurid Empire, which ruled over modern-day Afghanistan, Iran and Central Asia.",
+            "popularity": 67.7186,
+            "poster_path": "/9cRE0DsM6CNIiY9Ah3cd8oc3n1Y.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jdy2Q1JTKun986X6XOLWzGr7XB4.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1189885,
+            "title": "The Morrigan",
+            "original_language": "en",
+            "original_title": "The Morrigan",
+            "overview": "Follows an archaeologist who travels to Ireland to uncover a long-dead tomb. A threat is released and she will have to fight to keep her teenage daughter from falling under the control of The Morrigan, a vengeful \"Pagan War Goddess.\"",
+            "popularity": 1.9836,
+            "poster_path": "/ahnhXyjd26ducr4V05hDAzLPyB5.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gSAShbpHwTJEck8MMZtyAr4sPkV.jpg",
+            "genre_ids": [
+                10402,
+                35
+            ],
+            "id": 1131087,
+            "title": "The Deb",
+            "original_language": "en",
+            "original_title": "The Deb",
+            "overview": "Taylah Simpkins, a rural teenage outcast aims to redefine herself at her town's Debutante Ball. When her cynical city cousin, Maeve, is sent to stay with her, they clash before teaming up to disrupt the status quo, finding self-acceptance and dates in the process.",
+            "popularity": 0.911,
+            "poster_path": "/sTzOGapkQmp3IpgkSXrKStu0fGa.jpg",
+            "release_date": "2026-04-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dWE4kDKPHfPeUZyMsPhT5Me5oeh.jpg",
+            "genre_ids": [],
+            "id": 1667815,
+            "title": "HufflePuff",
+            "original_language": "en",
+            "original_title": "HufflePuff",
+            "overview": "A chaotic, fever-dream comedy about two friends on the hunt for a \"magical vape.\" Their search leads them to an eccentric street vendor pushing a fully equiped mythical device. But as they marvel at their new high-tech vaporizer, their transaction takes a frantically surreal turn.",
+            "popularity": 0.6257,
+            "poster_path": "/eIJsuGcVDSDHusgSj1s9a113tHD.jpg",
+            "release_date": "2026-04-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ztZUyqcCCvZbWt3MdJllTrFPL7q.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1665084,
+            "title": "EVACATION",
+            "original_language": "en",
+            "original_title": "EVACATION",
+            "overview": "Unable to let go of his ex-girlfriend Eva, Nick and his brother Michael perform a ritual to bring her back into his life. The ritual works, but what returns isn't her. Now trapped with a seductive and violent entity wearing Eva's face, Nick must confront the true cost of his obsession.",
+            "popularity": 0.3576,
+            "poster_path": "/m4kPZF3gC3NY0SxL7Wh69hfnb8c.jpg",
+            "release_date": "2026-04-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                80,
+                53,
+                36
+            ],
+            "id": 1662222,
+            "title": "The Salinas Decoder",
+            "original_language": "en",
+            "original_title": "The Salinas Decoder",
+            "overview": "It is August 8th, 1969 and a teacher from North Salinas High School, along with his wife solve one of the ciphers sent to San Francisco Chronicles by the Zodiac Killer, not realizing they turned him into a legend.",
+            "popularity": 0.1633,
+            "poster_path": "/4nXHjqUlLFEbxKJubCcPmrRkfZt.jpg",
+            "release_date": "2026-04-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6i6Xn023yKGLeRneaRmtoHJkJO5.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1661337,
+            "title": "Martyr!",
+            "original_language": "en",
+            "original_title": "Martyr!",
+            "overview": "Based on the first few pages of the book with the same title, this short film brings us into the life of a Cyrus, a queer Iranian-American dealing with depression and addiction who becomes obsessed with the idea of martyrdom.",
+            "popularity": 0.0362,
+            "poster_path": "/z7FqEqujZx2QrkKiaugfHyZfd6F.jpg",
+            "release_date": "2026-04-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ze1B9LexlF1y7cAwSDmwBt2UqIF.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1644724,
+            "title": "Or Forever Hold Your Peace",
+            "original_language": "en",
+            "original_title": "Or Forever Hold Your Peace",
+            "overview": "Evelyn, a down-on-her-luck Maid of Honour already on thin ice with the wedding party, must go to extreme lengths to save the Big Day after learning of the Best Man's plan to sabotage the ceremony and profess his love for the bride.",
+            "popularity": 0.1534,
+            "poster_path": "/UDaSXO8MjqS7UMoAQIsHo46tZY.jpg",
+            "release_date": "2026-04-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1666797,
+            "title": "Ray O'Leary Laughter? I Hardly Know Her!",
+            "original_language": "en",
+            "original_title": "Ray O'Leary Laughter? I Hardly Know Her!",
+            "overview": "Ray O’Leary pulled a man from a wrecked car and as the man lay dying, he used his last ounce of strength to ask Ray to tell his children that he loved them. And Ray will get round to it but first he has to do this comedy show.",
+            "popularity": 0.0837,
+            "poster_path": "/y899JWDpvN4ZY9P0Sh7jm5RCd3u.jpg",
+            "release_date": "2026-04-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1665733,
+            "title": "Reuben Solo: The Crowd Work* Special",
+            "original_language": "en",
+            "original_title": "Reuben Solo: The Crowd Work* Special",
+            "overview": "The prophecy foretold of a man who would do a crowd work special with a camera on his head. We must not let this prophecy come to pass.",
+            "popularity": 0.1086,
+            "poster_path": "/60RHlMkQ6CvIbi25U6vbiNOEJc5.jpg",
+            "release_date": "2026-04-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xiC9q5ac48nzAmxJCLzZgROxcAZ.jpg",
+            "genre_ids": [
+                16,
+                9648,
+                35
+            ],
+            "id": 1665594,
+            "title": "Blink Twice If You're Dead",
+            "original_language": "en",
+            "original_title": "Blink Twice If You're Dead",
+            "overview": "Detective Person and Agent Bingles investigate the murder of Ol' Jimmy Bones.",
+            "popularity": 0.2798,
+            "poster_path": "/zbi3StRYV6G7WX8VegnHpxEfry1.jpg",
+            "release_date": "2026-04-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

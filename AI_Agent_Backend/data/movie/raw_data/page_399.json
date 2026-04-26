@@ -1,0 +1,397 @@
+{
+    "page": 399,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/sk2F515hHDab4odrJ5i16zRw7xx.jpg",
+            "genre_ids": [],
+            "id": 1394283,
+            "title": "Imaha",
+            "original_language": "en",
+            "original_title": "Imaha",
+            "overview": "IMAHA is a short film loosely based on Joseph Sheridan Le Fanu's (1814-1873) story with the original title \"The child that went with the fairies\".",
+            "popularity": 0.2079,
+            "poster_path": "/yec0oOA0SniER17HRoqDIxKrNlg.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/frIQrIzN6raZEfCwush0p4pFkhS.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1359790,
+            "title": "The Book of the Dead",
+            "original_language": "en",
+            "original_title": "The Book of the Dead",
+            "overview": "",
+            "popularity": 0.1743,
+            "poster_path": "/b5St1ayl0NEY2dLRsRsnuKbLWjx.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4YDBlSScKRK4FW4pptKkv8MoO9z.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1355224,
+            "title": "Vitalik: An Ethereum Story",
+            "original_language": "en",
+            "original_title": "Vitalik: An Ethereum Story",
+            "overview": "Chronicles tech visionary Vitalik Buterin and Ethereum's community of builders as they fight for an open internet accessible to all.",
+            "popularity": 0.2144,
+            "poster_path": "/vOuVuTCM6fYuEtqywwEc7c9dd8w.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bqQTDGK55rmIdF7l9LlHBk83a7E.jpg",
+            "genre_ids": [
+                14,
+                18,
+                35,
+                878,
+                12
+            ],
+            "id": 1342234,
+            "title": "A Trip Elsewhere",
+            "original_language": "en",
+            "original_title": "A Trip Elsewhere",
+            "overview": "During the Covid-19 pandemic, four anxious strangers take a record-breaking dose of LSD, catapulting them into a shared psychedelic dream where they must find solace and redemption before they can return to the real world.",
+            "popularity": 0.5037,
+            "poster_path": "/tvWvOn7h5AN0bNxxTqdsbCFhDXW.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1336735,
+            "title": "Matinée",
+            "original_language": "en",
+            "original_title": "Matinée",
+            "overview": "A famous TV actor has 15 minutes to decide whether or not to go on stage in a compromising pirate musical.",
+            "popularity": 0.2405,
+            "poster_path": "/n0D6wIreY27u1ccjGghyNcLL0Rd.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mVfTODHAQAnQcluSPRBSswqoyob.jpg",
+            "genre_ids": [
+                53,
+                80,
+                28,
+                10749
+            ],
+            "id": 1326304,
+            "title": "It's a Good Day to Die",
+            "original_language": "en",
+            "original_title": "It's a Good Day to Die",
+            "overview": "A fugitive gangster falling for a beguiling go-go dancer triggers a pulse-pounding spiral of unexpected twists and betrayals.",
+            "popularity": 0.2248,
+            "poster_path": "/wBf5GrLxqftMmSqz6to5qkohJsa.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1325425,
+            "title": "Home Free",
+            "original_language": "en",
+            "original_title": "Home Free",
+            "overview": "Three estranged adult sisters return home for their parents anniversary to learn their father is dying; his final wish to have one last perfect weekend sends everyone into a whirlwind of buried family secrets and conflict.",
+            "popularity": 0.2881,
+            "poster_path": "/4HZ6BMSfjU7XUZIHnErNaA99ccM.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3yBVZH6ACKknrKUYfoZDmHChjPh.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1262433,
+            "title": "Adam Conover: Unmedicated",
+            "original_language": "en",
+            "original_title": "Adam Conover: Unmedicated",
+            "overview": "Adam Conover talks about society’s short attention span, prescription drugs, and American car culture.",
+            "popularity": 0.1814,
+            "poster_path": "/gix5x3TYxkWGS5bfzuJ0tMUqEgY.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lYowRTpGaN45cVtkCfEI6zrnOhb.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1217410,
+            "title": "Prepare to Die",
+            "original_language": "en",
+            "original_title": "Prepare to Die",
+            "overview": "A young man trains in the ways of martial arts to seek vengeance on the corrupt landowner who murdered his family.",
+            "popularity": 0.7353,
+            "poster_path": "/wnbTmTHDIaWAxyssARrl3ziygmP.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.083,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fquVJ2v5NAW96sRfFAw4vXR5zla.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 814889,
+            "title": "Never Let Go",
+            "original_language": "en",
+            "original_title": "Never Let Go",
+            "overview": "As an evil takes over the world beyond their front doorstep, the only protection for a mother and her twin sons is their house and their family’s protective bond.",
+            "popularity": 3.9382,
+            "poster_path": "/iwUoM3y77fov7bKyFMwpGMzRHyn.jpg",
+            "release_date": "2024-09-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.099,
+            "vote_count": 580
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4SWIgoUc1FWMQez0x2qssU6HKyO.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1469466,
+            "title": "HÖHLE",
+            "original_language": "en",
+            "original_title": "HÖHLE",
+            "overview": "In the midst of the deepest sleep comes the awakened one.",
+            "popularity": 0.1009,
+            "poster_path": "/l97sWVfTtNq51PTXGhB8Brox8Ci.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cNB3fqV7uRi0yz6n3Z70fmIv30Y.jpg",
+            "genre_ids": [],
+            "id": 1418260,
+            "title": "Death to All",
+            "original_language": "en",
+            "original_title": "Death to All",
+            "overview": "Luke, fresh out of prison, must avenge his brother by killing the gangsters responsible for his murder.",
+            "popularity": 0.172,
+            "poster_path": "/1lwgzmOOAbWyg7KIlXeegVZbhMD.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2mguk2ggDYgAkiy0m6qFUlzpxpm.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1358108,
+            "title": "Joe Gatto: Messing with People",
+            "original_language": "en",
+            "original_title": "Joe Gatto: Messing with People",
+            "overview": "Former Impractical Joker Joe Gatto's hilarious new comedy special sheds some more light on what makes Joe tick. Besides taking you through his lifelong experiences of messing with people, Joe dives in sharing his perspective on an array of topics with his signature wit and charm. These range from major plot holes in Disney classics to how Google has ruined his life on multiple occasions and Joe’s unique understanding of family life, fatherhood and living with a pack of twelve dogs.",
+            "popularity": 0.1203,
+            "poster_path": "/YIGqXY0DHYlNxrC80mTV4CX0as.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ztpLvsmgdcNhNk77X5f9hGu9JsL.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1357929,
+            "title": "Stolen Gold",
+            "original_language": "en",
+            "original_title": "Stolen Gold",
+            "overview": "The incredible true story of Ramón Torres and the Spanish intellectually disabled basketball team’s dramatic journey to the gold medal at the Sydney Paralympics in 2000. The documentary exposes the shocking aftermath of their victory, where Ramón discovers that some of his teammates are not what they seem. Among them is an undercover journalist intent on revealing an outrageous scandal that will rock the world of Paralympic sport. As the scandal unravels, Ramón realizes that everything he believed in was a lie and is forced to confront not only the fraudulent conspiracy, but also a childhood scarred by bullying and trauma to find out who he really is.",
+            "popularity": 0.2049,
+            "poster_path": "/o8RKBDw2ws2LBxoHlTANPdGJQrk.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xmCZDVcchBXc1hWS4hAhSCIU6iN.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1357613,
+            "title": "Inside a Restless Mind",
+            "original_language": "en",
+            "original_title": "Inside a Restless Mind",
+            "overview": "A look inside the room of a restless male",
+            "popularity": 0.0536,
+            "poster_path": "/dDXWxoU8s7LwU88WfCYHwKn5vVZ.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/llPaWkVgCLjRW6qVQp1Ac8JRWSO.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                53
+            ],
+            "id": 1355490,
+            "title": "Cheat",
+            "original_language": "en",
+            "original_title": "Cheat",
+            "overview": "Zoe's deteriorating marriage leaves her feeling isolated and longing for connection in the aftermath of a personal trauma. To escape loneliness, she blindly stumbles into a passionate affair, which ultimately leads her down a deadly path.",
+            "popularity": 0.6533,
+            "poster_path": "/hPFq1XEHoEMWywNtOiNnbSvPi0L.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1354225,
+            "title": "Julia Alvarez: A Life Reimagined",
+            "original_language": "en",
+            "original_title": "Julia Alvarez: A Life Reimagined",
+            "overview": "Explore the story of Dominican-American poet and novelist Julia Alvarez, who burst onto the literary scene and blazed a trail for a generation of Latino authors.",
+            "popularity": 0.0646,
+            "poster_path": "/n7mooMdPnMBRFLLzaf6pXER2uSA.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eDZalaDn3ZnvKmKEwR4npWBVXgP.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1352173,
+            "title": "Stopping the Steal",
+            "original_language": "en",
+            "original_title": "Stopping the Steal",
+            "overview": "An inside account of President Trump's challenge to the results of the 2020 presidential election as told by former White House staff and appointees, including former Attorney General William Barr, and elected Republican officials in Arizona and Georgia who resisted pressure to change the results of the vote in their states.",
+            "popularity": 0.4922,
+            "poster_path": "/x7p4AhZK0X2w43P3pPoyYvfMY3b.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uHzxIRoz0ksfZDh12UOrzUoF0Et.jpg",
+            "genre_ids": [
+                27,
+                9648,
+                53
+            ],
+            "id": 1327881,
+            "title": "Voice of Shadows",
+            "original_language": "en",
+            "original_title": "Voice of Shadows",
+            "overview": "A young working class woman stands to inherit an estate if she and her boyfriend abide by a set of bizarre stipulations.",
+            "popularity": 2.7244,
+            "poster_path": "/hffZQgrulC6jgneLuTANQrYgiui.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yjLbhu654CZkrusJ3VMuzrGNZp8.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1323753,
+            "title": "Child Star",
+            "original_language": "en",
+            "original_title": "Child Star",
+            "overview": "Explore the highs and lows of growing up in the spotlight through the lens of some of the world’s most famous former child stars. Through celebrity interviews, verite scenes, and archival footage, this film deconstructs the stages of earlier stardom and looks at the entertainment system over the last century.",
+            "popularity": 1.2281,
+            "poster_path": "/qonoT25IHa7v2j82IkYQwyxZUb6.jpg",
+            "release_date": "2024-09-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 25
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

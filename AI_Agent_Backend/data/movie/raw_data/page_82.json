@@ -1,0 +1,401 @@
+{
+    "page": 82,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/iIWciu5fiLSyUQHYzr6KMpLYKu2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1496903,
+            "title": "Caravaggio",
+            "original_language": "en",
+            "original_title": "Caravaggio",
+            "overview": "Five years in production, this is the most extensive film ever made about one of the greatest artists of all time – Caravaggio. Featuring masterpiece after masterpiece and with first-hand testimony from the artist himself on the eve of his mysterious disappearance, this beautiful new film reveals Caravaggio as never before. Multi-award-winning filmmakers David Bickerstaff and Phil Grabsky delve into the hidden narratives of Caravaggio’s life, piecing together clues embedded within his incredible art. The intriguing self-depictions within his works — sometimes disguised, sometimes in plain sight — offer a rare window into his psyche and personal struggles. Join us as we unravel the story of one of history’s most brilliant, complex and controversial figures.",
+            "popularity": 0.1566,
+            "poster_path": "/dRfDBbdVFsiRAKC5dhKcsIlPJI5.jpg",
+            "release_date": "2025-11-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9w6883OlULmjwLA0H0Zo4XYhZSR.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1426518,
+            "title": "Being Eddie",
+            "original_language": "en",
+            "original_title": "Being Eddie",
+            "overview": "From teen comedian to Hollywood legend, Eddie Murphy revisits his extraordinary showbiz ride with raw honesty and humor.",
+            "popularity": 2.7839,
+            "poster_path": "/8behxK3x7kiCupdrENmOCkOcs8N.jpg",
+            "release_date": "2025-11-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.012,
+            "vote_count": 41
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7nAVXGHHtaNcdsqvDXmY6R9N0fG.jpg",
+            "genre_ids": [
+                28,
+                35
+            ],
+            "id": 1363123,
+            "title": "The Family Plan 2",
+            "original_language": "en",
+            "original_title": "The Family Plan 2",
+            "overview": "Now that Dan's assassin days are behind him, all he wants for Christmas is quality time with his kids. But when he learns his daughter has her own plans, he books a family trip to London—putting them all in the crosshairs of an unexpected enemy.",
+            "popularity": 16.2233,
+            "poster_path": "/semFxuYx6HcrkZzslgAkBqfJvZk.jpg",
+            "release_date": "2025-11-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.542,
+            "vote_count": 547
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uSgLOGEHfIlyL4aRwecz7dOu67k.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1353847,
+            "title": "Ruthless Bastards",
+            "original_language": "en",
+            "original_title": "Ruthless Bastards",
+            "overview": "Two former gangster enforcers, filled with hate for one another, partner to take on one last assignment that could cost their lives.",
+            "popularity": 1.3265,
+            "poster_path": "/1vpNS7FcsW12NRenyp9RuluvJ4t.jpg",
+            "release_date": "2025-11-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aHj7d7wSLqrg5cjAcgHhiGr97Ih.jpg",
+            "genre_ids": [
+                28,
+                53,
+                878
+            ],
+            "id": 798645,
+            "title": "The Running Man",
+            "original_language": "en",
+            "original_title": "The Running Man",
+            "overview": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
+            "popularity": 26.5069,
+            "poster_path": "/dKL78O9zxczVgjtNcQ9UkbYLzqX.jpg",
+            "release_date": "2025-11-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.755,
+            "vote_count": 1409
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1620528,
+            "title": "Waiting for Burton",
+            "original_language": "en",
+            "original_title": "Waiting for Burton",
+            "overview": "Siwan dreams of performing Hamlet like her idol Richard Burton. When she finds out he will be visiting her school, she can't believe her luck - but the odds are not in her favour, starring the voice of Matthew Rhys.",
+            "popularity": 0.077,
+            "poster_path": "/yFJ6kCB3a9sg5UZwjbQv2CyeMVW.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                80
+            ],
+            "id": 1614098,
+            "title": "3 Gangstas & a Baby",
+            "original_language": "en",
+            "original_title": "3 Gangstas & a Baby",
+            "overview": "A trio of robbers’ plan unravels when a young woman leaves her 3-month-old baby on the father’s doorstep. Inspired by true events.",
+            "popularity": 0.0286,
+            "poster_path": "/4NCG6zmdKuA2BTY9zg3nEsgsnYx.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cU3FHhXGhWiO2hi4ciIe1PWI47W.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1578965,
+            "title": "Richard Burton: Wild Genius",
+            "original_language": "en",
+            "original_title": "Richard Burton: Wild Genius",
+            "overview": "The son of a Welsh miner, Richard Burton became a Hollywood star and is considered one of the greatest British actors ever. He lived a big life in a short time. This is his epic story, from the village of Pontrhydyfen to global icon, and from the teacher in Port Talbot spotting his talents and transforming his life to being offered $7 million for seven movies and a scandalous love affair with Elizabeth Taylor that captivated the world.",
+            "popularity": 0.7028,
+            "poster_path": "/lcx4B91usm5dg0rNIUtlYDDP3x1.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9wTMhnsAQk1VlByHTuHAIlCF93O.jpg",
+            "genre_ids": [
+                35,
+                12,
+                18
+            ],
+            "id": 1578723,
+            "title": "Weird Time",
+            "original_language": "en",
+            "original_title": "Weird Time",
+            "overview": "A dog, Hudson, hates this time of the year.  While the leaves are blowing in the wind, and the snow begins to fall down from the sky, all of the best smells are about. Hudson however, never gets to enjoy any of them.  Stuck inside on a cold late-autumn day, Hudson desperately tries to get what he desires.",
+            "popularity": 0.0577,
+            "poster_path": "/tGNOX4kBcpgSPDyOONGBykjeKWE.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oP4Nzt7sbBYShUqwEM6wmQMthw6.jpg",
+            "genre_ids": [
+                10751,
+                16
+            ],
+            "id": 1578602,
+            "title": "A Holiday Short: Best Christmas Ever",
+            "original_language": "en",
+            "original_title": "A Holiday Short: Best Christmas Ever",
+            "overview": "When Santa mistakes the doodle on a girl's list for a holiday wish, she wakes up on Christmas morning to find an unusual new friend under the tree.",
+            "popularity": 1.016,
+            "poster_path": "/wSZmNfmpFHTxuLbDFfryThpnkJQ.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ajYw16ISz3qsdYTg4zy5rob1iAQ.jpg",
+            "genre_ids": [
+                35,
+                10402
+            ],
+            "id": 1425122,
+            "title": "A Very Jonas Christmas Movie",
+            "original_language": "en",
+            "original_title": "A Very Jonas Christmas Movie",
+            "overview": "Kevin, Nick, and Joe Jonas face a series of escalating obstacles as they struggle to make it from London to New York in time to spend Christmas with their families.",
+            "popularity": 2.7769,
+            "poster_path": "/kGLgaDrYWmTAdRFzGP5pBquRnhO.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 108
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/o1QByvXBD9tPGcqsamhjrG0Q0Xg.jpg",
+            "genre_ids": [
+                37
+            ],
+            "id": 1188227,
+            "title": "The War Between",
+            "original_language": "en",
+            "original_title": "The War Between",
+            "overview": "Two soldiers from opposing sides of the American Civil War must cooperate in order to survive being stranded in the Arizona Desert.",
+            "popularity": 1.2334,
+            "poster_path": "/xptwPf2CHVM80OUWGPEZC2U443Q.jpg",
+            "release_date": "2025-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tkngy1bwTosHXbeO6HgpugX8v9s.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1633414,
+            "title": "Beach",
+            "original_language": "en",
+            "original_title": "Beach",
+            "overview": "Over 72 hours, a young boy with a psychological disorder attempts to cope with the world around him. Yet, as his world unravels, he realises the difficulties in trying to escape his own delusions.",
+            "popularity": 0.0,
+            "poster_path": "/mIT9JWii2qs5CVEuNHsxHJ5nL5V.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                53
+            ],
+            "id": 1606785,
+            "title": "BHRAM",
+            "original_language": "en",
+            "original_title": "BHRAM",
+            "overview": "Our protagonist is lonely and has no friends. In order to make a few, he tries a \"revolutionary\" product, with hopes to get what everyone wants: relevance. What follows is a descent into the dark and lethal side of technology, which our protagonist discovers by becoming the very experiment he always wanted to be a part of.  An abstract thriller showing the horrors of the contemporary world whose puppeteer is technology.  Directed and Written by : Raunak Chatterjee",
+            "popularity": 0.0143,
+            "poster_path": "/uaYKWssPeu6Poj8tRvTazhTStfF.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/70YFFa0CIb3tY7AlcWXQA3U05eb.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1579271,
+            "title": "Field of Dread",
+            "original_language": "en",
+            "original_title": "Field of Dread",
+            "overview": "When a baseball player gets in a slump after a severe injury, a dark presence shadows over him and challenges his mental stability.",
+            "popularity": 0.0143,
+            "poster_path": "/caEwkdOkWuwWUGBN6vTcfKLjYIC.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                35
+            ],
+            "id": 1579145,
+            "title": "Twilight?",
+            "original_language": "en",
+            "original_title": "Twilight?",
+            "overview": "A girl is followed around by a stranger",
+            "popularity": 0.0,
+            "poster_path": "/55kBe99f38f0VKxdIoL1e0uryzl.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2qQvUNBX56RKS9fRIdH3cCnBBbK.jpg",
+            "genre_ids": [
+                27,
+                14
+            ],
+            "id": 1578019,
+            "title": "Blue Veil",
+            "original_language": "en",
+            "original_title": "Blue Veil",
+            "overview": "we live in a dream...",
+            "popularity": 0.0143,
+            "poster_path": "/9bzLz6dLZbc8HEzgTI9cr5pbJ1D.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zxYffpu8xAx4v408JrZbmUMb2qb.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1576450,
+            "title": "Bo Johnson: Two Sailboats",
+            "original_language": "en",
+            "original_title": "Bo Johnson: Two Sailboats",
+            "overview": "In his debut comedy special, Bo Johnson delivers punchline heavy jokes with the gentle tone of an audiobook narrator. With his dry and quiet approach to stand up, Bo blends observational comedy about Murphy beds, board games, and smut with personal storytelling. Filmed in a small comedy theatre in Portland, Oregon, Two Sailboats captures ten years of comedy craftsmanship.",
+            "popularity": 0.1005,
+            "poster_path": "/rvLpTJMisjltIsxvojLD5PY0x8G.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xHbBMjPfndMtZSBAwXk33ttkrm5.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1560326,
+            "title": "The Lord Provides",
+            "original_language": "en",
+            "original_title": "The Lord Provides",
+            "overview": "A college graduate visits his girlfriend’s house for Thanksgiving, only to quickly discover that her folks aren’t your typical southern family.",
+            "popularity": 0.0654,
+            "poster_path": "/6BF4sMhbvXvddgfrPpcY2G373Kg.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oHg6mgZvtj5ZH1gk5pdHAcpPBtq.jpg",
+            "genre_ids": [
+                10751,
+                10770,
+                35,
+                12
+            ],
+            "id": 1547913,
+            "title": "A Keller Christmas Vacation",
+            "original_language": "en",
+            "original_title": "A Keller Christmas Vacation",
+            "overview": "The Keller family, including the parents and their three adult children, decide to take a European river cruise touring the Christmas Markets over the holidays, and each sibling is going through their own life challenge.",
+            "popularity": 1.1769,
+            "poster_path": "/4RiHKqA8d36YKvkbfl0YCcPLgt1.jpg",
+            "release_date": "2025-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 10
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

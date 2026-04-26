@@ -1,0 +1,433 @@
+{
+    "page": 24,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/qRKOqMxyAkaEJ4h1MYoiQ9DaY4r.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 301147,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Friday the 13th Murders",
+            "overview": "Explores real killings that unfold on or around the infamous date, revealing how Friday the 13th transforms from superstition into a real-life horror story.",
+            "popularity": 0.8358,
+            "poster_path": "/nKiGQ9UOgUw8sw7sPO0dQogg6l8.jpg",
+            "first_air_date": "2025-10-01",
+            "softcore": false,
+            "name": "The Friday the 13th Murders",
+            "vote_average": 8.1,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zbbD1f9qndLPUFb6rW4Hi5471ZE.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 301907,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "13th: Some Lessons Aren't Taught in Classrooms",
+            "overview": "13th tells the story of Ritesh, a successful venture capitalist who reunites with his maverick IIT-JEE mentor, Mohit Tyagi Sir, to help scale his visionary educational institute. The series unfolds against the backdrop of India's most gruelling academic competition and a startup culture fixated on valuations. At its heart, 13th is a deeply nostalgic, human story of a master and his pupil-bound by ambition, respect, and the lessons that shape a lifetime.",
+            "popularity": 0.6108,
+            "poster_path": "/tnX7FsJBDZ6xmS8YuUnz2FLpwGl.jpg",
+            "first_air_date": "2025-09-30",
+            "softcore": false,
+            "name": "13th: Some Lessons Aren't Taught in Classrooms",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sXLwuwDOAxklnnQFfa7OHCPgHDL.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 298682,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Nightmares of Nature",
+            "overview": "Chilling tales of survival unfurl in this documentary series that captures the drama, danger and dark beauty of nature from the perspective of its prey.",
+            "popularity": 1.1251,
+            "poster_path": "/fPn8vz87UGtWgDxQ8LiilewOD1m.jpg",
+            "first_air_date": "2025-09-30",
+            "softcore": false,
+            "name": "Nightmares of Nature",
+            "vote_average": 7.8,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xQpTBRwpYaa8SnIjMqrThQqcN0n.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297674,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "On Brand with Jimmy Fallon",
+            "overview": "Marketing pros compete in creative challenges, crafting jingles, brand experiences, and ads while working directly with real companies. One winner takes home the title and prize money.",
+            "popularity": 1.1248,
+            "poster_path": "/ypFwojqVgGEYQJGXdSgsVzQ1aYS.jpg",
+            "first_air_date": "2025-09-30",
+            "softcore": false,
+            "name": "On Brand with Jimmy Fallon",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AteD3a9YfW3hZU87QHhQckha5ad.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 296577,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Taylor",
+            "overview": "Dig deep across Taylor Swift's 20-year career, a period that has seen her transcend the realm of pop star to become a cultural icon. Through interviews with high-profile commentators, industry insiders and fans, discover the forces that have shaped her trajectory and the devoted community she inspires.",
+            "popularity": 0.2972,
+            "poster_path": "/mxityOFP1Oh2YlFaKPbKR6LICiu.jpg",
+            "first_air_date": "2025-09-30",
+            "softcore": false,
+            "name": "Taylor",
+            "vote_average": 5.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lu4HO4kJx2aZzVgjoRcF9vYPaFI.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 247168,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Chad Powers",
+            "overview": "Eight years after an unforgivable mistake nukes his promising college football career, hotshot quarterback Russ Holliday tries to resurrect his dreams by disguising himself as Chad Powers - a talented oddball who walks on to the struggling South Georgia Catfish.",
+            "popularity": 7.536,
+            "poster_path": "/wgMS8irQKfMrR6mJhKtK6vbxDTC.jpg",
+            "first_air_date": "2025-09-30",
+            "softcore": false,
+            "name": "Chad Powers",
+            "vote_average": 8.108,
+            "vote_count": 83
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 312509,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Miracle",
+            "overview": "Join Bear Grylls to explore true stories of the impossible in this supernatural series, where moments of divine intervention challenge logic, science, and skepticism. Each episode combines gripping firsthand accounts, cinematic reenactments, and expert analysis to uncover moments that defy explanation. Featuring exclusive music videos from acclaimed Christian artists like Natalie Grant, Phil Wickham, and Sarah Reeves, the series delivers a powerful, immersive experience that leaves viewers asking: Do you believe?",
+            "popularity": 0.2182,
+            "poster_path": "/k5Xggx5qOY0PvZL0Xx4ve0Lx38u.jpg",
+            "first_air_date": "2025-09-29",
+            "softcore": false,
+            "name": "Miracle",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wHdz8NdPBlzyyi2Qmupg0T93JGb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 312071,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Miracle",
+            "overview": "Explore true stories of the impossible in this supernatural series, where moments of divine intervention challenge logic, science, and skepticism. Each episode combines gripping firsthand accounts, cinematic reenactments, and expert analysis to uncover moments that defy explanation. The series delivers a powerful, immersive experience that leaves viewers asking: Do you believe?",
+            "popularity": 0.2164,
+            "poster_path": "/vIFiIDgOzDX4Jmmv0sXtqXdNU3O.jpg",
+            "first_air_date": "2025-09-29",
+            "softcore": false,
+            "name": "Miracle",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eoia0N053XsxMPSVz9hQ64N5KJ3.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 301862,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Lucy Letby: Murder or Mistake",
+            "overview": "Lucy Letby is currently serving 15 life sentences for the murder and attempted murder of multiple infants - but insists she’s innocent. This documentary goes deep inside her case.",
+            "popularity": 0.391,
+            "poster_path": "/oMjj0hPHGBVP6ObW5lPevxKyDMF.jpg",
+            "first_air_date": "2025-09-29",
+            "softcore": false,
+            "name": "Lucy Letby: Murder or Mistake",
+            "vote_average": 6.333,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d5LyRISUqoQODlaXDtHBLVdBew4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 295755,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Death in Apartment 603: What Happened to Ellen Greenberg?",
+            "overview": "Ellen Greenberg was found dead with 20 stab wounds. Philadelphia ruled it suicide. This three-part series follows her family's quest to find the truth.",
+            "popularity": 0.972,
+            "poster_path": "/l8WXZDUihRDJuEMUCue6VUEx2gt.jpg",
+            "first_air_date": "2025-09-29",
+            "softcore": false,
+            "name": "Death in Apartment 603: What Happened to Ellen Greenberg?",
+            "vote_average": 7.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yGUbGli2M3UKnEPpeLaqH6ewhqa.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 280571,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murder Before Evensong",
+            "overview": "In 1980s England, Canon Daniel Clement, the Rector of Champton, finds himself unexpectedly entangled in a murder case when a dead body turns up in the church. When Daniel announces a plan to modernize the church, the parish is suddenly divided. And then a body is found dead at the back of the church. As the police move in and the bodies start piling up, Daniel is the only one who can try and keep his fractured community together... and catch a killer.",
+            "popularity": 1.7249,
+            "poster_path": "/xn7TFZnR9U2KpJovIg5F1WZ1qs2.jpg",
+            "first_air_date": "2025-09-29",
+            "softcore": false,
+            "name": "Murder Before Evensong",
+            "vote_average": 7.263,
+            "vote_count": 19
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                9648
+            ],
+            "id": 301776,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The White Room",
+            "overview": "A man finds a series of damaged VHS tapes about a company named Ultratech Corporation and the reported anomalies surrounding them, so he repairs and views all of the cursed tapes, all on Thanksgiving 1990 while in his basement",
+            "popularity": 0.0699,
+            "poster_path": null,
+            "first_air_date": "2025-09-28",
+            "softcore": false,
+            "name": "The White Room",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/z4YfDVJ5BoiCLaM4E6WSisDvaq1.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 278717,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "The Walsh Sisters",
+            "overview": "Set in their Dublin hometown, Anna, Rachel, Maggie, Claire and Helen navigate the peaks and troughs of their late 20s and 30s. This is a sisterhood full of in-jokes, hand-me-down resentments and more than a few old wounds. But their DNA, history and shared love of power ballads keep the Walsh sisters together in the face of heartbreak, grief, addiction and parenthood.",
+            "popularity": 2.2395,
+            "poster_path": "/1OiqPBTAzbM6oopPo0VnZkB5I19.jpg",
+            "first_air_date": "2025-09-28",
+            "softcore": false,
+            "name": "The Walsh Sisters",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zmAYc1MHwVctT9PRHfnYPcCGo50.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 300719,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Death Investigator with Barbara Butcher",
+            "overview": "The first true-crime series told through the eyes of Barbara Butcher, one of the most seasoned and respected Death Investigators to work in New York. After more than 20 years in the field, Butcher will unpack the stories behind some of the most compelling murders of our times - revealing that the keys to solving the case are often contained in the wealth of information held by the crime scene and the body that lies within it.",
+            "popularity": 0.6895,
+            "poster_path": "/mb66AHKemKoWPXnmbuC3cDoIo3K.jpg",
+            "first_air_date": "2025-09-27",
+            "softcore": false,
+            "name": "The Death Investigator with Barbara Butcher",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10764
+            ],
+            "id": 302161,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Paranormal Mysteries",
+            "overview": "From ghosts to UFOs, cryptids to curses—no mystery is off limits. Dave Schrader, Cindy Kaza, and Shane Pittman investigate the most unsettling cases of the strange and unusual, uncovering the truths that hide in the shadows.",
+            "popularity": 0.3403,
+            "poster_path": "/xpZGWNqVdAUBRB5xjKtJ7GoCN8z.jpg",
+            "first_air_date": "2025-09-26",
+            "softcore": false,
+            "name": "Paranormal Mysteries",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9CI1igUXsmuHu0qj3SogFA62sfy.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 301622,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Grip Guys",
+            "overview": "Grips: Technicians responsible for setting up, rigging, and maintaining camera and lighting equipment on a film set. They have no creative say or power.",
+            "popularity": 0.6314,
+            "poster_path": "/3E7o9moNujv6oTPS4MAY188LC2t.jpg",
+            "first_air_date": "2025-09-26",
+            "softcore": false,
+            "name": "Grip Guys",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lFxBdBnaPgkbfU9mXIkbx1t0sPj.jpg",
+            "genre_ids": [
+                18,
+                80,
+                10759
+            ],
+            "id": 301547,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Janaawar - The Beast Within",
+            "overview": "As SI Hemant Kumar explores a missing person's case in the jungle town of Chhattisgarh, he is determined to solve it. Trouble follows when that leads to a string of bodies and a likely serial killer.",
+            "popularity": 1.0468,
+            "poster_path": "/s1yubL1BWB8vCpGAoQ7plRit5bQ.jpg",
+            "first_air_date": "2025-09-26",
+            "softcore": false,
+            "name": "Janaawar - The Beast Within",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bZ5dw1un2P4JqCf6QHnYAUzl5iE.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 299395,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cocaine Quarterback: Signal-Caller for the Cartel",
+            "overview": "The unbelievable true tale of convicted drug trafficker Owen Hanson's rise from USC college football champion to smuggling for the world's most dangerous cartel.",
+            "popularity": 1.0759,
+            "poster_path": "/zPDW51LSuzOndvVrgKQMMkFnaII.jpg",
+            "first_air_date": "2025-09-25",
+            "softcore": false,
+            "name": "Cocaine Quarterback: Signal-Caller for the Cartel",
+            "vote_average": 8.333,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yb9xvPhikcLPss7Vp9cQt9A82uv.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 295251,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "टू मच विद काजोल एंड ट्विंकल",
+            "overview": "Two of India’s sharpest women, Kajol and Twinkle, host a talk show that’s fun, unhinged and sneakily insightful - featuring celebrity guests, wild takes, and total chaos. Like the fun table at the party - everyone’s invited.",
+            "popularity": 1.4539,
+            "poster_path": "/261dokXdpS1KGIqvW9hiPKx6u6G.jpg",
+            "first_air_date": "2025-09-25",
+            "softcore": false,
+            "name": "Two Much with Kajol and Twinkle",
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/znwchNfU5Vr2RNbxnI2iVIxVeMD.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 255859,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Wayward",
+            "overview": "A small-town cop suspects that the local school for troubled teens — and its dangerously charismatic founder — may not be all it seems.",
+            "popularity": 7.8745,
+            "poster_path": "/t6bk8g9DsITWZXwnw9jrA9RDdCB.jpg",
+            "first_air_date": "2025-09-25",
+            "softcore": false,
+            "name": "Wayward",
+            "vote_average": 6.233,
+            "vote_count": 150
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

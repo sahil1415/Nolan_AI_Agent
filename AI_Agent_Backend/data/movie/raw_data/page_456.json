@@ -1,0 +1,408 @@
+{
+    "page": 456,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/gukIqz62ULx9GZgepD6pTChB6IG.jpg",
+            "genre_ids": [
+                37,
+                80,
+                18
+            ],
+            "id": 1474284,
+            "title": "Bruckshot",
+            "original_language": "en",
+            "original_title": "Bruckshot",
+            "overview": "In the urban wilderness of a crime-ridden London, a modern-day outlaw robs the gang that terrorises his area, leading to a final showdown where steep prices are paid",
+            "popularity": 0.0143,
+            "poster_path": "/kPimEYDqZ60joK2eKqroKlt3u1U.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kSB2eQZ01wLVCJh3bPj6FawacWP.jpg",
+            "genre_ids": [
+                18,
+                35,
+                99
+            ],
+            "id": 1441386,
+            "title": "Limelight",
+            "original_language": "en",
+            "original_title": "Limelight",
+            "overview": "Chicano first-year college filmmaker Joshua Trujillo carries the burden of three unfinished projects. Despite the setbacks in his career, his countless prayers to God have convinced him that this journey is one of divine purpose. With a bike to traverse the winding landscape toward recognition, Joshua embarks on a quest to craft a picture worthy of advancing his filmography into the limelight.",
+            "popularity": 0.0807,
+            "poster_path": "/oF3hDD5llFYIzeaessUQq17KwWT.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nSlRO6O5keGuybdutvcJgMSNUGh.jpg",
+            "genre_ids": [
+                35,
+                28
+            ],
+            "id": 1419574,
+            "title": "Pizza Boy Rick",
+            "original_language": "en",
+            "original_title": "Pizza Boy Rick",
+            "overview": "Rick's pizza delivery job takes a wild turn when he stumbles upon a dying man who tasks him to race across town before midnight to uncover a twisted game.",
+            "popularity": 0.0423,
+            "poster_path": "/3jkyRjFrhsZ5p8yW4iHdaVB2fs8.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1375444,
+            "title": "Baby Bear",
+            "original_language": "en",
+            "original_title": "Baby Bear",
+            "overview": "When a young couple moves in together, a seemingly sweet gift from the man to the woman turns sinister.",
+            "popularity": 0.083,
+            "poster_path": "/uRaH21JHAg1k1K1lx0sJ1EyqyEz.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4REilWvj0ypUvVJthvM4jQYo5G2.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1361096,
+            "title": "Her Scent",
+            "original_language": "en",
+            "original_title": "Her Scent",
+            "overview": "Four years after her initial tale, Jen starts a new chapter unaware of Athan's ordeal, who faces an entity controlling his dreams in his new home.",
+            "popularity": 0.0709,
+            "poster_path": "/cxjU8mMIavzhbPIc1ECnPai1P19.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/95G7JwPdUnbCsG1NEN8AYx0XhVK.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 1338115,
+            "title": "Pal",
+            "original_language": "en",
+            "original_title": "Pal",
+            "overview": "Pal is a short animated film that explores the heartwarming and emotional relationship between a dog and his human.",
+            "popularity": 0.0661,
+            "poster_path": "/AsE704MP7j5sftrHs6QuhkP1COc.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zcZHFiH3QgEGc926yyWOYf4Vvgv.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1320170,
+            "title": "American Werewolf",
+            "original_language": "en",
+            "original_title": "American Werewolf",
+            "overview": "Sheriff Sam Anderson, determined to capture a savage killer in the tranquil town of Pinegrove, discovers a shocking truth - the vicious werewolf he hunts may be closer than he ever imagined.",
+            "popularity": 0.2167,
+            "poster_path": "/zyChJVS3NSzOsPcQPp4CAcJ63bL.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xtnfoFs9vOLBF7Ox13mFmFUovey.jpg",
+            "genre_ids": [
+                28,
+                12,
+                18
+            ],
+            "id": 1311844,
+            "title": "The Twisters",
+            "original_language": "en",
+            "original_title": "The Twisters",
+            "overview": "A deadly patchwork of destructive cyclones is on an apocalyptic path of convergence at a populated Midwest city center. There, the twisters will merge into one mega tornado that threatens to obliterate the cities for hundreds of miles around.",
+            "popularity": 2.583,
+            "poster_path": "/9xjSHm0R9tII8JCWHS1VdbftFk1.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 88
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uypFUoWANPYozG40Ssy5ot3ZbSy.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1310227,
+            "title": "Je t'aime, Julie",
+            "original_language": "en",
+            "original_title": "Je t'aime, Julie",
+            "overview": "In late 17th Century France, a young, insecure woman resorts to desperate ways to be reunited with her lover, who's become a nun at a convent. Based on the chronicles of Julie d'Aubigny.",
+            "popularity": 0.5048,
+            "poster_path": "/rsaIpLY1QBo0GqTb9h3VyKvAqS1.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oFWAlWKxmlJehZ1bUVBzUKi4nDI.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1304014,
+            "title": "Andy Murray: Will to Win",
+            "original_language": "en",
+            "original_title": "Andy Murray: Will to Win",
+            "overview": "Using fascinating archive from Andy Murray’s life and career, this programme is an in-depth exploration of his incredible journey from Dunblane to becoming a sporting legend.",
+            "popularity": 0.1284,
+            "poster_path": "/y0c5b6YcFug5oPpIvOsKOv7Q6Rt.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l1ddJYiqtPntEOShXq1Eh1UUplG.jpg",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 1288913,
+            "title": "Midas",
+            "original_language": "en",
+            "original_title": "Midas",
+            "overview": "After a charismatic college dropout lies his way into a job at an insurance juggernaut, he recruits his two best friends for a plot to steal thousands. In the process, they uncover a much darker scheme that tests the limits of their greed.",
+            "popularity": 0.4108,
+            "poster_path": "/4OpIy4NafxHgGRRe5UVZCa2l7gY.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dbKn2XMpuZawtkmW5TkU3yW7cqf.jpg",
+            "genre_ids": [
+                18,
+                14
+            ],
+            "id": 1282913,
+            "title": "The Painter",
+            "original_language": "en",
+            "original_title": "The Painter",
+            "overview": "A teen girl, trapped by the normalised pressures of academia, decides to rebel in order to pursue her passion through artistic expression and escape the wrath of her overbearing maths teacher.",
+            "popularity": 0.1255,
+            "poster_path": "/zJTuTXBs1zL6jOHrGSIWXuQKYfD.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c0trPQsTwqnXHwhnY30PIuOYzGG.jpg",
+            "genre_ids": [
+                27,
+                35,
+                53
+            ],
+            "id": 1281075,
+            "title": "RAT!",
+            "original_language": "en",
+            "original_title": "RAT!",
+            "overview": "When a disgruntled music journalist accuses a global pop star of queerbaiting, the singer’s devoted fans descend on his remote cabin to wreak havoc and seek retribution.",
+            "popularity": 0.258,
+            "poster_path": "/quzgbah0Mss0DbAq7Nr3lRdfHAq.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ovziJhnxRPv0GODubAMNoprnUNg.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1256535,
+            "title": "Sk8face",
+            "original_language": "en",
+            "original_title": "Sk8face",
+            "overview": "Tells the history of skateboard art and its evolution through the decades, as iconic and rebellious skateboarders and artists give firsthand experiences and stories about their art that challenged the establishment.",
+            "popularity": 0.624,
+            "poster_path": "/sHz3DPsHt95A5A3YWO9rTXCVDrA.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4wXTv2LhZrVWIyIHG4dVIsjxCon.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1241674,
+            "title": "The Last Breath",
+            "original_language": "en",
+            "original_title": "The Last Breath",
+            "overview": "A group of old college friends reunite on a Caribbean scuba diving trip exploring the wreckage of a WWII battleship and find themselves trapped inside the underwater labyrinth of rusted metal surrounded by great white sharks.",
+            "popularity": 2.5845,
+            "poster_path": "/aC892vhMsNwcIUX5UfrsTSy9IL9.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 157
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sdJE526IvvAUMmlm8WlrA5aj40S.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1239838,
+            "title": "175",
+            "original_language": "en",
+            "original_title": "175",
+            "overview": "Rural England, winter 2013, Ruth and Juliet are waiting for the British Parliament to pass a legislation that would allow same-sex marriage, so they can get married. But they are out of time.",
+            "popularity": 0.1635,
+            "poster_path": "/w0bObF224cMURp2J0rqfDsc2lCU.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tNrTESUS4LmQiYMP7JzL8y29up1.jpg",
+            "genre_ids": [
+                18,
+                80,
+                9648
+            ],
+            "id": 1206050,
+            "title": "Rautu ka Raaz",
+            "original_language": "hi",
+            "original_title": "रौतू का राज़",
+            "overview": "Rautu ki Beli, an idyllic town in hilly north India, has been virtually crime-free for over 30 years. The inhabitants are bewildered when a school warden is found dead and the police begin investigating – under the leadership of Inspector Negi. Nothing is as easy as it seems when societal stigma, small-town laziness and ‘locals in denial’ get in the way of a seemingly straightforward case.",
+            "popularity": 0.2447,
+            "poster_path": "/asKw9WwRPFpuAwiGuarPCelE9Yx.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c3F8bwIcXe8IrpVseqljnIasQhS.jpg",
+            "genre_ids": [
+                99,
+                36
+            ],
+            "id": 1192645,
+            "title": "The Conqueror: Hollywood Fallout",
+            "original_language": "en",
+            "original_title": "The Conqueror: Hollywood Fallout",
+            "overview": "The story of one of the great environmental disasters to befall the United States, and the terrible movie that helped bring the catastrophe to light.",
+            "popularity": 0.8441,
+            "poster_path": "/3VxA7N2j3GTrGxs3jZIKul6gGbU.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eJtjRzRYsy6TfwIhAV15vhhMiC6.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1188741,
+            "title": "Barbie & Kendra Crash Joe Bob's Drive-In Jamboree!",
+            "original_language": "en",
+            "original_title": "Barbie & Kendra Crash Joe Bob's Drive-In Jamboree!",
+            "overview": "Barbie and Kendra head to Vegas to crash horror host Joe Bob Briggs' annual Drive-In movie meltdown and profess their love to the trash lovin' Texan and his sexy sidekick Darcy. But as the ladies settle in for some primo cinematic slop, they learn that a ruthless land baron is planning to turn their crush's outdoor horror movie palace into a golf course!",
+            "popularity": 0.3458,
+            "poster_path": "/uINPD3HSGp7FWQqiRHQB6yDjz4x.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gYlcCGn0TsNOMI8E9FWt3Wn4RKE.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1165483,
+            "title": "Rule of Thirds",
+            "original_language": "en",
+            "original_title": "Rule of Thirds",
+            "overview": "A successful high-end fashion photographer scouts a new model, who watches as their instant connection leads to dangerous consequences.",
+            "popularity": 0.4717,
+            "poster_path": "/wq6BPgEoobU5bvobSMgShynuUu3.jpg",
+            "release_date": "2024-06-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

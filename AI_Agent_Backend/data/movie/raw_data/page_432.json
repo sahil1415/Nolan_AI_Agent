@@ -1,0 +1,403 @@
+{
+    "page": 432,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1213541,
+            "title": "Until the Last Promise",
+            "original_language": "en",
+            "original_title": "Until the Last Promise",
+            "overview": "One family's experiences with life and death.",
+            "popularity": 0.5115,
+            "poster_path": "/u7tNNij3AlsvC9k3jRrAMGPFNNK.jpg",
+            "release_date": "2024-08-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xH4dhnfLyR2UzkzDvGON9RWv8JS.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1483133,
+            "title": "Vacation Plan",
+            "original_language": "en",
+            "original_title": "Healing2 Hilang",
+            "overview": "Siblings who go on vacation but get lost in an abandoned tourist spot due to their GPS error, so they experience strange & unexpected events.",
+            "popularity": 0.0071,
+            "poster_path": "/aYzt9oa6AExjZZH3JIdZtnyzGn2.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402
+            ],
+            "id": 1479065,
+            "title": "Red Hot Chili Peppers - Live at Tokyo Dome 2023",
+            "original_language": "en",
+            "original_title": "Red Hot Chili Peppers - Live at Tokyo Dome 2023",
+            "overview": "Red Hot Chili Peppers after the return of John Frusciante, who has come to Japan for the first time in 16 years in 2023!",
+            "popularity": 0.176,
+            "poster_path": "/kZZvUOczZO5Z6ZwkJMpsqRwxzau.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1438128,
+            "title": "McChicken Movie",
+            "original_language": "en",
+            "original_title": "McChicken Movie",
+            "overview": "McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken McChicken",
+            "popularity": 0.0486,
+            "poster_path": "/rEyge4PnDCpxsQGo25PyGwcvY8R.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aZzG2Dm6xHfdlsDcLEvvYSI9pjA.jpg",
+            "genre_ids": [
+                80,
+                35
+            ],
+            "id": 1383258,
+            "title": "Crackdown",
+            "original_language": "en",
+            "original_title": "Crackdown",
+            "overview": "Watch two rival gangs vie for power on a street corner selling drugs.",
+            "popularity": 0.0648,
+            "poster_path": "/2TtyflcbzI2lndxF52x228DUZNY.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mvcQlZocAwre2rli936w08UeQIO.jpg",
+            "genre_ids": [
+                27,
+                35,
+                10749
+            ],
+            "id": 1364308,
+            "title": "Aly",
+            "original_language": "en",
+            "original_title": "Aly",
+            "overview": "Tonight might be the night Michael and Aly take their relationship to the next level. But Aly has a secret.",
+            "popularity": 0.0873,
+            "poster_path": "/9g5HZ2B5R2oLNMUZt7TQbsonzTv.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iTCwnHDAl9k7neQfNUdtMPrltd6.jpg",
+            "genre_ids": [
+                80,
+                53
+            ],
+            "id": 1340979,
+            "title": "Reporting Live From Vilaspuri",
+            "original_language": "hi",
+            "original_title": "Reporting Live From Vilaspuri",
+            "overview": "A robbery in Vilaspuri leads three strangers to a dramatic face-off.",
+            "popularity": 0.0996,
+            "poster_path": "/j8mJHwOi2KHZge7a2df4PEHmtpB.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3DzWRzzdsyO3M9I7wuDGtYOTF4K.jpg",
+            "genre_ids": [
+                28,
+                12,
+                35,
+                14
+            ],
+            "id": 1327338,
+            "title": "King Noah & The Wizard",
+            "original_language": "en",
+            "original_title": "King Noah & The Wizard",
+            "overview": "King Noah embarks on a quest to prevent the Wizard from summoning Nebuchadnezzar",
+            "popularity": 0.0239,
+            "poster_path": "/5zgg1uQKmozQgFNwKmEQzVEEVlW.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/61ve37wxrJE3MzKK7PuHrp3HRgt.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1325910,
+            "title": "Everything Happens",
+            "original_language": "en",
+            "original_title": "Everything Happens",
+            "overview": "A mother prepares a family dinner. Her son made other plans. A dog gets lost. Everything happens.",
+            "popularity": 0.0582,
+            "poster_path": "/nwAwnsbRMDMvI7Y66E8es4OmwwP.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7ePsYGPG2siNHiAur0fFE2waJPs.jpg",
+            "genre_ids": [
+                18,
+                10770
+            ],
+            "id": 1324981,
+            "title": "I Thought My Husband's Wife Was Dead",
+            "original_language": "en",
+            "original_title": "I Thought My Husband's Wife Was Dead",
+            "overview": "Beautiful wife and expectant mother Lola Winters (Sherilyn Allen) seems to have it all—the big house, a dashing husband Leo Winters (Jamall Johnson), and a thriving restaurant business. But Lola’s seemingly perfect life is interrupted when a ghost from the past Tori (LeToya Luckett) suddenly shows up at her doorstep in search of her husband Leo, after having gone missing for 5 years and being declared dead. Tensions rise and lives are turned upside down as Tori’s unexpected return leaves everyone questioning her motives and why she hasn’t gone to the police. Determined to start a new life, Tori demands that the Winters pay her hundreds of thousands of dollars, but before leaving town a bombshell revelation exposes even more dark and shocking secrets.",
+            "popularity": 0.3,
+            "poster_path": "/7mM2gav7b3REymRSMn5tGMdHu2w.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/baRHOZ9OmBpmmUeenZ92k4GDiw3.jpg",
+            "genre_ids": [
+                16,
+                14
+            ],
+            "id": 1319030,
+            "title": "The Wedding Veil of the Proud Princess",
+            "original_language": "en",
+            "original_title": "The Wedding Veil of the Proud Princess",
+            "overview": "Beset by countless royal suitors, a princess declares that she will only marry the king who rules over all the others. Adapting with exquisite style a very dark fairy tale from the works of Canadian author L.M. Montgomery (Anne of Green Gables!), U.K. animator Anna-Ester Volozh adds a further layer of feminist subversion to a story that’s already a challenge to patriarchal conventions.",
+            "popularity": 0.1206,
+            "poster_path": "/hTcbmQTjQeY8rJsdqxJZqjGWh8F.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9JRNe9pYhMdcSTgjX5kUB5avuZE.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1315161,
+            "title": "Joe Rogan: Burn the Boats",
+            "original_language": "en",
+            "original_title": "Joe Rogan: Burn the Boats",
+            "overview": "Podcast host Joe Rogan delivers a live stand-up set at the Majestic Theatre in San Antonio, Texas.",
+            "popularity": 0.2389,
+            "poster_path": "/1EvgC9ND9BS0tqvI1pVfMBy9gQy.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 34
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s6ApUG3O7Fx0KRTiyjYLQvFmlZp.jpg",
+            "genre_ids": [
+                10770,
+                10749
+            ],
+            "id": 1310502,
+            "title": "Junebug",
+            "original_language": "en",
+            "original_title": "Junebug",
+            "overview": "When an eight-year-old version of herself starts appearing to her, Juniper begins to realize that her life is not what she had hoped it would be as a child. Young Junebug pushes Juniper to achieve her dreams, to start writing again, and to collaborate with the cute artist Alex to get her life back on track.",
+            "popularity": 0.4941,
+            "poster_path": "/yDvimZHKqHTFQpQ7b1Xr801bHQi.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.929,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wB72ZOggeNBAvEVq1hATN8gaQzH.jpg",
+            "genre_ids": [
+                27,
+                878
+            ],
+            "id": 1239456,
+            "title": "Quadrant",
+            "original_language": "en",
+            "original_title": "Quadrant",
+            "overview": "Developed by scientists Harry and Meg, the \"Quadrant\" helmet allows your mind to transport you into a world where all your phobias and nightmares are real, while also granting you the strength to defeat them, liberating you from their control forever. But the Quadrant experiment is about to go horribly wrong. When Erin, a young girl who’s obsessed with Jack the Ripper uses the device to actually BECOME the Ripper, she unleashes a reign of terror, first in her mind in an AI version of old London created by the Quadrant, and then in reality, where she now stalks the contemporary city streets, seeking out victims for her blade. The only way to stop this savage new Ripper is for an even more vicious killer to enter the artificial Qudrant-verse and bring her down. What ensues is a brutal, bloody battle, murderer against murderer, both in this world and the surreal, dangerous, synthetic world of Quadrant!",
+            "popularity": 0.3642,
+            "poster_path": "/6CiyN75akdXedzwQnqUcaxV0tO6.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                12,
+                27,
+                28
+            ],
+            "id": 1102226,
+            "title": "Residence",
+            "original_language": "en",
+            "original_title": "Residence",
+            "overview": "The enigmatic hero, a speechless child and a ragtag motley crew journey through a zombie filled apocalyptic landscape to seek shelter in a medieval fun park whilst being pursued by a deranged lunatic.",
+            "popularity": 0.1417,
+            "poster_path": "/lXrNdYO3UdAqyOhYEKrfhKVoYeO.jpg",
+            "release_date": "2024-08-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1465558,
+            "title": "Angie's Love",
+            "original_language": "en",
+            "original_title": "Angie's Love",
+            "overview": "Angie is a young Nigerian mother who is visited by her friend. The reason for the visit unfolds and Angie's situation is revealed in full.",
+            "popularity": 0.0362,
+            "poster_path": "/aPVjvDpl9gzJhaUcDzb1oVsvMfH.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1338423,
+            "title": "Lay-by",
+            "original_language": "en",
+            "original_title": "Lay-by",
+            "overview": "A closeted man gets more than he bargained for on his first gay hookup.",
+            "popularity": 0.0387,
+            "poster_path": "/5LjDzT9vuKzSjr6iGbkssgMohMJ.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/XLB5FtKY1RgtJvxr35D7a7fP2C.jpg",
+            "genre_ids": [
+                878,
+                16
+            ],
+            "id": 1336602,
+            "title": "phoools (the film)",
+            "original_language": "en",
+            "original_title": "phoools (the film)",
+            "overview": "\"Phoools\" dives into an artist's obsession with the simplest of shapes - a few ovals rotated around a circle, universally agreed to be called a flower. As he starts seeing this pattern everywhere, from drain covers to textiles, his perception shifts. The line between observer and observed blurs, reality melts into imagination.",
+            "popularity": 0.1493,
+            "poster_path": "/hbYAWyqr1JFOMGP0eZq29Rkhvg0.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wPyP3XrG0m30Ml1pSQK6LvB8Eqp.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1330211,
+            "title": "Planetary: Security System",
+            "original_language": "en",
+            "original_title": "Planetary: Security System",
+            "overview": "A short film about someone hearing noises in their house, but never being able to catch them. So he puts up security cameras in his house as a last ditch effort to catch what is making the noises. and he is terrified about what he finds out after he sets them up.",
+            "popularity": 0.0143,
+            "poster_path": "/wmgjuD4SD0kreXPxekFlV8EvNgr.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1325022,
+            "title": "Air Fryer Slaughter",
+            "original_language": "en",
+            "original_title": "Air Fryer Slaughter",
+            "overview": "An evil Air Fryer claims victims in this Troma-inspired blood bath.",
+            "popularity": 0.1412,
+            "poster_path": "/1JUqRPYgoa8Z3VaMbq1eDOgBrYq.jpg",
+            "release_date": "2024-08-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

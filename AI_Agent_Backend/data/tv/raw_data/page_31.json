@@ -1,0 +1,438 @@
+{
+    "page": 31,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/7xusQT95dg0DNbmJU53GXZW9iq0.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297184,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Sorority Mom's Guide to Rush!",
+            "overview": "Follows mother-daughter pairs during sorority Rush, from applications through Bid Day. Shows prep work, consultants, style choices, and legacy pressure as girls seek spots in coveted houses.",
+            "popularity": 0.3196,
+            "poster_path": "/3B3IuLSO0EgPbgp8R0klV7GM3Ii.jpg",
+            "first_air_date": "2025-08-11",
+            "softcore": false,
+            "name": "A Sorority Mom's Guide to Rush!",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sdKbY6mqebM0sUtqvHSkeMItmVi.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 274642,
+            "origin_country": [
+                "CA",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Irish Blood",
+            "overview": "Hot-shot Los Angeles divorce lawyer Fiona Fox receives a letter from her estranged father and sets out to uncover the mystery of his disappearance.",
+            "popularity": 2.1331,
+            "poster_path": "/kMYNSLST7xZX51pknSFg0oyLhoZ.jpg",
+            "first_air_date": "2025-08-11",
+            "softcore": false,
+            "name": "Irish Blood",
+            "vote_average": 6.3,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
+            "genre_ids": [
+                16,
+                10762,
+                10765
+            ],
+            "id": 274388,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Iron Man and His Awesome Friends",
+            "overview": "Follow the adventures (and misadventures) of best friends and super geniuses, Tony Stark, Riri Williams and Amadeus Cho as they work together to solve problems both big and small and protect their city.",
+            "popularity": 4.7242,
+            "poster_path": "/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
+            "first_air_date": "2025-08-11",
+            "softcore": false,
+            "name": "Iron Man and His Awesome Friends",
+            "vote_average": 4.2,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lrXtjEehdHjZT62J8hz7sXLgdd9.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297976,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies Gone Wild Reunion",
+            "overview": "The Baddies Gone Wild girls reunite in front of a live audience. Hosted by Janeisha John and Zoe Spencer.",
+            "popularity": 0.2816,
+            "poster_path": "/5ylt20Xo0uVL9tfWnEdqyTV3VwN.jpg",
+            "first_air_date": "2025-08-10",
+            "softcore": false,
+            "name": "Baddies Gone Wild Reunion",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nRLqpOUg4VnzZX2ozYjfjUQkaeT.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 297869,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Family Next Door",
+            "overview": "The enigmatic Isabelle moves into a small seaside cul-de-sac where her obsessive drive to solve a mystery casts suspicion on four neighbouring families. Based on bestselling Australian author Sally Hepworth's novel.",
+            "popularity": 2.1115,
+            "poster_path": "/8vqOuaeMnLqiIUhcPqrnT7O6Rt2.jpg",
+            "first_air_date": "2025-08-10",
+            "softcore": false,
+            "name": "The Family Next Door",
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ArQpcPzTqjuhcKW3TtZpDhoVvLj.jpg",
+            "genre_ids": [
+                10759
+            ],
+            "id": 294194,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Salakaar",
+            "overview": "When an undercover agent discovers a plan involving a nuclear weapon, a battle-hardened spymaster must revisit his clandestine history to thwart a catastrophe.",
+            "popularity": 0.6233,
+            "poster_path": "/n24ETnrCNuKX4O5CnQhy0lmZLYn.jpg",
+            "first_air_date": "2025-08-08",
+            "softcore": false,
+            "name": "Salakaar",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eIzZbii038RzFgKMHIJZEekONfa.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 207484,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Outlander: Blood of My Blood",
+            "overview": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time.",
+            "popularity": 8.0565,
+            "poster_path": "/z5iW51VQe9GCGhMMeKdmQL3jgCg.jpg",
+            "first_air_date": "2025-08-08",
+            "softcore": false,
+            "name": "Outlander: Blood of My Blood",
+            "vote_average": 8.5,
+            "vote_count": 82
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5GV9AaE1gZ7m39sbTlQO2gWYubg.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 296939,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ted Bundy: Dialogue with the Devil",
+            "overview": "In 1984, Ted Bundy offers to help catch the Green River Killer--launching a chilling game of cat and mouse with detective Robert Keppel. Featuring never-before-heard tapes, this is a gripping descent into one of history's darkest minds.",
+            "popularity": 0.2297,
+            "poster_path": "/1TOKFnxholmpKhZypUehL076R9l.jpg",
+            "first_air_date": "2025-08-07",
+            "softcore": false,
+            "name": "Ted Bundy: Dialogue with the Devil",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/daRXATjWdoXwXCsSJjhToHl8wvZ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 288165,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Taurasi",
+            "overview": "Basketball legend Diana Taurasi shares the inside story of her life and career - with no stone left unturned.",
+            "popularity": 0.4532,
+            "poster_path": "/k2W9sQqxCdMDDTs63XyVt0II8ml.jpg",
+            "first_air_date": "2025-08-07",
+            "softcore": false,
+            "name": "Taurasi",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r1bpP7rDsOuGMVprUAdn5kBnu8T.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 273754,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Necaxa",
+            "overview": "Beloved Mexican soccer team Club Necaxa strives to reclaim their place as one of Mexico's top teams, while their Mexican-American owner Eva Longoria tries to breathe new life into the team by enlisting the help of her high-profile friends including new co-owners Rob Mac and Ryan Reynolds.",
+            "popularity": 2.1064,
+            "poster_path": "/tKiQ7H60U8hLCzCBQpzbHGfFGTm.jpg",
+            "first_air_date": "2025-08-07",
+            "softcore": false,
+            "name": "Necaxa",
+            "vote_average": 5.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9gZGz7RjEvn2EbsHvjD7o5YaPJr.jpg",
+            "genre_ids": [
+                35,
+                18,
+                10765
+            ],
+            "id": 222026,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Demascus",
+            "overview": "A Black man on a know-thyself mission begins an experimental immersion therapy that sends him into alternate timelines of his own life.",
+            "popularity": 2.0375,
+            "poster_path": "/96qkHg7XTWOYWwUXZSXCjvh1mxR.jpg",
+            "first_air_date": "2025-08-07",
+            "softcore": false,
+            "name": "Demascus",
+            "vote_average": 7.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wgocTEanXDEaLkby2DBSnoiunNf.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 297132,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Capturing Their Killer: The Girls on the High Bridge",
+            "overview": "In the bucolic town of Delphi, Indiana, 13-year-old Abigail Williams and 14-year-old Liberty German set out for a walk on a warm February afternoon in 2017 - and never came home. Their bodies were discovered the next day in a wooded area not far from the trail, setting off a five-year-long search that gripped the nation and haunted this close-knit community.",
+            "popularity": 0.3767,
+            "poster_path": "/3zt70vdSOmTGxbduzDPPFhlD0iS.jpg",
+            "first_air_date": "2025-08-05",
+            "softcore": false,
+            "name": "Capturing Their Killer: The Girls on the High Bridge",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oO8cJEjmsDQ4RpljV5TNH3Jxuko.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 296198,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murder 360",
+            "overview": "True crime from every angle. Murder 360 dives deep into motive, method, and psychology with expert analysis, intimate interviews, and gripping cases—from thrill killings to deadly vows.",
+            "popularity": 0.3713,
+            "poster_path": "/fn04IxBlpR8r8SzR6NowBTGg3LG.jpg",
+            "first_air_date": "2025-08-05",
+            "softcore": false,
+            "name": "Murder 360",
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jXLuyha3b3iJi8dzlbMIRmRKDks.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 296069,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "SEC Football: Any Given Saturday",
+            "overview": "Follow college football's most elite players and coaches in this unfiltered documentary series that goes behind the scenes of a dramatic SEC season.",
+            "popularity": 0.5166,
+            "poster_path": "/5ksKByoHmrqqNQaWf1uaxgfZLyA.jpg",
+            "first_air_date": "2025-08-05",
+            "softcore": false,
+            "name": "SEC Football: Any Given Saturday",
+            "vote_average": 8.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qdJwJX4J8wxGFteiktOyVZMf0fJ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 296656,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Chloe Ayling: My Unbelievable Kidnapping",
+            "overview": "Chloe Ayling recounts her 2017 kidnapping, how it changed her life and asks why, eight years later, she and her story are so still so hard to believe.",
+            "popularity": 0.3307,
+            "poster_path": "/s5SkJcZGNeFoyqF6wrt5WXkYlkW.jpg",
+            "first_air_date": "2025-08-04",
+            "softcore": false,
+            "name": "Chloe Ayling: My Unbelievable Kidnapping",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AreUnNV4YCF0GVKhkqs86EY42Qj.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 297476,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "1000 Ways to Dine",
+            "overview": "How far would you go, how high would you climb, how deep would you dig, and how weird would you get to experience a one-of-a-kind meal? Hosted by actor and comedian Michael Yo, “1,000 Ways to Dine” goes off the beaten path to showcase the most exciting, unique, and outrageously delicious restaurants in the world. Yo takes viewers on a tour of some of the most unusual dining establishments on earth—where the food is just one part of the experience. From a Colorado speakeasy 21 stories below ground to high tea in a treetop in Thailand, these unforgettable hot spots won’t just tickle your taste buds, they’ll leave all your senses buzzing.",
+            "popularity": 0.2891,
+            "poster_path": "/mUqhqkKqiqJfknKrt3e8BWackIm.jpg",
+            "first_air_date": "2025-08-03",
+            "softcore": false,
+            "name": "1000 Ways to Dine",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iewiSMQgcRJPT6ZdRLG00aWRFxF.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297403,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Joseline's Cabaret California",
+            "overview": "Joseline is back with her Cabaret... this time in the Golden State.",
+            "popularity": 0.2419,
+            "poster_path": "/66otTdToaRs2zbN5Xb7N3tWFxWg.jpg",
+            "first_air_date": "2025-08-03",
+            "softcore": false,
+            "name": "Joseline's Cabaret California",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hDnZH0EnLJyAc4c1tu0mRE2O6qr.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 277831,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Yogurt Shop Murders",
+            "overview": "In 1991, four teenage girls were brutally murdered at a frozen yogurt shop in Austin, Texas. What happened that night forever shook the Austin community and continues to mystify the police and haunt the families left in the wake of unthinkable loss.",
+            "popularity": 1.2891,
+            "poster_path": "/r25wcu2RZcWzq6GtR8MPD7i25OS.jpg",
+            "first_air_date": "2025-08-03",
+            "softcore": false,
+            "name": "The Yogurt Shop Murders",
+            "vote_average": 6.8,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jSR36f1YBdXuOYr81RNRZB7ygC1.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 246984,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Parenthood",
+            "overview": "A journey like no other, full of risk and reward. David Attenborough tells stories of dedication, ingenuity and sacrifice as animals embark on an epic challenge – being a parent.",
+            "popularity": 2.1837,
+            "poster_path": "/o9fvGhqyGRN3Jt9XxodGQJG7kHZ.jpg",
+            "first_air_date": "2025-08-03",
+            "softcore": false,
+            "name": "Parenthood",
+            "vote_average": 8.0,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/217HM8PRLD9Njlfmkog8qpZtWbw.jpg",
+            "genre_ids": [
+                18,
+                10751
+            ],
+            "id": 297638,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Providence Falls",
+            "overview": "In 1844 Ireland, thief Liam falls for aristocrat Cora. When their love disrupts destiny, angels send him to present-day Oregon to ensure Cora marries another man. As her police partner, Liam struggles with his enduring feelings.",
+            "popularity": 2.7427,
+            "poster_path": "/wD2ZqawYZ9aySPZrQP9ds7laUyw.jpg",
+            "first_air_date": "2025-08-02",
+            "softcore": false,
+            "name": "Providence Falls",
+            "vote_average": 8.273,
+            "vote_count": 11
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

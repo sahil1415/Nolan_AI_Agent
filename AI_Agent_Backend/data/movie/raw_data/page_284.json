@@ -1,0 +1,403 @@
+{
+    "page": 284,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/nyJmSAtcttz32qUxFkUDI4E1RZq.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1432611,
+            "title": "Teacher's Pet",
+            "original_language": "en",
+            "original_title": "Teacher's Pet",
+            "overview": "A young and charming student enters a new school, but he has a way to get what he wants, including manipulating his teacher. When she tries to end their inappropriate relationship, people start to die around her. Will she make it out of this relationship alive?",
+            "popularity": 0.2177,
+            "poster_path": "/v5FJ5GLcVW1IWfjhQF7Co2mdDvZ.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oPsA05eXTvvHPyKKAERXMEKhLSC.jpg",
+            "genre_ids": [
+                99,
+                36
+            ],
+            "id": 1430484,
+            "title": "Bearing Witness Native American Voices in Hollywood",
+            "original_language": "en",
+            "original_title": "Bearing Witness Native American Voices in Hollywood",
+            "overview": "For over 100 years, Hollywood cinema has crafted the ultimate \"villain\"- the Indian, as they were labeled in early Westerns. Confined almost exclusively to this genre, the Western became a vehicle for American racism, obscuring the genocide upon which the United States was built.  In this documentary, only Native Americans are given a voice to share their story, one that has been overshadowed by Hollywood's portrayal. Their narrative, part of the larger American story, highlights how cinema has long been used as a powerful propaganda tool, distorting history and perpetuating harmful stereotypes.",
+            "popularity": 0.4799,
+            "poster_path": "/90Sbbg7Kcx3Fqi95ny10GaQg4YH.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1429187,
+            "title": "King of the Skatepark",
+            "original_language": "en",
+            "original_title": "King of the Skatepark",
+            "overview": "A young skateboarder proves that practice makes perfect.",
+            "popularity": 0.0168,
+            "poster_path": "/7U3NBBPNxkcG4KvRa1cYS8ZvHJJ.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wPoB91wGbYG8kV29qGjctQIJ2KC.jpg",
+            "genre_ids": [
+                99,
+                10402,
+                14
+            ],
+            "id": 1429062,
+            "title": "Manic Magic: a Poem in Four Parts",
+            "original_language": "en",
+            "original_title": "Manic Magic: a Poem in Four Parts",
+            "overview": "A poem about mania written by Omar Zefier. His second film.",
+            "popularity": 0.0453,
+            "poster_path": "/lX05uNcIC1kyKUobTTtcbe6BmKI.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tNCBmOtglLq7I4qAhvHBsKvB2LL.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1428778,
+            "title": "Wrong Address",
+            "original_language": "en",
+            "original_title": "Wrong Address",
+            "overview": "Charleston White must come up with past due rent while being investigated by local detectives in Dallas.",
+            "popularity": 0.1523,
+            "poster_path": "/2YqOCDPJlNbQlF0fHnJekqbnfBT.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1428378,
+            "title": "Two Forests",
+            "original_language": "en",
+            "original_title": "Two Forests",
+            "overview": "The documentary takes the viewer on a serene afternoon stroll through the Japanese mental landscape and culture, with death and ageing as its perspectives.",
+            "popularity": 0.0429,
+            "poster_path": "/hqW9sGPSCP8KlmvkgJj9MDAbAyW.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xnsULjasDflhYSQispQhTa5J5r5.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1417544,
+            "title": "My Father's Killer",
+            "original_language": "en",
+            "original_title": "My Father's Killer",
+            "overview": "A teenager embarks on a quest to uncover dark family secrets, determined to prove her mother's innocence and reveal the hidden truth.",
+            "popularity": 0.3508,
+            "poster_path": "/91eoLgyFZMJKhk6QlymdaYEJ9RS.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e2wUE3KNuGSCpqnkKXsHYeGSw7G.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1337614,
+            "title": "A Deadly Ride",
+            "original_language": "en",
+            "original_title": "A Deadly Ride",
+            "overview": "A young woman finds herself in a fight for survival after her ride share driver accidentally hits a cyclist.",
+            "popularity": 0.3127,
+            "poster_path": "/cAKIKiwrTpms8ozJQsSsEJqJLpr.jpg",
+            "release_date": "2025-02-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8qSsnSbgosaCROnvcOzeXyWsxIp.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1212142,
+            "title": "Kinda Pregnant",
+            "original_language": "en",
+            "original_title": "Kinda Pregnant",
+            "overview": "When Lainy's plan to settle down and start a family falls apart, she puts on a fake baby bump, tells a lie — and accidentally falls for her dream guy.",
+            "popularity": 2.715,
+            "poster_path": "/k2Lq3rCJ7P9gk5Df9of9kqr9IJM.jpg",
+            "release_date": "2025-02-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.597,
+            "vote_count": 309
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 1435970,
+            "title": "Common Sense",
+            "original_language": "en",
+            "original_title": "Common Sense",
+            "overview": "\"Common Sense\" is a gripping urban thriller that follows the intense journey of a resilient protagonist named ATL as he navigates the perilous streets of Atlanta.",
+            "popularity": 0.0362,
+            "poster_path": "/xHNbWRI5YkVqGFyZwsgNP1PRvL0.jpg",
+            "release_date": "2025-02-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kCNGmcK6ZcM8tF7TYQYQ0M4Kzd0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1429486,
+            "title": "Making Passionate Disciples: 40 Years of Christ Community Church",
+            "original_language": "en",
+            "original_title": "Making Passionate Disciples: 40 Years of Christ Community Church",
+            "overview": "This documentary chronicles the journey of Christ Community Church, a thriving multisite church in Chicagoland, founded by Pastor Jim Nicodem and his wife, Sue. From its humble beginnings to its growth into a dynamic community of faith, the film explores the church’s foundation, history, and core values that have shaped its mission. Through interviews, archival footage, and personal stories, this documentary highlights the impact of Christ Community Church on its members, its surrounding communities, and its vision for the future.",
+            "popularity": 0.0614,
+            "poster_path": "/qRCpb48JeJw8Ppa8w6kMRMZEAky.jpg",
+            "release_date": "2025-02-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                28
+            ],
+            "id": 1426822,
+            "title": "Mortal Game",
+            "original_language": "en",
+            "original_title": "Mortal Game",
+            "overview": "A group of hunters travel to a mysterious island to track down a legendary forest creature. They soon realize their guide has set them up as bait, forcing them to confront a highly intelligent predator that terrorizes them one by one.",
+            "popularity": 0.2228,
+            "poster_path": "/iCvucorbs3hFqWshDbLe0fHzB71.jpg",
+            "release_date": "2025-02-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 925496,
+            "title": "Bad Painter",
+            "original_language": "en",
+            "original_title": "Bad Painter",
+            "overview": "Albert Oehlen steps behind the camera to present a portrait of himself, in life and at work, albeit substituted by actor and similarly brazen iconoclast Udo Kier, with musician Kim Gordon as his inner self, interviewer and judge.",
+            "popularity": 0.8405,
+            "poster_path": "/qeN5aIeTpknXr0Zixyj2rhVNbg6.jpg",
+            "release_date": "2025-02-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iyCCwrEgx1YxUSH1MuJSaXWldl5.jpg",
+            "genre_ids": [
+                18,
+                10751,
+                10749
+            ],
+            "id": 1621618,
+            "title": "The Face under The Face",
+            "original_language": "en",
+            "original_title": "The Face under The Face",
+            "overview": "A SILENT STORY - An aging refugee clown in Paris masks trauma with silent street performances. Beneath his painted smile lie resilience and displacement’s sorrow, a wordless elegy to those surviving unseen.",
+            "popularity": 0.0505,
+            "poster_path": "/qEcdGyF8h9AqXkxF9lh3iykkxv3.jpg",
+            "release_date": "2025-02-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1584038,
+            "title": "2 GOOD 2 GIRL 2 GUN",
+            "original_language": "en",
+            "original_title": "2 GOOD 2 GIRL 2 GUN",
+            "overview": "Part 2 of MallBat's GOOD GIRL WITH A GUN series.",
+            "popularity": 0.0143,
+            "poster_path": "/ySSkAJal0BXOAkuesaiUFe8lqWk.jpg",
+            "release_date": "2025-02-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878
+            ],
+            "id": 1440919,
+            "title": "Ident",
+            "original_language": "en",
+            "original_title": "Ident",
+            "overview": "After the sudden crash of her ship, a dying clone must face a fresh version of herself in order to save a generations-long project.",
+            "popularity": 0.0633,
+            "poster_path": "/msPSLXUaFCdDJI6VyqyjBONpFxR.jpg",
+            "release_date": "2025-02-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xMfqUezFDCa4359cL9Zr7KS2XKL.jpg",
+            "genre_ids": [
+                28,
+                9648,
+                53,
+                18
+            ],
+            "id": 1428842,
+            "title": "Trapped",
+            "original_language": "en",
+            "original_title": "Trapped",
+            "overview": "Short drama film made in 5 days on the BFI Film Academy at Film Oxford 2024. Two uni students go to their accommodation for the first time, but is all as it seems?",
+            "popularity": 0.0593,
+            "poster_path": "/x6hblw1vr7mlnKOjKaNVcOIYtYf.jpg",
+            "release_date": "2025-02-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8422wmIUzUJzWFTbz8YQVP84qsI.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1405367,
+            "title": "2551.03 - The End",
+            "original_language": "en",
+            "original_title": "2551.03 - The End",
+            "overview": "There are no taboos in the grotesque underground realm of Pfaffenbichler’s 2551 movies, which cross all borders, especially those of good taste. Reviving the original punk spirit of true independent filmmaking, Pfaffenbichler and his ingenious collaborators have concocted another marvel of no-budget ingenuity.",
+            "popularity": 0.069,
+            "poster_path": "/kAKLlcZQT4jazEu92hcEAsFN13s.jpg",
+            "release_date": "2025-02-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dAXFzBVDQtjb0DYN6vDfT2uhamf.jpg",
+            "genre_ids": [
+                53,
+                14,
+                9648,
+                80
+            ],
+            "id": 1634232,
+            "title": "Blood of Anger",
+            "original_language": "en",
+            "original_title": "Blood of Anger",
+            "overview": "2003, in Iraq, a CIA detective interrogates a wounded American soldier who witnessed the mysterious deaths of several American soldiers and the spectacular and paranormal escape of a prisoner.",
+            "popularity": 0.0,
+            "poster_path": "/iQbBj6HfecfiMrLUa4vOWEu07VC.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xVRGzZionBCDNBrSe1hI2CryuV7.jpg",
+            "genre_ids": [
+                80,
+                53,
+                18
+            ],
+            "id": 1571756,
+            "title": "THE DARK SYMPHONY",
+            "original_language": "en",
+            "original_title": "THE DARK SYMPHONY",
+            "overview": "",
+            "popularity": 0.0143,
+            "poster_path": "/2EQnr8IRQdejIkUTnqJ8hVL8lag.jpg",
+            "release_date": "2025-02-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

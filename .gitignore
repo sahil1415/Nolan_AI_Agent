@@ -1,0 +1,37 @@
+
+# VIRTUAL ENV
+
+venv/
+
+
+# PYTHON CACHE
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# ENVIRONMENT VARIABLES
+
+
+.env
+
+# IDE FILES
+
+.vscode/
+.idea/
+
+# SYSTEM FILES
+
+.DS_Store
+Thumbs.db
+
+# LOGS
+
+*.log
+
+# TEMP FILES
+
+*.tmp
+*.temp

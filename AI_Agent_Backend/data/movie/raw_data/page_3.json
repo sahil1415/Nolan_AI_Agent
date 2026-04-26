@@ -1,0 +1,408 @@
+{
+    "page": 3,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/tSTuWMEmfeOwXz6f1DkaEwU1hfH.jpg",
+            "genre_ids": [
+                28,
+                18,
+                35
+            ],
+            "id": 1656171,
+            "title": "GCW: Joey Janela's Spring Break: The Immortal Clusterfuck",
+            "original_language": "en",
+            "original_title": "GCW: Joey Janela's Spring Break: The Immortal Clusterfuck",
+            "overview": "Joey Janela's Spring Break: The Immortal Clusterfuck 2026 was a professional wrestling event promoted by Game Changer Wrestling (GCW) that took place on April 18, 2026, in Las Vegas, Nevada, USA. Part of the annual Spring Break series during WrestleMania weekend, the show featured Joey Janela’s signature Immortal Clusterfuck match, a chaotic battle royal-style spectacle bringing together wrestlers and personalities from multiple eras, along with a mix of high-profile independent matches and surprise appearances.",
+            "popularity": 0.091,
+            "poster_path": "/2Ite9qvGHyGQ4JgV3OIvIIeqZhJ.jpg",
+            "release_date": "2026-04-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h7XL4QWVkS8X0XxdrtpuCuBjs2z.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                27
+            ],
+            "id": 1654511,
+            "title": "The Man Whom the Trees Loved",
+            "original_language": "en",
+            "original_title": "The Man Whom the Trees Loved",
+            "overview": "On vacation on a remote island, Sophie tries to salvage her marriage with Dave. But as he explores the forest surrounding the house, he becomes increasingly entranced by the trees. To Dave, they are beautiful, inspiring, and radiant. To Sophie, however, the trees begin to take on a darker, possibly evil presence, as she struggles to save her husband from being taken by the forest forever. Based on the novella by Algernon Blackwood.",
+            "popularity": 0.5291,
+            "poster_path": "/rhkoaQ3kSSr4AUd3znX09uGDPlM.jpg",
+            "release_date": "2026-04-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yGB2lqARGSYqD19Gikv1eiu9rpN.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1645241,
+            "title": "To Philly with Love",
+            "original_language": "en",
+            "original_title": "To Philly with Love",
+            "overview": "A teacher and an archivist decode Revolutionary War-era love letters, taking them on a thrilling journey through Philadelphia where they uncover history-and discover a love story of their own.",
+            "popularity": 1.8258,
+            "poster_path": "/3GA6drhDYxjJb6WYBmoPehUdtZr.jpg",
+            "release_date": "2026-04-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.667,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1635815,
+            "title": "#indie",
+            "original_language": "en",
+            "original_title": "#indie",
+            "overview": "Two friends enter a local filmmaking competition to try and settle their debts.",
+            "popularity": 0.1362,
+            "poster_path": "/mRvMHEcHzZeox0YEbkmBEjtE44r.jpg",
+            "release_date": "2026-04-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cmsgzrmnVLAbtYrWvVXjstTxCYo.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                878,
+                35
+            ],
+            "id": 1529651,
+            "title": "Krypto Saves the Day!: Coastal Catastrophe",
+            "original_language": "en",
+            "original_title": "Krypto Saves the Day!: Coastal Catastrophe",
+            "overview": "A fun day at the beach goes sideways when some sneaky foes get between Krypto and his hot dog.",
+            "popularity": 0.2422,
+            "poster_path": "/yOk1Rw2TAknrkGS3PKs3MUyNje4.jpg",
+            "release_date": "2026-04-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2CnZmiaZ8akM3fRoZEXJHgWuMyy.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1679135,
+            "title": "Pictures of Us",
+            "original_language": "en",
+            "original_title": "Pictures of Us",
+            "overview": "'Pictures of Us' examines the importance of the people in our lives, and their role in shaping who we are and what we do. When a rule-following photographer's skills are put to the test on a bet to prove himself, an unexpected collaboration with a stranger gives him a glimpse of how real art, and the best parts of us, come from connection and authenticity.",
+            "popularity": 0.1551,
+            "poster_path": "/RHB938kKyS0ogZfyYUdhG1MPBe.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1678192,
+            "title": "Blood Witch",
+            "original_language": "en",
+            "original_title": "Blood Witch",
+            "overview": "Centuries after being killed for witchcraft, a mother and daughter are resurrected. They seek revenge on descendants of those responsible. As locals disappear, two journalists investigate the mysterious events.",
+            "popularity": 0.934,
+            "poster_path": "/vXTPrFnbsoLGZHNvtMgieUsSFWU.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1675491,
+            "title": "Phone Call",
+            "original_language": "en",
+            "original_title": "Phone Call",
+            "overview": "A person just trying to catch the next bus home happens to be the victim of a killers game. They shouldn’t have picked up the phone.",
+            "popularity": 0.1067,
+            "poster_path": null,
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Akv16EPHEC2S8q475StJhQA6ebW.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1675330,
+            "title": "Marvelous Pro Wrestling Shinkiba Tournament 2/5/2026",
+            "original_language": "en",
+            "original_title": "Marvelous Pro Wrestling Shinkiba Tournament 2/5/2026",
+            "overview": "Marvelous Pro Wrestling Shinkiba Tournament was a pro wrestling show that took place on 2.5.2026 put on by Marvelous That's Women Pro Wrestling at Shin-Kiba 1st RING in Toyko Japan",
+            "popularity": 0.2544,
+            "poster_path": "/cKfmiREQIBRjgPCwVQppNJhBzgV.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gIT1U64MPSLS2NYdxAnTjsta6N4.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1674774,
+            "title": "Maple Leaf Pro: Multiverse 2026",
+            "original_language": "en",
+            "original_title": "Maple Leaf Pro: Multiverse 2026",
+            "overview": "MLP: Multiverse 2026 – The Global Showcase at Slam Fest Las Vegas live on TrillerTV, streaming straight from the iconic Pearl Theater within Palms Casino Resort.  Multiverse stands as a centerpiece of Slam Fest 2026, the five-day global wrestling festival. This event brings the collaborative vision of Scott D'Amore to life, featuring the elite talent of MLP alongside champions and stars from the world's leading promotions.",
+            "popularity": 0.9649,
+            "poster_path": "/45mNHQtPv5UlmiwfoQL2NI1HxSU.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1674555,
+            "title": "Dark Light",
+            "original_language": "en",
+            "original_title": "Dark Light",
+            "overview": "What really happens in your home when you're not there? That's what this short film explores; the dark side of vacant spaces in our everyday world. In this analog-shot short film, these subtle horrors fill the spaces we're in the most.",
+            "popularity": 0.0388,
+            "poster_path": "/hAyqKN6gfRyzmDwuFg0EnBvKIbX.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kJwSAtuST7PI52p2GjlDPToQt1l.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1669270,
+            "title": "The Heir of Hildegard",
+            "original_language": "en",
+            "original_title": "The Heir of Hildegard",
+            "overview": "REASON IS THE ROOT, THROUGH WHICH THE RESONANT WORD FLOURISHES.  Daniel is a normal student until he gets hit by a volleyball, hallucinates, and attempts to take over the school.",
+            "popularity": 0.0703,
+            "poster_path": "/cEtiYrlJKeiQeAOuM12NwkK7C5w.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3XPFa7nbpqumbkFAp6vE4ycMyRH.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1663007,
+            "title": "60 Dates in 6 Months",
+            "original_language": "en",
+            "original_title": "60 Dates in 6 Months",
+            "overview": "A widowed woman in her 50s, recovering from a neck injury, sets out to go on 60 dates in six months-facing bad matches, worse advice, and unexpected healing in her hilariously messy comeback to modern love.",
+            "popularity": 0.6726,
+            "poster_path": "/tbi8zwZjGh9CxT6R15xWEjvhxKP.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hLrzCyGvupBuxkL2TU9XxvmQYCA.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1656874,
+            "title": "GCW: Gringo Loco's The WRLD on Lucha 2026",
+            "original_language": "en",
+            "original_title": "GCW: Gringo Loco's The WRLD on Lucha 2026",
+            "overview": "Gringo Loco's The WRLD on Lucha 2026 was a professional wrestling event promoted by Game Changer Wrestling (GCW) and produced by Gringo Loco that took place on April 17, 2026 at the Horseshoe Las Vegas in Las Vegas, Nevada, USA.",
+            "popularity": 0.0389,
+            "poster_path": "/rng1i70laVtDVO2XYSLPOBQn5Ie.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r9kSnFeSddO8WBbC2rNvAkZ94F4.jpg",
+            "genre_ids": [
+                28,
+                18,
+                35
+            ],
+            "id": 1656167,
+            "title": "GCW: Joey Janela's Spring Break X",
+            "original_language": "en",
+            "original_title": "GCW: Joey Janela's Spring Break X",
+            "overview": "Joey Janela's Spring Break X was a professional wrestling event promoted by Game Changer Wrestling and produced by Joey Janela that took place on April 17, 2026 at the Horseshoe Las Vegas in Las Vegas, Nevada, USA.",
+            "popularity": 0.3342,
+            "poster_path": "/yTJ6LaVEi2h9sClPzqExZzajth3.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q6T2KHQ4esuOJJCU2D7jQDBl9HY.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1656163,
+            "title": "GCW: Josh Barnett’s Bloodsport XV",
+            "original_language": "en",
+            "original_title": "GCW: Josh Barnett’s Bloodsport XV",
+            "overview": "Game Changer Wrestling: Josh Barnett’s Bloodsport XV was a professional wrestling show presented by Game Changer Wrestling and Josh Barnett 4.17.26",
+            "popularity": 0.1197,
+            "poster_path": "/dVgluh3bsr3nMSRIeDqJ3gleinY.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bWCmBgmrlQdjwbbIAX54hLmBiJ5.jpg",
+            "genre_ids": [
+                28,
+                18
+            ],
+            "id": 1656143,
+            "title": "MDK Fight Club 2026",
+            "original_language": "en",
+            "original_title": "MDK Fight Club 2026",
+            "overview": "MDK Fight Club 2026 was a professional wrestling show presented by Game Changer Wrestling on 4.17.26",
+            "popularity": 0.1863,
+            "poster_path": "/57GFzMWz4MxDl6OlNa7A9Xa8oeZ.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xfCv9NDDjTdE49Ako5fsH6SACqD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1634949,
+            "title": "Lorne",
+            "original_language": "en",
+            "original_title": "Lorne",
+            "overview": "An unprecedented, behind-the-scenes glimpse at the man who built the inimitable empire of comedy, shaping television and culture for generations. The documentary features exclusive footage, archival treasures, and candid interviews with the show’s most iconic cast members and writers including Tina Fey, Maya Rudolph, John Mulaney, Andy Samberg, Conan O’Brien, Chris Rock and many more.",
+            "popularity": 5.8565,
+            "poster_path": "/u1Jdy5JfQpYUFA76hX5qcZyLKXD.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2QyJWHKD5GEqEsJQ7vr3fMS2Yjy.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1610088,
+            "title": "We'll Keep It Down",
+            "original_language": "en",
+            "original_title": "We'll Keep It Down",
+            "overview": "A dumb late-night garage hangout fueled by loud music and too much smoking gets interrupted by a noise complaint. Tensions rise, paranoia sets in, and before anyone knows what's happening, the night turns ugly in ways no one saw coming.",
+            "popularity": 0.1179,
+            "poster_path": "/ciZe9qXJ4hSxEtLJrSIzSn5B1vg.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zADDZomtc1IdBrHC2C737jQGPv2.jpg",
+            "genre_ids": [
+                14,
+                18,
+                27
+            ],
+            "id": 1560599,
+            "title": "Vestige",
+            "original_language": "en",
+            "original_title": "Vestige",
+            "overview": "When a hooded figure steps into an abandoned house deep in the woods, flickering lights awaken memories of the family who once called it home.",
+            "popularity": 0.1665,
+            "poster_path": "/i91M2q8hKvEfoPlXUmWx5cfywni.jpg",
+            "release_date": "2026-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

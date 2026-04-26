@@ -1,0 +1,435 @@
+{
+    "page": 49,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/dgTmcHjZVk06T2rMt3czrdWqZwm.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 286671,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Oklahoma City Bombing: One Day in America",
+            "overview": "On April 19, 1995, the deadliest act of domestic terrorism in U.S. history devastated the nation, claiming 168 lives - including 19 children - and injuring hundreds more. The bombing of the Alfred P. Murrah Federal Building shattered families and changed America forever.",
+            "popularity": 0.5288,
+            "poster_path": "/1MKgkrUYVeLnJbPbIZNqrf8L71k.jpg",
+            "first_air_date": "2025-04-02",
+            "softcore": false,
+            "name": "Oklahoma City Bombing: One Day in America",
+            "vote_average": 6.6,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 288180,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Horror Candy",
+            "overview": "Presents nine eclectic tales of terror, each a unique nightmare ranging from dystopian futures to haunted space stations.",
+            "popularity": 0.1266,
+            "poster_path": "/tNca17NSEWnzUe8a62mLGJrF5ov.jpg",
+            "first_air_date": "2025-04-01",
+            "softcore": false,
+            "name": "Horror Candy",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2bT7jPBDXBgJYiBlV2AAUEn0wE4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 288112,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ashley Cain: Into the Danger Zone",
+            "overview": "No judgement, no agenda. Ashley Cain enters a different world with different rules, in some of the most brutal, intense places to be a young man. What does it take to survive?",
+            "popularity": 0.2513,
+            "poster_path": "/eA2fUqJo58MMm2FBarw3NDNHDgX.jpg",
+            "first_air_date": "2025-04-01",
+            "softcore": false,
+            "name": "Ashley Cain: Into the Danger Zone",
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/maTmtMitajSSiQXNjAgq3CgIg60.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 287982,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Volcano with Dara Ó Briain",
+            "overview": "Dara Ó Briain explores the immense power of Italy's most active volcanoes.",
+            "popularity": 0.1276,
+            "poster_path": "/qpbVGAWgvzTgB8REZ6ufrDKjKB.jpg",
+            "first_air_date": "2025-04-01",
+            "softcore": false,
+            "name": "Volcano with Dara Ó Briain",
+            "vote_average": 8.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dfwiZuLU2igCdRoqpjHsWjr2r1l.jpg",
+            "genre_ids": [
+                99,
+                9648
+            ],
+            "id": 287752,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Death Coast",
+            "overview": "The Death Coast is an area of rough sea in the North Atlantic that's claimed more than six thousand vessels across centuries. Many sailors braved these waters – some for trade, some for war, and some for plunder. Gold and priceless objects from their wrecked ships now lie scattered across the ocean floor but salvaging has been banned here for the last decade. Now, after a long battle, shipwreck hunter Jeff Mackinnon has won exclusive rights to dive. He and his team have just 12 weeks to search the wrecks before the turbulent waters of the Death Coast make diving impossible.",
+            "popularity": 0.5504,
+            "poster_path": "/hEBEtOVctEILuVw11RIcXLpV1r0.jpg",
+            "first_air_date": "2025-04-01",
+            "softcore": false,
+            "name": "The Death Coast",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6olDLkzFCwuXPOzsclMf9QxOOAU.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 286382,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Stacey & Joe",
+            "overview": "Stacey Solomon and Joe Swash throw open their doors and invite you in to the heart of Pickle Cottage, home to their five children, four ducks and two dogs!",
+            "popularity": 0.2901,
+            "poster_path": "/hY1apFZIYZfGQVUwiGDAy4QYFJ3.jpg",
+            "first_air_date": "2025-04-01",
+            "softcore": false,
+            "name": "Stacey & Joe",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xM1ZNOa7NshPXcCPmy2R1Ui66Th.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 285084,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Gone Girls: The Long Island Serial Killer",
+            "overview": "This tense true-crime series examines the hunt for the Long Island serial killer through the perspective of his victims, their loved ones and the police.",
+            "popularity": 1.3063,
+            "poster_path": "/vWTep5omXCxFtf5hlUc8VlmFI0u.jpg",
+            "first_air_date": "2025-03-31",
+            "softcore": false,
+            "name": "Gone Girls: The Long Island Serial Killer",
+            "vote_average": 7.25,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tQqbbxBAdW2ql8vbOqMOJbtSQ7O.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 247718,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MobLand",
+            "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+            "popularity": 23.2681,
+            "poster_path": "/abeH7n5pcuQcwYcTxG6DTZvXLP1.jpg",
+            "first_air_date": "2025-03-30",
+            "softcore": false,
+            "name": "MobLand",
+            "vote_average": 8.304,
+            "vote_count": 629
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xBu4ueOnub439zBnOWp57xTyNA8.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 289253,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Gettin' Cooked With Ricky",
+            "overview": "Welcome to Ricky's new cooking show, where the best setting is BAKED! Get learnt as he and Randy compete to create the most delicious dishes, while high as fuck!",
+            "popularity": 0.8273,
+            "poster_path": "/5iSEO9Y9qTYrEgOBVsKYzHd6p5B.jpg",
+            "first_air_date": "2025-03-28",
+            "softcore": false,
+            "name": "Gettin' Cooked With Ricky",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nfrjr2A3QBaj1ghUUuKXOqT03lv.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 287568,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Kill दिल - The Heartbreak Club",
+            "overview": "Kisha's search for her missing sister leads her to The Heartbreak Club, a shadowy campus organization. With help from charming captain Tavish, she delves deeper into a web of dangerous secrets.",
+            "popularity": 0.5583,
+            "poster_path": "/aWi6wW7R5x12dq6TyzNueR7WemE.jpg",
+            "first_air_date": "2025-03-28",
+            "softcore": false,
+            "name": "Kill Dill - The Heartbreak Club",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dzXOHSFN55qimKTLLpruSNpazzs.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 261363,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mid-Century Modern",
+            "overview": "Three best friends — gay gentlemen of a certain age – decide after an unexpected death to spend their golden years living together in Palm Springs where the wealthiest one lives with his mother. As a chosen family, they prove that no matter how hard things get, there’s always someone around to remind you it would be better if you got your neck done.",
+            "popularity": 3.5629,
+            "poster_path": "/tiOqjhKjaxXlkKs5IPlmvR02ELv.jpg",
+            "first_air_date": "2025-03-28",
+            "softcore": false,
+            "name": "Mid-Century Modern",
+            "vote_average": 5.886,
+            "vote_count": 35
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1CRlq2gT0hgdi6ap6pzyrc2ryAD.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 287732,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Kill List: Hunted by Putin's Spies",
+            "overview": "In this immersive, gripping documentary, journalist Christo Grozev - famous for exposing Putin's murder machinery - discovers that he's under threat and goes on the run.",
+            "popularity": 0.4805,
+            "poster_path": "/rPHd0pEs8B4mfgSSaLqSFN3I5Tm.jpg",
+            "first_air_date": "2025-03-27",
+            "softcore": false,
+            "name": "Kill List: Hunted by Putin's Spies",
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nGVtqTJ2EIIOowC9PpUzoudCz2U.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 286622,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fight for Glory: 2024 World Series",
+            "overview": "Experience the battle of juggernauts like never before as the Yankees and Dodgers revive MLB's most iconic playoff rivalry. With intimate access to superstar players, managers, and their families, witness the sacrifices it takes to claim baseball's throne.",
+            "popularity": 1.2776,
+            "poster_path": "/5coCluJbX8MCb8PKMuPoDY7OErg.jpg",
+            "first_air_date": "2025-03-27",
+            "softcore": false,
+            "name": "Fight for Glory: 2024 World Series",
+            "vote_average": 6.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tFYDsGLItJ58ZYhxKrP9m8kie9t.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 285548,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Accused: Did I Do It?",
+            "overview": "Follow the stories of individuals who are facing charges for serious offenses such as first-degree murder, manslaughter, domestic terrorism, and aggravated assault. Every piece of evidence may lead to an answer, but the truth is never quite clear until the final moment of reveal.",
+            "popularity": 0.3662,
+            "poster_path": "/wpA4q4hodWmBg9V4ZoU32hVakFe.jpg",
+            "first_air_date": "2025-03-27",
+            "softcore": false,
+            "name": "Accused: Did I Do It?",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wXlMjRWFduQZDKT1Tlo6a5dOkve.jpg",
+            "genre_ids": [
+                99,
+                10759
+            ],
+            "id": 285380,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Gold & Greed: The Hunt for Fenn's Treasure",
+            "overview": "An eccentric man named Forrest Fenn sets off a real-life treasure hunt when he hides a chest of gold in the Rockies — and leaves clues in a cryptic poem.",
+            "popularity": 0.8986,
+            "poster_path": "/xqI1InBVw7MV7AId8nY5p8YBAn0.jpg",
+            "first_air_date": "2025-03-27",
+            "softcore": false,
+            "name": "Gold & Greed: The Hunt for Fenn's Treasure",
+            "vote_average": 6.5,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a6aOiUBrOTnLnQ7zYNjEhLlpRqx.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 285310,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Number One on the Call Sheet",
+            "overview": "Some of Hollywood's biggest stars reveal their journeys to game-changing leading roles. In candid interviews, they shine a light on the highs and lows of their craft, breakthrough moments, blueprints for success, and the next generation's huge potential.",
+            "popularity": 6.8579,
+            "poster_path": "/AtsvZq4sJ0pRSCiZFcBmWR3mVQq.jpg",
+            "first_air_date": "2025-03-27",
+            "softcore": false,
+            "name": "Number One on the Call Sheet",
+            "vote_average": 4.1,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AlQTz55ZoHBUlh1D4cn5urDGb8G.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 241275,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Last Anniversary",
+            "overview": "A mystery that touches on family matters, motherhood and those women whose legacy defines the generations that blossom after them.",
+            "popularity": 2.6727,
+            "poster_path": "/rNKFzacuEpMaQkuvFgP2SKmimU9.jpg",
+            "first_air_date": "2025-03-27",
+            "softcore": false,
+            "name": "The Last Anniversary",
+            "vote_average": 7.1,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mywnDz62q8wl7TZL0znMUzpry8Z.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285205,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Million Dollar Secret",
+            "overview": "In this cutthroat competition series, an undercover millionaire must hide in plain sight and evade elimination to keep the money and win the game.",
+            "popularity": 10.8172,
+            "poster_path": "/r63OnehBj6lZhdzvfnoRU9GkNli.jpg",
+            "first_air_date": "2025-03-26",
+            "softcore": false,
+            "name": "Million Dollar Secret",
+            "vote_average": 7.6,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kBS4aJKA0ila8J7iR2qpJO097kQ.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 283393,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Paul American",
+            "overview": "Global sports and entertainment superstars Jake and Logan Paul are pulling back the curtain for their latest venture: a family reality TV show.",
+            "popularity": 105.0238,
+            "poster_path": "/f5eZ4LHuIEdN8Rzs6DagK0wisPa.jpg",
+            "first_air_date": "2025-03-26",
+            "softcore": false,
+            "name": "Paul American",
+            "vote_average": 5.1,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 289098,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "गुरी धैर्या की लव स्टोरी",
+            "overview": "Guri and Dhairya were always there for each other—friends who had each other’s backs through thick and thin. But somewhere along the way, friendship turned into something deeper and love found them in the most unexpected way.",
+            "popularity": 0.446,
+            "poster_path": "/tc3xTiAqlWyA9YYrB6PMso9bojz.jpg",
+            "first_air_date": "2025-03-25",
+            "softcore": false,
+            "name": "Guri Dhairya Ki Love Story",
+            "vote_average": 8.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

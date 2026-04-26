@@ -1,0 +1,394 @@
+{
+    "page": 448,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1477842,
+            "title": "Attack of the Zombie",
+            "original_language": "en",
+            "original_title": "Attack of the Zombie",
+            "overview": "A peaceful day is horribly interrupted by the rise of an outbreak of zombies. When a friend falls to the plague, how will the remaining cope?",
+            "popularity": 0.0143,
+            "poster_path": null,
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3jmtGIY3QDPyvMONoWF3eHVEmft.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1323417,
+            "title": "The Girl with the Fork",
+            "original_language": "en",
+            "original_title": "The Girl with the Fork",
+            "overview": "Anna and Mike are married. Paul is Celia's father. They all have secrets to hide. They are contacted by a mysterious group who have unclear intentions.",
+            "popularity": 0.1893,
+            "poster_path": "/qaU2hzeef8oSNngt75vZbfwiNm7.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h7HVmqfGQhnvqeTCmYxOfotVuxB.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1320886,
+            "title": "Pyaar Ishq aur Possession",
+            "original_language": "hi",
+            "original_title": "Pyaar Ishq aur Possession",
+            "overview": "Lakshya, an acclaimed painter, faces marital strife as his wife Palak craves luxury, clashing with his simple lifestyle. Alisha, a wealthy art promoter, complicates matters, igniting lies and betrayals.",
+            "popularity": 0.0621,
+            "poster_path": "/32Qz0v7TVnStu3h5AzR1WfuhyNk.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/22j8jmSTVzGzfvkLA8gjMAiyiG4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1318030,
+            "title": "Doom Scroll: Andrew Tate and the Dark Side of the Internet",
+            "original_language": "en",
+            "original_title": "Doom Scroll: Andrew Tate and the Dark Side of the Internet",
+            "overview": "How does a self-professed misogynist become one of the world’s most influential people, and remain so even after being charged with rape and human trafficking? Andrew Tate’s meteoric rise to infamy has provoked global uproar, but the controversial figure is also a terrifying symptom of the increasingly fractured world in which we live, propelled by the social media platforms beneath our fingertips.",
+            "popularity": 0.1003,
+            "poster_path": "/dnvkXCmAA7IsbY3MXoJijAQCMKm.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b1s8YUeqbS655FDvNWKDhIodTfw.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1317226,
+            "title": "A Christmas Carol",
+            "original_language": "en",
+            "original_title": "A Christmas Carol",
+            "overview": "Experience a tale of redemption and the true spirit of Christmas in our adaptation of \"A Christmas Carol\". Watch Ebenezer \"old as hell\" Scrooge as he is visited by the ghosts of Christmas Past, Present, and Future.",
+            "popularity": 0.1108,
+            "poster_path": "/hXiygtTLflFETu2UEE9tsdHc1y2.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aYRHrWAGbMwxe63ij8gklLkqWui.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1315596,
+            "title": "Great White Danger Zone",
+            "original_language": "en",
+            "original_title": "Great White Danger Zone",
+            "overview": "Alison Towner and her team investigate a new great white hot spot off the coast of South Africa. Equipped with cutting-edge fin cameras, tracking tags and underwater surveillance, researchers unveil unusual behavior in these massive great whites.",
+            "popularity": 0.0732,
+            "poster_path": "/oc7EFZOmPKkScQ5XJO0sqtrXAX0.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7WHXVfcRgsWJLZvyrtptptvXh5o.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1315544,
+            "title": "We Were Girls Together",
+            "original_language": "en",
+            "original_title": "We Were Girls Together",
+            "overview": "Two best friends, Gianna and Ivy, slowly fall in love with each other, however one event changes everything for them.",
+            "popularity": 0.0214,
+            "poster_path": "/8LpmY03g0oc8Z18xGDTdKPE31dc.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xVzyMhnB0bBnxqccCFTqMGRjtE6.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1315089,
+            "title": "Caught! When Sharks Attack",
+            "original_language": "en",
+            "original_title": "Caught! When Sharks Attack",
+            "overview": "Terrifying footage of real life shark encounters is analyzed by experts with hopes of gaining new understanding of how sharks interact with humans.",
+            "popularity": 0.1506,
+            "poster_path": "/2tfveQiAAa30xNyBDNQyTHQr0Rw.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qDrYgGrFwDYPkdufSi23C5Qm0AO.jpg",
+            "genre_ids": [
+                18,
+                53,
+                10770,
+                9648
+            ],
+            "id": 1266376,
+            "title": "Deadly Wives Club",
+            "original_language": "en",
+            "original_title": "Deadly Wives Club",
+            "overview": "Anita Jackson is thrilled when she and husband Jack move to an exclusive neighborhood with their adopted daughter Jilly. When she is invited to join the development's \"Wives Club\", her calendar is suddenly filled with parties, play dates and posh lunches. But strange things keep happening and the wives are more interested in befriending Jilly than her. When she discovers a former member of the Club died suspiciously, she is certain those Wives killed her.",
+            "popularity": 0.3428,
+            "poster_path": "/wOsH1jMIxfVa045RKab1vPgF5mi.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.2,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1256181,
+            "title": "Sicar",
+            "original_language": "en",
+            "original_title": "Sicar",
+            "overview": "Three brothers reunite for their fathers funeral",
+            "popularity": 0.072,
+            "poster_path": "/nJZ2Bcz03hMeM1fY1FULAtmhBo1.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gZMxWasedXCUOTv2ZpCJiAMkTtH.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1213742,
+            "title": "Tyler Perry's Divorce in the Black",
+            "original_language": "en",
+            "original_title": "Tyler Perry's Divorce in the Black",
+            "overview": "Ava, a young bank professional is devastated when her husband Dallas abandons a marriage she is determined to fight for until fate intervenes, revealing Dallas' wicked deeds that have trashed their marriage, and once upon a time sabotaged Ava's destiny to be loved by her true soulmate.",
+            "popularity": 3.7776,
+            "poster_path": "/d5X03SA51Ezd02iF9BCjWXC9X9F.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.153,
+            "vote_count": 76
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iQr4DE4LLMlMCSC2DV3AfFVme8A.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1208159,
+            "title": "Non riattaccare",
+            "original_language": "en",
+            "original_title": "Non riattaccare",
+            "overview": "It's one of the many anonymous nights of quarantine when Irene's phone rings. It's Pietro, her ex. Irene hasn't heard him for months, since their story ended, she hesitates, but in the end she answers. Pietro is beside himself and his confused words suggest a desperate act. Irene just has to travel, to a ghostly city, without ever hanging up, with the hope of reaching him in time.",
+            "popularity": 0.1953,
+            "poster_path": "/aIQp6EZybc4X7p4eyushZ87EVJj.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dn3gbDpXPSwC6saMJOHkCiFA9jn.jpg",
+            "genre_ids": [
+                14,
+                12,
+                10751,
+                35
+            ],
+            "id": 974262,
+            "title": "Descendants: The Rise of Red",
+            "original_language": "en",
+            "original_title": "Descendants: The Rise of Red",
+            "overview": "After the Queen of Hearts incites a coup on Auradon, her rebellious daughter Red and Cinderella's perfectionist daughter Chloe join forces and travel back in time to try to undo the traumatic event that set Red's mother down her villainous path.",
+            "popularity": 6.7428,
+            "poster_path": "/8fYluTtB3b3HKO7KQa5tzrvGaps.jpg",
+            "release_date": "2024-07-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 470
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1486210,
+            "title": "Anal Freaks",
+            "original_language": "en",
+            "original_title": "Anal Freaks",
+            "overview": "100% hardcore. Deep inside.",
+            "popularity": 0.0789,
+            "poster_path": null,
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sF0Dwr260Vuce7ToO8gM4qpAEHo.jpg",
+            "genre_ids": [
+                35,
+                9648
+            ],
+            "id": 1440005,
+            "title": "One Slice",
+            "original_language": "en",
+            "original_title": "One Slice",
+            "overview": "A man goes through many steps to recover his lost slice of pizza.",
+            "popularity": 0.1351,
+            "poster_path": "/mPUdYVleKCecR2DfboYwG3pxBNN.jpg",
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nJWUxvDxiOolBhilJNmmnQdqoJh.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1381892,
+            "title": "Sons",
+            "original_language": "en",
+            "original_title": "Sons",
+            "overview": "Set against the backdrop of his son’s first five years of life—from cooing infant to hurricane of a boy—filmmaker Justin Simms looks at modern masculinity through the lens of fatherhood as he asks an increasingly urgent question: How do we teach our boys to be better men?",
+            "popularity": 0.2046,
+            "poster_path": "/2DhWN5LROs7j0Zl2WdrUoDtJnIE.jpg",
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fXuJpcgmQZaewyRYL3Kr2tYBOYr.jpg",
+            "genre_ids": [
+                9648,
+                53
+            ],
+            "id": 1360873,
+            "title": "The Window",
+            "original_language": "en",
+            "original_title": "The Window",
+            "overview": "A boy has strange recurring dreams each night about a window he can never quite see through. Little does he realize just how significant these dreams truly were.",
+            "popularity": 0.0656,
+            "poster_path": "/gEkWxks86GsmsuGrl11QcKzzPlL.jpg",
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qZgPVVgRrWDGQZQsMv0WAYBPXoA.jpg",
+            "genre_ids": [
+                9648,
+                27
+            ],
+            "id": 1317394,
+            "title": "Cage Cage",
+            "original_language": "en",
+            "original_title": "قفس قفس",
+            "overview": "A person woke up and realized he was on the stairs, he tried to leave the stairs but however he tried, he couldn't get to the exit",
+            "popularity": 0.0536,
+            "poster_path": "/iNiazCBh7A5fTEGH8zGXV15XxDs.jpg",
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AjZDqUa18KAzuxybwpjYxpCpYC9.jpg",
+            "genre_ids": [],
+            "id": 1315593,
+            "title": "Expedition Unknown Sharks vs Nazis",
+            "original_language": "en",
+            "original_title": "Expedition Unknown Sharks vs Nazis",
+            "overview": "In this episode, Josh Gates explores the remains of an American ship sunk by a Nazi U-boat during WWII. The quest takes a thrilling turn as he teams up with shark expert Tristan Guttridge, who introduces a groundbreaking approach: using sharks as underwater spies to uncover the wreck. This innovative strategy promises to shed new light on the shipwreck and the events surrounding its demise decades ago.",
+            "popularity": 0.1841,
+            "poster_path": "/tRSD7YV9jDvBI8ynGvGXHAIIt1w.jpg",
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7L5XUvJpa726IEaXqgtYRUGqIkt.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1315415,
+            "title": "Curtains for Christmas",
+            "original_language": "en",
+            "original_title": "Curtains for Christmas",
+            "overview": "Holly absolutely loves Christmas movies!  After meeting a man with a similar love for Christmas, Holly decides that HER life deserves to be as perfect a  the films she loves!  By any means necessary.",
+            "popularity": 0.1311,
+            "poster_path": "/hTVqR2rBcA7vvCgbOxdYKWdGk6A.jpg",
+            "release_date": "2024-07-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

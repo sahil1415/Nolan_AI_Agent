@@ -1,0 +1,433 @@
+{
+    "page": 237,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/tuHeXeBD0FynB18yBoSzCGNBpVg.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 202723,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Trixie Motel",
+            "overview": "Drag superstar Trixie Mattel is expanding her empire. With the help of her boyfriend and co-owner David and a host of celebrity guests, she uses her retro-kitschy style to turn a rundown motel in Palm Springs, California, into the ultimate drag paradise.",
+            "popularity": 1.8108,
+            "poster_path": "/bSWbrbwuG1JeT9ywqpQqqbXpoTP.jpg",
+            "first_air_date": "2022-06-03",
+            "softcore": false,
+            "name": "Trixie Motel",
+            "vote_average": 6.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mkURABplvSw2TFUzWoUnILMDHYJ.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 153715,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Villains of Valley View",
+            "overview": "A family of raucous supervillains who recently ran afoul of the League of Villains and now must somehow beat a path to normalcy in a small Texas town.",
+            "popularity": 5.2623,
+            "poster_path": "/7Q4QWFm2SOyjeJniHi8ncTRc2iU.jpg",
+            "first_air_date": "2022-06-03",
+            "softcore": false,
+            "name": "The Villains of Valley View",
+            "vote_average": 7.224,
+            "vote_count": 49
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rigVxKFvecmMv0pLrhhhVhn3gKm.jpg",
+            "genre_ids": [
+                35,
+                10759
+            ],
+            "id": 130791,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ultra Violet & Black Scorpion",
+            "overview": "Violet Rodriguez, an everyday Mexican American teen, is chosen by a magical luchador mask which transforms her into Ultra Violet, a superhero fighting crime alongside her luchador uncle, Cruz, also known as Black Scorpion.",
+            "popularity": 1.9683,
+            "poster_path": "/2PP02hNCldaz4ubFUDwqwUP7WlQ.jpg",
+            "first_air_date": "2022-06-03",
+            "softcore": false,
+            "name": "Ultra Violet & Black Scorpion",
+            "vote_average": 7.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Af4mmlfn0f5QbUXmmTa9EGstJc8.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 129141,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Surviving Summer",
+            "overview": "Rebellious Brooklyn teen Summer Torres is sent to live with family friends in the tiny town of Shorehaven on the Great Ocean Road, Victoria, AUS. Despite her best efforts, Summer falls in love with the town, the people and the surf.",
+            "popularity": 5.2886,
+            "poster_path": "/zJTi8sM9fvpYhZmxysVQnG4OFM9.jpg",
+            "first_air_date": "2022-06-03",
+            "softcore": false,
+            "name": "Surviving Summer",
+            "vote_average": 7.3,
+            "vote_count": 118
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 229187,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Dynasty",
+            "overview": "Follow the fascinating stories of America's aristocratic families, those whose names represent power in business, politics, and industrial industry.",
+            "popularity": 0.4356,
+            "poster_path": "/skdSTx5xovcNRivI0oxeTPUijjw.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "American Dynasty",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tdzGwSCval1pNsV5E67MmiT1tiE.jpg",
+            "genre_ids": [
+                10759,
+                18
+            ],
+            "id": 221537,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Desert Rose",
+            "overview": "The Greyling siblings reunite at their family home in the Namaqualand desert in the Northern Cape after one of them reneges on a decade-long deal to settle the debts they took on when their father abandoned them and disappeared.",
+            "popularity": 1.2141,
+            "poster_path": "/ar2n40MvF7KP5fs5m0oDK5mAkKv.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "Desert Rose",
+            "vote_average": 6.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 220313,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "I Love Us",
+            "overview": "BET+ ORIGINAL. Comedians Kym Whitley and Kountry Wayne check out the internet's wildest viral videos and clips celebrating all the best and funniest aspects of Black life and culture.",
+            "popularity": 0.0168,
+            "poster_path": "/cjiuHYCTO8Nltf2nIgDFhXpR7oL.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "I Love Us",
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3pVTwFkwsBuKs015NrrLLZV5sfH.jpg",
+            "genre_ids": [
+                99,
+                10763
+            ],
+            "id": 203446,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Queen's Platinum Jubilee",
+            "overview": "The BBC’s Platinum Jubilee coverage 2022 including: The Queen’s Birthday Parade Trooping the Colour, A Service of Thanksgiving, Party at the Palace and Platinum Jubilee Pageant",
+            "popularity": 0.6182,
+            "poster_path": "/9yg8ofr7AZYkOA7ILYTihsdZMRF.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "The Queen's Platinum Jubilee",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qi2QC80bjgYVhBlKVxr3ZRIjNZE.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 203242,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ninja of the Rockies",
+            "overview": "",
+            "popularity": 0.2688,
+            "poster_path": "/pT6FFJtVGUCzkn2Z9XnVO3kSImn.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "Ninja of the Rockies",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qmEuCedKmPOHjbk6hzstMuK9vMl.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 202714,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Book of Queer",
+            "overview": "Follows multiple historic and groundbreaking queer individuals throughout history.",
+            "popularity": 0.2566,
+            "poster_path": "/wP71ktYl7nvMzJbd6JPaYD2N4uD.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "The Book of Queer",
+            "vote_average": 1.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xvXoeyZEBQ7qXz2rJ6GSDXhOAGf.jpg",
+            "genre_ids": [
+                18,
+                10765,
+                9648
+            ],
+            "id": 156640,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Midwich Cuckoos",
+            "overview": "A small fictional village in England is completely subdued by an alien presence for an entire day. Upon waking, it is discovered that numerous women in the town are pregnant.",
+            "popularity": 4.2599,
+            "poster_path": "/xfJtH6faQHUVxvKTdvMBys6I6j0.jpg",
+            "first_air_date": "2022-06-02",
+            "softcore": false,
+            "name": "The Midwich Cuckoos",
+            "vote_average": 6.71,
+            "vote_count": 81
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/o7omAPOlcfyhJRRPcaXzLCK8Ish.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 254579,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Listing Cape Town",
+            "overview": "A reality series that promises to captivate audiences with a view of opulent homes across the region including the Cape Winelands and Bishopscourt area, as well as a much-anticipated glimpse into Cape Town’s exquisite Millionaire’s Mile properties.",
+            "popularity": 0.2712,
+            "poster_path": "/331bADcSPl0FeYd19uLw58kyIjJ.jpg",
+            "first_air_date": "2022-06-01",
+            "softcore": false,
+            "name": "Listing Cape Town",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2D5l6f01FkInoyx4FITTlHDN8kD.jpg",
+            "genre_ids": [],
+            "id": 247250,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Holivudiranje",
+            "overview": "In the rich and colorful offer that awaits us at Uni, one of the audience's favorites will surely be the world-renowned show \"Hollywooding\" hosted by our actor Nikola Đuričko. In this unusual quiz, which will be broadcast every Friday at 9 p.m., many celebrities from the world of music, sports and acting take part. Đuričko is not only a presenter, but also an examiner, a judge, a helper and, above all, a real local of these strange and entertaining players that the viewers will want to play in their homes. The famous guests are divided into two teams and find themselves in the most awkward situations, and their good mood will spill over to the audience, who will eagerly await Friday and this great madness. In addition to bringing us excellent and healing entertainment, celebrities participate in the show for another wonderful and noble goal - they donate the prize money won to humanitarian causes.",
+            "popularity": 0.0465,
+            "poster_path": "/9934GIazDflCLNipULrIgjD3Lde.jpg",
+            "first_air_date": "2022-06-01",
+            "softcore": false,
+            "name": "Holivudiranje",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u0CBFE4pJNd0sAWoXxZ9oLmvILN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 243078,
+            "origin_country": [
+                "DE"
+            ],
+            "original_language": "en",
+            "original_name": "Wild Oman: Wonder of Arabia",
+            "overview": "An enthralling, visually spectacular journey of Oman’s natural world, with unprecedented access to rare creatures and never-seen-before animal behaviours.",
+            "popularity": 0.1473,
+            "poster_path": "/tiysXhcHBM0gHwccD0dSttM8nTw.jpg",
+            "first_air_date": "2022-06-01",
+            "softcore": false,
+            "name": "Wild Oman: Wonder of Arabia",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                18,
+                35,
+                80
+            ],
+            "id": 212516,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Repo Recall",
+            "overview": "Repo Recall is about Sean James, aka The Repo Man, and his team. Sean invites members of his old crew onto the couch where upon they reminisce about old times and what they used to get up to. But like any old story, things get added to and elaborated over time...",
+            "popularity": 0.1313,
+            "poster_path": "/tiRzg5rSp5sMAw17lU4hQQeZJ96.jpg",
+            "first_air_date": "2022-06-01",
+            "softcore": false,
+            "name": "Repo Recall",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Z5IyBbWpQNf61jLz1wn2IksyWu.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 202712,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Generation Drag",
+            "overview": "Follow five teens and their families as they anticipate their biggest performance at Dragutante, a drag show designed for LGBTQ teens to express themselves.",
+            "popularity": 0.3888,
+            "poster_path": "/pT3yuyrmxKbODYpOCu8UJMti74m.jpg",
+            "first_air_date": "2022-06-01",
+            "softcore": false,
+            "name": "Generation Drag",
+            "vote_average": 5.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8kGaLkIdPWly8GJTZtzZBNsSwQ7.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 196592,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Real Housewives of Dubai",
+            "overview": "As the 11th city in the franchise, the series highlights a group of women navigating their relationships, careers, and supremely lavish and ultra-wealthy lifestyles in the United Arab Emirates. With the desert paradise of Dubai as the backdrop, this billionaire's playground is known for its over-the-top opulence, jaw-dropping modern architecture and wild nightlife scene. Whether they're coasting on a private plane, running their own empires or hosting on a private island, these glamourous, successful women are ready to serve up scorching hot drama and unexpected twists.",
+            "popularity": 2.1601,
+            "poster_path": "/nC8PyRTFwrs6xKDrGSJWoqcYBUR.jpg",
+            "first_air_date": "2022-06-01",
+            "softcore": false,
+            "name": "The Real Housewives of Dubai",
+            "vote_average": 6.167,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oiZYPXEemB4qNk89cJsRki7fjCY.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10765
+            ],
+            "id": 246142,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "SolarBalls",
+            "overview": "an animated edutainment series that personifies planets, moons, and other space objects as sentient, ball-shaped characters.",
+            "popularity": 0.1786,
+            "poster_path": "/3nBV265Bnbj7IEqEPnEbwtggXeU.jpg",
+            "first_air_date": "2022-05-31",
+            "softcore": false,
+            "name": "Solarballs",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 211294,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Roktopolash",
+            "overview": "The story is set in the Foxhole Resort amidst the jungle, troubled by the anarchist activities of the radical leftists. A terrorist leader gets arrested by the CRPF and Police and the jungle turns into a war zone.",
+            "popularity": 0.0256,
+            "poster_path": "/9onnBlaYh1QTRU1hID31R7XAg9Z.jpg",
+            "first_air_date": "2022-05-31",
+            "softcore": false,
+            "name": "Roktopolash",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vSTXjbjA60lld9QQQ2eukt4CTi8.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 203303,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bobby Brown: Every Little Step",
+            "overview": "Introducing the Brown family as they embark on new adventures, including Bobby's tour with New Edition.",
+            "popularity": 0.3745,
+            "poster_path": "/8TrGw5yoMhL1grWsTpRJxoqeRzv.jpg",
+            "first_air_date": "2022-05-31",
+            "softcore": false,
+            "name": "Bobby Brown: Every Little Step",
+            "vote_average": 9.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

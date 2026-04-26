@@ -1,0 +1,399 @@
+{
+    "page": 321,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/rENm3ahReFGfDqaeADCUpG8tAls.jpg",
+            "genre_ids": [
+                35,
+                99
+            ],
+            "id": 1399481,
+            "title": "Fly By Night",
+            "original_language": "en",
+            "original_title": "Fly By Night",
+            "overview": "Unknown comedians Alex Dolezal and Aidan Fealy attempt to launch the national tour of their absurdist late-night talk show parody but a combination of ADHD and poor choices threaten to derail them before they can even start.",
+            "popularity": 0.2007,
+            "poster_path": "/eNlkMWX78JJCvRGiQ8sVW72DNgg.jpg",
+            "release_date": "2024-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                80,
+                10751
+            ],
+            "id": 1389305,
+            "title": "Brooklyn",
+            "original_language": "en",
+            "original_title": "Brooklyn",
+            "overview": "After saving an abused pit bull, a troubled Brighton Beach teenager who makes ends meet through crime while raising his little brother, must protect the dog from its nefarious owners.",
+            "popularity": 0.3389,
+            "poster_path": "/nDfVwDwIF8tZHsGhe8FA7LUa0tz.jpg",
+            "release_date": "2024-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6YX7agOPTzUbPBU8UAWtyOz1HxH.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1384789,
+            "title": "An Evening with Dua Lipa",
+            "original_language": "en",
+            "original_title": "An Evening with Dua Lipa",
+            "overview": "Features live performances of Dua Lipa's greatest hits accompanied by the Heritage Orchestra, as well as personal reflections on her career.",
+            "popularity": 0.9653,
+            "poster_path": "/p96w68xvPhy74sdrnrrHtJHeX0q.jpg",
+            "release_date": "2024-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.3,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zyBZPA1UjK3ymuLUkgMR1bc00pg.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361221,
+            "title": "Leah's Perfect Gift",
+            "original_language": "en",
+            "original_title": "Leah's Perfect Gift",
+            "overview": "Leah Meyer, a Jewish woman who has always dreamed of experiencing a traditional Christmas, faces unexpected challenges when she spends the holidays with her boyfriend's uptight Connecticut family.",
+            "popularity": 0.4519,
+            "poster_path": "/eYgHw9xIUqiYa1qIVX1M8QW8OUv.jpg",
+            "release_date": "2024-12-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1643473,
+            "title": "Trending",
+            "original_language": "en",
+            "original_title": "Trending",
+            "overview": "Andres, disengaged and apathetic, spends his school days immersed in social media, disconnected from reality. When his brother, Miguel, attempts to halt a bullying incident during lunch, he suffers severe injuries. Instead of intervening, Andres documents the brutal altercation, capturing the harrowing event on his phone, revealing a stark reflection of his detachment from the world around him.",
+            "popularity": 0.0214,
+            "poster_path": "/kU2X2Nud1AQHqec9un8aJa3uSdL.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/frdtKAJUriIUGjlBNXpqeFHhg5d.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1607430,
+            "title": "Passing",
+            "original_language": "en",
+            "original_title": "Passing",
+            "overview": "Zach, a transgender man, re-enters the dating scene, knowing he might face many people who have problems with his identity.",
+            "popularity": 0.0474,
+            "poster_path": "/b6do71UiS9EE37oiMhHqytuVfnz.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749
+            ],
+            "id": 1506990,
+            "title": "Doc Holly's Christmas",
+            "original_language": "en",
+            "original_title": "Doc Holly's Christmas",
+            "overview": "When Holly flees a café without paying in Holly, Michigan, her LA plans derail into community service at a local vet clinic. Between adorable patients and a charming veterinarian, this Christmas detour might become her favorite destination.",
+            "popularity": 0.1716,
+            "poster_path": "/ezwCDTpemjdvOadMnz0i2jGs2WZ.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ocktRERaD3PfQxMoKdep3BEGc7T.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1492149,
+            "title": "Our Happy Place",
+            "original_language": "en",
+            "original_title": "Our Happy Place",
+            "overview": "Raya, a lonely woman caring for her bedridden husband, is haunted by terrifying nightmares.  She wakes up each morning in the forest, falling deeper into freshly dug graves beneath her.  As supernatural forces torment her and the line between dream and reality collapses, she unearths a horrifying secret buried within the woods—and herself.",
+            "popularity": 0.4143,
+            "poster_path": "/wmksZGWsdF240Rht19kI8gR86db.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uvsQD7qKnLW40kCBmwArezwuHvA.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 1429025,
+            "title": "Double Bluff",
+            "original_language": "en",
+            "original_title": "Double Bluff",
+            "overview": "One man's attempts to defeat the tortures of his own mindscape come to a head in the midst of a game of poker, when a mysterious figure interjects the flow of things and everything takes a turn for the worst. As the audience and the protagonist experience the same horrors it leads them to ask the question - who's bluffing?  Written and directed by Santino Benedetto, DB was brought to life by him and his fellow filmmaker and life long friend Thomas Dylan Gracey.",
+            "popularity": 0.1714,
+            "poster_path": "/lTGpPwxwcKXzg2CetmtuQuk5Qhd.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aii4v1DFV6oP3upw1CpgCm8kquT.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1415585,
+            "title": "Giuseppe Verdi - La Forza del Destino",
+            "original_language": "en",
+            "original_title": "Giuseppe Verdi - La Forza del Destino",
+            "overview": "Riccardo Chailly inaugurates the 2024-2025 Opera Season with a new production of La forza del destino, conducting his ninth Verdi title at La Scala. Leo Muscato will direct yet another cast of extraordinary prestige. A complex opera in terms of dramaturgy, first performed in St. Petersburg in 1862 and debuting in its final form at La Scala in 1869 with the creation of the famous overture, La forza del destino offers some of the most memorable Verdi melodies. It has been absent from the programme since the Verdi centennial in 2001, when it was brought to La Scala by the artists of the Mariinsky Theatre of St. Petersburg; the La Scala Orchestra and Choir have not performed it since 1999.",
+            "popularity": 0.068,
+            "poster_path": "/A8nNErN5vj1DwONKJes4p7uql9s.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AmozH6A8d80zk2vxFkSoVLpSUqK.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1400122,
+            "title": "The Summer We Died",
+            "original_language": "en",
+            "original_title": "The Summer We Died",
+            "overview": "In the heat of the Nevada Summer, a group of twenty-somethings, caught between adolescence and adulthood, document their time together as they rebel against a mandated curfew to stay inside at night, a result of a serial killer taking victims in their town.",
+            "popularity": 0.1062,
+            "poster_path": "/rfCKRGozztJTqAIcLeMYQpEy50Y.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.667,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ng0ozltHlu5LzoQjL1j9SSAq5J.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1399392,
+            "title": "Sticky Notes",
+            "original_language": "en",
+            "original_title": "Sticky Notes",
+            "overview": "An anxious student follows a mysterious trail of sticky notes, uncovering something shocking",
+            "popularity": 0.0338,
+            "poster_path": "/8S3q9j5gfGO2LitvGpC5UQiiyl6.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                28
+            ],
+            "id": 1399325,
+            "title": "Outage",
+            "original_language": "en",
+            "original_title": "Outage",
+            "overview": "A power outage has happened but just a normal power outage right? That’s what Miles thought but when a killer breaks in to his house during the outage he realizes this isn’t any normal power outage.",
+            "popularity": 0.0362,
+            "poster_path": "/z8TSBr1Vgn7NiOZgwyST1uzoPne.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pG673ct6YhmMWwzIvD6l9M91D8a.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1399086,
+            "title": "Maisie Adam: Appraisal",
+            "original_language": "en",
+            "original_title": "Maisie Adam: Appraisal",
+            "overview": "Maisie Adam performs her 2024 tour show, Appraisal, filmed in her hometown at The Harrogate Theatre. It's been a meteoric rise through the comedy ranks for Maisie and she's fast on her way to becoming a household name. Stand-up is what she loves most and she's now five years into her job as a comedian, so perhaps she's due an appraisal. Appraisal is the ultimate performance review, where we see just why she is engan award-winning comic... or is she heading towards an \"organisational restructure\"?",
+            "popularity": 0.2214,
+            "poster_path": "/2Cq2QnQlsh39snuntYx4aGtZsWn.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1398375,
+            "title": "Brodie In Class",
+            "original_language": "en",
+            "original_title": "Brodie In Class",
+            "overview": "A brief overview of the Australian private school system.",
+            "popularity": 0.0429,
+            "poster_path": "/pgovvfPnVgKvMnNfr4sPTbfQOn4.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/48TChQCJ0XJTHiuQzIUxbUURbRI.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1395424,
+            "title": "Memory Lane",
+            "original_language": "en",
+            "original_title": "Memory Lane",
+            "overview": "While at a dinner party, three friends tell stories of wild events that happened to them recently.",
+            "popularity": 0.0071,
+            "poster_path": "/hkDJfGWMEU0EdBb93Ku16JIAFWT.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dgcpBiZzs1vIRBfbrVcC0HWTvts.jpg",
+            "genre_ids": [
+                10751,
+                28
+            ],
+            "id": 1391012,
+            "title": "WWE NXT Deadline 2024",
+            "original_language": "en",
+            "original_title": "WWE NXT Deadline 2024",
+            "overview": "NXT Deadline 2024 was a professional wrestling event produced by American promotion WWE for their NXT brand. The event took place on December 7, 2024 at the in Minneapolis, Minnesota. The event was broadcast on Peacock in the United States and on the WWE Network internationally.",
+            "popularity": 0.239,
+            "poster_path": "/r7ng4edDyEll8vmPJmvVk4qUISW.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7pnDuni7kw1J4d3suO2sMrkZQdk.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1380919,
+            "title": "A Season to Remember",
+            "original_language": "en",
+            "original_title": "A Season to Remember",
+            "overview": "Symone Gibson is a driven Detroit sports journalist in a highly competitive, male-dominated world. She has just a week before Christmas to find an attention-grabbing story that could take her career to the next level. With the help of a newly hired, free-spirited cameraman, Symone chases down a story and finds romance, courage, and a new sense of direction along the way.",
+            "popularity": 0.3876,
+            "poster_path": "/vSKzBX4Ku24ZecCEhbHkFyl74W5.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8r1saQqlO1QB38cAPBmDIJkMZNQ.jpg",
+            "genre_ids": [
+                27,
+                878
+            ],
+            "id": 1375560,
+            "title": "Itch!",
+            "original_language": "en",
+            "original_title": "Itch!",
+            "overview": "Amid a mysterious deadly outbreak called the ITCH, a widower and his estranged young daughter take sanctuary in a department store, only to realize the real terror is inside with them.",
+            "popularity": 0.674,
+            "poster_path": "/2XKG5voQwW13Qc7EEa4Spso0ODS.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.333,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jjAOd9SAGMDP31zlQVvDmRmlDPo.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                14
+            ],
+            "id": 1359060,
+            "title": "Sugarplummed",
+            "original_language": "en",
+            "original_title": "Sugarplummed",
+            "overview": "Emily's wish for a picture-perfect Christmas comes true when a magical, optimistic movie character steps off the screen to help, but as things spiral out of control, she learns that true holiday perfection might look very different from what she imagined.",
+            "popularity": 0.5039,
+            "poster_path": "/oI4K0OiWzZ9DiGHJXatJgtVveED.jpg",
+            "release_date": "2024-12-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 20
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

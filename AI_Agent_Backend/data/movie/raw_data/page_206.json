@@ -1,0 +1,402 @@
+{
+    "page": 206,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/lRLybYr4XMc2PVpygqjDJSbo3sZ.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1648908,
+            "title": "Stranded",
+            "original_language": "en",
+            "original_title": "Stranded",
+            "overview": "Stranded with his own subconsciousness. A man plays chess with himself.",
+            "popularity": 0.0,
+            "poster_path": "/r08O79hDz2FfebWtm3MJI9SCYer.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                14
+            ],
+            "id": 1527395,
+            "title": "La Mirage",
+            "original_language": "en",
+            "original_title": "La Mirage",
+            "overview": "The routine of a motel housekeeper quickly disintegrates upon losing her cleaning glove. Now trapped in a surreal purgatory, she sets out to vanquish the perilous forces that haunt each room.",
+            "popularity": 0.0669,
+            "poster_path": null,
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                27
+            ],
+            "id": 1497301,
+            "title": "The Wolves Are All Gone",
+            "original_language": "en",
+            "original_title": "The Wolves Are All Gone",
+            "overview": "A folk horror retelling of Red Riding Hood.",
+            "popularity": 0.0557,
+            "poster_path": "/pzJ0UpLbbhxlqNNV4zxP34PUSte.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7xs2JzWrCynocAJ2aZkteKGZ7c7.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1485846,
+            "title": "Tether",
+            "original_language": "en",
+            "original_title": "Tether",
+            "overview": "Samantha, a journalist, follows a mysterious stranger at a party, until the stranger starts following her, turning her world into a nightmare",
+            "popularity": 0.0,
+            "poster_path": "/xenybkWa8oabXfiCOkdymSYF7xW.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Ah4f55hChxzs5ed2w1IfVOZVgM1.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1480385,
+            "title": "White Man Walking",
+            "original_language": "en",
+            "original_title": "White Man Walking",
+            "overview": "In July 2020, Rob Bliss, a young, white filmmaker, posted a video of what happened when he held up a ‘Black Lives Matter’ sign in Harrison, Arkansas, 'the most racist town in America'. It went viral, attracting 12 million views. What Bliss did next was remarkable. Over 1500 miles, two months and 25 miles a day, he set out to walk through the American South, wearing a Black Lives Matter t-shirt, and a sign that invited people to ‘come walk with me’. His goal was simple: to take the conversation Floyd’s murder had sparked about racism in American society into the places where it was most needed, yet most silent.",
+            "popularity": 0.2386,
+            "poster_path": "/cUmV49PeB3o7dtnk8wOx1ZEqlfe.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cI4E87ys3dHrPXrkC5S9AFeVtWO.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1464342,
+            "title": "Loynes",
+            "original_language": "en",
+            "original_title": "Loynes",
+            "overview": "A Kafkaesque courtroom drama set in 19th-century Liverpool, recounting the trial of a corpse with neither name nor past. Dozens have gathered for the absurd ceremony — and perhaps to deliver justice.",
+            "popularity": 0.0972,
+            "poster_path": "/9lcllYQGMXFiw7h9t3MWBQUDdjU.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wcxxKhO0siIdM0OODptGX868aTq.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1461683,
+            "title": "Joe List: Small Ball",
+            "original_language": "en",
+            "original_title": "Joe List: Small Ball",
+            "overview": "Showcasing List's sardonic comedic style and self-depricating humor, Small Ball finds him tackling themes of fatherhood, friendship, and the absurdities of everday life shortly after the birth of his first child.",
+            "popularity": 0.1363,
+            "poster_path": "/9J608KbfkQ22tNhbXDRZSHwTbNy.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fYw51FQ97k5rMfi1adu0lgH4Adv.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1426208,
+            "title": "Sublet",
+            "original_language": "en",
+            "original_title": "Sublet",
+            "overview": "In an attempt to escape a bad living situation, Don breaks into an apartment and steals a new life for himself. In this space, he begins to shed the artifacts of his previous self and take on the essence of the person who lived there before him. When difficulties make Don leave his sanctuary, he meets a fellow tenant named Toni and quickly becomes enraptured.",
+            "popularity": 0.2523,
+            "poster_path": "/6u81BerENdxzHWkVKLcGqillYgu.jpg",
+            "release_date": "2025-05-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3OJqTG4dret7vBioTG3qXa8FEm5.jpg",
+            "genre_ids": [
+                53,
+                27,
+                28
+            ],
+            "id": 1617290,
+            "title": "Folded",
+            "original_language": "en",
+            "original_title": "Folded",
+            "overview": "A group of students re-enters the school on a saturday. As they search the school for a missing phone, a member of the group goes missing causing them to now try and find their missing friend.",
+            "popularity": 0.0239,
+            "poster_path": "/ekaQn4JyIW0gFBERwPwbwgMbDWE.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1551729,
+            "title": "Brains",
+            "original_language": "en",
+            "original_title": "Brains",
+            "overview": "As far as substitute teachers go, Norman Elle is a first. Being a zombie has its share of obstacles, and between managing classroom experiments and hiding his secret, surviving a regular school day proves to be much more difficult than he expected.",
+            "popularity": 0.1163,
+            "poster_path": "/mPOAzkzBfx3DPGSZaKKd5XYNZNU.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ko7S9i6FKuUD3uKpzWOKjpKeU9J.jpg",
+            "genre_ids": [
+                28,
+                80
+            ],
+            "id": 1531848,
+            "title": "The King of Chinatown",
+            "original_language": "en",
+            "original_title": "The King of Chinatown",
+            "overview": "1987. Chinatown is ridden with crime and corruption. Blue is stuck on house arrest until Lt. James Haggar comes up with a plan to clean up the streets and take all the glory.",
+            "popularity": 0.0536,
+            "poster_path": "/fWDaNwuj4zEtDmhMNKYMqPDk29b.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7hoTqxQ5E0IgX5Fq3TTmeYbF5Ux.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1492423,
+            "title": "JESTER",
+            "original_language": "en",
+            "original_title": "JESTER",
+            "overview": "Jester is about to perform and seems to struggle with a deep and personal insecurity. As the moment deepens, we watch a quiet moment of emotion, mystery, and self-expression unfold.",
+            "popularity": 0.0535,
+            "poster_path": "/iEuHwlnlrV9NfHMbPRksDVaPPnh.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oiSt5yq0pokMS4OUgSRf7dbmW0R.jpg",
+            "genre_ids": [
+                53,
+                18,
+                28,
+                10749,
+                80
+            ],
+            "id": 1485671,
+            "title": "Seraph's Sorrow",
+            "original_language": "en",
+            "original_title": "Seraph's Sorrow",
+            "overview": "Follow Sapphira and Ananias on a tale of revenge, guilt, and love.",
+            "popularity": 0.1156,
+            "poster_path": "/9Z8PHBxXRH5sATmB9gJ8r4UNQkO.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yEF5VCy2MqcYOH3Ci9vfTSMi1ps.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1484903,
+            "title": "The Last Seat",
+            "original_language": "en",
+            "original_title": "The Last Seat",
+            "overview": "The top boss won’t leave the last seat. Everyone tries to move them but fails. Then, one last person shows up. The Last Seat is a funny story about power.",
+            "popularity": 0.0214,
+            "poster_path": "/wlgpeAihEHYEmrbObVdJaMSEFWA.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f3Ihx3OJYFM2dcbM0uKwhunwevv.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1484594,
+            "title": "The equilibrium",
+            "original_language": "en",
+            "original_title": "The equilibrium",
+            "overview": "Three workers play poker in a farmhouse, but tensions over the possibility of a cheater among them will trigger tragic events.",
+            "popularity": 0.0492,
+            "poster_path": "/hVl5RtM4RaxuTLwCmhoq2BLPRwl.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m4mLbjPJcVcmATLnAObPci7pGaH.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1484490,
+            "title": "Mauler",
+            "original_language": "en",
+            "original_title": "Mauler",
+            "overview": "Desperate for cash, five young friends enter a creepy murder house for a $25K dark web contest, only to end up in a brutal fight for their lives against a 7-foot-tall religious maniac with a sledgehammer who's out to kill all sinners.",
+            "popularity": 0.1564,
+            "poster_path": "/bPUz0j1IvG23OD0lvPEKB8zfiXa.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                28,
+                18
+            ],
+            "id": 1477020,
+            "title": "One More Round",
+            "original_language": "en",
+            "original_title": "One More Round",
+            "overview": "A short film about a gambling addict who gets invited to participate in a card game. However, the card game takes a dark turn....",
+            "popularity": 0.0071,
+            "poster_path": "/33SuiX0oETTgWpeAbUn7M8d0cQU.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/szMgsSrRroRcT69hAC3wDaqEO5N.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1457374,
+            "title": "Deadly Escape",
+            "original_language": "en",
+            "original_title": "Deadly Escape",
+            "overview": "After escaping from a maximum-security prison, Freda Maxwell, a woman convicted of murdering her  abusive father, is desperate to stay ahead of the law. When she kidnaps Drew Peterson, a seemingly innocent med  student, to aid her getaway, her plan takes a horrifying turn. Drew’s polite facade unravels, revealing a dangerous  predator with dark intentions. As Freda navigates her fight for freedom, she finds herself trapped in a psychological battle with a man who views her  as a pawn in his own twisted game. With both the police and Drew closing in, Freda must confront her haunted past  and summon every ounce of will to outsmart her captor and uncover the truth that could save her—or seal her fate forever",
+            "popularity": 0.3497,
+            "poster_path": "/yd4wNVxpq0QmhE13Tk5bof8qNyg.jpg",
+            "release_date": "2025-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2lIkFwGQfqE5mCywISpj3Hi2UwS.jpg",
+            "genre_ids": [
+                35,
+                18,
+                14
+            ],
+            "id": 1657373,
+            "title": "Just 5 Minutes",
+            "original_language": "en",
+            "original_title": "Just 5 Minutes",
+            "overview": "Luca Venditto, a down-on-his-luck filmmaker drowning in student debt from film school, scrapes by working in a restaurant to make ends meet. One ordinary afternoon, while clearing tables, he encounters an unusual guest-a lawyer-looking man in a stark black suit, exuding an eerie presence. As Luca reaches for the plates, the man commands him to sit, calmly revealing that today is the day scheduled, or more commonly known as \"destined\", for Luca to die. Threatening to suicide and thus disrupt the arrangement of destiny, Luca holds the the mysterious man (Personification of Death) at gunpoint, demanding a last chance to rewrite his story. Granted just five minutes, he races against time to confront his deepest regrets, from ruined career opportunities to broken relationships. But as the clock ticks down, he discovers that even the smallest slice of time can hold the key to redemption—or seal his fate torever.",
+            "popularity": 0.0338,
+            "poster_path": "/s6P7GGelIGmw9p285wVjKBz0Yap.jpg",
+            "release_date": "2025-05-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bjLDOZvkDkbddCBWEJJAK9UCjWG.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1516924,
+            "title": "Corals’ Last Stand",
+            "original_language": "en",
+            "original_title": "Corals’ Last Stand",
+            "overview": "Perched on the edge of the continental shelf, 300km from the Australian mainland lies Scott Reef.  This ancient coral atoll, isolated for millions of years from other reef systems and mainland influences, has developed its own sub populations of unique species.  Formed more than 15 million years ago Scott Reef is home to more than 1200 species including endangered seas snakes, green turtles and spectacular corals.  Endangered pygmy whales and other rare cetaceans stop at Scott Reef on their annual migrations to feed on the abundant krill. It is one of only a few spots along the west coast of Australia where krill can be found in sufficient quantities to replenish the needs of these large creatures.  But Scott Reef is under threat.",
+            "popularity": 0.0679,
+            "poster_path": "/tdoVqB9xevK3e82bqy2YONgBTAk.jpg",
+            "release_date": "2025-05-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,438 @@
+{
+    "page": 127,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/bqDQZKth21YxmnUs9DB9cDHNWK0.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 241142,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Caught!",
+            "overview": "iPhones and surveillance cameras capture theft, violence, shameless behavior and embarrassingly funny moments. Join unsuspecting subjects as the cameras capture what they didn’t want you to see.",
+            "popularity": 1.0753,
+            "poster_path": "/oLgzN5524EhAFFyt1kky3N3HsT.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Caught!",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/41AHEg53nI4hS3Hizek8ycDTozX.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 240828,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Classified",
+            "overview": "Suddenly forced to leave her mother in the US to join her father's stepfamily in South Africa, Ella is swept up in a whole new reality as an expat.",
+            "popularity": 1.5704,
+            "poster_path": "/aGJQETzGsYSXid1Ra2qOUteOkZp.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Classified",
+            "vote_average": 6.9,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d6DvPZlcDWCxyONQA51mOcTF29a.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 240702,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Wild Crime: Blood Mountain",
+            "overview": "Follow the case of experienced hiker Meredith Emerson, who along with her dog, vanished without a trace on Blood Mountain in Georgia, leading authorities to begin a massive search-and-rescue operation. When two murdered hikers in other national forests across the southeast are discovered, the question is posed: Is Emerson just another lost hiker — or is something more sinister behind her disappearance?",
+            "popularity": 0.169,
+            "poster_path": "/f4tSKk0bslRaaE2dhbLRW8cQ96A.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Wild Crime: Blood Mountain",
+            "vote_average": 8.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 240521,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Ishqyapa",
+            "overview": "Cupid is assigned with making Vikram and Puii meet and fall in love with each other. Vikram is from Punjab and Puii is form Mizoram. Vikram and Puii like each other but to be together they have to deal with their differences and fight for their love.",
+            "popularity": 0.5899,
+            "poster_path": "/j2jj0wbzkTq64eiHJRG8VD4VUie.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Ishqyapa",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/325FlBTpVojSD9sVMOT8iewlVNj.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 240322,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Shehar Lakhot",
+            "overview": "A man who, against his will, goes back to his hometown, where he is forced to face his history and prove his innocence.",
+            "popularity": 0.4944,
+            "poster_path": "/eG61dNQUTJh6GnnUOPMo2LtvC07.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Shehar Lakhot",
+            "vote_average": 6.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oSTfSYChSRTVu6PmNvyKb0yXUPw.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 236298,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Selena + Chef: Home for the Holidays",
+            "overview": "Selena Gomez is at the top of her game as a musical artist, actor, businesswoman, and philanthropist, but she calls in the experts to help amp up her kitchen skills for the holidays. This year she has invited all-star chefs Eric Adjepong, Alex Guarnaschelli, Michael Symon, and Claudette Zepeda to bring their favorite dishes and culinary wisdom to her home kitchen so they can cook up perfect holiday meals to share with friends and family.",
+            "popularity": 1.0809,
+            "poster_path": "/xlxfOdtYHIhM9QVFT31bvmwitkb.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Selena + Chef: Home for the Holidays",
+            "vote_average": 9.0,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3ZfBgVYfgYx1NSJSm2T3upkFxkf.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 221486,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bookie",
+            "overview": "A veteran bookie struggles to survive the impending legalization of sports gambling, increasingly unstable clients, family, co-workers, and a lifestyle that bounces him around every corner of Los Angeles, high and low.",
+            "popularity": 8.8856,
+            "poster_path": "/2g2ioERz9CwdfAXv5ykQR7h3Ie3.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Bookie",
+            "vote_average": 6.9,
+            "vote_count": 56
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jEDILaZtJOqNTEnFqWnYsCEVHpr.jpg",
+            "genre_ids": [
+                35,
+                10759,
+                18
+            ],
+            "id": 94244,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Obliterated",
+            "overview": "A special forces team thwarts a deadly plot in Sin City and parties accordingly. But when the real threat emerges, they must sober up to save Las Vegas.",
+            "popularity": 10.7865,
+            "poster_path": "/tWPAKr5RaZCQ1jaO2VRmvcIOrKh.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Obliterated",
+            "vote_average": 7.012,
+            "vote_count": 210
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/spOxOb3MFyzTVnM1l2O7kKOhS7L.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 240803,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Aerial Italy",
+            "overview": "Take in the sights and sounds of Italy from the sky and learn about Europe's boot from heel to toe.",
+            "popularity": 0.1379,
+            "poster_path": "/kv2FBjfl78WBpJ4xHCOabOlwLf2.jpg",
+            "first_air_date": "2023-11-29",
+            "softcore": false,
+            "name": "Aerial Italy",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pYHJkAWYh9c9RhGCdZKI1eikBto.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 238959,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Bad Surgeon: Love Under the Knife",
+            "overview": "Dr. Paolo Macchiarini is world famous for his revolutionary stem cell-infused windpipe transplants. There's just one problem: His patients keep dying.",
+            "popularity": 0.8078,
+            "poster_path": "/zD6asd71uBj1TMRRuGMeeqU2nnh.jpg",
+            "first_air_date": "2023-11-29",
+            "softcore": false,
+            "name": "Bad Surgeon: Love Under the Knife",
+            "vote_average": 7.5,
+            "vote_count": 39
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lpHAoVLv9FoqtDLAx8n52vLnVvI.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 231301,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lost Cities Revealed with Albert Lin",
+            "overview": "Albert Lin adventures to the ends of the earth, using advanced technology to strip back the layers of time and reveal ancient lost cities.",
+            "popularity": 0.3538,
+            "poster_path": "/4gDtoZaN64g8LmmjjSyMl649nAb.jpg",
+            "first_air_date": "2023-11-29",
+            "softcore": false,
+            "name": "Lost Cities Revealed with Albert Lin",
+            "vote_average": 7.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8SqmduaPoPvSpqPUEw0YNXvJoQj.jpg",
+            "genre_ids": [
+                18,
+                80,
+                10759
+            ],
+            "id": 202208,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Artful Dodger",
+            "overview": "It's a tale of reinvention, betrayal, redemption, and love with a twist. Jack Dawkins is The Artful Dodger, whose pickpocketing fingers have become the skilled hands of a surgeon. He is torn between an impossible love and the criminal underworld he secretly craves. This will require Artfulness.",
+            "popularity": 12.7756,
+            "poster_path": "/lcyax0pIH6vZWbho2hxsMTt9KpN.jpg",
+            "first_air_date": "2023-11-29",
+            "softcore": false,
+            "name": "The Artful Dodger",
+            "vote_average": 8.095,
+            "vote_count": 226
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wDlgi8nXRjLrbwwrx4cq4mhHfHR.jpg",
+            "genre_ids": [
+                10767,
+                35
+            ],
+            "id": 308754,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Fake Podcast",
+            "overview": "Fake Podcast is a parody comedy web series launched in 2023 by Satish Ray and his team. Presented in a mock podcast format, the show humorously mimics celebrity interviews, influencer culture, and trending talk shows through satire and improvisation. Each episode features Satish Ray portraying quirky characters, alongside Abhishek Singh as host Prashn Kumar, whose sharp timing adds to the chaos. Written by Satish Ray, Abhishek Singh, and Nitesh Tiwari, the series delivers witty dialogues and pop-culture satire. With crisp editing, a studio-style setup, and fast-paced humor, Fake Podcast playfully spoofs modern media while offering pure entertainment on Satish Ray’s YouTube channel.",
+            "popularity": 0.2848,
+            "poster_path": "/yIF3sq3LPN8zsRfpXIo3deCCUMK.jpg",
+            "first_air_date": "2023-11-28",
+            "softcore": false,
+            "name": "Fake Podcast",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 283566,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Berlin 1933",
+            "overview": "A year that changed a city - and the world - forever. Hitler's rise to power, told through the letters and diaries of those who lived through a fateful turning point in history.",
+            "popularity": 0.0264,
+            "poster_path": null,
+            "first_air_date": "2023-11-28",
+            "softcore": false,
+            "name": "Berlin 1933",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/29VyRFYlVFUYViMiB0JmKJn1jlp.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 240402,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Verified Stand-Up",
+            "overview": "Ten comics. Ten dynamic sets. Two episodes. Discover your new favorite stand-up act as top performers take the stage at Webster Hall in New York City.",
+            "popularity": 0.5556,
+            "poster_path": "/wt8GvKMN3sNRuRVWgsuvqsPTVI7.jpg",
+            "first_air_date": "2023-11-28",
+            "softcore": false,
+            "name": "Verified Stand-Up",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ivkGdMa3xzaSOILhSF1kVC9oEOQ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 240637,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Kaise Mujhe Tum Mil Gaye",
+            "overview": "Amruta is a romantic who believes in the bond of love and marriage, while Virat bears the scars of a broken relationship. Will this contrasting duo fall in love against all odds?",
+            "popularity": 0.6816,
+            "poster_path": "/fQU8uiqzdSMwjiobYIHi2o1ToSv.jpg",
+            "first_air_date": "2023-11-27",
+            "softcore": false,
+            "name": "Kaise Mujhe Tum Mil Gaye",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fFWWeyqBvAGze7abQU3czZWcsDJ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 240478,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Julius Caesar: The Making of a Dictator",
+            "overview": "He came. He saw. He conquered. The tale of an ambitious power-grab that turned to tyranny. How Julius Caesar dismantled five centuries of ancient Roman democracy in just 16 years.",
+            "popularity": 0.8013,
+            "poster_path": "/m2YYZrrYZROiUPZukrWRotlkJpJ.jpg",
+            "first_air_date": "2023-11-27",
+            "softcore": false,
+            "name": "Julius Caesar: The Making of a Dictator",
+            "vote_average": 6.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/khsGl7O4k95hoO48clmB5ykhzg6.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 234560,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mickey's Christmas Tales",
+            "overview": "Picking up where the enchanting adventure of Mickey Saves Christmas left off, Mickey's Christmas Tales lets us jump back in with Mickey, Minnie and the gang—along with Santa, Mrs. Claus, and everyone’s favorite baby reindeer, Jingle and Jolly.",
+            "popularity": 0.3209,
+            "poster_path": "/fxcSNNEqKnxHeN6CMz7hBcbOeKz.jpg",
+            "first_air_date": "2023-11-27",
+            "softcore": false,
+            "name": "Mickey's Christmas Tales",
+            "vote_average": 7.2,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sMEohaNKA30mv5iQgPcTd5uj6bM.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 223438,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Couple Next Door",
+            "overview": "Evie and Pete move into an upscale neighborhood and find themselves in a world of curtain twitching and status anxiety. They find friendship in the shape of the couple next door, alpha traffic cop Danny and his wife, glamorous yoga instructor Becka, but after Danny and Evie share a passionate night together there is trouble ahead.",
+            "popularity": 4.7446,
+            "poster_path": "/ifQ5ffAI6KfywBcSGoGU1YWO3yC.jpg",
+            "first_air_date": "2023-11-27",
+            "softcore": false,
+            "name": "The Couple Next Door",
+            "vote_average": 5.8,
+            "vote_count": 46
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yBZ72hkBbMILgS4BNLiUm9niRLC.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 214191,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Doll Factory",
+            "overview": "Iris dreams of being an artist. Silas is a taxidermist who longs to be revered. Louis is a painter searching for his next muse. As their lives collide a love triangle appears to bloom. But this will morph into a story of dark obsession.",
+            "popularity": 2.3512,
+            "poster_path": "/vQAEVcAWRvcn2qyA1G9TkUNM95P.jpg",
+            "first_air_date": "2023-11-27",
+            "softcore": false,
+            "name": "The Doll Factory",
+            "vote_average": 7.267,
+            "vote_count": 15
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

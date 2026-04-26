@@ -1,0 +1,404 @@
+{
+    "page": 65,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/teRLn0uy7Ttggbi7ll5kipPrynv.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1572017,
+            "title": "Love and Wine",
+            "original_language": "en",
+            "original_title": "Love and Wine",
+            "overview": "A privileged young man working at his wealthy father's business traps himself in a lie when he falls in love with a hard-working medical student, and tries to convince her that he comes from more humble beginnings like hers. What follows is a comedic whirlwind of chaos and heartfelt revelations.",
+            "popularity": 1.2992,
+            "poster_path": "/aRJrEffxIoplzUwzVsWvFDTQgvK.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.971,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1567062,
+            "title": "The 4PLY Clandestine System",
+            "original_language": "en",
+            "original_title": "The 4PLY Clandestine System",
+            "overview": "When two documentary filmmakers profile an eccentric tissue peddler, they grapple with their morbid curiosity when they find out that beneath her brittle charm lurks a disturbing little secret.",
+            "popularity": 0.0071,
+            "poster_path": "/hp5iktNZSv5Qgl9CeojUAzxw6XF.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mKIPsyjsE8NLfOmC1I6Up1hr8ip.jpg",
+            "genre_ids": [
+                878,
+                53
+            ],
+            "id": 1547301,
+            "title": "Prompt",
+            "original_language": "en",
+            "original_title": "Prompt",
+            "overview": "When a young woman begins immersing herself in the arena of AI, her wildest and darkest fantasies become sensual realities. But the deeper she sinks into her online explorations, the closer she gets to the shocking truth.",
+            "popularity": 4.5777,
+            "poster_path": "/l9PMnRlrauxa7yZBa8Ze96LOqzc.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3xOCxyiMP3WUNKPYs6pkAuNfvgC.jpg",
+            "genre_ids": [
+                878,
+                28,
+                53
+            ],
+            "id": 1543831,
+            "title": "Speed Train",
+            "original_language": "en",
+            "original_title": "Speed Train",
+            "overview": "When a futuristic train journey turns chaotic due to a tech genius's malevolent hacking of brain-implanted passengers, a group of disparate travelers must band together to regain control, confronting not only immediate dangers but also the darker implications of unchecked technology.",
+            "popularity": 1.0619,
+            "poster_path": "/hiXmIKopb67hwmkbNgsaFBbebGD.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2zGcGdHPXuxwCAvWH11QH3yc0Ks.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1522547,
+            "title": "Merry Heistmas",
+            "original_language": "en",
+            "original_title": "Merry Heistmas",
+            "overview": "A small-time thief, with the help of his unwitting, estranged daughter, puts together a band of Christmas caroling crooks to infiltrate a rich jerk's house in order to steal a giant diamond.",
+            "popularity": 0.5778,
+            "poster_path": "/yqmwKPYX9NMSKfEQdwcKZA7A2nr.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xB8IhyXVUG15GaZM9Q2RBfslLv2.jpg",
+            "genre_ids": [
+                878,
+                53
+            ],
+            "id": 1505267,
+            "title": "The Correction Unit",
+            "original_language": "en",
+            "original_title": "The Correction Unit",
+            "overview": "A group of violent and misguided young offenders are experimented on using brutal AI technology at a sinister institute.",
+            "popularity": 0.8516,
+            "poster_path": "/qnsu5IXk4tSrWwdv1fWmyN192Sq.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kieO4beSjRrjROR21p7iFmoeQsJ.jpg",
+            "genre_ids": [
+                27,
+                9648,
+                53
+            ],
+            "id": 1465986,
+            "title": "Man Finds Tape",
+            "original_language": "en",
+            "original_title": "Man Finds Tape",
+            "overview": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community.",
+            "popularity": 1.3305,
+            "poster_path": "/1WMaJEwwsw8ALCo1mRGjjTV5e8T.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.603,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n9CQbMY1nVJuBOxBe5xwfx2fjtm.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1418715,
+            "title": "Horror in the High Desert 4: Majesty",
+            "original_language": "en",
+            "original_title": "Horror in the High Desert 4: Majesty",
+            "overview": "On a desolate Nevada ranch, a woman uncovers a long-buried box. What's inside begins to expose a terrifying history she was never meant to find.",
+            "popularity": 0.3472,
+            "poster_path": "/eVIaFNB8W8YYGAwBfLhTO8r75Dc.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.833,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s8p8UkTQHchFJsZ0aiciZNbtRQ3.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1417598,
+            "title": "Dreamers",
+            "original_language": "en",
+            "original_title": "Dreamers",
+            "overview": "After living undocumented in the UK for two years, Nigerian migrant Isio is caught and sent to the Hatchworth Removal Centre. She hopes for a fair asylum hearing and is convinced that, as long as she strictly follows the rules, she will be released – even if her charismatic new roommate Farah tells her this is a naive mistake.",
+            "popularity": 0.9929,
+            "poster_path": "/7o8jD7dB2h1QA8zAXYpbSrlRiI6.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eJ0HooOOD1uzI39CfOQNWIiWKlJ.jpg",
+            "genre_ids": [
+                28,
+                18,
+                53
+            ],
+            "id": 1387382,
+            "title": "Hunting Season",
+            "original_language": "en",
+            "original_title": "Hunting Season",
+            "overview": "When a reclusive survivalist and his daughter rescue a mysterious, wounded woman from a river, they become entangled in a deadly web of violence and revenge, forcing them to confront a brutal criminal to survive.",
+            "popularity": 29.7708,
+            "poster_path": "/cbryTyaWdqrKpQCw6K7zm2jrB5v.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.888,
+            "vote_count": 192
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8zaOztqN9Xu1WNRdKfpN5zmthL2.jpg",
+            "genre_ids": [
+                37,
+                53
+            ],
+            "id": 1379413,
+            "title": "Frontier Crucible",
+            "original_language": "en",
+            "original_title": "Frontier Crucible",
+            "overview": "In 1870s Arizona Territory, a desperately needed wagon full of medical supplies falls victim to an Apache attack. The only man who can guide it through is Merrick Beckford, but in order to get there, he’ll need to enlist the help of a trio of dangerous outlaws hellbent on survival. When they accidentally kill an Apache scout, all bets are off, and survival is the name of the game.",
+            "popularity": 1.4293,
+            "poster_path": "/aRdbTNiklT1xsv6mk30ZXnkt0A1.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.438,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n8rWWhblCgWUOlYmpx54lkvHeGA.jpg",
+            "genre_ids": [
+                18,
+                37
+            ],
+            "id": 1356071,
+            "title": "Eastern Western",
+            "original_language": "en",
+            "original_title": "Eastern Western",
+            "overview": "This beautifully understated Western is the story of a son raised by two fathers, one from the European East and one from the American West. On the cusp of the 20th century, somewhere on the American frontier, Igor, an immigrant and recent widower, struggles to raise his two-year-old son Ivo on his own. When his American friend and mentor Duncan decides to move his horse-breeding business and young family to California, Igor and Ivo join the wagon train headed West.",
+            "popularity": 1.3656,
+            "poster_path": "/2oaGSlehKU9YxGpuzY6Aa8GwKRd.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/skmFqH67nh8zJacf7WcR204Kgvl.jpg",
+            "genre_ids": [
+                14,
+                10749
+            ],
+            "id": 1354518,
+            "title": "100 Nights of Hero",
+            "original_language": "en",
+            "original_title": "100 Nights of Hero",
+            "overview": "When a charming house guest arrives at a remote castle, the delicate dynamic between a neglectful husband, his innocent bride Cherry and their devoted maid Hero is thrown into chaos.",
+            "popularity": 1.2254,
+            "poster_path": "/yJKvHYz0b0ebfPh6LYBO3gGsccZ.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4DfxcN4w0FuYZHQ3JAHzpHWia1U.jpg",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 1291608,
+            "title": "Dhurandhar",
+            "original_language": "hi",
+            "original_title": "धुरंधर",
+            "overview": "A mysterious traveler slips into the heart of Karachi's underbelly and rises through its ranks with lethal precision, only to tear the notorious ISI-Underworld nexus apart from within.",
+            "popularity": 17.586,
+            "poster_path": "/snBOuXDdhmTvlzMUvP9Em3Pp1u1.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 259
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jlqan4iTqliIjIRivtqDDRJh2H5.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1175174,
+            "title": "Fackham Hall",
+            "original_language": "en",
+            "original_title": "Fackham Hall",
+            "overview": "A new servant embarks on an unlikely relationship with the youngest daughter of a prominent English family. Simultaneously, rivalries are spilling over in the Davenport family, led by the Lord and Lady as they also weather the epic failure of the wedding of their eldest daughter to her caddish cousin.",
+            "popularity": 5.95,
+            "poster_path": "/fwpdRe6WGmzqXFEJYJVepDQ6jrw.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.739,
+            "vote_count": 142
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vwQ95VtH1mfTe1hkTU6dGZJZ2y2.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 766520,
+            "title": "Rosemead",
+            "original_language": "en",
+            "original_title": "Rosemead",
+            "overview": "In a race against time, an ailing woman discovers her teenage son's violent obsessions and must go to great lengths to protect him, and possibly others, in this portrait of a Chinese American family. Inspired by true events.",
+            "popularity": 1.6943,
+            "poster_path": "/uVilyfKrB5ZkhXh7MMaIaevzueR.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1IpmbglkzcdoW1CR9pOPW0rcVKa.jpg",
+            "genre_ids": [
+                36,
+                9648,
+                10749
+            ],
+            "id": 1664164,
+            "title": "The Death of Stalin",
+            "original_language": "en",
+            "original_title": "The Death of Stalin",
+            "overview": "Set in 1953, the audience follows the story around the mysterious death of the USSR leader, Joseph Stalin.",
+            "popularity": 0.0214,
+            "poster_path": "/n7kMOYRxeFXaNtKAt473SO4b5cB.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6UOXfYimIIL9FtJRgoMyrOh8PD1.jpg",
+            "genre_ids": [
+                12,
+                28
+            ],
+            "id": 1651438,
+            "title": "Sticks",
+            "original_language": "en",
+            "original_title": "Sticks",
+            "overview": "When screens go down, two brothers pick up sticks - unlocking a backyard world of adventure, childhood wonder, and epic battles.",
+            "popularity": 0.0621,
+            "poster_path": "/pf7aF1Sr3QKPUxgCljt96Kbaelw.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1630689,
+            "title": "70 X 7",
+            "original_language": "en",
+            "original_title": "70 X 7",
+            "overview": "A woman and her priest meet and have a conversation about the nature forgiveness.",
+            "popularity": 0.0,
+            "poster_path": "/j6iwEzUb3K72Uvh7ROzPiXyDYB1.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5ghWvltu3T1VDBkaGI76wRQVgfR.jpg",
+            "genre_ids": [
+                27,
+                18
+            ],
+            "id": 1603354,
+            "title": "The Leg",
+            "original_language": "en",
+            "original_title": "The Leg",
+            "overview": "When a mysterious entity takes the form of a mannequin leg, it is up to William and his friends to make it to morning alive.",
+            "popularity": 0.2642,
+            "poster_path": "/6a0gjYk3wZWmMioqt4HvYzTtfPI.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

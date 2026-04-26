@@ -1,0 +1,401 @@
+{
+    "page": 163,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1488716,
+            "title": "Manhunt: The Liar, The Thief, The Conman",
+            "original_language": "en",
+            "original_title": "Manhunt: The Liar, The Thief, The Conman",
+            "overview": "Christine Handy was approached by a young man, Alexander. They became a couple. She later finds out he is a scammer intending to steal millions from her.",
+            "popularity": 0.0484,
+            "poster_path": "/nacBX5QIkwLWQbCT8bJqkPPAfmY.jpg",
+            "release_date": "2025-07-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vUn8FHaW44fU3IQgGyzLy8Sd8OA.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1365149,
+            "title": "The Protos Experiment",
+            "original_language": "en",
+            "original_title": "The Protos Experiment",
+            "overview": "In a dystopian future, death row inmates are used like lab rats by a private company who use memory implants to revolutionise the correctional system. Two prisoners who become subject to the experiment must escape or risk losing their minds forever.",
+            "popularity": 0.5039,
+            "poster_path": "/owfMEmeP7feba12nQi5juth5iGR.jpg",
+            "release_date": "2025-07-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1kpDJDvl3nZDsdYy5FbUCdtGVSA.jpg",
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1586644,
+            "title": "The Killer with a Mallet",
+            "original_language": "en",
+            "original_title": "The Killer with a Mallet",
+            "overview": "The Killer with a Mallet is a film about a killer who sneaks into a group of friend's basement and now they have to fend for their life. This film purposely has continuity errors to demonstrate how the characters and people struggle with fear. This is a film where every little detail, even ones you think are mistakes, matters. The Killer with a Mallet perfectly embodies fear in a way that captivates you.",
+            "popularity": 0.0286,
+            "poster_path": "/qsq0l7iyRLnMJ4n5otgvaxngqVW.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/39cnMIMwLuYY9qd0nQ6D95MWGNT.jpg",
+            "genre_ids": [
+                16,
+                18,
+                27,
+                878
+            ],
+            "id": 1533362,
+            "title": "Dolly Baby - Rhythm & Flesh",
+            "original_language": "en",
+            "original_title": "Dolly Baby - Rhythm & Flesh",
+            "overview": "In a world where humans are treated like dolls—every part replaceable—Adisa, a struggling musician, faces pressure to buy a new voice before a career-defining gig. Desperate, he turns to the Body Shop, a chaotic underground clinic.  The procedure could change everything for him… but is this what he really wants?",
+            "popularity": 0.1081,
+            "poster_path": "/i27ku2kzNlQlC6VIYDx4viyIqd.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jwwcS0UF5YBjFkvqTjM2Mssiwt6.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1522259,
+            "title": "Country Doctor",
+            "original_language": "en",
+            "original_title": "Country Doctor",
+            "overview": "Dr. James Graham, a physician in a struggling Oklahoma town, fights to save its bankrupt hospital.",
+            "popularity": 0.1746,
+            "poster_path": "/m7XZWCBNYKUAULWSEfQKvpD8FpY.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wJIYUPvvxXYixq9Kyplloq9ZCDt.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1519696,
+            "title": "Echoes of Us",
+            "original_language": "en",
+            "original_title": "Echoes of Us",
+            "overview": "Through the intimate lens of Silo, a Black queer woman, \"Echoes of Us\" captures the bittersweet journey of revisiting a past love that once felt like \"the one.\" Now in a joyful relationship, Silo is unexpectedly pulled back into old memories, exploring how heartbreak, growth, and healing shape who we become.",
+            "popularity": 0.1231,
+            "poster_path": "/oqdw80ufOiLS6eGKEkJP1HogWX7.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/snjCFtCBI7qXrVRJBtc5WPmaI7.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 1514629,
+            "title": "The Mushroom Murders: The Case That Gripped the World",
+            "original_language": "en",
+            "original_title": "The Mushroom Murders: The Case That Gripped the World",
+            "overview": "The full story of how Erin Patterson murdered three dinner guests.",
+            "popularity": 0.0468,
+            "poster_path": "/jVEtyoyxX9kg75WXHJnXQozTMaR.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dME1Brm18PYNeV9mMnSgq4bKxyD.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1513671,
+            "title": "Govan Fair Queen",
+            "original_language": "en",
+            "original_title": "Govan Fair Queen",
+            "overview": "Nine-year-old Abigail is reluctantly roped into the Govan Fair Queen competition by her grandmum Linda. With a holiday to Florida on the line and an old rivalry reignited, it's all to play for.",
+            "popularity": 0.1031,
+            "poster_path": "/5P3BJckENtP6Ix7ieuHnzyRlpei.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9buXptx3EXXmTBr7iwpPZmrhUUS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1477566,
+            "title": "Trainwreck: Balloon Boy",
+            "original_language": "en",
+            "original_title": "Trainwreck: Balloon Boy",
+            "overview": "A homemade flying saucer lifts off, and a 6-year-old boy might be inside. National panic ensues — but what truly happened? This documentary investigates.",
+            "popularity": 0.4754,
+            "poster_path": "/4QpWZlGZMYrAnlQizjVIMnAXnv0.jpg",
+            "release_date": "2025-07-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.773,
+            "vote_count": 44
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/znaMV2koS8LvTbi85zLUQvKTgcz.jpg",
+            "genre_ids": [
+                16,
+                53
+            ],
+            "id": 1448253,
+            "title": "Before We Squeak",
+            "original_language": "en",
+            "original_title": "Before We Squeak",
+            "overview": "A strange golden insect crawls into a bedroom on a stifling summer night. As it invades the sleeping body, the walls begin to shift and pulse — and the nightmare begins.",
+            "popularity": 0.0646,
+            "poster_path": "/2Z3WYyLW0l0qUkkMGwtZleiS0Ij.jpg",
+            "release_date": "2025-07-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7GGvdOVN5JZFR8Zfqce3pjqa46c.jpg",
+            "genre_ids": [
+                18,
+                14
+            ],
+            "id": 1594405,
+            "title": "Falcon Eyes",
+            "original_language": "en",
+            "original_title": "Falcon Eyes",
+            "overview": "Fourteen-year-old June struggles with face blindness, a condition that makes it impossible for her to recognize people's faces. As she tries to remember her deceased mother's face, June also uncovers a secret kept by her father.",
+            "popularity": 0.0497,
+            "poster_path": "/l0JvPkMJvvFugwlFyjWSH4QNwJe.jpg",
+            "release_date": "2025-07-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7PMGi7C4tHoNvns5yxiOG9qxo3L.jpg",
+            "genre_ids": [
+                53,
+                9648,
+                878
+            ],
+            "id": 1584890,
+            "title": "The Grey Ones",
+            "original_language": "en",
+            "original_title": "The Grey Ones",
+            "overview": "Three people find a meteorite and take it home. Over the next few nights, a series of strange and ominous events begins to happen around them.",
+            "popularity": 0.0504,
+            "poster_path": "/1w26PgL9jljk6iRsyzAyI6OjJSb.jpg",
+            "release_date": "2025-07-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1512822,
+            "title": "The Echos",
+            "original_language": "en",
+            "original_title": "The Echos",
+            "overview": "At a crossroads, a girl decides whether to remain in the past or focus on the future",
+            "popularity": 0.0193,
+            "poster_path": "/kIdb1qq7M9vJmQlC0UiG09OoU5V.jpg",
+            "release_date": "2025-07-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oG6ZCC5hcxKTjUj7TDlfuKYcT0u.jpg",
+            "genre_ids": [],
+            "id": 1512691,
+            "title": "Time Well Spent",
+            "original_language": "en",
+            "original_title": "Time Well Spent",
+            "overview": "A collection of shots by Naaman Lyon capturing someone's day out in central London. Starting at Tottenham Court Road and ending by Buckingham Palace, The camera follows Leo through his evening as he walks, eats, cycles and chills.",
+            "popularity": 0.0412,
+            "poster_path": "/qNWZ908w6RFIUJGLufaqKpO4dZN.jpg",
+            "release_date": "2025-07-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6zEcVraaCXan1WhF7x49QiyQZ5h.jpg",
+            "genre_ids": [
+                35,
+                18,
+                12,
+                10749
+            ],
+            "id": 1430422,
+            "title": "Childish Things",
+            "original_language": "en",
+            "original_title": "Childish Things",
+            "overview": "A 30-year-old musician questions his resolve to marry his longtime girlfriend when he meets a free-spirited woman on his cross-country roadtrip.",
+            "popularity": 0.068,
+            "poster_path": "/oGaEyB1O9kmAFM2sVMteepGeThD.jpg",
+            "release_date": "2025-07-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1636929,
+            "title": "Uno",
+            "original_language": "en",
+            "original_title": "Uno",
+            "overview": "",
+            "popularity": 0.0,
+            "poster_path": "/ghX88lezdoc6MB1QZQJbO9HIDOr.jpg",
+            "release_date": "2025-07-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qgcfupwruNuvkHXzP0aTYdrRU6z.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1573181,
+            "title": "Efulascatynu",
+            "original_language": "en",
+            "original_title": "Efulascatynu",
+            "overview": "A young writer struggles to break out of his everyday, all the while he has interactions with strange figures.",
+            "popularity": 0.0143,
+            "poster_path": "/9FXjmF6xtBT7Id6nOjy2hBijaxy.jpg",
+            "release_date": "2025-07-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rvkJcIbhAWZJ0ThDfLBqEiKzAFS.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1524359,
+            "title": "Closing Credits",
+            "original_language": "en",
+            "original_title": "Closing Credits",
+            "overview": "A drama short film about a impulsive foot solider Alonso who after years of the work is fed up and wants to start a new life. His plan... rob his boss and leave town with the money but can he survive the day without them finding out.",
+            "popularity": 0.084,
+            "poster_path": null,
+            "release_date": "2025-07-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1513413,
+            "title": "Holiday Movie",
+            "original_language": "en",
+            "original_title": "Holiday Movie",
+            "overview": "A short documentary featuring moments and conversations filmed in Mojácar, a popular Spanish destination amongst British expatriates.",
+            "popularity": 0.0289,
+            "poster_path": "/aaTEhTFvzNhjLlfisUHSw6RIcr0.jpg",
+            "release_date": "2025-07-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sAhxhwHFxcm96g9NFUqKogqjDIQ.jpg",
+            "genre_ids": [
+                18,
+                16
+            ],
+            "id": 1512594,
+            "title": "Missionary",
+            "original_language": "en",
+            "original_title": "Missionary",
+            "overview": "Super 8 film depicting consequences of Christian Nationalism.",
+            "popularity": 0.0261,
+            "poster_path": "/66BjqeTXMxRuzzyYagaayBuxxN7.jpg",
+            "release_date": "2025-07-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

@@ -1,0 +1,440 @@
+{
+    "page": 92,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/odJR0ORgRZersx6Xt476eOQ0ilq.jpg",
+            "genre_ids": [],
+            "id": 257876,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Jubilee Talkies",
+            "overview": "A young cinema lover in awe of a superstar believes he holds the answers to her problems. However, when destiny brings them together, she realises that the glamour world she holds so dear may not be what it looks like.",
+            "popularity": 0.2097,
+            "poster_path": "/rXiIA8TX9KP37nWKhZHso0Gn2mx.jpg",
+            "first_air_date": "2024-06-24",
+            "softcore": false,
+            "name": "Jubilee Talkies",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7DdJBDD0bk4ULEwETotqHNbHhDQ.jpg",
+            "genre_ids": [
+                99,
+                9648
+            ],
+            "id": 257773,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Suranne Jones: Investigating Witch Trials",
+            "overview": "Suranne Jones investigates the most infamous witch trials in history. In Pendle in Lancashire, she uncovers the story behind a notorious mass execution for witchcraft. She also visits Germany, the epicentre of European witch trials 400 years ago, and Salem, Massachusetts, home of the most infamous witch trial ever, whilst drawing parallels with contemporary witch hunts.",
+            "popularity": 0.6075,
+            "poster_path": "/VlzVIofZi5cRJsfr75J3Xqv2xg.jpg",
+            "first_air_date": "2024-06-23",
+            "softcore": false,
+            "name": "Suranne Jones: Investigating Witch Trials",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rCfGp4gsjtDXsVa6IBZq30qxFom.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 248931,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Icons That Built America",
+            "overview": "Highlights the talented, often provocative entertainers whose brilliance and rise to stardom transformed American popular culture.",
+            "popularity": 0.5238,
+            "poster_path": "/bwQ5B8EKdC5Rml7K1Qy5vYP0Bsg.jpg",
+            "first_air_date": "2024-06-23",
+            "softcore": false,
+            "name": "The Icons That Built America",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uz9xYdqbECij0vAUWqCcKVKVLzm.jpg",
+            "genre_ids": [
+                10765,
+                18
+            ],
+            "id": 206916,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Orphan Black: Echoes",
+            "overview": "In the near future, a group of women weave their way into each other's lives and embark on a thrilling journey, unravelling the mystery of their identity and uncovering a wrenching story of love and betrayal.",
+            "popularity": 4.3203,
+            "poster_path": "/iz8w67Q6pJBB7JJiczA95YlHrfG.jpg",
+            "first_air_date": "2024-06-23",
+            "softcore": false,
+            "name": "Orphan Black: Echoes",
+            "vote_average": 6.7,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gKWLJft3DFeoSrKAsZT0Iy5x2hP.jpg",
+            "genre_ids": [
+                18,
+                35,
+                10759
+            ],
+            "id": 279402,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Block Nations SMP",
+            "overview": "A few friends embark on a global adventure, starting life on a miniature version of Planet Earth within the Minecraft universe. Each person establishes their settlement in a different country and must navigate the wilderness to survive.",
+            "popularity": 0.4154,
+            "poster_path": "/oo9DGSB64UYdgAf0MDiCXEca8Ck.jpg",
+            "first_air_date": "2024-06-21",
+            "softcore": false,
+            "name": "Block Nations SMP",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AiVqwSIBLhVQHziPXYP7NIORIL1.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 253832,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Taylor Swift vs Scooter Braun: Bad Blood",
+            "overview": "Follow the feud between global poster Swift and music industry exec Braun, looking at the $300M dispute after Braun bought the rights to Swift’s first six albums. Hear from legal experts, journalists and those close to both Swift and Braun, presenting each side of the argument.",
+            "popularity": 0.9176,
+            "poster_path": "/vKJVL5EY5lAdN2TtyqQvsvAwWFH.jpg",
+            "first_air_date": "2024-06-21",
+            "softcore": false,
+            "name": "Taylor Swift vs Scooter Braun: Bad Blood",
+            "vote_average": 6.9,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pI2t8x9ZPFJOj2jBuQkDeELS2wb.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 257188,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Exposure",
+            "overview": "A photographer returns to her hometown after the death of her best friend, only to discover the hidden secrets of their relationship and the truth of the tragedy.",
+            "popularity": 0.7752,
+            "poster_path": "/zCrRrSv17o9dAbbEp7VrsoHosU0.jpg",
+            "first_air_date": "2024-06-20",
+            "softcore": false,
+            "name": "Exposure",
+            "vote_average": 4.7,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4M8NgEJMn3mmR3iYakZLHw5O2HR.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 256522,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Bad Cop",
+            "overview": "Twin brothers on the opposite sides of the law get caught in a complex web of deceit, loyalty and betrayal.",
+            "popularity": 0.644,
+            "poster_path": "/9VtAKcZoGD5gKhMG7ACJOsE1XRk.jpg",
+            "first_air_date": "2024-06-20",
+            "softcore": false,
+            "name": "Bad Cop",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/68acEMclrbMs72aMIvzLxityMPN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 252257,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "AMERICA'S SWEETHEARTS: Dallas Cowboys Cheerleaders",
+            "overview": "Follow the Dallas Cowboys Cheerleaders from auditions to training camp and the NFL season as they chase their dreams and a coveted spot on the squad.",
+            "popularity": 1.2991,
+            "poster_path": "/dM3fGD2uDhE9Z5HDieeWXhpXyG0.jpg",
+            "first_air_date": "2024-06-20",
+            "softcore": false,
+            "name": "AMERICA'S SWEETHEARTS: Dallas Cowboys Cheerleaders",
+            "vote_average": 8.444,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/d5fTd3S1IF2dfFByEfJWoXtflwL.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 251100,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Perfect Wife: The Mysterious Disappearance of Sherri Papini",
+            "overview": "Keith and Sherri Papini's seemingly idyllic family life is shattered when Sherri vanishes from their northern California neighborhood, triggering a frenzied search that becomes news around the world.",
+            "popularity": 0.3659,
+            "poster_path": "/4oYlpZ24u0RvSLQK5hlNVcCM9Nm.jpg",
+            "first_air_date": "2024-06-20",
+            "softcore": false,
+            "name": "Perfect Wife: The Mysterious Disappearance of Sherri Papini",
+            "vote_average": 7.9,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j0YpRUXNKUr1eDRzHrPEFp8apjX.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 257081,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Industry",
+            "overview": "Aspiring screenwriter Aayush Verma navigates the bylanes of the Mumbai film industry and etches a bittersweet migrant fairy tale through his personal friendships and professional fall-outs, to make it into the world of ‘Industry’.",
+            "popularity": 0.8532,
+            "poster_path": "/fZSEhxpG5kzjaNoPM0m4cfjuIhm.jpg",
+            "first_air_date": "2024-06-19",
+            "softcore": false,
+            "name": "Industry",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fap4QnRHXreBfk3XLka01m1MQXK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255689,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Alien Encounters: Fact or Fiction",
+            "overview": "Posting up at a local watering hole in Roswell, New Mexico, a town infamous for its UFO past, Horowitz and Newton meet with individuals who have experienced strange and unexplainable encounters.",
+            "popularity": 0.8272,
+            "poster_path": "/4xKU6bq3LHeP9vegscRmEq5A4FF.jpg",
+            "first_air_date": "2024-06-19",
+            "softcore": false,
+            "name": "Alien Encounters: Fact or Fiction",
+            "vote_average": 6.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/72771HSUsK1mDZQblV1XvY2G14F.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 257527,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sin City Tow",
+            "overview": "When people gamble and park their cars illegally, Vegas' tow truck drivers step in. It leads to brawls, wild propositions and crazy characters doing all they can to get their rides back. Two rival tow companies compete to keep the Vegas Strip moving.",
+            "popularity": 0.9212,
+            "poster_path": "/xp9oZE9SMKsVeWoa26SGqsF5lIN.jpg",
+            "first_air_date": "2024-06-18",
+            "softcore": false,
+            "name": "Sin City Tow",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c0DeAsThr3PAbUuOg1QlB0JQx4x.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 257766,
+            "origin_country": [
+                "AU",
+                "FR"
+            ],
+            "original_language": "en",
+            "original_name": "Second to None",
+            "overview": "The world’s best female cyclists take on the sport’s toughest challenge - the Tour de France Femmes.",
+            "popularity": 0.192,
+            "poster_path": "/hCUy8Bbi2PQkNfP0f1LJqsMTJ4K.jpg",
+            "first_air_date": "2024-06-17",
+            "softcore": false,
+            "name": "Second to None",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uhPSZFGlRFxYujJLH5QJ0CK0oFp.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 255293,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cult Massacre: One Day in Jonestown",
+            "overview": "Survivors and eyewitnesses tell the immersive story of Jim Jones' idealistic organization's final hours that spiraled into a mass casualty event.",
+            "popularity": 0.9486,
+            "poster_path": "/kmWwsTDwxgRp1iRBwTKoWnb0ivj.jpg",
+            "first_air_date": "2024-06-17",
+            "softcore": false,
+            "name": "Cult Massacre: One Day in Jonestown",
+            "vote_average": 7.3,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cER0IPJOSI2hXUU9AwPn1B66M8E.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                10762
+            ],
+            "id": 256953,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Bluey Minisodes",
+            "overview": "A collection of funny and sweet episodes featuring Bluey and her family and friends. This collection of every day moments introduces some new characters and games they have been playing together.",
+            "popularity": 3.1614,
+            "poster_path": "/lEQSyxyeBLsH9ZjxAuGUfP4aOcO.jpg",
+            "first_air_date": "2024-06-16",
+            "softcore": false,
+            "name": "Bluey Minisodes",
+            "vote_average": 8.0,
+            "vote_count": 38
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5XGwvGT4k4f6nUpGppYxOnIhEWn.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 239388,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Ladies in Black",
+            "overview": "Sydney, 1961. The women who work in Goodes ladieswear face tumultuous lives navigating societal shifts and personal challenges amidst the fashion transformation of the sixties.",
+            "popularity": 1.8978,
+            "poster_path": "/2a0T4JDzGfmtRbVkbDrOqTrxFUd.jpg",
+            "first_air_date": "2024-06-16",
+            "softcore": false,
+            "name": "Ladies in Black",
+            "vote_average": 3.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jFhpkrY2Pb02OXbuHIGS6H4DaNY.jpg",
+            "genre_ids": [
+                80
+            ],
+            "id": 211169,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Hotel Cocaine",
+            "overview": "The story of Roman Compte, a Cuban exile and general manager of The Mutiny Hotel, the glamorous epicenter of the Miami cocaine scene of late '70s and early '80s. The Mutiny Hotel was Casablanca on cocaine.",
+            "popularity": 3.5879,
+            "poster_path": "/mHo53ZpCwxpEFEwhAjw7cbZzQfC.jpg",
+            "first_air_date": "2024-06-16",
+            "softcore": false,
+            "name": "Hotel Cocaine",
+            "vote_average": 7.0,
+            "vote_count": 48
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fad95LSYOLLBiThvn90B31gZXdX.jpg",
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 274595,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Our Stupid School",
+            "overview": "Four Friends: Oscar, Freddie, Andrew & Jack attend a terrible school where they have to deal with terrible teachers, terrible students & other terrible things causing them to go on wacky misadventures.",
+            "popularity": 0.1399,
+            "poster_path": "/nDRv7vcpbF2RBq55LQ8ofMQQHP5.jpg",
+            "first_air_date": "2024-06-14",
+            "softcore": false,
+            "name": "Our Stupid School",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/naIjyc3IaZ4NtyIfAtKVHH5XRcK.jpg",
+            "genre_ids": [
+                10764,
+                35
+            ],
+            "id": 262838,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "India's Got Latent",
+            "overview": "Samay Raina and the guest judges hilariously critique the untapped, undeniably entertaining \"latent\" talents of aspiring performers, testing their self-awareness with a unique scoring system.",
+            "popularity": 2.3553,
+            "poster_path": "/vMmKcAXrfuKts0uiDkwgx63fNEA.jpg",
+            "first_air_date": "2024-06-14",
+            "softcore": false,
+            "name": "India's Got Latent",
+            "vote_average": 8.6,
+            "vote_count": 7
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

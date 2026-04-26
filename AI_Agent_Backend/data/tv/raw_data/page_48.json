@@ -1,0 +1,441 @@
+{
+    "page": 48,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/uLMP72S8bqgtckZw8ZJa0jSh8x7.jpg",
+            "genre_ids": [
+                99,
+                80,
+                18
+            ],
+            "id": 287461,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Jack The Ripper: Written In Blood",
+            "overview": "The notorious killer became headline news in 1888 and continues to capture the world, for better or worse.",
+            "popularity": 0.4204,
+            "poster_path": "/ydHtOipnSQyoUtHmetqXEylGZXV.jpg",
+            "first_air_date": "2025-04-08",
+            "softcore": false,
+            "name": "Jack The Ripper: Written In Blood",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jfrh6Xj71lA2Aib2LNI5F6XDC45.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 282628,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Clubhouse: A Year with the Red Sox",
+            "overview": "This immersive documentary series goes inside the dugout and gets up close and personal with the 2024 Boston Red Sox during their roller-coaster season.",
+            "popularity": 0.5844,
+            "poster_path": "/uKPsQEAUy1aXsTK8ABxZlfPIKMQ.jpg",
+            "first_air_date": "2025-04-08",
+            "softcore": false,
+            "name": "The Clubhouse: A Year with the Red Sox",
+            "vote_average": 7.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tCNkCsHdWQLodLCujcgaxLzBHbg.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 288403,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Basement: A Vanishing In Apple Valley",
+            "overview": "A two-part documentary about the abduction of single mother Tina Herrmann, her two children and a neighbour in the sleepy Ohio town of Apple Valley in 2010.",
+            "popularity": 0.816,
+            "poster_path": "/87tNuRbktnhNgCIIyvR4dKSpAyM.jpg",
+            "first_air_date": "2025-04-07",
+            "softcore": false,
+            "name": "The Basement: A Vanishing In Apple Valley",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A9lAAKtTnbLhfgoKLC3RQIgmRNi.jpg",
+            "genre_ids": [
+                10759,
+                10762,
+                16
+            ],
+            "id": 288311,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Holt",
+            "overview": "Three mismatched teens from planet Éire, shipwrecked in a dangerous world, must work together to stop the Blight and save the universe if they ever want to make it home.",
+            "popularity": 0.1723,
+            "poster_path": "/mMWnkTSRk8aXBI5zjav9ubBydks.jpg",
+            "first_air_date": "2025-04-07",
+            "softcore": false,
+            "name": "Holt",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iKt2Gezw6LGG5myKMH1JgLHbk4Z.jpg",
+            "genre_ids": [
+                10751,
+                10762
+            ],
+            "id": 285836,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Blippi's Job Show",
+            "overview": "Blippi and Meekah are on a mission to learn about all kinds of jobs. From driving a monster truck to making pizzas, there's no job too big or too small!",
+            "popularity": 0.5693,
+            "poster_path": "/lUWLMuSRkzTs71N1OWrvdlps0U5.jpg",
+            "first_air_date": "2025-04-07",
+            "softcore": false,
+            "name": "Blippi's Job Show",
+            "vote_average": 8.1,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uPN2g1QiUOKoWNju1udOeQ15LkX.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 254628,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Reunion",
+            "overview": "Recently released prisoner Daniel Brennan embodies the struggle of a man caught between two worlds, unable to fully integrate into the hearing world and shunned by his closest friends and the wider deaf community following his heinous crime. Amidst this isolation, Brennan's only meaningful relationship is with his estranged daughter Carly, who he has not had any contact with since his arrest over a decade ago.",
+            "popularity": 2.0336,
+            "poster_path": "/bKfVlfNHrII09JzjrvFR8k2F13r.jpg",
+            "first_air_date": "2025-04-07",
+            "softcore": false,
+            "name": "Reunion",
+            "vote_average": 6.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10759
+            ],
+            "id": 320618,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Spooder-Kid: Brand New World",
+            "overview": "A boy with special powers is forced to adapt to a new life with his friend in an alternate universe.  At first it seems great, but little does he know, he will have to defend himself and his friend and fight new foes. Go to https://www.youtube.com/@spooder-kid/videos to watch.",
+            "popularity": 0.0954,
+            "poster_path": "/aDHTcEZZ81DAdaLL8FaXxwzqcCZ.jpg",
+            "first_air_date": "2025-04-06",
+            "softcore": false,
+            "name": "Spooder-Kid: Brand New World",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 312721,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "How to Tame a Sliver Fox",
+            "overview": "Harper plans to seduce her dad's overprotective friend Chris to get him fired, but as he keeps rescuing her from trouble during her Yale senior year, she starts developing real feelings for him.",
+            "popularity": 0.1766,
+            "poster_path": "/5nVuKMg80Sxh8vyJAv3nM3XVAy5.jpg",
+            "first_air_date": "2025-04-06",
+            "softcore": false,
+            "name": "How to Tame a Sliver Fox",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fgcSUbheJ2nml1g7y5QNvR4s16d.jpg",
+            "genre_ids": [
+                10765,
+                10759,
+                16
+            ],
+            "id": 231003,
+            "origin_country": [
+                "JP",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lazarus",
+            "overview": "In 2052, a Nobel Prize-winning neuroscientist develops a drug called Hapna — a cure-all that has the unexpected side-effect of causing death three years later. In response to this threat, a special force of agents—nicknamed \"Lazarus\"— is assembled to take on the malevolent Skinner.",
+            "popularity": 11.8305,
+            "poster_path": "/8ViqUWPWh6aPZGQA57FMRVmaXZ1.jpg",
+            "first_air_date": "2025-04-06",
+            "softcore": false,
+            "name": "Lazarus",
+            "vote_average": 7.689,
+            "vote_count": 114
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/md26ku87r97Vypjz2t7WowLyZpA.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "id": 205796,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Iyanu",
+            "overview": "Set in the magical kingdom of Yorubaland, follow teenage orphan girl, Iyanu, a heroine who must uncover the mystery behind her newfound powers to save her people from an ancient curse threatening to destroy humanity.",
+            "popularity": 2.3705,
+            "poster_path": "/tiiEuCEaxE5FfkB3Dt42BWhodak.jpg",
+            "first_air_date": "2025-04-05",
+            "softcore": false,
+            "name": "Iyanu",
+            "vote_average": 3.583,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9YiGoxPLWFDODv5Wq2mLLsgollZ.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 288150,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Touch Me Not",
+            "overview": "A guy whose touch has supernatural abilities builds a team to solve complex cases, unaware they're being hunted by an enigmatic murderer.",
+            "popularity": 0.7173,
+            "poster_path": "/7U6SBHi4kZPllQe4A0NSfagPyOc.jpg",
+            "first_air_date": "2025-04-04",
+            "softcore": false,
+            "name": "Touch Me Not",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8lHWzdHDwgK9aNepQEH8LBjc3YI.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 287291,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Secrets Declassified with David Duchovny",
+            "overview": "From black ops and bizarre experiments to deadly cover-ups and nefarious gadgets, David Duchovny pulls the curtain back on all the government secrets in modern history we always suspected, but were never given the answers to.",
+            "popularity": 1.6783,
+            "poster_path": "/6NjOcMCbzSqCCFhqrkoejMjONmz.jpg",
+            "first_air_date": "2025-04-04",
+            "softcore": false,
+            "name": "Secrets Declassified with David Duchovny",
+            "vote_average": 7.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bVgcsQddGZ71kTXGrFJOn1fDEZj.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 241405,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dying for Sex",
+            "overview": "After Molly Kochan receives a diagnosis of Stage IV metastatic breast cancer, she leaves her husband and explores the full breadth and complexity of her sexual desires for the first time in her life.",
+            "popularity": 6.3142,
+            "poster_path": "/xaKb3cTh8mT6fgLSXuqo4JoS0dU.jpg",
+            "first_air_date": "2025-04-04",
+            "softcore": false,
+            "name": "Dying for Sex",
+            "vote_average": 6.602,
+            "vote_count": 113
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 292868,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Titans of Defense",
+            "overview": "Titans of Defence operate at the forefront of technology and design. Attuned to their surroundings -- and in the harshest of battlefield conditions -- these military machines sense, strike, adapt, and defuse using ingenious engineering.",
+            "popularity": 0.0695,
+            "poster_path": null,
+            "first_air_date": "2025-04-03",
+            "softcore": false,
+            "name": "Titans of Defense",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t9FbdzmBkDq6GCTR12emdAxgXiK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 288177,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Wonderland: Science Fiction in the Atomic Age",
+            "overview": "This four-part series explores the history of science fiction in the atomic age.\n\nIt looks at the creation of the atomic bomb by Robert Oppenheimer and others, the Cold War, and the many varieties of science fiction expression in all media.",
+            "popularity": 0.271,
+            "poster_path": "/6mCS83BoHwk5aYPP3ZyLYbwBtN5.jpg",
+            "first_air_date": "2025-04-03",
+            "softcore": false,
+            "name": "Wonderland: Science Fiction in the Atomic Age",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7xc7wRprBKiphRPjKqBDzrvzmQL.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 287399,
+            "origin_country": [
+                "NZ"
+            ],
+            "original_language": "en",
+            "original_name": "Happiness",
+            "overview": "Charlie Summers, ex-Kiwi Broadway director, is forced by circumstance to return to his home town of Tauranga, where his mum makes him join her amateur theatre society.",
+            "popularity": 1.7375,
+            "poster_path": "/tPBHObrHaJiX86vgVJMWBDTx6DZ.jpg",
+            "first_air_date": "2025-04-03",
+            "softcore": false,
+            "name": "Happiness",
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pfEqosKFlJUvYgrO0XiJAiCzMFy.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 247784,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "PULSE",
+            "overview": "A group of ER residents navigate medical crises and personal drama amid a divisive allegation at their Miami hospital.",
+            "popularity": 5.8646,
+            "poster_path": "/uGKTDr8ruc4IHGsEZ8wSQZpy2eN.jpg",
+            "first_air_date": "2025-04-03",
+            "softcore": false,
+            "name": "PULSE",
+            "vote_average": 7.7,
+            "vote_count": 90
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nLyXXIDMpDHvUgxchezxuhoJ4Ej.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "id": 235930,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Devil May Cry",
+            "overview": "When a mysterious villain threatens to open the gates of Hell, a devilishly handsome demon hunter could be the world's best hope for salvation.",
+            "popularity": 11.1816,
+            "poster_path": "/mX9tqfpjqwreONJHhap7SnSSowe.jpg",
+            "first_air_date": "2025-04-03",
+            "softcore": false,
+            "name": "Devil May Cry",
+            "vote_average": 7.9,
+            "vote_count": 301
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vfEtEzBIn0wwWM7ppzJCGEZUSu2.jpg",
+            "genre_ids": [
+                10759,
+                10765,
+                35
+            ],
+            "id": 229711,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Bondsman",
+            "overview": "Backwoods bounty hunter Hub Halloran comes back from the dead with an unexpected second chance at life, love, and a nearly-forgotten musical career — only to find that his old job now has a demonic new twist.",
+            "popularity": 9.5488,
+            "poster_path": "/gwd2HpY2ymvmASUP3zMYF59IIr7.jpg",
+            "first_air_date": "2025-04-03",
+            "softcore": false,
+            "name": "The Bondsman",
+            "vote_average": 7.2,
+            "vote_count": 256
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ezHxuu49NbJHIJaKlVo9DaMlDwy.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 288601,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Katavi Africa's Fallen Paradise",
+            "overview": "An extreme weather event hits Katavi, sparking conflict and alliances among hippos, crocodiles, and lions as they struggle for survival.",
+            "popularity": 0.5556,
+            "poster_path": "/1JUg5dIkNsX8simU60qVEcnaqrh.jpg",
+            "first_air_date": "2025-04-02",
+            "softcore": false,
+            "name": "Katavi Africa's Fallen Paradise",
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

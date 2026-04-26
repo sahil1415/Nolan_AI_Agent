@@ -1,0 +1,433 @@
+{
+    "page": 448,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/r5AuBWEnc7FGGnZBEQVsCymWTSN.jpg",
+            "genre_ids": [
+                35,
+                10763,
+                10764
+            ],
+            "id": 94504,
+            "origin_country": [
+                "NZ"
+            ],
+            "original_language": "en",
+            "original_name": "New Zealand Today",
+            "overview": "New Zealand Today began on Jono And Ben as a parody of click-bait journalism and modern media culture. The segment went on to become its own 'show within a show' and clips have since racked up hundreds of thousands of views online.  New Zealand Today takes Guy Williams around the country checking out strange and unusual goings-on in regional New Zealand.",
+            "popularity": 0.6235,
+            "poster_path": "/1h75KfrnJtvBZQKZIKEf8QBDRoG.jpg",
+            "first_air_date": "2019-08-23",
+            "softcore": false,
+            "name": "New Zealand Today",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c8YUX5FHVh8JMPhF5VhnDS9wwoa.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 94188,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Rap Game UK",
+            "overview": "In The Rap Game UK, 5 aspiring British MCs move into a residential recording studio to spend 30 days together, writing, performing and ultimately competing to prove that they're the next rap superstar.\n\nReflecting the new wave of British rap-influenced music that's conquering the charts, the series follows the MCs as in every episode, they write, practice and perform a new track. All the while, they are being trained, mentored and given a crash course in the music business by some of the UK's biggest rap names.",
+            "popularity": 0.7933,
+            "poster_path": "/oD8nQFP5wvkeHKidHUhL0GLg622.jpg",
+            "first_air_date": "2019-08-22",
+            "softcore": false,
+            "name": "The Rap Game UK",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wqGzFb7uToyuY8k4cK85yPrJjnY.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 92688,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Lies That Bind",
+            "overview": "Stories of murder investigations that gradually exposed one truth after another, revealing the sinister underbelly beneath seemingly placid communities.",
+            "popularity": 0.1715,
+            "poster_path": "/gAJ4CRecPMQeWNn674ZkHvIsxxW.jpg",
+            "first_air_date": "2019-08-22",
+            "softcore": false,
+            "name": "The Lies That Bind",
+            "vote_average": 9.0,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hEJE1WsZZqjJsq0Ltpom5qZzWEE.jpg",
+            "genre_ids": [
+                35,
+                18,
+                80
+            ],
+            "id": 92621,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Brassic",
+            "overview": "A group of working-class friends finding unconventional ways to win at life in suburban northern England. These lads have dealt, scammed, bribed and conned their way through adolescence, but now, their dealing and stealing is catching up with them and a whole load of trouble is heading their way.",
+            "popularity": 14.2955,
+            "poster_path": "/tnIq3yiLMZJpaJyRs8FNV7WJs6V.jpg",
+            "first_air_date": "2019-08-22",
+            "softcore": false,
+            "name": "Brassic",
+            "vote_average": 8.4,
+            "vote_count": 239
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n0w50a2jQSObdeoESx1zWhrrajF.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 92820,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ghost Hunters",
+            "overview": "Follow one of the original team leaders, Grant Wilson, and his handpicked group of professional ghost hunters as they use their decades of field experience to investigate hauntings across the country. Engaging forensic experts, historical records and the most innovative technology available, the new squad will help everyday people who are struggling with unexplained supernatural phenomena.",
+            "popularity": 0.9089,
+            "poster_path": "/dIgp40WMwl7XmcPMiFBgGQgwVpU.jpg",
+            "first_air_date": "2019-08-21",
+            "softcore": false,
+            "name": "Ghost Hunters",
+            "vote_average": 9.1,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bZ082u4TlCRijcRlTOlNsDjej0X.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 91766,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Hyperdrive",
+            "overview": "Elite street racers from around the world test their limits in supercharged custom cars on the biggest, baddest automotive obstacle course ever built.",
+            "popularity": 1.4313,
+            "poster_path": "/jvhVHPKdsyj1j2m3diD5mazl2bG.jpg",
+            "first_air_date": "2019-08-21",
+            "softcore": false,
+            "name": "Hyperdrive",
+            "vote_average": 7.0,
+            "vote_count": 50
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8BK7YRvSzm5QrL2Xzx08zkD9gfo.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 92595,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Fighter Pilot: The Real Top Gun",
+            "overview": "This three-part documentary series follows a trio of fighter pilot recruits as they attempt to become the best of the best - to be selected to fly the RAF’s brand new F35 Lightning jet.",
+            "popularity": 0.5579,
+            "poster_path": "/zCZbxgeNZpGZNwN9BjiweIGQG8m.jpg",
+            "first_air_date": "2019-08-20",
+            "softcore": false,
+            "name": "Fighter Pilot: The Real Top Gun",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ewEz0qYKz9aDn3dkwAW4Umg9NvB.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 132394,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Rise and Fall: The Turning Points of World War II",
+            "overview": "Rise and Fall: The Turning Points of World War II is a 50 minute documentary-history-war in six episodes.",
+            "popularity": 0.142,
+            "poster_path": "/epQEmQMvwI5odRfuTZb0wSAlk8.jpg",
+            "first_air_date": "2019-08-19",
+            "softcore": false,
+            "name": "Rise and Fall: The Turning Points of World War II",
+            "vote_average": 8.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mbwJSJTYygWG1Ae7r7fQcE5Ucs9.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 92252,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Family Restaurant Rivals",
+            "overview": "Valerie Bertinelli hosts as restaurant-owning families compete in challenges requiring them to overcome real-life restaurant curve balls. The team that impresses the food world's most intimidating judges wins $10,000.",
+            "popularity": 0.5003,
+            "poster_path": "/pDMJ4FzdvU3TrprdIglvTNZbNLz.jpg",
+            "first_air_date": "2019-08-19",
+            "softcore": false,
+            "name": "Family Restaurant Rivals",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10764
+            ],
+            "id": 94717,
+            "origin_country": [
+                "IO"
+            ],
+            "original_language": "hi",
+            "original_name": "Lagao Boli",
+            "overview": "Lagao Boli is an engaging live show hosted by popular actress Anita Hassanandani, comedian Paritosh Tripathi, and Dheeraj Juneja. The show allows viewers to bid for prizes via a 24/7 app bidding platform. The lowest unique bid wins the prize. So get ready to watch this exciting game show on ZEE5.",
+            "popularity": 0.2608,
+            "poster_path": null,
+            "first_air_date": "2019-08-18",
+            "softcore": false,
+            "name": "Lagao Boli",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r1bKwFLxlSSub7QfHzambwjSJbH.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 90032,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Raising Wild",
+            "overview": "Former military intelligence officer Brett Hines and his wife make a decision to move their 7 children to a remote area of Washington state to become homesteaders. Raising Wild, reality series follows their adventures and misadventures of surviving in the wilderness.",
+            "popularity": 0.2348,
+            "poster_path": "/mMLWtWTkLNnjKcmpT3dNGDp64xF.jpg",
+            "first_air_date": "2019-08-18",
+            "softcore": false,
+            "name": "Raising Wild",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vXPxMNfuapkRXBUhac3LAkuzSzc.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 82782,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Righteous Gemstones",
+            "overview": "The story of a world-famous televangelist family with a history of deviance, greed and, yes, charitable work, all in the name of Jesus.",
+            "popularity": 19.4433,
+            "poster_path": "/bKb54fgtMrS54VMMl8KdDIFlG3g.jpg",
+            "first_air_date": "2019-08-18",
+            "softcore": false,
+            "name": "The Righteous Gemstones",
+            "vote_average": 7.401,
+            "vote_count": 279
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 276396,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Scribbles and Ink",
+            "overview": "Scribbles and Ink are two artists that couldn't be more different; one is a cat and one is a mouse; one likes clean pencil lines and one likes splattered paint; together they make beautiful art.",
+            "popularity": 0.0546,
+            "poster_path": null,
+            "first_air_date": "2019-08-16",
+            "softcore": false,
+            "name": "Scribbles and Ink",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 194539,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Crazy Bitches",
+            "overview": "Crazy Bitches weaves a comic horror tale about women whose deep insecurities lead them to bicker and bully their friends. But the bx’ bad behavior doesn’t go unnoticed by a killer whose misplaced sense of justice wreaks bloody vengeance on them all.",
+            "popularity": 0.3404,
+            "poster_path": "/b4Ul9mWMkagJew9nEHUdCsK1LFi.jpg",
+            "first_air_date": "2019-08-16",
+            "softcore": false,
+            "name": "Crazy Bitches",
+            "vote_average": 2.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p6WeTWpEgcUzRsjC4ZkvC4Wgxr4.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 92968,
+            "origin_country": [
+                "US",
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "The Devil You Know",
+            "overview": "A journalist races to learn the truth when human remains are found in the home of self-proclaimed Satanist \"Pazuzu\".",
+            "popularity": 0.5169,
+            "poster_path": "/nMkpuqhRzwnmaBOpnwqCOSLAYRk.jpg",
+            "first_air_date": "2019-08-16",
+            "softcore": false,
+            "name": "The Devil You Know",
+            "vote_average": 7.091,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mUkIWeBvuF1QPr9RcWNeCHLTMrl.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 92432,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Take Us Home: Leeds United",
+            "overview": "English football's famous 'fallen giant' Leeds United is at the start of a journey: to win promotion back to the Premier League. New owner Andrea Radrizzani has recruited a world-class head coach, Marcelo Bielsa, to lead the team back to the promised land. This will be one of the most dramatic seasons in the club's history as fans, players and a city start to dream of a return to the top flight.",
+            "popularity": 1.2543,
+            "poster_path": "/lWZhvLFWVz0C6eOXZqPXsQ6AORp.jpg",
+            "first_air_date": "2019-08-16",
+            "softcore": false,
+            "name": "Take Us Home: Leeds United",
+            "vote_average": 6.13,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wAX7B82mNiiR1SsNfeOp9yJ4UiT.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 92155,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ghost Brothers: Haunted Houseguests",
+            "overview": "Best friends and ghost hunters Dalen Spratt, Juwan Mass and Marcus Harvey — known collectively as the Ghost Brothers — travel across the U.S. answering calls for help from different families. In each episode, they’ll bunk with a new family, getting embedded into their lives to help with their paranormal problems.",
+            "popularity": 0.466,
+            "poster_path": "/bKpokzgFmXNxqM3fFhOaKWNrQLT.jpg",
+            "first_air_date": "2019-08-16",
+            "softcore": false,
+            "name": "Ghost Brothers: Haunted Houseguests",
+            "vote_average": 7.8,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/afgy9zkS8Qqpvy22sOyxzQGSAH6.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 91701,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Diagnosis",
+            "overview": "Dr. Lisa Sanders crowdsources diagnoses for mysterious and rare medical conditions in a documentary series based on her New York Times Magazine column.",
+            "popularity": 0.3819,
+            "poster_path": "/7KYUwDjSDpXkPNcQW20OhKlwNrm.jpg",
+            "first_air_date": "2019-08-16",
+            "softcore": false,
+            "name": "Diagnosis",
+            "vote_average": 6.3,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/61YttrsiP6B4sJo98HFMuHKPV3G.jpg",
+            "genre_ids": [
+                35,
+                80,
+                18
+            ],
+            "id": 87428,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Why Women Kill",
+            "overview": "Three women living in three different decades: a housewife in the '60s, a socialite in the '80s and a lawyer in 2018, deal with infidelity in their marriages.",
+            "popularity": 13.553,
+            "poster_path": "/fI3E1G5N8oimMeyYn5UzWRT2cST.jpg",
+            "first_air_date": "2019-08-15",
+            "softcore": false,
+            "name": "Why Women Kill",
+            "vote_average": 7.9,
+            "vote_count": 368
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9LUgV9vpdAc7guH4OAf6baHFH4X.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 94750,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Interior Design Masters with Alan Carr",
+            "overview": "Aspiring interior designers transform a variety of spaces from dowdy to delightful as they vie for a life-changing contract with a top London hotel.",
+            "popularity": 3.4771,
+            "poster_path": "/ftl0zTKbEqFXQQ60HK1QaDgQhii.jpg",
+            "first_air_date": "2019-08-14",
+            "softcore": false,
+            "name": "Interior Design Masters with Alan Carr",
+            "vote_average": 6.6,
+            "vote_count": 19
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

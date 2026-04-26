@@ -1,0 +1,407 @@
+{
+    "page": 442,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/24ja41yK1hQ7eYqO21MbeJIOAVC.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1293563,
+            "title": "The Second",
+            "original_language": "en",
+            "original_title": "The Second",
+            "overview": "Philip, a man of tradition, must perform the role of \"Second\" for his only son.",
+            "popularity": 0.5042,
+            "poster_path": "/kwFlWDffSQuVPmyi8BqAX5Jbnh0.jpg",
+            "release_date": "2024-07-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jwLsfI7eNMQXwHtEMExT2XspzaQ.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1237421,
+            "title": "Stewart Lee, Basic Lee: Live at The Lowry",
+            "original_language": "en",
+            "original_title": "Stewart Lee, Basic Lee: Live at The Lowry",
+            "overview": "The unorthodox comedian’s latest act, an introspective look into people, culture and the essence of stand-up itself - all with the iconic Stewart Lee style. Oh, and jazz.",
+            "popularity": 0.2686,
+            "poster_path": "/nwVzrYjZoESzPbIdIQkm6RAFIYa.jpg",
+            "release_date": "2024-07-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.667,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2h12mUzzNoXZVCAomnJPmrbEjP7.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1180406,
+            "title": "Meet Me at the Christmas Train Parade",
+            "original_language": "en",
+            "original_title": "Meet Me at the Christmas Train Parade",
+            "overview": "When Charlotte's son Benny learns about the old tradition of the Christmas train parade, he persuades her to try and reignite the Christmas magic that brought together their community and the neighboring towns. They enlist the help of Benny’s teacher, but just as Charlotte thinks she might be falling for him, she finds out that he’s been harboring secrets related to why the parade ended in the first place.",
+            "popularity": 0.239,
+            "poster_path": "/ulUCXhT0tIyO4SePZOrMtnAQY5p.jpg",
+            "release_date": "2024-07-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                14,
+                28,
+                18
+            ],
+            "id": 1180179,
+            "title": "Legendary",
+            "original_language": "en",
+            "original_title": "Legendary",
+            "overview": "A squire runs away from battle and encounters a dryad in the woods.",
+            "popularity": 0.0362,
+            "poster_path": "/xFOuZdzGolUePuaJzzrT2ggIGgm.jpg",
+            "release_date": "2024-07-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lrNqlkqQGhxR87nMiBoKsZwfmYs.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1501618,
+            "title": "Desde las sombras",
+            "original_language": "en",
+            "original_title": "From the shadows",
+            "overview": "A young college girl, marked by a quiet and solitary routine, begins to notice subtle hints that something is wrong in her apartment. Everything takes a chilling turn when, after an unexpected encounter with a mysterious stranger, it is revealed that a stalker has been hiding in her home. Now, she must face her deepest fear: that the real danger was always closer than she thought.",
+            "popularity": 0.0646,
+            "poster_path": "/1NkgbDNWBFe96fd9ajAKnwFybX8.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ae4dxdgWOU1CqIqlicMczginSrc.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1391707,
+            "title": "Alone",
+            "original_language": "en",
+            "original_title": "Alone",
+            "overview": "A student in a library experiences strange occurrences.",
+            "popularity": 0.0,
+            "poster_path": "/rmR2UGA0JZ1I6vOoaUr9ew3QJhG.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1329072,
+            "title": "Falter",
+            "original_language": "en",
+            "original_title": "Falter",
+            "overview": "A glimpse into the parkour journey of Malik Osborn.",
+            "popularity": 0.116,
+            "poster_path": "/wIXIG2dcwWMlZTwNgJGzDaLbfV5.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1322455,
+            "title": "Your 1/2 of the Rent",
+            "original_language": "en",
+            "original_title": "Your 1/2 of the Rent",
+            "overview": "When a screenwriter's girlfriend breaks up with him for being consistently unemployed, his sexy boss at his new job develops a crush on him. He becomes the center of a love triangle.",
+            "popularity": 0.0261,
+            "poster_path": "/gzWaaeEXATTRU7VJ4Tg0AaLaMAs.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/suQ8H4VfNHfJSuF8Y1egrUFk15y.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1320239,
+            "title": "IS THAT THEM?",
+            "original_language": "en",
+            "original_title": "IS THAT THEM?",
+            "overview": "After being violently jumped by unknown assailants in the streets of Australia, Cohen links up with his two close friends to take his mind off the trauma. Later that night, suspicions arise about a mysterious car that follows them and the trio are forced to ask themselves \"is that them?\".",
+            "popularity": 0.0418,
+            "poster_path": "/qyuCQsb8WO0mI7Yj8GqDzR2dCbm.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                18,
+                9648
+            ],
+            "id": 1318842,
+            "title": "Locked in the Family",
+            "original_language": "en",
+            "original_title": "Locked in the Family",
+            "overview": "15 year olds Evelyn (AKA Evie) and Bryce Murphy receive a gift from their Uncle after he returns from fishing, which may have a mysterious connection to their deceased parents. They discover that they may be a part of something bigger, something dangerous, and must work together to stop a terrible fate.",
+            "popularity": 0.0658,
+            "poster_path": "/hgiWJNB9g5xIFA3yTJ7Rvn9mzaN.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10752,
+                35
+            ],
+            "id": 1318725,
+            "title": "Blitzmusik",
+            "original_language": "en",
+            "original_title": "Blitzmusik",
+            "overview": "It’s wartime. Gus and Lars, two enemy lieutenants in search of victory, find themselves in an abandoned music school. Both are locked in a classroom full of musical instruments. Only a wall separates the two soldiers. The attacks are fierce. When Gus runs out of ammunition, he taunts his enemy by banging on the snare drum on the wall. Lars retaliates with a trombone, making an unpleasant noise. A melody emerges as the exchange of sounds continues. The duel gradually turns into a duet…",
+            "popularity": 0.0461,
+            "poster_path": "/7LKdLUPKEMSsulPFAHceCwvvIDC.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1316680,
+            "title": "The Forest Man",
+            "original_language": "en",
+            "original_title": "The Forest Man",
+            "overview": "A photographer wanders into a closed forest, lurking a creature called The Forest Man that finds his presence disturbing.",
+            "popularity": 0.0143,
+            "poster_path": "/1Q9zJ1W1YX1WOPIi6XVyRxTxxgX.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4IRzdPLmYsSs9fvjWNxJ5nPaEBm.jpg",
+            "genre_ids": [
+                53,
+                28
+            ],
+            "id": 1309770,
+            "title": "Clear Cut",
+            "original_language": "en",
+            "original_title": "Clear Cut",
+            "overview": "Every moment is filled with danger for a man cutting timber in the Pacific Northwest, but Jack becomes the target of a brutal assault from more than the elements in this action-packed thriller. As Jack ventures deeper into the woods, he crosses paths with a criminal band of madmen from his past intent on killing him before he can fight his way back to civilization.",
+            "popularity": 1.2566,
+            "poster_path": "/xQE8Hz8OraOg1r5d0fibIjVpQPF.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mQsBGdxCXbnOpu32zHHzgF6oQVN.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 1305533,
+            "title": "Young Lion of the West",
+            "original_language": "en",
+            "original_title": "Young Lion of the West",
+            "overview": "A local club promoter in Rochester, New York defies the orders of his boss and attempts to open up his own club.",
+            "popularity": 0.1126,
+            "poster_path": "/r0Yq8pxgG6YzaeFzeJk3GFhlswT.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35,
+                18,
+                14,
+                9648
+            ],
+            "id": 1294242,
+            "title": "Teething Problems",
+            "original_language": "en",
+            "original_title": "Teething Problems",
+            "overview": "After losing his wife, a grieving man turns to a strange company promising to resurrect her, only to discover the terrifying consequences of meddling with the afterlife.",
+            "popularity": 0.1194,
+            "poster_path": "/9I0llg8N7tRpIdt0aGP7NTpzkMm.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sHqftQhI5U8tPG2bjorpmVroYTU.jpg",
+            "genre_ids": [
+                99,
+                10402,
+                36
+            ],
+            "id": 1274238,
+            "title": "blur: To the End",
+            "original_language": "en",
+            "original_title": "blur: To the End",
+            "overview": "Iconic British band blur (“Song 2”, “Girls & Boys”) comes together to record their first album in eight years – the chart-topping The Ballad of Darren – and prepare for the biggest concerts of their career, two sold-out shows at Wembley Stadium. With footage of the band in the studio and on the road, plus performances of their much-loved, seminal songs.",
+            "popularity": 0.5272,
+            "poster_path": "/dMe30vdWe5xnv71UjCbNoaG3D4B.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.389,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pFNdRfAKC8Dd5f6jwSX3WUB1nmb.jpg",
+            "genre_ids": [
+                36,
+                80,
+                18,
+                53
+            ],
+            "id": 1223371,
+            "title": "Accident or Conspiracy: Godhra",
+            "original_language": "hi",
+            "original_title": "गोधरा",
+            "overview": "A student whose parents died in the Gujarat pogrom receives an assignment on the same topic at his university. During his research, he meets everyone associated with the commission and tries to uncover various other aspects.",
+            "popularity": 0.3429,
+            "poster_path": "/7qhCjhhUcoQg7gqB2Q5N5IAZh6J.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/81RJ7hSB6rnm8qZMPTOahW5zuI3.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1217947,
+            "title": "Malignant",
+            "original_language": "en",
+            "original_title": "Malignant",
+            "overview": "Amy attempts to reconcile with her estranged mother following a decision that has kept them apart for the past six years.",
+            "popularity": 0.0521,
+            "poster_path": "/hu6WUXbHlNSVMPkrzWErRW7NqWZ.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6GhU4BJnqLSaAuz0yQBq3RfdzsF.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1216191,
+            "title": "Oddity",
+            "original_language": "en",
+            "original_title": "Oddity",
+            "overview": "After the brutal murder of her twin sister, Darcy goes after those responsible by using haunted items as her tools for revenge.",
+            "popularity": 5.0421,
+            "poster_path": "/3Z9c1tbUhP0QruRjczPHnbx3U2D.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.66,
+            "vote_count": 749
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                37
+            ],
+            "id": 1189370,
+            "title": "Silent Thunder",
+            "original_language": "en",
+            "original_title": "Silent Thunder",
+            "overview": "With the help of two bank robbers, a US Marshal sets out to rescue five prostitutes who have been abducted by a gang of desert dwelling, otherworldly, monsters.",
+            "popularity": 0.4249,
+            "poster_path": "/xE2cvQXXWPpb8ytv2es6nz61bmw.jpg",
+            "release_date": "2024-07-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 4
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

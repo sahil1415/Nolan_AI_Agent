@@ -1,0 +1,397 @@
+{
+    "page": 90,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/3Y65N0VDUVuWHH2yHTzw31JYCU7.jpg",
+            "genre_ids": [
+                878,
+                53,
+                35
+            ],
+            "id": 1538163,
+            "title": "El Dorado",
+            "original_language": "en",
+            "original_title": "El Dorado",
+            "overview": "Edmund Delgado, an employee for a lucrative corporation, is sent to an island to investigate a wild animal enclosure that’s been broken out of.",
+            "popularity": 0.2855,
+            "poster_path": "/5DwzugAO2o2w33L0i4korZi25F2.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2JFY1Y4vtQWtCre9qbdObKj8wyN.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1531858,
+            "title": "The Taj Story",
+            "original_language": "hi",
+            "original_title": "The Taj Story",
+            "overview": "Vishnu Das is a local guide who becomes driven by a curiosity to uncover the true history behind the iconic Taj Mahal monument.",
+            "popularity": 1.1683,
+            "poster_path": "/6oMIAvdPWFbwowAq7Zn8unbREAY.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1516867,
+            "title": "The Intention Invention",
+            "original_language": "en",
+            "original_title": "The Intention Invention",
+            "overview": "An idealistic inventor develops a technology capable of detecting the true intentions of anyone it targets.",
+            "popularity": 0.4874,
+            "poster_path": "/lSVvzPVUy5pkLVtFgWU2fWd68Im.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1499668,
+            "title": "The Shape in the Lake",
+            "original_language": "en",
+            "original_title": "The Shape in the Lake",
+            "overview": "The mystery of an old painting,  loosely inspired on the short story “Pickman's Model” by H. P. Lovecraft.",
+            "popularity": 0.0671,
+            "poster_path": "/xa2m23edgsbXk4vvfBsB3xktm4x.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h8AKw0xVdSqYPMy5bDyRwh14WDg.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1495115,
+            "title": "I Know What You Did Last Christmas",
+            "original_language": "en",
+            "original_title": "I Know What You Did Last Christmas",
+            "overview": "A group of estranged friends are lured to a secluded Christmas party at a remote home-but the reunion turns deadly when they realize they're being hunted by someone who knows their darkest holiday secret: a cruel prank that ended in a boy's death last Christmas.",
+            "popularity": 0.8984,
+            "poster_path": "/4bGrfJuP1Vmbneq5vSlPG6bhV66.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v1O9TEwPSDW7VS19B2Ll8WpspXF.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1485629,
+            "title": "Self-Help",
+            "original_language": "en",
+            "original_title": "Self-Help",
+            "overview": "A young woman infiltrates a dangerous self-actualization community after her mother becomes entangled with its enigmatic leader.",
+            "popularity": 1.6188,
+            "poster_path": "/iCZ1q8IjWxruK0UuNtk7lVFPh4D.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5U3b9SpPXBkvua5LDZauUBJcGDX.jpg",
+            "genre_ids": [
+                37
+            ],
+            "id": 1480071,
+            "title": "A Gunfighter's Deal",
+            "original_language": "en",
+            "original_title": "A Gunfighter's Deal",
+            "overview": "In his darkest days, Silas Johnson gets a visit from a mysterious man who promises to make him the fast-gun that he has always wanted to be. But, at what cost?",
+            "popularity": 1.8156,
+            "poster_path": "/aflxQaIA1v1ow3mEZOEq4fh4iXp.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xLcPsJ7lZ4pVHJiAgMvDwmm4v0r.jpg",
+            "genre_ids": [
+                18,
+                36,
+                10752
+            ],
+            "id": 1432596,
+            "title": "Palestine 36",
+            "original_language": "en",
+            "original_title": "Palestine 36",
+            "overview": "Year 1936. As villages across Palestine rise against British colonial rule, Yusuf drifts between his rural home and the restless energy of Jerusalem, longing for a future beyond the growing unrest. But history is relentless. With rising numbers of Jewish immigrants escaping antisemitism in Europe and some arriving with nefarious Zionist-colonial ambitions, and the Palestinian population uniting in the largest and longest uprising against Britain’s 30-year dominion, all sides spiral towards inevitable collision in a decisive moment for the British Empire and the future of the entire region.",
+            "popularity": 3.7337,
+            "poster_path": "/ajeiriNRFPLESjGZ0vdp4MVardZ.jpg",
+            "release_date": "2025-12-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.989,
+            "vote_count": 46
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qM1YCLuqPV8sbi4qqCX2KlKqzHH.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1374373,
+            "title": "Defile",
+            "original_language": "en",
+            "original_title": "Defile",
+            "overview": "A couple's secluded getaway is interrupted by a visit from a strange family who exposes them to the horrors that lie beyond the tree line.",
+            "popularity": 0.7613,
+            "poster_path": "/4HGqwxyoscC9g233O0ifd0LiSBo.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lgjtxUU2NGoshja9Fn0I40442p2.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 1352528,
+            "title": "Single Salma",
+            "original_language": "hi",
+            "original_title": "सिंगल सलमा",
+            "overview": "Salma balances work, family and marriage pressure. But after finally accepting a suitor, a trip to London brings an unexpected connection.",
+            "popularity": 1.2612,
+            "poster_path": "/wjWX2IAZphVJydldUZBTwzDIFHb.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eqzCnwSw6PZjLCUIZIEGjikw6tB.jpg",
+            "genre_ids": [
+                53,
+                80,
+                18
+            ],
+            "id": 1211776,
+            "title": "Violent Ends",
+            "original_language": "en",
+            "original_title": "Violent Ends",
+            "overview": "Lucas Frost, an honest man brought up in a crime family whose only legacy is violence, tries to make his own life with his fiancée, Emma. He is suddenly pulled back into the family business he so despises when his cousin, Eli, perpetrates an armed robbery on a local scrap yard and an innocent life is caught in the crossfire.",
+            "popularity": 1.1864,
+            "poster_path": "/9BrXyyrd5amNmpbZNc4gSblt6kQ.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.639,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yElJ8VVIcMGtzsm97zvbd5ntHk6.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1137438,
+            "title": "Messy",
+            "original_language": "en",
+            "original_title": "Messy",
+            "overview": "Brutally self-aware, promiscuous love addict Stella Fox moves to New York after a devastating break-up and pursues disappointing romantic dalliances over the course of a summer.",
+            "popularity": 1.0558,
+            "poster_path": "/ztwYrF53qPcZP1naQHh7lF0XDLI.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8XhHjzvfkwVvUL5QpDqzlkvuk9M.jpg",
+            "genre_ids": [
+                28,
+                53
+            ],
+            "id": 1101284,
+            "title": "The Wrecker",
+            "original_language": "en",
+            "original_title": "The Wrecker",
+            "overview": "A car mechanic's life takes an unexpected turn when his reckless brother makes a bad decision gaining the unwanted attention of a notorious crime boss.",
+            "popularity": 1.5695,
+            "poster_path": "/5JHPHQxcE1b0W2Spbncq5uJKW7i.jpg",
+            "release_date": "2025-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.214,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1650004,
+            "title": "Ratatata",
+            "original_language": "en",
+            "original_title": "Ratatata",
+            "overview": "The evil killer rabis rat hunts down the young yang as detective pocket and officer Gonzales try to stop him",
+            "popularity": 0.0362,
+            "poster_path": null,
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dNBVqH0TM8lPJzqxHtzeHaOmxo5.jpg",
+            "genre_ids": [],
+            "id": 1619628,
+            "title": "Anouk & Eydís.",
+            "original_language": "en",
+            "original_title": "Anouk & Eydís.",
+            "overview": "Anouk & Eydís battle the wind.",
+            "popularity": 0.0071,
+            "poster_path": "/lSROWUX9qL56bs7P8Zvb1rpO6XY.jpg",
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/47pnUvcalnmU40CesnbwQ24avCO.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1578663,
+            "title": "Sorry, Froggy",
+            "original_language": "en",
+            "original_title": "Sorry, Froggy",
+            "overview": "A cocky middle schooler eager to dissect a frog feels every wound he inflicts.",
+            "popularity": 0.4814,
+            "poster_path": "/gnRQLSH5D3e0O4IbKwxa3yQElvX.jpg",
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878
+            ],
+            "id": 1575789,
+            "title": "LUNA",
+            "original_language": "en",
+            "original_title": "LUNA",
+            "overview": "",
+            "popularity": 0.6661,
+            "poster_path": "/7WfzbKngPVxG87g9fgn871KfwN7.jpg",
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1574087,
+            "title": "Don't Come Looking",
+            "original_language": "en",
+            "original_title": "Don't Come Looking",
+            "overview": "When a group of friends vanish during a weekend trip after ignoring a dire warning, the search reveals that some secrets are best left buried.",
+            "popularity": 0.6317,
+            "poster_path": "/4oU6YEoZSZyCmlPRskEiGdSxp4x.jpg",
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                53,
+                18
+            ],
+            "id": 1573775,
+            "title": "Price of Heaven",
+            "original_language": "en",
+            "original_title": "Price of Heaven",
+            "overview": "Samuel wakes up in a room with a man and a mysterious scoreboard.",
+            "popularity": 0.0286,
+            "poster_path": "/6GV36mtl9geXnKz5yNmiC9BLr09.jpg",
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/roK7jC8etx2JM5UQHbEtz0cN0E.jpg",
+            "genre_ids": [
+                16,
+                27
+            ],
+            "id": 1572968,
+            "title": "Missing Halloween: 10 Years Later",
+            "original_language": "en",
+            "original_title": "Missing Halloween: 10 Years Later",
+            "overview": "A very short animation to celebrate the 10th Anniversary of Missing Halloween.",
+            "popularity": 0.0789,
+            "poster_path": "/bIUcPYuNjGvcGlQPQtJ03anHzaI.jpg",
+            "release_date": "2025-10-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

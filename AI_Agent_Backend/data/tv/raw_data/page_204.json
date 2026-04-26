@@ -1,0 +1,432 @@
+{
+    "page": 204,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/bJDJb5NLokHVVtFMQ4jTEijwKI5.jpg",
+            "genre_ids": [
+                10765,
+                10759,
+                9648
+            ],
+            "id": 210235,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Bastard Son & the Devil Himself",
+            "overview": "Caught between two warring clans, the son of a notorious witch responsible for a deadly massacre tries to find his place in the world — and his powers.",
+            "popularity": 4.0171,
+            "poster_path": "/aNZO6UIMh3CRJgkDyNZzHCXTF7z.jpg",
+            "first_air_date": "2022-10-28",
+            "softcore": false,
+            "name": "The Bastard Son & the Devil Himself",
+            "vote_average": 7.335,
+            "vote_count": 167
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/31XWoLd3AHW6MLy9i2DSbFZOPuH.jpg",
+            "genre_ids": [
+                9648,
+                80,
+                18
+            ],
+            "id": 157061,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Devil's Hour",
+            "overview": "Lucy wakes every night at exactly 3:33am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+            "popularity": 6.6,
+            "poster_path": "/mFU6ZPAs6g8Y9Eld28GULJYt3rC.jpg",
+            "first_air_date": "2022-10-28",
+            "softcore": false,
+            "name": "The Devil's Hour",
+            "vote_average": 7.4,
+            "vote_count": 286
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7zneGsxiYDnmp7gMZNUNXu3Gt0V.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 33275,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Urban Legend",
+            "overview": "This nightmarish anthology series, under the creative guidance of master of horror Eli Roth, showcases classic urban legends as you've never seen them before. Featuring lurking psychopaths, murderous mysteries, creepy creatures and twisting tales, these disturbing legends prey on our most deeply embedded fears to shock and terrify.",
+            "popularity": 0.7778,
+            "poster_path": "/vJ3iZS2mHbfCutxLU7xCJcVZiET.jpg",
+            "first_air_date": "2022-10-28",
+            "softcore": false,
+            "name": "Urban Legend",
+            "vote_average": 5.9,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/as6ec413VIar186jvgUVXu4fKzO.jpg",
+            "genre_ids": [],
+            "id": 213884,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dr. Jordan B Peterson on Marriage",
+            "overview": "This holistic 3-part series prepares you to better understand, appreciate, and strengthen your relationship with your spouse, and achieve the ultimate goal: the perfect date that repeats endlessly.",
+            "popularity": 0.1717,
+            "poster_path": "/wgVZV5yPvmPDBGVwMdmiWWseWzF.jpg",
+            "first_air_date": "2022-10-27",
+            "softcore": false,
+            "name": "Dr. Jordan B Peterson on Marriage",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/grQBxo10XIgfy4roEfLMOeGwICa.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 213391,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ben Fogle: Lost Worlds",
+            "overview": "In Ben Fogle's Lost Worlds, adventurer Ben Fogle visits abandoned locations across the world where he'll discover the human consequences when cities fall and entire communities are torn apart.",
+            "popularity": 0.2525,
+            "poster_path": "/yjDYTEeAqd3oULjri0g3oiBgAH1.jpg",
+            "first_air_date": "2022-10-27",
+            "softcore": false,
+            "name": "Ben Fogle: Lost Worlds",
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/42AbGBvuS2rYOQiOfoPlpTtIEw3.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 213305,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Libby, Are You Home Yet?",
+            "overview": "The story of Libby Squire, a 21-year-old student, who was abducted and murdered walking home from a club in her university city of Hull in 2019. Libby's disappearance sparked the largest manhunt in Humberside Police history, which culminated in the arrest of a local man who had been leading a double life.",
+            "popularity": 0.2821,
+            "poster_path": "/je2hPf3T8kVF2AT6zDct4jcGDb2.jpg",
+            "first_air_date": "2022-10-27",
+            "softcore": false,
+            "name": "Libby, Are You Home Yet?",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8W7lcxN51SiubiwXvCOYTyG4IoZ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 211942,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Earthstorm",
+            "overview": "Storm chasers, survivors and first responders recount their harrowing experiences with volcanoes, tornadoes, hurricanes and earthquakes.",
+            "popularity": 1.1792,
+            "poster_path": "/kGP72LSNSKnSUIjOB2AeFZkaO68.jpg",
+            "first_air_date": "2022-10-27",
+            "softcore": false,
+            "name": "Earthstorm",
+            "vote_average": 7.1,
+            "vote_count": 36
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fqzn69QKLnil571CWxoWlNaf89N.jpg",
+            "genre_ids": [
+                16,
+                10759
+            ],
+            "id": 156934,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Daniel Spellbound",
+            "overview": "In New York City, a teenage tracker makes his living selling hard-to-find mystical items to sorcerers — but dealing in magic can be risky business.",
+            "popularity": 2.6481,
+            "poster_path": "/83jBawRjY6YF8RjoopVZ92UvFYM.jpg",
+            "first_air_date": "2022-10-27",
+            "softcore": false,
+            "name": "Daniel Spellbound",
+            "vote_average": 7.8,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vp52Er9JebGn49GG37jFTwx15Lw.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759
+            ],
+            "id": 203085,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Star Wars: Tales of the Jedi",
+            "overview": "Journey into the lives of two distinctly different Jedi from the prequel era – Ahsoka Tano and Count Dooku. Each will be put to the test as they make choices that will define their destinies.",
+            "popularity": 7.6746,
+            "poster_path": "/k3nWQb0E8mLSR8acSkJP78VRVMv.jpg",
+            "first_air_date": "2022-10-26",
+            "softcore": false,
+            "name": "Star Wars: Tales of the Jedi",
+            "vote_average": 7.958,
+            "vote_count": 471
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pyQyNIp4kGOcIfMfMxUi10uCu6u.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 215117,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Pervert: Hunting the Strip Search Caller",
+            "overview": "This docuseries follows the investigation into a hoax caller who talked managers into strip-searching employees at fast food businesses across the US.",
+            "popularity": 0.7625,
+            "poster_path": "/t0hkS7QNAUmhqPqgUu0tUsCL1c0.jpg",
+            "first_air_date": "2022-10-25",
+            "softcore": false,
+            "name": "Pervert: Hunting the Strip Search Caller",
+            "vote_average": 6.769,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jo1pxlUwyr5dOK7NZvQRelnyU4C.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 213207,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Who Lives in Scotland?",
+            "overview": "In this two-part documentary, Martin Geissler explores the profound impact on Scotland of the movement of people, both within the nation and of its new arrivals.",
+            "popularity": 0.1649,
+            "poster_path": "/1PtPkIqbtEtA5qmlnNFaOkXvRhO.jpg",
+            "first_air_date": "2022-10-25",
+            "softcore": false,
+            "name": "Who Lives in Scotland?",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vYW3tjKQnm1jrZaVnIeKl1jZarr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 213113,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Louis Theroux Interviews",
+            "overview": "Louis Theroux interviews some of the biggest names in UK entertainment and is granted exclusive access into their lives, both at work and at home.",
+            "popularity": 1.1362,
+            "poster_path": "/jBffxFd1JaV3RNPDL13mj8CWQ3d.jpg",
+            "first_air_date": "2022-10-25",
+            "softcore": false,
+            "name": "Louis Theroux Interviews",
+            "vote_average": 7.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bH5UOkHgxCP7cBaU9eOCPKIh5Rz.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 210079,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Boulet Brothers' Dragula: Titans",
+            "overview": "This spin-off series of The Boulet Brothers' Dragula stars monster drag artists from the show's previous seasons returning to the competition for a chance to win a $100,000 grand prize and the title of Queen of the Underworld. Each week the returning drag monsters must compete in makeup, costume creation, and performance based challenges to prove that they are the best of the best, while the weakest among them must face terrifying physical feats or risk elimination until only the true Titan of Dragula remains.",
+            "popularity": 2.6902,
+            "poster_path": "/gxWQgkGWGlOxrd627bMkH3r7h8X.jpg",
+            "first_air_date": "2022-10-25",
+            "softcore": false,
+            "name": "The Boulet Brothers' Dragula: Titans",
+            "vote_average": 5.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gM1diqqPFu5oRpEVsx84SPBYvV3.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                10765
+            ],
+            "id": 83659,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Guillermo del Toro's Cabinet of Curiosities",
+            "overview": "Bizarre nightmares unfold in eight tales of terror in this visually stunning, spine-tingling horror collection curated by Guillermo del Toro.",
+            "popularity": 9.3589,
+            "poster_path": "/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
+            "first_air_date": "2022-10-25",
+            "softcore": false,
+            "name": "Guillermo del Toro's Cabinet of Curiosities",
+            "vote_average": 7.461,
+            "vote_count": 983
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/riNkj8Hobk3WgJmoIbHpOxP5WAu.jpg",
+            "genre_ids": [],
+            "id": 217078,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Street Outlaws: Red Line",
+            "overview": "Street racers battle at rough, untested tracks across the country and earn points depending on how they perform.",
+            "popularity": 0.0831,
+            "poster_path": "/3Oe0tOdzxNCarT97LBnMUmuoFPH.jpg",
+            "first_air_date": "2022-10-24",
+            "softcore": false,
+            "name": "Street Outlaws: Red Line",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ifgwl6nD5N3ZCtQ0tXnjLosShBb.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 214523,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Riddiculous",
+            "overview": "Three teams of contestants go head-to-head in the daytime quiz show presented by Ranvir Singh. They answer questions to unlock a riddle set by the programme's Riddlemaster - Henry Lewis.",
+            "popularity": 0.8461,
+            "poster_path": "/pQXGpXSj5qjnzxKV8USVwGLG6Hv.jpg",
+            "first_air_date": "2022-10-24",
+            "softcore": false,
+            "name": "Riddiculous",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4r7auqxG0HhilIAUI72J3GnDaF0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 213180,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Captains",
+            "overview": "Six captains from six different confederations attempt to qualify for the 2022 World Cup in Qatar.",
+            "popularity": 0.4075,
+            "poster_path": "/nalIf3uJ6ZsApdEGomza0MeO5bV.jpg",
+            "first_air_date": "2022-10-24",
+            "softcore": false,
+            "name": "Captains",
+            "vote_average": 5.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mPEcxn3ebNueDK7Ii6wWPb9OLHH.jpg",
+            "genre_ids": [
+                10759,
+                9648,
+                18
+            ],
+            "id": 212284,
+            "origin_country": [
+                "SG"
+            ],
+            "original_language": "en",
+            "original_name": "Mr. Midnight: Bacha na příšery",
+            "overview": "A once-average teen and his friends become paranormal detective and document their adventures in an online blog under the pseudonym “Mr. Midnight.”",
+            "popularity": 1.0802,
+            "poster_path": "/88Qguo88OKruv5REalqQAyf0jLS.jpg",
+            "first_air_date": "2022-10-24",
+            "softcore": false,
+            "name": "Mr. Midnight: Beware the Monsters",
+            "vote_average": 5.933,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 279308,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Tales from the Tavern",
+            "overview": "Set in Switzerland County Indiana in the 1820's. \"Tales from the Tavern\" is a selection of true stories based on the recollections of Perret Dufour and letters from Jacob Weaver.",
+            "popularity": 0.196,
+            "poster_path": "/mxNWEYFn4GXK9iHCh34pFyNmJQ.jpg",
+            "first_air_date": "2022-10-23",
+            "softcore": false,
+            "name": "Tales from the Tavern",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ngQ9OgYRC7JP5JEQo0bjHNiSTzu.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 213266,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies West Auditions",
+            "overview": "In this audition special, Executive Producer Natalie Nunn, along with reality star Tommie Lee and Hip-Hop star Sukihana, help to choose the cast for the next season of Zeus Network's original hit series \"Baddies West\".",
+            "popularity": 0.2287,
+            "poster_path": "/uWyXfu7uSbw7yPOiEKbZF9cJFBu.jpg",
+            "first_air_date": "2022-10-23",
+            "softcore": false,
+            "name": "Baddies West Auditions",
+            "vote_average": 9.5,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

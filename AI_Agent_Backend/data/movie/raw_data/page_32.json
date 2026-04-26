@@ -1,0 +1,400 @@
+{
+    "page": 32,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/eedqX2HXxoYcdPfJaINAkDwAleF.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1630021,
+            "title": "Crisis In Venezuela",
+            "original_language": "en",
+            "original_title": "Crisis In Venezuela",
+            "overview": "What’s next for Venezuela after the dramatic fall of Nicolás Maduro? In a documentary from the filmmakers behind A Dangerous Assignment, FRONTLINE and The Associated Press investigate the legacy of corruption in Venezuela, the challenges to democracy, the conflict with the U.S., and the fight over who will control the oil-rich country.",
+            "popularity": 0.0261,
+            "poster_path": "/zKbTSY9rSDNe5SP1qnF7MUT7wxJ.jpg",
+            "release_date": "2026-02-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iEDTXlJTfDmp7Sy464kb3H7noTY.jpg",
+            "genre_ids": [
+                53,
+                27
+            ],
+            "id": 1620834,
+            "title": "GREED",
+            "original_language": "en",
+            "original_title": "GREED",
+            "overview": "A man suffers a moral crisis after discovering a bag of stolen religious artifacts.",
+            "popularity": 0.0331,
+            "poster_path": "/7RR0OF5jG4dc2oTOGHoj2MEDfE0.jpg",
+            "release_date": "2026-02-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1615605,
+            "title": "Be My Valentine",
+            "original_language": "en",
+            "original_title": "Be My Valentine",
+            "overview": "Gina has fallen in love with a man she hasn't met. As she documents her relationship journey, she becomes more and more obsessed with Zach to the point of bloody consequences.",
+            "popularity": 0.7204,
+            "poster_path": "/9QhnEja4CCwSZtKeXLdmqrpqe5d.jpg",
+            "release_date": "2026-02-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oOHnDlv8UBEuyHJRffksm9hNxLd.jpg",
+            "genre_ids": [
+                27,
+                53,
+                14
+            ],
+            "id": 1391847,
+            "title": "Gale: Yellow Brick Road",
+            "original_language": "en",
+            "original_title": "Gale: Yellow Brick Road",
+            "overview": "Dorothy Gale’s granddaughter Emily is tormented by visions, disjointed dreams, and an unshakable sense that reality itself is unraveling. As these disturbances mount, she's drawn toward a shadow world-a dark and magical realm that shouldn't exist. Through chilling encounters and surreal revelations, Emily stumbles into the long-buried legacy of Oz—now a place of ruin, tragedy, and unspeakable horrors.",
+            "popularity": 0.9663,
+            "poster_path": "/VjnGCwc2fWzQwNEz76QN9qUPz8.jpg",
+            "release_date": "2026-02-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vSQSYd2zZTqc0zmHImwWEGGluMI.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1316092,
+            "title": "\"Wuthering Heights\"",
+            "original_language": "en",
+            "original_title": "\"Wuthering Heights\"",
+            "overview": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England.",
+            "popularity": 49.764,
+            "poster_path": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
+            "release_date": "2026-02-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.523,
+            "vote_count": 816
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tq3h43fZy0H80vzf47MAY7R9Mxo.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751
+            ],
+            "id": 1297842,
+            "title": "GOAT",
+            "original_language": "en",
+            "original_title": "GOAT",
+            "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
+            "popularity": 145.8795,
+            "poster_path": "/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+            "release_date": "2026-02-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.9,
+            "vote_count": 446
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sl2649wlcocfFU7HKxQgNUEBMnT.jpg",
+            "genre_ids": [
+                80,
+                53
+            ],
+            "id": 1171145,
+            "title": "Crime 101",
+            "original_language": "en",
+            "original_title": "Crime 101",
+            "overview": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
+            "popularity": 144.5383,
+            "poster_path": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+            "release_date": "2026-02-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.949,
+            "vote_count": 780
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1639120,
+            "title": "Framed",
+            "original_language": "en",
+            "original_title": "Framed",
+            "overview": "One small clue and all reveals....  journeying through exploring perception, observation, and the psychological tension between reality and interpretation. As events unfold, the audience is invited to question what is seen, what is hidden, and who truly controls the narrative.",
+            "popularity": 0.0143,
+            "poster_path": "/hXew8DAAEKQ2et0Qr5cRJ0CGM92.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nF8i7hS9Caux6gC4FyBPl4OaAM8.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                53
+            ],
+            "id": 1638463,
+            "title": "The Night of Life: Before You Think About It",
+            "original_language": "hi",
+            "original_title": "The Night of Life: Before You Think About It",
+            "overview": "During a single intense night, a father and son become trapped in an unexpected situation that forces them to confront guilt, responsibility, and a life-changing decision that tests their relationship.",
+            "popularity": 0.0368,
+            "poster_path": "/xBTJepTUOWPuFdmqtv5loYgZeU.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mOHrejRUZca57WShoCI1lLioNHl.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1637126,
+            "title": "Sorority House Guillotine",
+            "original_language": "en",
+            "original_title": "Sorority House Guillotine",
+            "overview": "A bikini pool party turns violent when a rampaging hunter feels the curse of flesh and vengeance awaken within him",
+            "popularity": 1.0521,
+            "poster_path": "/6BY5mgun5TH3yDM59HRq6sRKsXC.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1xVh0wjvzTtxNw1wqv5q53GdDdJ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1636538,
+            "title": "Syria's Woman at the Top",
+            "original_language": "en",
+            "original_title": "Syria's Woman at the Top",
+            "overview": "Lyse Doucet speaks to Hind Kabawat, Syria's minister for social affairs and labour and the only female minister in the transitional government.",
+            "popularity": 0.0143,
+            "poster_path": "/ykIgKBZfpy3y4Aoi94jc7xYkhRa.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2gTaXwiQpHnXqPJW8XgNJCJ3Mdk.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1635176,
+            "title": "Halifax Pier",
+            "original_language": "en",
+            "original_title": "Halifax Pier",
+            "overview": "At the end of a tangled relation- ship, Myra and Percy begin to feel the anxiety of the everyday creep in.",
+            "popularity": 0.7031,
+            "poster_path": "/6c18ZQhDjNgTawAaa6gWUe9ireR.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1634839,
+            "title": "Pause",
+            "original_language": "en",
+            "original_title": "Pause",
+            "overview": "A group of friends start to notice strange happenings while watching a movie. | Winner of the 2026 Michigan Student Film Festival Honor Award",
+            "popularity": 0.0071,
+            "poster_path": "/ghf4lLwnenuCcptBFflQSli3C7O.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qQwPFvsp4Ue76HNlmuGBrAeUTN8.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1632976,
+            "title": "A Bird Sits Atop the Spire",
+            "original_language": "en",
+            "original_title": "A Bird Sits Atop the Spire",
+            "overview": "A sole bird sits atop a spire, observing those around them.",
+            "popularity": 0.0143,
+            "poster_path": "/497oa3z0a4DBp1V2WPdGbMRmVhu.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6rLaRBNSwnrt9JG7himGqYpPnkz.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1630440,
+            "title": "Bad Voodoo",
+            "original_language": "en",
+            "original_title": "Bad Voodoo",
+            "overview": "Two escaped convicts break into a house and take a hostage, only to discover that the hideout houses something far more dangerous: a voodoo curse born from a grieving couple’s thirst for vengeance. As the night spirals into terror, they must battle an unseen power that feeds on guilt, blood, and lost souls.",
+            "popularity": 0.9395,
+            "poster_path": "/8z9CkHQaPy4eaoVwFubQF0iqgBt.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ioLTv6BTRT7ShLHcDx8Q5TOXwgk.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1628484,
+            "title": "Katt Williams: The Last Report",
+            "original_language": "en",
+            "original_title": "Katt Williams: The Last Report",
+            "overview": "Back for his fourth Netflix stand-up special, comedy icon Katt Williams delivers his famously bold takes on conspiracies, celebrities and the world at large in this electrifying set.",
+            "popularity": 1.7937,
+            "poster_path": "/n9UBtHFf1zYk6Vq93MFYdbZVAj4.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1623007,
+            "title": "Chef’s Kiss",
+            "original_language": "en",
+            "original_title": "Chef’s Kiss",
+            "overview": "Lauren travels to Italy to rebrand Russo Pasta Sauce, but her culture clash with Mason and Francesca's culinary heritage evolves into deeper revelations about love, life, and career priorities.",
+            "popularity": 0.9468,
+            "poster_path": "/AjjUXY672vtwvHeJZU3R8m3fxFN.jpg",
+            "release_date": "2026-02-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1nIEqN0j7MhyZHI7rWplTHwzgPd.jpg",
+            "genre_ids": [
+                37,
+                28
+            ],
+            "id": 1637831,
+            "title": "Bullet Ridden Basement",
+            "original_language": "en",
+            "original_title": "Bullet Ridden Basement",
+            "overview": "A duelist breaks into a skilled gunslingers basement to kill him and gain infamy. What the duelist didn't expect was that the gunslinger heard he was coming and was prepared for a gun fight.",
+            "popularity": 0.0854,
+            "poster_path": "/wMpZP85Aod7GpkQ4MuoEoQrSuWt.jpg",
+            "release_date": "2026-02-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nDfWuLyHYg4QgE3gJvrpdzaog4F.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1634541,
+            "title": "Guy Martin's House Without Bills",
+            "original_language": "en",
+            "original_title": "Guy Martin's House Without Bills",
+            "overview": "Guy's rolling up his sleeves as he explores how to make your home cheaper to heat. Using all his engineering experience, can Guy make energy bills a thing of the past?. He will start by looking at insulation and banishing those drafts with the aid of an air tester. Nothing is left to chance with triple-glazing, solar panels, battery storage and even the unfairly maligned 'Heat Source Pumps'.",
+            "popularity": 0.8723,
+            "poster_path": "/4xFXyPF8KPKB4G25ORQJl0jIitO.jpg",
+            "release_date": "2026-02-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1632466,
+            "title": "The two stories of 2026",
+            "original_language": "en",
+            "original_title": "The two stories of 2026",
+            "overview": "We follow two different stories that are relevant in the time of 2026. The first one follows an adolescent girl and her grandmother, and the other one, two friends going on a vacation.",
+            "popularity": 0.0297,
+            "poster_path": "/8ci25V0F57rKngwGrLvfJyb5GGL.jpg",
+            "release_date": "2026-02-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

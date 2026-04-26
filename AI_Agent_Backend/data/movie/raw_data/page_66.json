@@ -1,0 +1,405 @@
+{
+    "page": 66,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/4ursSs9kOhK8Kbi16vmV4CkFFLE.jpg",
+            "genre_ids": [
+                9648,
+                27
+            ],
+            "id": 1603162,
+            "title": "Kooche-Ye Tanhayi",
+            "original_language": "en",
+            "original_title": "Kooche-Ye Tanhayi",
+            "overview": "An endless, dark alley becomes the gateway to a truth buried deep within a man’s nightmare",
+            "popularity": 0.0143,
+            "poster_path": "/n9wPHAFTlWbsWn3Z09TFr0XCk5E.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1600857,
+            "title": "Souper",
+            "original_language": "en",
+            "original_title": "Souper",
+            "overview": "When a young woman discovers that the soup she cooks can temporarily restore her father’s fading memories, she must decide whether to sacrifice her own future to keep him with her… or let him go.",
+            "popularity": 0.1243,
+            "poster_path": "/atk7vtyB8oGIsTka8KukfKtbr5p.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kj9Tg5IPQGbjSUyLcuqTUyqxSLV.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 1597744,
+            "title": "The Winster Werewolf",
+            "original_language": "en",
+            "original_title": "The Winster Werewolf",
+            "overview": "John and his 'Cameraman' document an 18th Century werewolf tale from the picturesque village of Winster - but who is it that stalks them through the streets there.. and what is the supernatural presence hanging over them?",
+            "popularity": 0.0214,
+            "poster_path": "/joZ1XCQIVBQG4wvXPmpKigf72zz.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qzDrK9fwhgat2nKtFnoIVZYEg2b.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1593630,
+            "title": "Off The Beaten Path",
+            "original_language": "en",
+            "original_title": "Off The Beaten Path",
+            "overview": "At Olivet, some students don’t meander past the Dairy Queen near the stoplight..but those who make the trek to the Sims Building are creative minds who are bursting with ideas. Purpose Productions presents a film that leads you through a journey of inspiration, color, and heart. All you have to do is go off the beaten path.",
+            "popularity": 0.1704,
+            "poster_path": "/qtsH2kY5YR3fDqpob2qWLzZXjnt.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tgjK8Uk6N8TzwjpkKAx1jcyrdit.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1593419,
+            "title": "The Making of Jay Kelly",
+            "original_language": "en",
+            "original_title": "The Making of Jay Kelly",
+            "overview": "From the immersive opening shot to the emotional final line, go behind the scenes with director Noah Baumbach, George Clooney, Adam Sandler and more.",
+            "popularity": 0.4238,
+            "poster_path": "/wdYWaCYcTmyAgTN2AHCrjYPi0cp.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.833,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                10751
+            ],
+            "id": 1593217,
+            "title": "Beaver Marsh",
+            "original_language": "en",
+            "original_title": "Beaver Marsh",
+            "overview": "In auteur Rowan Benda's absurdist family drama, estranged quadruplets reunite as their childhood land is overrun by a group of beavers and family secrets threaten to unfold.",
+            "popularity": 0.0429,
+            "poster_path": "/uW9JuZmde7lG8mYvNr0gYyCwDOv.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                37,
+                35
+            ],
+            "id": 1593166,
+            "title": "Rock, Paper, Scissors, DRAW!",
+            "original_language": "en",
+            "original_title": "Rock, Paper, Scissors, DRAW!",
+            "overview": "Two best friend’s day is turned upside down after a short trip to the park turns into a £70 parking ticket.",
+            "popularity": 0.1316,
+            "poster_path": "/2xC4Hwq2quHbKNb74mJJiSW5WX9.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qfSU6oRL3CrwPfBerLxG8Zf7cp6.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1593022,
+            "title": "Evil Postal Service Guy",
+            "original_language": "en",
+            "original_title": "Evil Postal Service Guy",
+            "overview": "Two friends have their hangout disrupted when a mysterious postal service worker knocks on their door.",
+            "popularity": 0.0932,
+            "poster_path": "/gBit90Kzx9od7BrhDlqQ3nf4wN3.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8kJdfHbaLvPcfWEqit6eJeVBdb5.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1584780,
+            "title": "I'm Chevy Chase and You're Not",
+            "original_language": "en",
+            "original_title": "I'm Chevy Chase and You're Not",
+            "overview": "From his Saturday Night Live beginnings to a string of classic comedies, Chevy Chase has always had huge comedic range. He is also a complex and contradictory human being. Featuring revealing interviews with those closest to him, this documentary digs into the talent, flaws, and humanity that shaped an icon.",
+            "popularity": 1.4207,
+            "poster_path": "/gxPOVkbNQJX94M5wRznyxaV2Svy.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xCZkNeZlMEXKmOYl1gm1yIYKMRm.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1583110,
+            "title": "Jack Dee: Small World",
+            "original_language": "en",
+            "original_title": "Jack Dee: Small World",
+            "overview": "Recorded live at the London Palladium, join Jack Dee as he guides you through his varied life and career with his customary charm and well-known gift for talking absolute rubbish on any given subject.",
+            "popularity": 0.1216,
+            "poster_path": "/2im9uopWrUBEWOiTXkYhaOyPEHs.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h5hCdU9KvcCbBihSNfn3vtML7tV.jpg",
+            "genre_ids": [
+                10751,
+                35,
+                10402
+            ],
+            "id": 1566269,
+            "title": "The First Snow of Fraggle Rock",
+            "original_language": "en",
+            "original_title": "The First Snow of Fraggle Rock",
+            "overview": "When the holidays are filled with unexpected adventures and challenges, the Fraggles learn to appreciate each day for being unique and special, like a snowflake.",
+            "popularity": 5.8555,
+            "poster_path": "/xyxAOTToALUkeFS9x5V6MOv8YWr.jpg",
+            "release_date": "2025-12-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ecEhQoEEqKNhbL7sbDCJ7dNzf4Q.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                10770
+            ],
+            "id": 1563996,
+            "title": "Do You Fear What I Fear?",
+            "original_language": "en",
+            "original_title": "Do You Fear What I Fear?",
+            "overview": "When Claire lands her dream job in the city, she thinks she’s finally escaped her picture-perfect Christmas hometown. But her fresh start turns chilling when eerie holiday decorations begin appearing in her apartment… each one a message from someone who knows her too well. Who is the dangerous ‘Secret Santa’ watching her? Is it her charming new neighbor? The ex who won’t let go? To find out, Claire will have to turn the tables and set a trap of her own.",
+            "popularity": 0.9453,
+            "poster_path": "/tweRvn1nnpq24eOIiGJBPFZB8RU.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.333,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5tBhze1JKSzPSB9t3FjzwikCjoi.jpg",
+            "genre_ids": [
+                10770,
+                10749
+            ],
+            "id": 1554293,
+            "title": "Christmas at the Inn",
+            "original_language": "en",
+            "original_title": "Christmas at the Inn",
+            "overview": "When a devoted café owner returns home to help her family host the town’s cherished Yuletide Potluck, she unexpectedly reunites with the man from a disastrous blind date twenty years ago – a military engineer – only to discover that Christmas may serve them both with a second chance at love.",
+            "popularity": 0.8362,
+            "poster_path": "/g7CjRLLJWtBCJXfiv9ouGXNpl0M.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jI2a1esySiINljugDL3x4UwsRgU.jpg",
+            "genre_ids": [
+                16,
+                12,
+                878
+            ],
+            "id": 1523663,
+            "title": "Winter of Empires",
+            "original_language": "en",
+            "original_title": "Winter of Empires",
+            "overview": "To avoid galactic war, the treatment of a frozen planet and its people must be decided.",
+            "popularity": 1.0087,
+            "poster_path": "/hGqbJHB03FagiKDL47CL5fbWbED.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v8tpkxm7AhLu69eaZKJLsNaSL5.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                35
+            ],
+            "id": 1392796,
+            "title": "Diary of a Wimpy Kid: The Last Straw",
+            "original_language": "en",
+            "original_title": "Diary of a Wimpy Kid: The Last Straw",
+            "overview": "When laidback Greg finds himself at odds with his dad's outsized expectations, pressure builds to turn his act around. After a series of hilarious near disasters, Greg's dad presents him with an ultimatum that just might challenge his wimpy ways for good.",
+            "popularity": 7.0976,
+            "poster_path": "/emcCjpC289NxAGuVwlItHCTrgT7.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.766,
+            "vote_count": 32
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hXdmyZptwFqMEQgo2BGuE4ieXK6.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1307804,
+            "title": "Something of a Monster",
+            "original_language": "en",
+            "original_title": "Something of a Monster",
+            "overview": "In 1984, a woman with a phantom pregnancy is exiled to a remote Catskills inn where she becomes convinced that she is the target of a mysterious woman in the woods who will stop at nothing to be a mother.",
+            "popularity": 0.6896,
+            "poster_path": "/deNrmbmWxs4KbYqpRbhv791PBdf.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tx6k24kEGxc4sEqxb7KJCJCHbj7.jpg",
+            "genre_ids": [
+                35,
+                10402
+            ],
+            "id": 1306400,
+            "title": "Merrily We Roll Along",
+            "original_language": "en",
+            "original_title": "Merrily We Roll Along",
+            "overview": "Franklin Shepard is a talented Broadway composer who abandons his theater career and all his friends in New York in order to produce films in Los Angeles. The story begins at the height of his Hollywood fame and moves backwards in time, showing snapshots of the most important moments in Frank’s life that shaped the man he is today. A live recording of the 2024 Tony Award-winning Broadway revival of Stephen Sondheim and George Furth's musical, filmed at the Hudson Theatre in New York City.",
+            "popularity": 1.9833,
+            "poster_path": "/8h3uNPMdQKr7ffwAjU0aURFqIK.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/452fDCYZSvWlklDN3rqbz7HpGvh.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1187130,
+            "title": "Everything & the Universe",
+            "original_language": "en",
+            "original_title": "Everything & the Universe",
+            "overview": "Jane and Henry meet on their way to the wedding of their friend Sam and close professor of Brian. When they arrive duo discover they are both in love with the same woman.",
+            "popularity": 1.547,
+            "poster_path": "/xYfHGN6g1dgRGqxj05XUIsa49d6.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/18KD4JzKcPgPpZ6aqhz96b8aeRM.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1177865,
+            "title": "Riley",
+            "original_language": "en",
+            "original_title": "Riley",
+            "overview": "The life of a disciplined high school athlete begins to unravel when his queer identity competes against the idea of who he was supposed to be.",
+            "popularity": 1.3725,
+            "poster_path": "/1vW8CLfLfZ3KAG52G7a6ET3s61N.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9x19wAV50yJ0J80jf1xHtju7O9o.jpg",
+            "genre_ids": [
+                53,
+                878,
+                27
+            ],
+            "id": 1127839,
+            "title": "Raptus",
+            "original_language": "en",
+            "original_title": "Raptus",
+            "overview": "After surviving a brutal assault, Sarah orders a new form of experimental android therapy called Raptus. But instead of helping her reclaim her mind, her new companion's controls will be pushed to the limit, putting her in extreme danger.",
+            "popularity": 1.7215,
+            "poster_path": "/smQ8S7lvbBR8as0vE7XK5Aj6C5H.jpg",
+            "release_date": "2025-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 7
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

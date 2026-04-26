@@ -1,0 +1,397 @@
+{
+    "page": 300,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                36,
+                18
+            ],
+            "id": 1414367,
+            "title": "my generic christian movie",
+            "original_language": "en",
+            "original_title": "my generic christian movie",
+            "overview": "Faith, love and lies.",
+            "popularity": 0.0256,
+            "poster_path": "/igbEFMJabBb81UZE9B4G0TL9quE.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t61ddnNhjFJ6hC0gPi4lH4OwOf5.jpg",
+            "genre_ids": [
+                99,
+                80,
+                18
+            ],
+            "id": 1414275,
+            "title": "Diddy: Monster's Fall",
+            "original_language": "en",
+            "original_title": "Diddy: Monster's Fall",
+            "overview": "Disgraced hip-hop mogul, Sean 'Diddy' Combs could no longer buy his way out of trouble when a September 2024 grand jury indicted Combs on a racketeering conspiracy including sex trafficking, forced labor, and bribery. No bail meant jail.",
+            "popularity": 0.2747,
+            "poster_path": "/nNW5MBRe0zoeyyRVnfOq3cuYzqn.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u7JfnNK96IW7KUpDMZppOfy9hom.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1409633,
+            "title": "The Devil Inside Her",
+            "original_language": "en",
+            "original_title": "The Devil Inside Her",
+            "overview": "An ancient evil lurks betwixt the walls in the castle of the Bormoncinis, and Catherine seems to have inherited the family curse along with the estate. During the Inquisition, the castle was a hotbed of religious zealotry overseen by a madly devout monk named, where women were persecuted and burned as witches. With Catherine’s arrival, old demons have awoken, and the past has come back to haunt the castle.",
+            "popularity": 0.3009,
+            "poster_path": "/a7BdnAmddwJTS3bKWuBDnVN6jmx.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uYc6srFC6YH4FXUaDDYh18mxs9b.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1386514,
+            "title": "Bill Maher: Is Anyone Else Seeing This?",
+            "original_language": "en",
+            "original_title": "Bill Maher: Is Anyone Else Seeing This?",
+            "overview": "With his signature sardonic wit and unfiltered approach, acclaimed comedian Bill Maher offers up his scathing commentary on the hypocrisies of both conservative and liberal politics, as well as trends in modern parenting, sex and dating, and religion.",
+            "popularity": 0.4722,
+            "poster_path": "/wa7MdHEzHxwMqXy2bPA5pD5VDVY.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/87ZUdRVa2WzZqtOceYrbLIg5uy.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1377946,
+            "title": "Match Fixing - The Nation At Stake",
+            "original_language": "hi",
+            "original_title": "Match Fixing - The Nation At Stake",
+            "overview": "A secret war was hatched. A fake narrative took shape. A nation was deceived. Unveil a shocking conspiracy that shook the country.",
+            "popularity": 0.4505,
+            "poster_path": "/szmEGYLFC7caihW0qrOoWgcMn5c.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1286433,
+            "title": "Somewhere in Montana",
+            "original_language": "en",
+            "original_title": "Somewhere in Montana",
+            "overview": "Montana cattle rancher John Alexander is a strong-minded individual and a man of few words. Because he’s land-rich but cash-poor, he grudgingly accepts an offer from a production company to use his land as a film location. Though it’s good money, the tough rancher doesn’t trust that the Hollywood film crew will treat his land with the respect it deserves. Alexander holds onto a deeply traditional vision of his world just as the film’s director, a creative urbanite named Fabian, maintains his own vision for his film. Both men are hoping for the best: Alexander wants to save his ranch, and Fabian wants to be catapulted to the next 'it' filmmaker.",
+            "popularity": 0.5258,
+            "poster_path": "/9jEucfo5VRbHagnZk6PvNkqDXTX.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rlcrzAtqW1G0mSt0zSiIzblrSpt.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1250629,
+            "title": "Bank of Dave 2: The Loan Ranger",
+            "original_language": "en",
+            "original_title": "Bank of Dave 2: The Loan Ranger",
+            "overview": "Two years after founding his own bank, local hero Dave Fishwick takes on the predatory payday lenders bringing misery to his small English town.",
+            "popularity": 0.8974,
+            "poster_path": "/5gYlz36CufxMrv7uQbI4oqMut48.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.125,
+            "vote_count": 24
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iSzC7OVz7qbBdLTFPeIZ8maNjWG.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 1168401,
+            "title": "Laws of Man",
+            "original_language": "en",
+            "original_title": "Laws of Man",
+            "overview": "A pair of U.S. marshals search for a wanted murderer in Nevada at the height of the Cold War and encounter more than they bargained for.",
+            "popularity": 1.1527,
+            "poster_path": "/hPm6RPT9CrzzPzbIOHbB83w9dQ2.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zjPOZtbAZPjF70dLUN2NWT3Tl1J.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1091862,
+            "title": "Black Diamond",
+            "original_language": "en",
+            "original_title": "Black Diamond",
+            "overview": "Follows a young woman whose idyllic life with her hedge funder boyfriend turns it into a deadly triangle of lust, obsession and murder after meeting a local cowboy handyman.",
+            "popularity": 1.3148,
+            "poster_path": "/6Tzq8vYW5ji0WQnMkg8kBFx3tWJ.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rHKysecdKMeu0g6UkXTlREdYCHV.jpg",
+            "genre_ids": [
+                10402,
+                10751,
+                14
+            ],
+            "id": 1091189,
+            "title": "Bart Bagalzby and the Garbage Genie",
+            "original_language": "en",
+            "original_title": "Bart Bagalzby and the Garbage Genie",
+            "overview": "Set in 1999, in a typical suburban town, Bart Bagalzby is a high school kid who wants to be more popular. His best friends are a diverse group of not-so-cool kids and geeks. Bart is interested in Grace, one of the school's most popular girls, and he thinks if he becomes a rock star, Grace might finally notice him. While Bart is tossing out the garbage at his part-time job, a very unconventional Genie emerges from the garbage can, rewarding Bart with three wishes. But after several missteps and some failed magic, Bart's plans start losing steam. Finally, Bart finds his own inner magic, and he and his friends become an amazing rock band playing all of their own tunes.",
+            "popularity": 0.1853,
+            "poster_path": "/7dr4gJhPM5e23t1FH9BvYUrkOe5.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6hoQQtKcG4HtzCko46uTcjc4lOe.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1032557,
+            "title": "Roswell Delirium",
+            "original_language": "en",
+            "original_title": "Roswell Delirium",
+            "overview": "During the 1980s the US is hit by a wave of nuclear attacks, and after the fallout those who remain pretend like everything is normal even though they are all experiencing radiation poisoning. A young girl named Mayday tries to make contact on a series of ham radios with her father who is in space on a shuttle mission.",
+            "popularity": 0.8572,
+            "poster_path": "/4hDwClUpdveE1qUgkgqlqy4Ps3p.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dLTRfeMseMZNylf7ezaHdwuVPAg.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 990204,
+            "title": "Street Trash",
+            "original_language": "en",
+            "original_title": "Street Trash",
+            "overview": "A group of homeless misfits must fight for survival when they discover a plot to exterminate every homeless person in the city.",
+            "popularity": 1.421,
+            "poster_path": "/plOI2sV2bRZUkcngCNfz2zlU1Ip.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ydFtw0hbwozGyW72kw3A0uWCiW3.jpg",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 955496,
+            "title": "Fateh",
+            "original_language": "hi",
+            "original_title": "फ़तेह",
+            "overview": "Ex-Special Ops officer Fateh Singh springs back to action when a girl falls prey to a cybercrime syndicate. Racing against time, can he bring down the mafia?",
+            "popularity": 1.3335,
+            "poster_path": "/cw8DitAELYtWSD1P8yd0hzufVHj.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.794,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t80qHjUxbInjfK5tsuOcfSL657i.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 876118,
+            "title": "Disfluency",
+            "original_language": "en",
+            "original_title": "Disfluency",
+            "overview": "When Jane fails her final college class, she returns home to her parent's lake house where she comes to terms with the confusing trauma that derailed her senior year.",
+            "popularity": 0.3517,
+            "poster_path": "/mRENGTnQKdzBdg3pLitxrcLqTpk.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wEOqE5UyPqouk88mPxxUQViUaiM.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 826338,
+            "title": "Diane Warren: Relentless",
+            "original_language": "en",
+            "original_title": "Diane Warren: Relentless",
+            "overview": "An intimate look at the life, career and process of one of the most accomplished songwriters of all time, Diane Warren.",
+            "popularity": 0.9625,
+            "poster_path": "/uhfvnmtq6cgpI038YrRsgmThb2D.jpg",
+            "release_date": "2025-01-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1541630,
+            "title": "By the Rules of Meeple! - Brawl Stars Animation",
+            "original_language": "en",
+            "original_title": "By the Rules of Meeple! - Brawl Stars Animation",
+            "overview": "Introducing Meeple!  Welcome to Brawl Stars!",
+            "popularity": 0.0143,
+            "poster_path": "/lNiv6y3qqXkS9nCA2fOUWICfXdX.jpg",
+            "release_date": "2025-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1541403,
+            "title": "Archive of My Own",
+            "original_language": "en",
+            "original_title": "Archive of My Own",
+            "overview": "Missed it the first time? This is your encore.  Join us for the exclusive premiere screening of the recorded performance of Archive of My Own — the critically acclaimed comedy play by Annabel McConnachie, originally performed at the Hudson Guild Theater on July 24th, 26th, and 27th as part of the New York Theater Festival.  On August 5th, Archive of My Own proudly took home Best Production and Best Director (Zoé Zifer) at the NY Theater Festival Awards. Now, for the first time, experience the magic of this award-winning play on screen.  ABOUT THE SHOW: A coming-of-age story for the fanfic generation.‘Archive of My Own’ explores a young woman’s struggle to reconcile the steamy, highly choreographed love scenes from her fanfiction past with the jarringly messy and unpredictable world of real-life intimacy – through a series of her own authentic, verbatim Glee fanfiction excerpts.",
+            "popularity": 0.1766,
+            "poster_path": "/au9tGOJMasYaK1fPhqczDWxexKt.jpg",
+            "release_date": "2025-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lH5yHny6AAGMzUFNPiw11V1lNdC.jpg",
+            "genre_ids": [],
+            "id": 1477704,
+            "title": "Together",
+            "original_language": "en",
+            "original_title": "Together",
+            "overview": "Stranded on a rural road, Kate and her young son must trust a stranger to help them reach safety while also striving to reconnect and heal their fractured bond.",
+            "popularity": 0.1179,
+            "poster_path": "/Acfpo54tQjj042mJvCVwThmLVoZ.jpg",
+            "release_date": "2025-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1415228,
+            "title": "Clown Hunters",
+            "original_language": "en",
+            "original_title": "Clown Hunters",
+            "overview": "Watch Jack and Connor face the consequences of their actions as an old foe reemerges with a new face in this mind-bending investigative psychological horror-thriller drama created by the minds behind \"Gnome Hunters\" and \"A Christmas Carol\"",
+            "popularity": 0.1341,
+            "poster_path": "/hDgjOlWzGfqfQya30hTkVxNToCJ.jpg",
+            "release_date": "2025-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/99PUgzsqRu9uUPQkznDIP1lfw1k.jpg",
+            "genre_ids": [
+                53,
+                80
+            ],
+            "id": 1411790,
+            "title": "Close Shave",
+            "original_language": "hi",
+            "original_title": "Close Shave",
+            "overview": "As torrential rain lashes the city, a barber shop provides brief shelter from the chaos outside. But with a serial killer on the loose, marked by a distinct  tattoo, even this small little salon is gripped in tension.",
+            "popularity": 0.0143,
+            "poster_path": "/kwgFrbzVWIseO6bLA8ywWJugkwn.jpg",
+            "release_date": "2025-01-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

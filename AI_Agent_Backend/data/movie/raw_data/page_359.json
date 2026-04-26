@@ -1,0 +1,408 @@
+{
+    "page": 359,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ffZkPF1wv2mmAmBOoDkbHR530uM.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1378472,
+            "title": "Jack's Lantern",
+            "original_language": "en",
+            "original_title": "Jack's Lantern",
+            "overview": "A lonely boy, who believes his jack-o-lanterns come to life, is drawn to carve a pumpkin on Halloween night. While his mother tries to shield him from the scary truth.  This suspenseful Halloween drama, is a proof of concept for a feature screenplay.",
+            "popularity": 0.0992,
+            "poster_path": "/iKWKO7NoOyisR4zkHVDY5ZV3XwO.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yxJXwHz2rpubI2EZHzEeTSQd3I2.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1378068,
+            "title": "Show",
+            "original_language": "en",
+            "original_title": "Show",
+            "overview": "Observation. Consumption.",
+            "popularity": 0.1123,
+            "poster_path": "/88nQj9OHOqRhhxTqQCMVZ91Gsjc.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sF7ulLTMpOyvlNPbT7C4TlopADR.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1377197,
+            "title": "The Bastard Son of Goatwoman",
+            "original_language": "en",
+            "original_title": "The Bastard Son of Goatwoman",
+            "overview": "A year after a terrible accident, three friends reunite for a slumber party movie marathon.",
+            "popularity": 0.0755,
+            "poster_path": "/ddD7ob7xGUQZZ6ZWQDN5Vw9uiIy.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vmEWk8hIRZ6DAARWDtKumjb3DMb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1376998,
+            "title": "See Her Be Her",
+            "original_language": "en",
+            "original_title": "See Her Be Her",
+            "overview": "The story of women's baseball around the world follows the lives of seven star players at the pinnacle of their game who are forging a path forward for future generations of female athletes.",
+            "popularity": 0.12,
+            "poster_path": "/70OWa9GxQUw4S8NCnKMTOW9bLF1.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                10770
+            ],
+            "id": 1376495,
+            "title": "Don't Scream, It's Me!",
+            "original_language": "en",
+            "original_title": "Don't Scream, It's Me!",
+            "overview": "Fifteen years ago, Liz's ex-boyfriend was caught robbing a bank. Now he's in her backyard, asking her to hide him after a prison escape. She agrees to help - once her husband is out of the house.",
+            "popularity": 0.2252,
+            "poster_path": "/77ej3FWxTyHrpLRl0n1uo9F8Ni1.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vvWffl34rosQScZbWWcWwoRqYqw.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 1364590,
+            "title": "Chris Brown: A History of Violence",
+            "original_language": "en",
+            "original_title": "Chris Brown: A History of Violence",
+            "overview": "A biographical documentary that delves into the controversial personal life of iconic singer Chris Brown, charting his journey from a troubled childhood to global superstardom. It explores his violent public record, including allegations of domestic violence, assault charges and sexual misconduct, while questioning how a man with such a turbulent history maintains his celebrity status. With expert and cultural commentary layered throughout, the film offers thoughtful reflections on the cycle of abuse and its lasting psychological impact, shedding light on the experiences of survivors and the aftermath of their trauma.",
+            "popularity": 0.2775,
+            "poster_path": "/seykQd8kCYvaiNSDtx16DkjkXMY.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361422,
+            "title": "Return to Sender",
+            "original_language": "en",
+            "original_title": "Return to Sender",
+            "overview": "When a weathered old envelope appears in the mailbox of Meg's new apartment marked Return to Sender, she joins the building manager Ollie along with podcaster Ellen and partner Pete to find out who sent this mysterious love letter.",
+            "popularity": 0.548,
+            "poster_path": "/2lYe79lR80Ty5avD549lsTLuXUo.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jV3TFEppNdOFcb3XtXMwHLbeTgi.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1359868,
+            "title": "The 5-Year Christmas Party",
+            "original_language": "en",
+            "original_title": "The 5-Year Christmas Party",
+            "overview": "Over five years, Alice and her old theater school rival, Max, reunite each holiday season to work at a Chicago catering company's Christmas parties.  While their undeniable chemistry grows, the timing is never right for romance - until the company's final season pushes them to confront their true feelings.",
+            "popularity": 0.3227,
+            "poster_path": "/ilGPxk7aZDf5F1jebuB6OzPDkwm.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.6,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                80
+            ],
+            "id": 1339158,
+            "title": "The Ego Death of Queen Cecilia",
+            "original_language": "en",
+            "original_title": "The Ego Death of Queen Cecilia",
+            "overview": "In an effort to get back to the top, a washed-up YouTube star decides to blackmail an old high school rival. But when things go awry, she finds herself ensnared by a group of neo-nazis, trafficking drugs across the Texas / Mexico border.",
+            "popularity": 0.1857,
+            "poster_path": "/o9iv5Hjek1FNlOHRD60Yd8HSiJv.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                18
+            ],
+            "id": 1329279,
+            "title": "Detours Ahead",
+            "original_language": "en",
+            "original_title": "Detours Ahead",
+            "overview": "A woman retraces a childhood road trip, following a journey from grief to acceptance as she drives through a changing landscape.",
+            "popularity": 0.0071,
+            "poster_path": "/zLGQRuJny7H8CrpevkzzguBSzdm.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rccxaHHkTdaJVm2XCEgYjNKcuBr.jpg",
+            "genre_ids": [
+                99,
+                36,
+                10402
+            ],
+            "id": 1314763,
+            "title": "Chinatown Cha-Cha",
+            "original_language": "en",
+            "original_title": "女人世界",
+            "overview": "The 92-year-old previous nightclub dancer Coby Yee decides to get back on stage again after joining the senior dance troupe Grant Avenue Follies. Together they go on a tour for the last time, bridging once isolated Chinese communities in the US, Cuba and China.",
+            "popularity": 0.8804,
+            "poster_path": "/dvhY6MgdcBGQxnP2bra41UfEYmh.jpg",
+            "release_date": "2024-10-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hQfUCgBFEsPxziphKvrWtvxcLm0.jpg",
+            "genre_ids": [
+                27,
+                16
+            ],
+            "id": 1406905,
+            "title": "billy invites you home",
+            "original_language": "en",
+            "original_title": "billy invites you home",
+            "overview": "Billy invites you to his home.",
+            "popularity": 0.0998,
+            "poster_path": "/obLyw32gXEacXH6jtcppHarlkkk.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9lBA3CnumJSrZu0AvzDWtVwNSSk.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1398538,
+            "title": "I Still Love You",
+            "original_language": "en",
+            "original_title": "I Still Love You",
+            "overview": "A struggling couple decide to play the \"Couples\" game of \"We're Not Really Strangers\", which will determine the status of their relationship. The game will either strengthen their relationship, or break it.",
+            "popularity": 0.1023,
+            "poster_path": "/fsyKws4KrayALZPHuZHnvIqkDuD.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b14pVcrlNBT9c44PMYfSF54zcBL.jpg",
+            "genre_ids": [
+                80,
+                53
+            ],
+            "id": 1392259,
+            "title": "Wages of Sin",
+            "original_language": "en",
+            "original_title": "Wages of Sin",
+            "overview": "Thomas Blackwell is plunged into L.A.'s brutal underworld. Hunted by a lethal fentanyl organization and betrayed by corrupt forces profiting from its deadly spread, he must clear his name to save his life and family.",
+            "popularity": 0.637,
+            "poster_path": "/20iQ5ls7fpnemcwemq6gHc1Ar8W.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.667,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                28,
+                80
+            ],
+            "id": 1383164,
+            "title": "Start Up",
+            "original_language": "en",
+            "original_title": "Start Up",
+            "overview": "Brothers, Pete and Norm Stuckey, will do anything to make sure their brand-new make-up startup is successful. Pass out flyers, hit-up social media influencers...and even borrow money from their town's local loan shark. With the clock ticking to pay him back, and their product missing days before their company launch, they'll have to turn to a late-night, infomercial 'fixer' to save their business...and their lives.",
+            "popularity": 0.1914,
+            "poster_path": null,
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gcdCQB7jVOw7y76a0AqUVgzJQ2W.jpg",
+            "genre_ids": [],
+            "id": 1377691,
+            "title": "Lovely",
+            "original_language": "en",
+            "original_title": "Lovely",
+            "overview": "An up-and-coming boxer from the projects starts to question his dream once an unforeseen circumstance enters his life.",
+            "popularity": 0.1139,
+            "poster_path": "/8DROWD5dHovMwzjgT8fJ4xbuAk2.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lHuKjDlEcdiyu3Lgx67FMAOq3Pd.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1363464,
+            "title": "The Aegean",
+            "original_language": "en",
+            "original_title": "The Aegean",
+            "overview": "A widowed Greek fisherman and a teenage refugee form an emotional bond while sailing the azure waters of the Aegean Sea.",
+            "popularity": 0.2667,
+            "poster_path": "/dOj9xbUbSBcmZOZJeIvHB7z5CoH.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Afg1L0k9C0upG62d74CJiFv5Hdm.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1360823,
+            "title": "Seth Meyers: Dad Man Walking",
+            "original_language": "en",
+            "original_title": "Seth Meyers: Dad Man Walking",
+            "overview": "​Emmy®-winning writer, New York Times bestselling author, and SNL alum Seth Meyers stars in his first HBO stand-up special. Taped at The Vic Theatre in Chicago, Meyers shares his hilarious reflections on family, generational legacies, and more.",
+            "popularity": 0.4462,
+            "poster_path": "/dnYkySTeTwDrHuBMeU3ImhMWIVe.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i0xXEW49jmEKksCsS18r8H6qfGy.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749,
+                18
+            ],
+            "id": 1359867,
+            "title": "The Christmas Charade",
+            "original_language": "en",
+            "original_title": "The Christmas Charade",
+            "overview": "A cautious librarian raised by home security experts finds herself in a real-life adventure when a blind date mix-up leads her into an undercover FBI operation. Forced to pose as the girlfriend of Special Agent Josh, she helps him track down an art thief targeting the Saint Nicholas Ruby at a Christmas Eve charity ball.",
+            "popularity": 0.5637,
+            "poster_path": "/1jgFIqG7haKpxXnckzTw9pzlG4v.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ywru9pisTnGTeTBqCnqhN3Q4mQJ.jpg",
+            "genre_ids": [
+                18,
+                53,
+                80,
+                10770
+            ],
+            "id": 1355802,
+            "title": "Mormon Mom Gone Wrong: The Ruby Franke Story",
+            "original_language": "en",
+            "original_title": "Mormon Mom Gone Wrong: The Ruby Franke Story",
+            "overview": "When a 12-year-old boy escapes from the home he's been raised in by a popular parent influencer, police discover that viral fame was a cover for a house of horrors.",
+            "popularity": 0.445,
+            "poster_path": "/rhvqOAAYqFQC2RSP4AH9kFmA5UH.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 8
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

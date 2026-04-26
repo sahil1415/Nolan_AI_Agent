@@ -1,0 +1,446 @@
+{
+    "page": 10,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 307534,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Free Bert",
+            "overview": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby crowd at their elite new school.",
+            "popularity": 3.3771,
+            "poster_path": "/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
+            "first_air_date": "2026-01-22",
+            "softcore": false,
+            "name": "Free Bert",
+            "vote_average": 7.773,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3aeYYriPQN7886in9bIGKnbC5eQ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 281401,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Finding Her Edge",
+            "overview": "A former ice dancer returns to the rink with an exciting new partner while holding onto feelings for her old one — her first love.",
+            "popularity": 5.9677,
+            "poster_path": "/7t6iXlbfoBSfVyINLRHms5kqfze.jpg",
+            "first_air_date": "2026-01-22",
+            "softcore": false,
+            "name": "Finding Her Edge",
+            "vote_average": 7.545,
+            "vote_count": 66
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lDmFwAaHL1kXnAfZeUTieAdUTko.jpg",
+            "genre_ids": [
+                10765,
+                10759,
+                10751,
+                18
+            ],
+            "id": 235685,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Pendragon Cycle: Rise of the Merlin",
+            "overview": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
+            "popularity": 19.6786,
+            "poster_path": "/jJfk8NXauN4UgFQ1qn9lFzEk7ib.jpg",
+            "first_air_date": "2026-01-22",
+            "softcore": false,
+            "name": "The Pendragon Cycle: Rise of the Merlin",
+            "vote_average": 7.671,
+            "vote_count": 41
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cX6dzeKsBTTXHoG3uQUuhQbqyvq.jpg",
+            "genre_ids": [
+                18,
+                10765
+            ],
+            "id": 273160,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Beauty",
+            "overview": "The world of high fashion turns dark when international supermodels begin dying in gruesome and mysterious ways. FBI Agents Cooper Madsen and Jordan Bennett are sent to Paris to uncover the truth. As they delve deeper into the case, they uncover a sexually transmitted virus that transforms ordinary people into visions of physical perfection, but with terrifying consequences.",
+            "popularity": 15.9738,
+            "poster_path": "/l6mtso50nTSvhYc3tc7xB7cYHmg.jpg",
+            "first_air_date": "2026-01-21",
+            "softcore": false,
+            "name": "The Beauty",
+            "vote_average": 6.388,
+            "vote_count": 134
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tSFndbpoEctuYviiSRJHjyC31V9.jpg",
+            "genre_ids": [
+                18,
+                80,
+                9648
+            ],
+            "id": 254071,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Steal",
+            "overview": "A typical day at Lochmill Capital is upended when armed thieves burst in and force Zara and her best friend Luke to execute their demands. In the aftermath, conflicted detective Rhys races against time to find out who stole £4 billion pounds of people's pensions and why.",
+            "popularity": 11.5615,
+            "poster_path": "/6KmlaPhsohh3Ki9XJUq0jiUYbf3.jpg",
+            "first_air_date": "2026-01-21",
+            "softcore": false,
+            "name": "Steal",
+            "vote_average": 7.4,
+            "vote_count": 128
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wmeeAR8MvvTEMX7jyOHCU7lwKTN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 308767,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Handsome Devil: Charming Killer",
+            "overview": "A three-part docuseries that unravels how Wade Wilson — a 25-year-old Florida man arrested for the brutal murders of two women — unexpectedly became a social media fixation.",
+            "popularity": 1.6506,
+            "poster_path": "/eMYeeDy7xj22JnatwxVT8wHTujI.jpg",
+            "first_air_date": "2026-01-20",
+            "softcore": false,
+            "name": "Handsome Devil: Charming Killer",
+            "vote_average": 8.7,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g7UMVHvj0RRiosQNrNvMSkINs5e.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 306657,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Star Search",
+            "overview": "Bigger talent. Higher stakes. Your vote. Anthony Anderson hosts the iconic competition show for a new generation – live. The search is on.",
+            "popularity": 0.9833,
+            "poster_path": "/rchRdbpf4Of7A4rGl4UD4tv1J1O.jpg",
+            "first_air_date": "2026-01-20",
+            "softcore": false,
+            "name": "Star Search",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3JAbnry9dlYBqaHyrPII8Fn1EpR.jpg",
+            "genre_ids": [
+                99,
+                10768
+            ],
+            "id": 314368,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Real History with Matt Walsh",
+            "overview": "confronts the lies used to rewrite America’s past. It challenges decades of propaganda, questions untouchable stories, and reexamines the history generations were taught to reject.",
+            "popularity": 0.501,
+            "poster_path": "/a7lir5jTm4qbhNjOqkdO3bVsOBC.jpg",
+            "first_air_date": "2026-01-19",
+            "softcore": false,
+            "name": "Real History with Matt Walsh",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ytPawSashRcfe4fhATSOKOadyrM.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 311938,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "120 Hours Behind Bars",
+            "overview": "Over five intense days, 120 Hours Behind Bars delivers an unfiltered look inside America's toughest jails -- where officers are outnumbered, cellblocks are overcrowded, and violence erupts without warning.",
+            "popularity": 0.2883,
+            "poster_path": "/megsN596o4oxtJTIMKvHLB8HVty.jpg",
+            "first_air_date": "2026-01-19",
+            "softcore": false,
+            "name": "120 Hours Behind Bars",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/amgkX7sNB4mE488wxpwMptVpP8Z.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 294737,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Guz Khan's Custom Cars",
+            "overview": "Guz Khan embarks on a journey to discover cars as unconventional as their owners. He test drives their creations, providing laugh-out-loud moments whilst also learning more about what modifications can do for cars, as he makes his own journey from 'car purist' to 'car modder'.",
+            "popularity": 0.3082,
+            "poster_path": "/j7lvrG0fQlspFN7NLgVQrCrTw8q.jpg",
+            "first_air_date": "2026-01-19",
+            "softcore": false,
+            "name": "Guz Khan's Custom Cars",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jqwbromgVj8amB7o0MaPHNj5lwJ.jpg",
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 312017,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Knight in the Making",
+            "overview": "Follow \"A Knight of the Seven Kingdoms\" from the page to the screen in this fascinating and comprehensive look at how HBO's newest series in the Game of Thrones universe was brought to life.",
+            "popularity": 1.3323,
+            "poster_path": "/zHE48oJaLb9da91kghWSMWA6ywj.jpg",
+            "first_air_date": "2026-01-18",
+            "softcore": false,
+            "name": "A Knight in the Making",
+            "vote_average": 5.2,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yTcSHzP9KXX7gQ3Y64LuT77oN8b.jpg",
+            "genre_ids": [
+                80,
+                18,
+                9648
+            ],
+            "id": 310925,
+            "origin_country": [
+                "NZ"
+            ],
+            "original_language": "en",
+            "original_name": "Blue Murder Motel",
+            "overview": "When an Aussie cop couple trade their badges for a quiet life managing a beachside motel in New Zealand, they plan to leave police work behind them - that is until crime comes to them.",
+            "popularity": 1.8695,
+            "poster_path": "/4UVBhyaUYTHLNXLW0Cl7lPC9FVb.jpg",
+            "first_air_date": "2026-01-18",
+            "softcore": false,
+            "name": "Blue Murder Motel",
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3st9eUeFJTTAmeYSPWg24mFtsm9.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 304806,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Hillside Strangler",
+            "overview": "For the first time in over 40 years, Frank Salerno tells his story of the Hillside Strangler manhunt, revisiting the case that changed him forever. Kenneth Bianchi shares his story on camera for the first time of his role as one of the two people behind the Hillside Strangler.",
+            "popularity": 0.4672,
+            "poster_path": "/ypqc2JSJp1N9tZYfcajPCghLlhw.jpg",
+            "first_air_date": "2026-01-18",
+            "softcore": false,
+            "name": "The Hillside Strangler",
+            "vote_average": 8.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rek9nXDNYoPwEyNhu4eHGNVDyMa.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 291334,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Fall and Rise of Reggie Dinkins",
+            "overview": "A disgraced former football player is on a mission to rehabilitate his image.",
+            "popularity": 5.3085,
+            "poster_path": "/lrF8Ve4GoazCalfbrSY52tUIXSN.jpg",
+            "first_air_date": "2026-01-18",
+            "softcore": false,
+            "name": "The Fall and Rise of Reggie Dinkins",
+            "vote_average": 4.8,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
+            "genre_ids": [
+                18,
+                10765,
+                10759
+            ],
+            "id": 224372,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Knight of the Seven Kingdoms",
+            "overview": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
+            "popularity": 38.879,
+            "poster_path": "/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
+            "first_air_date": "2026-01-18",
+            "softcore": false,
+            "name": "A Knight of the Seven Kingdoms",
+            "vote_average": 8.423,
+            "vote_count": 808
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 311037,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Narco Mennonites",
+            "overview": "A Mennonite family secretly built a drug empire from rural Canada, connecting their religious community to cartel networks across North America.",
+            "popularity": 0.4097,
+            "poster_path": "/ve7X9zVp2TZ6Dp3JiivgfAp06RP.jpg",
+            "first_air_date": "2026-01-16",
+            "softcore": false,
+            "name": "Narco Mennonites",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nQSyzXbtiwJOAaYR3cC3l5FOmOy.jpg",
+            "genre_ids": [
+                99,
+                35
+            ],
+            "id": 310891,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "David Baddiel: Cat Man",
+            "overview": "David Baddiel hosts the purr-fect combo of kitty cuteness, cat calamity and feline fun, featuring pawesome viral sensations and some famous cat-loving faces.",
+            "popularity": 0.3459,
+            "poster_path": "/jXeSvpp6RAsgsKBfrbIOmt36n98.jpg",
+            "first_air_date": "2026-01-16",
+            "softcore": false,
+            "name": "David Baddiel: Cat Man",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gHMW5Niu5TG0Xyw30j3zLfnji95.jpg",
+            "genre_ids": [
+                10759,
+                10751,
+                16,
+                35
+            ],
+            "id": 309792,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Agent P Under C",
+            "overview": "Perry the Platypus battles an evil animal agent working for ANATHEMA (the Alliance of Nefarious Animals That Has an Exceptionally Memorable Acronym).",
+            "popularity": 2.4379,
+            "poster_path": "/sCwhaa1h1Q85548mcJrSNtkUpdU.jpg",
+            "first_air_date": "2026-01-16",
+            "softcore": false,
+            "name": "Agent P Under C",
+            "vote_average": 8.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7mJ3BTlBIN3PDMw8Pm3zviOAeVS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 310050,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Lorraine Kelly’s Norwegian Odyssey",
+            "overview": "A spectacular journey which uncovers how the Viking era has left its imprint on the way of life and landscape of Norway, and the parallels observed in Lorraine’s home nation of Scotland to this day when it was once sieged under Norse rule.\n\nLorraine will meet people along her travels that are keeping the rich history of Norway alive through folk traditions and Nordic tales, and immerse herself in the crafts and culinary delicacies of the region. The TV icon will sail north along the coast to see what natural beauty it offers, spotting whales and eagles, in hopes to end her journey with a Northern Lights (aurora borealis) spectacle.",
+            "popularity": 0.3513,
+            "poster_path": "/f08EjWhcCRI6ERTn58MvT2KBk48.jpg",
+            "first_air_date": "2026-01-15",
+            "softcore": false,
+            "name": "Lorraine Kelly’s Norwegian Odyssey",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/Ak7AdQpvmZpSe9WYBd5KrgjSsSX.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 262793,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "PONIES",
+            "overview": "In 1977 Moscow, two \"PONIES\" (\"persons of no interest\") become CIA operatives and uncover a Cold War conspiracy their husbands were killed for.",
+            "popularity": 5.3485,
+            "poster_path": "/rwKS6rSAqMGnXwBVteYkHxeDLWX.jpg",
+            "first_air_date": "2026-01-15",
+            "softcore": false,
+            "name": "PONIES",
+            "vote_average": 6.8,
+            "vote_count": 68
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

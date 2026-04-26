@@ -1,0 +1,405 @@
+{
+    "page": 87,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/z1jH7urrgMbRqp66H8f7D0M1lgx.jpg",
+            "genre_ids": [
+                10749,
+                9648,
+                35,
+                18
+            ],
+            "id": 1549621,
+            "title": "A Chrismystery",
+            "original_language": "en",
+            "original_title": "A Chrismystery",
+            "overview": "After the death of her husband, Annie Willows returns to her hometown to become deputy sheriff. Though determined not to stay, a mysterious crime and the town’s warmth draw her back to what really matters—family, love and the spirit of Christmas.",
+            "popularity": 0.8046,
+            "poster_path": "/8CQHGiFLbUSrBnplhaSMkS6eefa.jpg",
+            "release_date": "2025-11-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5Me0RILsFEgNOZf50DHR7rlx4zc.jpg",
+            "genre_ids": [
+                16,
+                18
+            ],
+            "id": 1356701,
+            "title": "Two Black Boys in Paradise",
+            "original_language": "en",
+            "original_title": "Two Black Boys in Paradise",
+            "overview": "Edan (19) and Dula (18) navigate love, identity, and self-acceptance on a journey about coming into oneself and out to the world. Confronting fear, shame, and societal expectations, the boys rediscover a sense of belonging in their own paradise, in this celebration of queer love, vulnerability, and the power of embracing who you are.",
+            "popularity": 0.7582,
+            "poster_path": "/h69ErPVFNgp3W03U3MpDfwGMrL6.jpg",
+            "release_date": "2025-06-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5lQ4euO30sDin5nCifvi0vURFNd.jpg",
+            "genre_ids": [
+                28,
+                35,
+                10751
+            ],
+            "id": 1248226,
+            "title": "Playdate",
+            "original_language": "en",
+            "original_title": "Playdate",
+            "overview": "When out-of-work accountant Brian joins stay-at-home dad Jeff for a playdate with their sons, he expects a laid-back afternoon. Instead, they're chased by mercenaries, and Brian—totally unprepared—must survive one absurd obstacle after another.",
+            "popularity": 13.5496,
+            "poster_path": "/fGodXWqJkkkbSebPIlxLSygV8GY.jpg",
+            "release_date": "2025-11-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.03,
+            "vote_count": 574
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3ruxfWY30WCmRyJr46Gu1AlDg4I.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1662064,
+            "title": "Technical Difficulties",
+            "original_language": "en",
+            "original_title": "Technical Difficulties",
+            "overview": "After getting hired for a tech support company, Brian, who is frankly way too intellectual for this place, must learn to work with his delinquent coworkers as he does his best to help customers with their everyday technology problems, all the while he faces his most formidable foe... himself.",
+            "popularity": 0.0362,
+            "poster_path": "/8ZD7mePwYI5jozTJfU7wViVsBCq.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/SSbVmNvMiU5NMUU6lMtSDueADr.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1656980,
+            "title": "you're losing me: the short film",
+            "original_language": "en",
+            "original_title": "you're losing me: the short film",
+            "overview": "You're losing me is an emotional journey following a 18-year-old male and his battle against losing his partner. The film explores internal struggles and captures the loneliness and confusion that comes with losing someone and how it can affect daily life and mental health.",
+            "popularity": 0.0214,
+            "poster_path": "/hEEyPVnKc9EKWyqiPLmTCBJpyxk.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/30sMsk6s7iogZfEzDQxAwsdRWmc.jpg",
+            "genre_ids": [
+                10770,
+                10749
+            ],
+            "id": 1582700,
+            "title": "Christmas at Mistletoe Hall",
+            "original_language": "en",
+            "original_title": "Christmas at Mistletoe Hall",
+            "overview": "When Piper and Dawson are invited home for the holidays, they find themselves unraveling a series of festive clues and heartfelt challenges.",
+            "popularity": 0.621,
+            "poster_path": "/emQBmOsb9CnyplXa3Lq7P3PXSAH.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pENVzF7abqX24f4KQBksBjb7ee0.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1574279,
+            "title": "UNIX",
+            "original_language": "en",
+            "original_title": "UNIX",
+            "overview": "When a man takes up a job at a computer systems company, he must complete tasks that challenge his ability to comply to moral protocol.",
+            "popularity": 0.0214,
+            "poster_path": "/pyf1ApvpW6Zu1iH9wq4gMCqIunG.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/A8k8vqaiUqnDOjode9eb0ijnRd4.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1567489,
+            "title": "Leanne Morgan: Unspeakable Things",
+            "original_language": "en",
+            "original_title": "Leanne Morgan: Unspeakable Things",
+            "overview": "Leanne Morgan discusses her rise to fame, family matters, and her one-time CBD experience.",
+            "popularity": 0.7775,
+            "poster_path": "/bWlwHhTKyp8hB5OhReV9rCmUSFg.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wDMwUUOUPGvyvuplLnW0eMiBHu7.jpg",
+            "genre_ids": [
+                53,
+                9648,
+                27
+            ],
+            "id": 1559739,
+            "title": "Don't Come Here",
+            "original_language": "en",
+            "original_title": "Don't Come Here",
+            "overview": "During an excursion, to Mallorca, Spain, two young women Jill and Vivian meet a group of European tourists at an out-of-the-way pub. A scenic tour, to a deserted beach, ends in Vivian's brutal death. Friendship turns to suspicion and terror, as the survivors work to discover the identity of the killer in their midst.",
+            "popularity": 0.9417,
+            "poster_path": "/nto5eFeulIqVU3jXOBxHypu08iY.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/noNCREIjo2E7tb7hpATimLmJgTm.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1499261,
+            "title": "Milestone No. 3",
+            "original_language": "en",
+            "original_title": "Milestone No. 3",
+            "overview": "Milestone No. 3 is a documentary following three lifelong friends as they travel across the country to California for the very first time. Armed with doubts and anxiety about continuing his filmmaking career, director Nicholas Dapolito enlists the help of friends and family to examine why he creates, and if this path is truly right for him.",
+            "popularity": 0.1469,
+            "poster_path": "/5BMiZp8iQKSxvcXgqDvv3mQOTtn.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iv2Z44Q52E8KSPiY1ZAPdFVyFal.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 1497036,
+            "title": "Dr. Seuss's The Sneetches",
+            "original_language": "en",
+            "original_title": "Dr. Seuss's The Sneetches",
+            "overview": "An unexpected friendship forms between two young Sneetches on an island surrounded by beaches in this sweet musical special set in the world of Seuss.",
+            "popularity": 5.1649,
+            "poster_path": "/5jqpfOY6q8ltnCFEfUPY3c0bpR5.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.9,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                36,
+                10752,
+                18,
+                53
+            ],
+            "id": 1306513,
+            "title": "260 days",
+            "original_language": "en",
+            "original_title": "260 dana",
+            "overview": "The carefree and somewhat idyllic life of a ten year old boy named Marijan is violently interrupted when war ravages his small town of Dalj and his families closest friends and neighbors turn on them purely because they are Croatian. Marijan is forced to witness and experience things an adult would have an incredibly difficult time dealing with. He is nevertheless faced with the inexplicably horrid events war brings out in people. The story centers on a present day Marijan- now the very successful owner of a wood manufacturing business. On one random day a man walks into his store and all of the memories he wishes he could long forget come flooding back, forcing him to relive them. Despite his immense hardships, Marijan lives on in forgiveness, always seeking the positives that lay in the future rather than rehashing and remaining in the past.",
+            "popularity": 1.9013,
+            "poster_path": "/go5myMxzlKemc9rqAQKxP7Kj5EK.jpg",
+            "release_date": "2025-11-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zw2VfziEgwAgKGI0rI5FzZb2MzJ.jpg",
+            "genre_ids": [
+                35,
+                14,
+                18
+            ],
+            "id": 1615711,
+            "title": "Sucked Out",
+            "original_language": "en",
+            "original_title": "Sucked Out",
+            "overview": "After encountering child actor Ralph Carter on the street, a young man reverts to a primordial state and discovers he is the messiah",
+            "popularity": 0.0339,
+            "poster_path": "/zhgR3f6gVlMmn4nMwKYAXRkQ2L8.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9kU1OnDU9qSEEKVpCBWXkz4TmBJ.jpg",
+            "genre_ids": [],
+            "id": 1575645,
+            "title": "The Moonies: Married to the Cult",
+            "original_language": "en",
+            "original_title": "The Moonies: Married to the Cult",
+            "overview": "The Unification Church, better known as the ‘Moonies’, promised peace and unity through matchmaking and spectacular mass weddings. But behind the smiles lay a darker reality: billions in global assets, families torn apart, and cult-like control. Now former insiders dare to speak out, including Reverend Moon’s illegitimate son Sam, telling his shocking story for the first time.",
+            "popularity": 0.5376,
+            "poster_path": "/AlH07lTx5FVMoo8OLEDzUvO3GGq.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8dEfFlDHS9ITKQon9VFXu3NYfOn.jpg",
+            "genre_ids": [
+                10751
+            ],
+            "id": 1573737,
+            "title": "The Magic Eight Ball",
+            "original_language": "en",
+            "original_title": "The Magic Eight Ball",
+            "overview": "Made in only six hours, the secrets of the universe are questioned by someone with a Magic Eight Ball.",
+            "popularity": 0.0218,
+            "poster_path": "/i7d1s4Sd08vv6h6iwpRv6a2LfBu.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6DMpmaDuZCuKs0B6bLCoIkCNjHh.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1573354,
+            "title": "MANHUNT",
+            "original_language": "en",
+            "original_title": "MANHUNT",
+            "overview": "Inspired by Rockstar's 2003 game “Manhunt,” James Earl Cash is forced to kill gang members to satisfy Valiant Video Enterprises, a snuff film company run by a sadistic director who observes his every move through CCTV cameras.",
+            "popularity": 0.5423,
+            "poster_path": "/isd5OGLi5iQSupHcvFZAwAgkCek.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r2R1FLpWO8uUypcPL9iBJX725L1.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1572741,
+            "title": "October Glow",
+            "original_language": "en",
+            "original_title": "October Glow",
+            "overview": "A film that presents a child's perspective of Halloween",
+            "popularity": 0.0478,
+            "poster_path": "/89mYSek8r2AThkqu7BBbHYzS7zq.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7O5qZ4h2SnBwMBa7qs8X53lU6cX.jpg",
+            "genre_ids": [
+                10749,
+                14
+            ],
+            "id": 1537560,
+            "title": "A Newport Christmas",
+            "original_language": "en",
+            "original_title": "A Newport Christmas",
+            "overview": "A charitable and spirited Newport socialite in 1905 finds out her father intends for her to become engaged to a man she’s never met at the upcoming Christmas Eve ball. When she wishes for a different life, a man appears — and she somehow time-travels to 2025.",
+            "popularity": 0.9194,
+            "poster_path": "/bNWUsEOg7HzHlZmSTVKuZ6SglxM.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.3,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zkGLha4n4vQkA1KWQUS1fHKbJqs.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1474878,
+            "title": "The Great Christmas Snow-In",
+            "original_language": "en",
+            "original_title": "The Great Christmas Snow-In",
+            "overview": "After his engagement is called off, Justin retreats to a secluded cabin meant for his honeymoon, only to be snowed in with Jane, his ex-fiancée’s cousin. As tension builds, a spark forms between them, but when Justin’s ex shows up with her new boyfriend, things get even more complicated. In the close quarters of the cabin, secrets unravel, leading to unexpected discoveries about love and second chances.",
+            "popularity": 0.8865,
+            "poster_path": "/msyROXudqlpDHiowBEvpxJbEKDN.jpg",
+            "release_date": "2025-11-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.25,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xXj58oBtuKUgwaaPW7qJCzyR50Z.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1643967,
+            "title": "JUGpocalypse Now",
+            "original_language": "en",
+            "original_title": "JUGpocalypse Now",
+            "overview": "Filmed live on November 1st, 2025, the Marquette High Senior Class presents JUGpocalypse Now! Follow Mr. Kowaleski as he searches for a new assistant dean, all the while he works with shadowy forces to implement new rules. Can the students and teachers fight back?",
+            "popularity": 0.0409,
+            "poster_path": "/wX84fhfpQVCktXSVP3u8EvBzxeO.jpg",
+            "release_date": "2025-11-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

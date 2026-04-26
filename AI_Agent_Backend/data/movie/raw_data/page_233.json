@@ -1,0 +1,394 @@
+{
+    "page": 233,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ctjt6UKyTDV3UqEaVt6bcjaOg19.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 936946,
+            "title": "Harvest",
+            "original_language": "en",
+            "original_title": "Harvest",
+            "overview": "Over seven hallucinatory days, a village with no name, in an undefined time and place, disappears.",
+            "popularity": 2.5519,
+            "poster_path": "/semdbWe02N2vfUYsJ2gAPmlQTpS.jpg",
+            "release_date": "2024-10-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 42
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b8TqQliXl9txeTAGZk9S6FqbYZ1.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1502399,
+            "title": "The Boy and The Other",
+            "original_language": "en",
+            "original_title": "The Boy and The Other",
+            "overview": "The Boy is stuck in a mental battle with himself. Though desperate for solitude, a curious Other insists on friendship.",
+            "popularity": 0.0214,
+            "poster_path": "/14h5xU60UVWh290ITIg3G6sUpTx.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fyCKlwarO3Yd6Ikv3EJdvRdp43b.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                18,
+                14
+            ],
+            "id": 1500099,
+            "title": "Versa",
+            "original_language": "en",
+            "original_title": "Versa",
+            "overview": "A young couple looking to start a family who experience emotions—from grief and loss to ultimate joy—as they embark on an ethereal, abstract, and imaginative cosmic dance of life.",
+            "popularity": 11.7544,
+            "poster_path": "/p2zKN6Ic81C1UbLbnak4dZ2wABl.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.774,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rMALpoGJyJPxZ9rkUF4vtvSWnW5.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1485396,
+            "title": "The Masquerade",
+            "original_language": "en",
+            "original_title": "The Masquerade",
+            "overview": "At a lavish party, Jared presents plans to replace an arts district with a smart city, facing opposition from his brother and an arts commissioner. A mysterious illusionist shows them the area's past and future.",
+            "popularity": 0.1326,
+            "poster_path": "/jaxI9PG87NQxufdHON6OElYYMCY.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oX0qDB3AzgC0ckCzc9YzQVu3kjC.jpg",
+            "genre_ids": [
+                9648,
+                53
+            ],
+            "id": 1485117,
+            "title": "The Elevator",
+            "original_language": "en",
+            "original_title": "The Elevator",
+            "overview": "Donovan finds himself face-to-face with Paddy in a mysterious elevator that perpetually descends. With nothing else to do but talk, the two clash as Donovan searches for answers and Paddy refuses to give them.",
+            "popularity": 0.1027,
+            "poster_path": "/83iuXHtbxW4AIIzPsTvtHpX5l5s.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1465498,
+            "title": "wait lemme think",
+            "original_language": "en",
+            "original_title": "wait lemme think",
+            "overview": "up, down, wait. scritch, scratch, scream. smoke, yell, climb. wait, lemme think.",
+            "popularity": 0.0071,
+            "poster_path": "/A5mMreD7SZSv24UjGkEi27dySXt.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aYdQQyQ0B6GdwEyglVAgBArScOv.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1464621,
+            "title": "Eye of the Beholder",
+            "original_language": "en",
+            "original_title": "Eye of the Beholder",
+            "overview": "After an oblivious young man ineptly tells his date that she looks like a Picasso painting, an eccentric art curator attempts to teach him the true meaning of art.",
+            "popularity": 0.0557,
+            "poster_path": "/ToUfT0GL7knSrqwkcLffmRvkiO.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1462857,
+            "title": "Now, I Am A Bear",
+            "original_language": "en",
+            "original_title": "Now, I Am A Bear",
+            "overview": "A disillusioned man makes the very normal and logical choice to abandon human society and become a bear.",
+            "popularity": 0.0243,
+            "poster_path": "/fM554J2r7YMYq8YoQT2iohY084W.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hEIxpVCg58ArBMYTNSAIG33mOa7.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1458666,
+            "title": "Who Raised You?",
+            "original_language": "en",
+            "original_title": "Who Raised You?",
+            "overview": "An unyielding attachment to the partner he lost in the AIDS crisis of 1980s New York propels a lonely gay man to connect with his estranged family.",
+            "popularity": 0.1697,
+            "poster_path": "/njodRuiVjYYPGOjnVZ1Lu9bbcVA.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1454602,
+            "title": "Call of the Void",
+            "original_language": "en",
+            "original_title": "Call of the Void",
+            "overview": "After the death of her brother, Moray tries to escape to a cabin in the woods when her retreat is derailed by a college band and their suspicious professor. They encounter a mysterious hum that once heard, there is no return.",
+            "popularity": 0.438,
+            "poster_path": "/sLFaiGmZXjHN1dgTDtmJC3yGhYb.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xWH6yLGbdtv80WFC2GDRUCx8RwT.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1635056,
+            "title": "Blur",
+            "original_language": "en",
+            "original_title": "Blur",
+            "overview": "Gloria sits quietly at a bus stop at night, waiting. Memories from her youth suddenly flood and take control of her thoughts. A dreamlike, nonlinear narrative unfolds and binds us to “Dre,” a young man experiencing an intense personal crisis. What follows is a brief record of caregiving in the world.",
+            "popularity": 0.0692,
+            "poster_path": "/faMh6LA3CaYXN5Y5RUVTUkbKPof.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1507087,
+            "title": "Honey, I'm Home!",
+            "original_language": "en",
+            "original_title": "Honey, I'm Home!",
+            "overview": "Step back in time to the golden age of television with Honey, I’m Home!, a brand-new 1950s-style sitcom short film that’s all smiles, charm, and just a dash of chaos!  In this delightful episode, our picture-perfect couple sets out for a quiet dinner together, but their plans are served well-done when a relentlessly chatty waiter keeps popping up like a bad jingle! Can they enjoy their meal in peace, or will their night out become a comedy of interruptions?",
+            "popularity": 0.0297,
+            "poster_path": null,
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gQXeQdUwFSJRN68sKI25NgSKTro.jpg",
+            "genre_ids": [
+                35,
+                28
+            ],
+            "id": 1504902,
+            "title": "You Don't Understand",
+            "original_language": "en",
+            "original_title": "You Don't Understand",
+            "overview": "A man is convinced that if he stops moving, he’ll explode- much like the bus in Speed (1994).",
+            "popularity": 0.0,
+            "poster_path": "/2gXuzgKExjZTwLhMUqiGVW8l9q1.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5GqaOVIDqj4mD8AMsZ3XIzNkP2k.jpg",
+            "genre_ids": [
+                12
+            ],
+            "id": 1477689,
+            "title": "Oh! Siddie",
+            "original_language": "en",
+            "original_title": "Oh! Siddie",
+            "overview": "Siddie, a university student janitor with an obsessive need for cleanliness, spirals into distress when he's challenged while cleaning a filthy hallway. As his frustration grows, he takes increasingly extreme measures to restore order, no matter the cost.",
+            "popularity": 0.0,
+            "poster_path": "/3CfBghGzBpCCOcjUGxxIAwASX7E.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9qjCqHWVceIP13FPwDnDXS3vRsK.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1465553,
+            "title": "How to Operate a 35mm Film Camera",
+            "original_language": "en",
+            "original_title": "How to Operate a 35mm Film Camera",
+            "overview": "A parody PSA discussing the inner workings of film photography and how to become a master photographer.",
+            "popularity": 0.2098,
+            "poster_path": "/2h29pNhASllHgHPp6omayEZaKwg.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6llF39e6AJ1VRBJ6Lt2Ko2QIZk9.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1464404,
+            "title": "Buzzkill",
+            "original_language": "en",
+            "original_title": "Buzzkill",
+            "overview": "When two friends stumble upon a drunken frat guy at a Halloween party, their wild night spirals into chaos.",
+            "popularity": 0.0362,
+            "poster_path": "/2mph4Ev0yKpBNrZ6OTT72JKEyPO.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1464227,
+            "title": "WWI Chronicles: When All Hope Was Lost",
+            "original_language": "en",
+            "original_title": "WWI Chronicles: When All Hope Was Lost",
+            "overview": "From Gallipoli to Brest-Litovsk, witness WWI's turning points-naval clashes, mutiny, and revolution-shaping the fate of empires and the world.",
+            "popularity": 0.0531,
+            "poster_path": "/zz1tQ3js9N3PABho1fBzHmtPamZ.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/daeKQQX7ySNlYwnGkDb3Cowq7nI.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1462405,
+            "title": "Rabbit Rabbit",
+            "original_language": "en",
+            "original_title": "Rabbit Rabbit",
+            "overview": "Carson reinvents himself in Philadelphia to escape a violent past, while ignoring the disease that has followed him.",
+            "popularity": 0.1139,
+            "poster_path": "/rPi6gltH1W4i2WbzpgIRnCUt1Yv.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9hXduMXZd6cORJSJkWYBGCTEf13.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1461983,
+            "title": "Tim Dillon: I'm Your Mother",
+            "original_language": "en",
+            "original_title": "Tim Dillon: I'm Your Mother",
+            "overview": "The fearlessly edgy Tim Dillon shares his signature comedic rants on everything from homelessness to why he'd never leave the British royal family.",
+            "popularity": 0.1339,
+            "poster_path": "/v11kXYtSffp3t10VdM5EnORMbUn.jpg",
+            "release_date": "2025-04-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/igfo3Wt9QvXEGMPvkh8bRSel9r2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1455575,
+            "title": "Behind the Curtain: Stranger Things: The First Shadow",
+            "original_language": "en",
+            "original_title": "Behind the Curtain: Stranger Things: The First Shadow",
+            "overview": "Go behind the scenes with the cast and crew of “Stranger Things: The First Shadow”, the award-winning live stage show that expands the Hawkins universe.",
+            "popularity": 1.2973,
+            "poster_path": "/7jQIbTMx2BlZrYGyOS94YUNcGjV.jpg",
+            "release_date": "2025-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.407,
+            "vote_count": 27
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

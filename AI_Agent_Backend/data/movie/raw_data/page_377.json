@@ -1,0 +1,395 @@
+{
+    "page": 377,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/oqWTbBixgF8XwqzGeFWMzkNwqAw.jpg",
+            "genre_ids": [
+                16,
+                10402,
+                99,
+                35
+            ],
+            "id": 1236419,
+            "title": "Piece by Piece",
+            "original_language": "en",
+            "original_title": "Piece by Piece",
+            "overview": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
+            "popularity": 2.8275,
+            "poster_path": "/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.246,
+            "vote_count": 142
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/efCflkxZPCHffIaZLuQhclVJcqM.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1213712,
+            "title": "Vicky Vidya Ka Woh Wala Video",
+            "original_language": "hi",
+            "original_title": "विक्की विद्या का वो वाला वीडियो",
+            "overview": "Vicky and Vidya, newly married, decide to record a video of their first night together as a keepsake for the future. However, their plan goes awry when the CD with the video gets stolen. What follows is a chaotic and comedic journey as the couple scrambles to retrieve it before things spiral out of control.",
+            "popularity": 1.1585,
+            "poster_path": "/77gbFuFUfXx3OWv6pGhOAfHMBpg.jpg",
+            "release_date": "2024-10-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.9,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yJJiJ9KAJFI9Q6xaf50PsaSeS8c.jpg",
+            "genre_ids": [
+                12,
+                10751,
+                18
+            ],
+            "id": 1213191,
+            "title": "Trifole",
+            "original_language": "en",
+            "original_title": "Trifole",
+            "overview": "In this bittersweet portrait of a vanishing rural way of life, Dalia travels to Piedmont to care for her aging grandfather Igor, an expert forager. Armed with his field notes and loyal dog Birba, she searches for a prizewinning truffle to save his home.",
+            "popularity": 0.6277,
+            "poster_path": "/tQY2QBOMEboxx3s0i8Fz7KdJMM1.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rxh0nZxZMZ7jogcCKcMpYZkoq1C.jpg",
+            "genre_ids": [
+                28,
+                18,
+                53
+            ],
+            "id": 1184889,
+            "title": "Jigra",
+            "original_language": "hi",
+            "original_title": "जिगरा",
+            "overview": "When Ankur is wrongfully imprisoned and sentenced to death in a foreign country, his steely sister Satya is driven by a lethal resolve to break him free.",
+            "popularity": 1.1512,
+            "poster_path": "/mhnT27mgtiMNowOhAlMWSqBoSyb.jpg",
+            "release_date": "2024-10-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.993,
+            "vote_count": 67
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5v7TH39TnTTKQhVnMvYWwVWxKcE.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1117126,
+            "title": "1 Million Followers",
+            "original_language": "en",
+            "original_title": "1 Million Followers",
+            "overview": "Karissa, a small-town girl, is invited by a renowned influencer to a mansion in Thailand where the beautiful mingle as they build Karissa up to a million followers. Things take a dark turn with the introduction of the guests' mysterious sponsor and true intentions are revealed.",
+            "popularity": 0.6432,
+            "poster_path": "/fGINjf8jdJ5t4kqESNE3OMaVBSc.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cmJ9Bw6PaxzOyWmg1PrjV6303RY.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1113484,
+            "title": "A Hell of a Difference",
+            "original_language": "en",
+            "original_title": "A Hell of a Difference",
+            "overview": "When impulsive rebel Hannah goads her friends into summoning a demon for some hellish hijinks, the gang are totally bedevilled by what they bring to Earth. It's a demon alright, but one in training who needs help to \"earn his devil horns\"!",
+            "popularity": 0.1484,
+            "poster_path": "/HtY7PP9MFLvnR9PL5eXOEFF5cU.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1100099,
+            "title": "We Live in Time",
+            "original_language": "en",
+            "original_title": "We Live in Time",
+            "overview": "An up-and-coming chef and a recent divorcée find their lives forever changed when a chance encounter brings them together, in a decade-spanning, deeply moving romance.",
+            "popularity": 5.8762,
+            "poster_path": "/oeDNBgnlGF6rnyX1P1K8Vl2f3lW.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.224,
+            "vote_count": 1247
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7u6fQagw5BON5Xvg82MuPJ2REGB.jpg",
+            "genre_ids": [
+                28,
+                53,
+                80
+            ],
+            "id": 976734,
+            "title": "Canary Black",
+            "original_language": "en",
+            "original_title": "Canary Black",
+            "overview": "Top level CIA agent Avery Graves is blackmailed by terrorists into betraying her own country to save her kidnapped husband. Cut off from her team, she turns to her underworld contacts to survive and help locate the coveted intelligence that the kidnappers want.",
+            "popularity": 4.3583,
+            "poster_path": "/hhiR6uUbTYYvKoACkdAIQPS5c6f.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.227,
+            "vote_count": 482
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zkvN3WeNvQQNxPmfcYFyijpANJ4.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 959429,
+            "title": "Lonely Planet",
+            "original_language": "en",
+            "original_title": "Lonely Planet",
+            "overview": "At an idyllic writers retreat in Morocco, a newly single novelist finds an unexpected connection with a younger man who's reevaluating his life choices.",
+            "popularity": 2.7413,
+            "poster_path": "/sH7Orig1yqa6ojMLIzLDxA2GRkH.jpg",
+            "release_date": "2024-10-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.111,
+            "vote_count": 203
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3ObFbh3rEQ2ZmOsJ6DvZazW72Oc.jpg",
+            "genre_ids": [
+                28,
+                35,
+                80
+            ],
+            "id": 616446,
+            "title": "Brothers",
+            "original_language": "en",
+            "original_title": "Brothers",
+            "overview": "A reformed criminal's attempt at going straight is derailed when he reunites with his sanity-testing twin brother on a road trip for the score of a lifetime. Dodging bullets, the law, and an overbearing mother along the way, they must heal their severed family bond before they end up killing each other.",
+            "popularity": 4.5068,
+            "poster_path": "/Akweo95FGyDpucYVT81h0SbX8Ky.jpg",
+            "release_date": "2024-10-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.895,
+            "vote_count": 323
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1493308,
+            "title": "Disfigura",
+            "original_language": "en",
+            "original_title": "Disfigura",
+            "overview": "Doug Jones (Hocus Pocus, Pan’s Labyrith) ushers you into a world of classic, 1950s suspense, where a forward-thinking housewife is tortured by her husband’s strange new behaviors, and his fascination with a word that will change her life forever: “Disfigura.”",
+            "popularity": 0.0832,
+            "poster_path": "/gWQswXUS8WXumtHBmFzMRqwJq7v.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/byMVQnpP1B90CyI4Kk7nt2bpqlK.jpg",
+            "genre_ids": [],
+            "id": 1408190,
+            "title": "Animal Pride: Nature's Coming Out Story",
+            "original_language": "en",
+            "original_title": "Animal Pride: Nature's Coming Out Story",
+            "overview": "Queer naturalist Connel Bradwell challenges mainstream biology's oversight of queer animal behavior. Schooled in traditional theories like survival of the fittest, Connel questions why humans can be queer while animals supposedly aren't. Connel embarks on a journey to unveil diverse expressions of gender and behavior in nature. He discovers the science behind same-sex parenting in seabirds, hermaphrodite slugs, and the hidden history of same-sex penguin behavior. This documentary challenges conventional wildlife assumptions, celebrates diversity, and demands a rethinking of heteronormative science.",
+            "popularity": 0.0622,
+            "poster_path": "/1y5Bwoa0Ol1HpQfVV9wvsGvQe9n.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oROloWb6xmZq8sm9ou0ajQts5yI.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1378726,
+            "title": "Earth End Credits (Extended)",
+            "original_language": "en",
+            "original_title": "Earth End Credits (Extended)",
+            "overview": "This is a way to show what it might look and sound like if Earth was a show or movie, with end credits showing every name of everyone who ever lived once the last person died, along with sad/melancholic music. This is also the extended version of the original, being 2 hours instead of one, and with some bonus stuff at the end. Here I use the first 15,000ish names of living people on Wikipedia (of over a million) and pair them with two hours of music that fits. I don't own any of this music so I hope I don't get a strike lol.",
+            "popularity": 0.0143,
+            "poster_path": "/yvRfywKPZ53QMedW8iJApiKizzS.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ur0gBvipRipuFCwdRjmbjTebxfr.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1371568,
+            "title": "One Day in October",
+            "original_language": "en",
+            "original_title": "One Day in October",
+            "overview": "A year on from the terror attacks of 7th October, an intimate and shocking account of the Kibbutz Be'eri atrocity, including survivor interviews.",
+            "popularity": 0.0655,
+            "poster_path": "/44EHcyUkvqTQsSPfaCcsZOffMBY.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uvb2nxDATYtK8CoVyfn55jnfr2.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1369893,
+            "title": "Art Talk",
+            "original_language": "en",
+            "original_title": "Art Talk",
+            "overview": "Four students debate the philosophical meaning of a mysterious painting.",
+            "popularity": 0.0286,
+            "poster_path": "/2uTSIeBZUZdEbpJAYt1Fr0ylQEU.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hK6xfCl7mQa838nP8cC5DvWrI3R.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1369612,
+            "title": "Mick Jackson Remembers... Threads",
+            "original_language": "en",
+            "original_title": "Mick Jackson Remembers... Threads",
+            "overview": "Ahead of a rare rescreening of the BBC’s apocalyptic drama Threads, director and producer Mick Jackson looks back to 1984 and shares the story behind the creation of this acclaimed vision of Britain suffering the effects of nuclear war.  Taking Sheffield as the focal point for the aftermath, the film was highly praised for its examination of the social, economic and environmental damage that such a war would bring and has been described as one of the most haunting and unforgettable dramas of the 1980s.",
+            "popularity": 0.0889,
+            "poster_path": null,
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1368761,
+            "title": "El ratoncito Pérez y la magia del capitalismo",
+            "original_language": "en",
+            "original_title": "El ratoncito Pérez y la magia del capitalismo",
+            "overview": "",
+            "popularity": 0.0071,
+            "poster_path": null,
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1366228,
+            "title": "Ryan Long: Problem Solved",
+            "original_language": "en",
+            "original_title": "Ryan Long: Problem Solved",
+            "overview": "An hour of comedy from stand-up comedian Ryan Long.",
+            "popularity": 0.0261,
+            "poster_path": "/pCiRgmO1ywOOb7Vv43si1DWItSy.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/awVoOZg7jRs0dhOkLrbSnc2y02a.jpg",
+            "genre_ids": [],
+            "id": 1341972,
+            "title": "Leaf Life",
+            "original_language": "en",
+            "original_title": "Leaf Life",
+            "overview": "Leaf Life is a gritty fast-moving story about a family who owns a cigar lounge and lives double lives as they handle “family business”. When stakes grow high, and all the “smoke” clears family secrets come full circle with business and unexpected past.",
+            "popularity": 0.072,
+            "poster_path": "/h7SthTggP5KlOnxxXXy05tX4nmM.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gdHdwzBLoAsw8sBcF0XX7SaXFap.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1335754,
+            "title": "A Detox Horrific",
+            "original_language": "en",
+            "original_title": "A Detox Horrific",
+            "overview": "A down on his luck junky decides to lock himself in his basement for detox. He could have never predicted his demons would manifest. How far would you go to get clean? A Detox Horrific explores the horrors and misery of withdrawal symptoms as Jax navigates his new and claustrophobic situation. As he tries to fill his time to distract himself from the pain - something is manifesting down the hallway - something sinister. In order for Jax to come out of the other side of his addiction, he will have to face his demons and confront himself before it's too late. One thing is for sure - this is A Detox Horrific.",
+            "popularity": 0.0368,
+            "poster_path": "/eP0JrKhv8GtFpgZJ7RwYkWUeMwB.jpg",
+            "release_date": "2024-10-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

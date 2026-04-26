@@ -1,0 +1,436 @@
+{
+    "page": 52,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/obv1WbFxLp8nldMPCYdCspTrOjd.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 257942,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Au Pair",
+            "overview": "George, a diabetic father moves next door to daughter Zoe Dalton. Zoe seems to have it all, including successful husband Chris, but when she hires an au pair, Sandrine, the beguiling young French woman triggers an unsettling shift in the household as instincts and suspicions arise, hinting at hidden agendas.",
+            "popularity": 1.2736,
+            "poster_path": "/4RQkZDIu3Ofm2htjGpnfQLjeb3T.jpg",
+            "first_air_date": "2025-03-10",
+            "softcore": false,
+            "name": "The Au Pair",
+            "vote_average": 6.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yXK0KSc89P5iTtoaFPXG9kNDoPU.jpg",
+            "genre_ids": [
+                35,
+                16
+            ],
+            "id": 256747,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Oh My God... Yes! A Series of Extremely Relatable Circumstances",
+            "overview": "Follow three women – Sunny, Tulip, and Ladi – who live in the not-so-distant future of South Central LA as they navigate womanhood in an unpredictable, tech-driven world.",
+            "popularity": 2.5154,
+            "poster_path": "/aKF3VLg0bV2bc2b1wexNWxy8a6J.jpg",
+            "first_air_date": "2025-03-10",
+            "softcore": false,
+            "name": "Oh My God... Yes! A Series of Extremely Relatable Circumstances",
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nYcj4UiExjGu8501FFeiVxNsm1U.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 285894,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Twitter: Breaking the Bird",
+            "overview": "Charting the rise and downfall of one of the most influential tech companies of the 21st century, this four-part series examines Twitter’s creation, rapid growth, and infamous sale; featuring exclusive insights from key players.",
+            "popularity": 0.5621,
+            "poster_path": "/zwAINxxGcYL0B86ZZgvW78FCTkj.jpg",
+            "first_air_date": "2025-03-09",
+            "softcore": false,
+            "name": "Twitter: Breaking the Bird",
+            "vote_average": 3.2,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u1U7VbjTYjFrcLb8P3JH0QydOTf.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285267,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Filthy Fortunes",
+            "overview": "Across the United States, unclaimed valuables lie buried within ordinary people's attics, basements and garages. Matt Paxton  travels around the country in search of rare, big-ticket items hidden in some of the most cluttered, filthy homes imaginable. His priority is to clean out the overloaded properties and sell his finds as quickly and for as much money as possible to secure the ultimate payday for him and his clients.",
+            "popularity": 1.0325,
+            "poster_path": "/jyJ7lRbh4QD6EOL2ARRZr5y3OAT.jpg",
+            "first_air_date": "2025-03-09",
+            "softcore": false,
+            "name": "Filthy Fortunes",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 290440,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Move Aside! I'm the Final Boss",
+            "overview": "A wealthy corporate king returns from war to find his childhood love dumping him for being \"a clown.\" As ruler of King's Corps and Earth's richest man, Kingsley plans to make her regret it.",
+            "popularity": 0.0773,
+            "poster_path": null,
+            "first_air_date": "2025-03-08",
+            "softcore": false,
+            "name": "Move Aside! I'm the Final Boss",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t9ku44IzNGaAvaNOTB95EtjosFG.jpg",
+            "genre_ids": [
+                35,
+                10751,
+                18
+            ],
+            "id": 286316,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "ज़्यादा मत उड्ड",
+            "overview": "A high-flying comedy where Goldie, a privileged heir in disguise as Gopal, navigates crazy crew antics, wild passengers, and in-flight chaos to prove his worth!",
+            "popularity": 0.8655,
+            "poster_path": "/8YFnzFV6DQwNzN6YCobUqfiIwVC.jpg",
+            "first_air_date": "2025-03-08",
+            "softcore": false,
+            "name": "Don't Fly Too Much",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f7ia0XOHdvJcWRX5nDylgkaiyuf.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 256539,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Travels with Agatha Christie & Sir David Suchet",
+            "overview": "In Travels with Agatha with Sir David Suchet, the actor will replicate Poirot author Christie’s journey, which spanned former British Empire territories Canada, Hawaii, South Africa, New Zealand and Australia as part of a trade mission. Each episode will feature one of the five countries.",
+            "popularity": 0.8065,
+            "poster_path": "/OPnC9dN2H9cNFlO1acpsfB7Qae.jpg",
+            "first_air_date": "2025-03-08",
+            "softcore": false,
+            "name": "Travels with Agatha Christie & Sir David Suchet",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b06ftyMAGVCameZpavRoZUMcHvd.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 285970,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Mafia: Most Wanted",
+            "overview": "Reveals the inner workings of a Toronto crime family and the global empire of a terrifying criminal organization.",
+            "popularity": 0.3857,
+            "poster_path": "/jY1K2VZjE1fijbm2nRFQSfpbGrl.jpg",
+            "first_air_date": "2025-03-07",
+            "softcore": false,
+            "name": "Mafia: Most Wanted",
+            "vote_average": 5.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dSjx3PL2cmsBGDXXd3jkhNOsqBc.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 285099,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Waking of a Nation",
+            "overview": "‘The Waking of a Nation' explores the events surrounding the Jallianwala Bagh massacre through the eyes of Kantilal, a fictitious member of the Hunter Commission. When General Dyer orders his troops to open fire at a gathering in Jallianwala Bagh, Kantilal takes it upon himself, with his life under threat, to uncover the dark conspiracy that led to the massacre.",
+            "popularity": 0.8193,
+            "poster_path": "/nJYPeMgrywL5jdQc9f3QD3Fujo8.jpg",
+            "first_air_date": "2025-03-07",
+            "softcore": false,
+            "name": "The Waking of a Nation",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rmZh9TkQIZ9XfTjniUyLGIIACLG.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 249755,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "दुपहिया",
+            "overview": "Dhadakpur, the Belgium of Bihar, is on the cusp of celebrating 25 years of being crime free. But chaos strikes when a never-seen-before motorbike, that was purchased as a wedding gift gets stolen 7 days before the ceremony! The journey taken by the bride's family and ex-lover to find the Dupahiya forms the heart of this comedy, which explores the hopes and aspirations of simple people.",
+            "popularity": 1.316,
+            "poster_path": "/7kbmuNn37gENS4nq1CDSKGQbHia.jpg",
+            "first_air_date": "2025-03-07",
+            "softcore": false,
+            "name": "Dupahiya",
+            "vote_average": 7.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/srQJQGVD5iN5C9A9ga61Z26ItPb.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 283696,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "For the Win: NWSL",
+            "overview": "An immersive docuseries offering unprecedented access into the 2024 National Women’s Soccer League (NWSL) playoffs and Championship",
+            "popularity": 0.6544,
+            "poster_path": "/go0ZO7S8lE2Ji2egs6JJVgEQKfi.jpg",
+            "first_air_date": "2025-03-06",
+            "softcore": false,
+            "name": "For the Win: NWSL",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fMCewQBoRlPQOZcSmGJOf3cWDMO.jpg",
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 283141,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Lil Kev",
+            "overview": "Set in 1993 North Philadelphia, follow 12-year-old Kevin Hart, whose wild imagination and unshakable optimism constantly collide with his neighborhood's harsh realities. At the same time, his no-nonsense mother Nancy juggles night shifts as an E.R. nurse while waging a one-woman war to keep Kev on track – no easy feat with his mischievous older brother Robert blazing all the wrong trails, his trainwreck father Henry's outrageous attempts to win Nancy back, and his ex-con uncle Richard Jr.'s questionable life advice.",
+            "popularity": 1.2763,
+            "poster_path": "/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+            "first_air_date": "2025-03-06",
+            "softcore": false,
+            "name": "Lil Kev",
+            "vote_average": 7.7,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vNG58OjvJzivDIuXxBJTsFGzZeT.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 226346,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Deli Boys",
+            "overview": "When their convenience store-magnate father suddenly dies, a pair of pampered Pakistani American brothers lose everything and are forced to reckon with their Baba's secret life of crime as they attempt to take up his mantle in the underworld.",
+            "popularity": 3.0749,
+            "poster_path": "/7MOIHM9P4CqYiSeOQM4PbhXzA8z.jpg",
+            "first_air_date": "2025-03-06",
+            "softcore": false,
+            "name": "Deli Boys",
+            "vote_average": 6.5,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yRa0BlJevgLXxgCI7VI0ZBclUj4.jpg",
+            "genre_ids": [
+                10759
+            ],
+            "id": 283534,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "WWE EVOLVE",
+            "overview": "A new generation of WWE prospects begin their in-ring journey with the goal of becoming the next great Superstar.",
+            "popularity": 2.8545,
+            "poster_path": "/mc169yrBwZiKKctPPkgYITAmeur.jpg",
+            "first_air_date": "2025-03-05",
+            "softcore": false,
+            "name": "WWE EVOLVE",
+            "vote_average": 8.4,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cFK9kVjf8jSmWuyAxBEQ1SEVdan.jpg",
+            "genre_ids": [
+                10764,
+                10751
+            ],
+            "id": 285676,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Geordie Stories: Charlotte's New Baby",
+            "overview": "The series chronicles Charlotte and Jake’s journey as they prepare for the arrival of their second baby.",
+            "popularity": 0.5796,
+            "poster_path": "/rlVXnISYY99nVbR4CbWLi7TKpGi.jpg",
+            "first_air_date": "2025-03-04",
+            "softcore": false,
+            "name": "Geordie Stories: Charlotte's New Baby",
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jCXxl3zauvUdcs2cGQsVfYOHG4d.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285643,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Denise Richards and Her Wild Things",
+            "overview": "Hollywood icon and The Real Housewives of Beverly Hills alum Denise Richards is trying to balance it all as she navigates being an actress, wife and mother in the public eye.",
+            "popularity": 0.5605,
+            "poster_path": "/ukf6bum3vcGalwVhoDZRKrAa8H0.jpg",
+            "first_air_date": "2025-03-04",
+            "softcore": false,
+            "name": "Denise Richards and Her Wild Things",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iROgBW8T2MZ2Uq0jk3gGFzFkOnh.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 284412,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sin City Gigolo: A Murder in Las Vegas",
+            "overview": "Follow the criminal investigation of a former Gigolos cast member who was arrested for killing a young female client.",
+            "popularity": 0.4121,
+            "poster_path": "/2VXzaD47ObkbNwKzDzzc24JeDjw.jpg",
+            "first_air_date": "2025-03-04",
+            "softcore": false,
+            "name": "Sin City Gigolo: A Murder in Las Vegas",
+            "vote_average": 2.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eRGbL592xuEkp4ZH6gZkJt4R4XN.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 280976,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "With Love, Meghan",
+            "overview": "Meghan, Duchess of Sussex invites friends and famous guests to a beautiful California estate, where she shares cooking, gardening and hosting tips.",
+            "popularity": 2.0168,
+            "poster_path": "/gE6phsPPgV8hvEi2rq5Zoz6va9H.jpg",
+            "first_air_date": "2025-03-04",
+            "softcore": false,
+            "name": "With Love, Meghan",
+            "vote_average": 3.8,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zjACgvWH8cwKPwMp2A6jNZnpU4B.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 249127,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Fear",
+            "overview": "Excited to make a fresh start away from London, Martyn and Rebecca move into a beautiful house in Glasgow with their two young children. At first, the new home seems idyllic, but when their neighbour Jan makes unnerving comments to Rebecca it turns out to be the start of something far more intimidating.",
+            "popularity": 1.7319,
+            "poster_path": "/aP6ajRbzTn2AG67SfYS13UrLJv9.jpg",
+            "first_air_date": "2025-03-04",
+            "softcore": false,
+            "name": "Fear",
+            "vote_average": 5.2,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
+            "genre_ids": [
+                18,
+                10759,
+                80
+            ],
+            "id": 202555,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Daredevil: Born Again",
+            "overview": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
+            "popularity": 110.4718,
+            "poster_path": "/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
+            "first_air_date": "2025-03-04",
+            "softcore": false,
+            "name": "Daredevil: Born Again",
+            "vote_average": 8.046,
+            "vote_count": 766
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

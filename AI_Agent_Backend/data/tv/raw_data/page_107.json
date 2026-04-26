@@ -1,0 +1,446 @@
+{
+    "page": 107,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/5PeE8xPnIXOW2Nv1NreXGIcJFX9.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 247796,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Diarra from Detroit",
+            "overview": "A divorcing, overworked teacher finds herself drawn into a cold case after a dating app matches her with a man she suspects is the adult version of a boy abducted in the 90s.",
+            "popularity": 1.1428,
+            "poster_path": "/82h6c3yOXvaty7s0VNIFV8Fc3We.jpg",
+            "first_air_date": "2024-03-21",
+            "softcore": false,
+            "name": "Diarra from Detroit",
+            "vote_average": 4.6,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wbwvYUCr0dIZYISXPWFSqQiJfsO.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759
+            ],
+            "id": 123625,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "ARK: The Animated Series",
+            "overview": "In a mysterious primeval land populated by dinosaurs and other extinct creatures, people from throughout human history have been resurrected. When 21st century Australian paleontologist Helena Walker awakes there after tragedy, she must learn to survive and find new allies, or die again at the hands of ruthless warlords, all while trying to uncover the true nature of their strange new world.",
+            "popularity": 4.1635,
+            "poster_path": "/3qzBCXJLifxund1QMa8BiXmH3xp.jpg",
+            "first_air_date": "2024-03-21",
+            "softcore": false,
+            "name": "ARK: The Animated Series",
+            "vote_average": 8.115,
+            "vote_count": 26
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+            "genre_ids": [
+                10765,
+                9648,
+                18
+            ],
+            "id": 108545,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "3 Body Problem",
+            "overview": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
+            "popularity": 34.979,
+            "poster_path": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+            "first_air_date": "2024-03-21",
+            "softcore": false,
+            "name": "3 Body Problem",
+            "vote_average": 7.458,
+            "vote_count": 1465
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oVwuRP7pEa5C4m8WEMS54ChDz8s.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 257846,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murdered in Paradise",
+            "overview": "Idyllic vacations turn deadly, unraveling mysteries of betrayal, deceit, and gruesome murder.",
+            "popularity": 0.0286,
+            "poster_path": "/3beHojinFAtl2wZ3qMZP8gINrL.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Murdered in Paradise",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yyQMmlkh4GatCAXSHCzsxpat5Gu.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 250946,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Bad Foot Clinic",
+            "overview": "Severe fungal foot and nail infections, warts, corns, webbed toes, bunions and verrucas are all in a day's work for leading podiatrist Marion Yau and her GP husband Dr Kenny. Together, they tackle extreme and debilitating foot conditions.",
+            "popularity": 0.8097,
+            "poster_path": "/6T9DnqkgcO7KjqdoouPxcFA0Yh6.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "The Bad Foot Clinic",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hFBcrrP7XzWWHEyqk2Q4pHSBV55.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 250033,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Icons Unearthed: Lord of The Rings",
+            "overview": "Through trials, false starts, injuries and near death experiences, the team behind \"The Lord of the Rings\" built a whole world from scratch, invented new technologies, making and breaking a studio in the process.",
+            "popularity": 0.957,
+            "poster_path": "/9tbILYHC4zJ5zFuDiArD07Zx1AT.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Icons Unearthed: Lord of The Rings",
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gEjhVom3LQMVZY8Kvhq6HM8Gtkv.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 249908,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Top Chef: The Dish With Kish",
+            "overview": "Kristen Kish hosts Top Chef: The Dish with Kish, a weekly show discussing Top Chef episodes, featuring guest chefs creating unique dishes inspired by challenges.",
+            "popularity": 0.604,
+            "poster_path": "/xkKR4CdDo4IK9O5a1otih7iXFa1.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Top Chef: The Dish With Kish",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ilPXBKsncbDjyjhe1h3qx5EXGqy.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 249833,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Icons Unearthed: Batman",
+            "overview": "The story of the dark knight's journey to the screen fraught with false starts, accidents, big personalities, and endless reinventions. A visionary director, two upstart producers and an unlikely star overcome a troubled production to deliver a hit.",
+            "popularity": 1.0906,
+            "poster_path": "/nvERgSpxZFZNINKZyvaxBLBz6ld.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Icons Unearthed: Batman",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b9dpWPRe334gViVcfwqKSL0ug5F.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 248126,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Homicide",
+            "overview": "Detectives and prosecutors revisit their most challenging homicide cases in this chilling true-crime docuseries.",
+            "popularity": 2.2834,
+            "poster_path": "/byh0uHyYoGjkPL9ULhLyAbnfTPX.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Homicide",
+            "vote_average": 7.1,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6nIEtouESBlYgICuXBA4UniOI02.jpg",
+            "genre_ids": [
+                10762,
+                16,
+                10765
+            ],
+            "id": 246913,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Morphle and the Magic Pets",
+            "overview": "Follow Mila and her stepbrother, Jordie, as they leap into a world of adventure with the help of Morphle, Mila’s magical and loyal pet who has the power to morph into whatever she imagines. The trio use their skills and smarts to keep magic pets out of mischief, solve problems and find 'magic matches' for each newcomer.",
+            "popularity": 1.9009,
+            "poster_path": "/aw0yy0E9UNrm7lyWEQAuNCq3u2o.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Morphle and the Magic Pets",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5yLj6owcSdSgVAqYo3HXOs2ZjQQ.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 245753,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Secrets of a Murder Detective",
+            "overview": "Former Scotland Yard Homicide Detective Inspector Steve Keogh invites viewers into the intriguing realm of crime solving. With 30 years of experience under his belt including twelve years of service as a murder detective at the Metropolitan Police, Steve is opening up his contact books for the first time to reveal the secrets of what it really takes to be a murder detective on the frontline.",
+            "popularity": 0.3289,
+            "poster_path": "/6owI5xIVJD3pzNvrdpxBekLGSoz.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "Secrets of a Murder Detective",
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iDnTAeR2WNA62XQG0ivtteDSjd5.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765
+            ],
+            "id": 138502,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "X-Men '97",
+            "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
+            "popularity": 13.1943,
+            "poster_path": "/9Ycz7yYRf9V4jk3YXwcZhFtbNcF.jpg",
+            "first_air_date": "2024-03-20",
+            "softcore": false,
+            "name": "X-Men '97",
+            "vote_average": 8.497,
+            "vote_count": 649
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eYMolMEngJyliP4J3kIM4oOyN5M.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 249655,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Real Serpent: Investigating a Serial Killer",
+            "overview": "Former detectives re-open the file on suspected serial killer Charles Sobhraj, aka 'The Serpent', who agrees to be interrogated about several murders from the 1970s.",
+            "popularity": 0.0953,
+            "poster_path": "/xrlPdqacHrQbSeStoaQ5OPKq0Ph.jpg",
+            "first_air_date": "2024-03-19",
+            "softcore": false,
+            "name": "The Real Serpent: Investigating a Serial Killer",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nGBWSonchWojfZMV1eLOYoaq2R3.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 247758,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Valley",
+            "overview": "One day they are living the glam party life at SUR with Lisa Vanderpump and the next they're married and dealing with homeownership and children. From bottle service to baby bottles, close friends and reality stars find their way out of the young and fast life of the Hollywood lights. They are getting ready to grow up and have moved to the serenity of The Valley, where they navigate bustling businesses, rocky relationships and feisty friendships.",
+            "popularity": 2.099,
+            "poster_path": "/8CnDkyevooH4OneksUTBO9OQ8UU.jpg",
+            "first_air_date": "2024-03-19",
+            "softcore": false,
+            "name": "The Valley",
+            "vote_average": 7.9,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eK3R2n120xljM5sRXG4fjT9r1YB.jpg",
+            "genre_ids": [
+                9648,
+                18
+            ],
+            "id": 239909,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "High Country",
+            "overview": "When detective Andrea 'Andie' Whitford is transferred to the Victorian High Country, she is thrust into a baffling mystery of five missing persons who have vanished into the wilderness. Through an edge-of-the-seat, high-stakes investigation, Andie uncovers a complex web involving murder, deceit and revenge.",
+            "popularity": 1.8902,
+            "poster_path": "/E4LT4GOrFWgU3wAptvpqsQU2sH.jpg",
+            "first_air_date": "2024-03-19",
+            "softcore": false,
+            "name": "High Country",
+            "vote_average": 5.889,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4dUTs2xkExkG3yKPNzxgGwRX6NF.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 157367,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Palm Royale",
+            "overview": "In 1969, an ambitious woman aspires to cross the line between the haves and have-nots to secure her seat at America's most exclusive, fashionable, and treacherous table: Palm Beach high society.",
+            "popularity": 8.9205,
+            "poster_path": "/7WcJLCS31BiVYgvnh19lOjZoiiZ.jpg",
+            "first_air_date": "2024-03-19",
+            "softcore": false,
+            "name": "Palm Royale",
+            "vote_average": 6.088,
+            "vote_count": 74
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7C6nO8wIgBjxIHAdm2QxBYpUI6e.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10765
+            ],
+            "id": 318514,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Zooliminology",
+            "overview": "Explore the surreal aspects of the liminal spaces of the far plane and discover the vast ecosystem of flora and fauna within. Join us as we delve into the Far Plane, discover the surreal, strange, and silly entities, and get to know our wonderful research team along the way.",
+            "popularity": 0.2244,
+            "poster_path": "/9B3Y7Bkx01jwtyK38yd6qzpLrdD.jpg",
+            "first_air_date": "2024-03-18",
+            "softcore": false,
+            "name": "Zooliminology",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/plk8F0Ok0zOiZ3NrMchamwG39xm.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 251830,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Ancient Bodies: Secrets Revealed",
+            "overview": "For Millenia, these mysteries have remained hidden: murders, hangings, ritual sacrifice from an era long ago, by people much like us. And as more human remains are discovered, most dating back thousands of years, modern day archaeologists continue to piece together clues to what life was like before written records. Through ancient tales, modern science, and the current guardians of these bodies, Ancient Bodies: Secrets Revealed pieces together an understanding of who these people were and how they died and remained preserved for us to learn from today.",
+            "popularity": 0.3354,
+            "poster_path": "/u8pvtBka5R232Ib4UoewVlRLHtz.jpg",
+            "first_air_date": "2024-03-18",
+            "softcore": false,
+            "name": "Ancient Bodies: Secrets Revealed",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gWmFDBwBdOZRKA8IsRVWeUUtVjk.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 249594,
+            "origin_country": [
+                "IT"
+            ],
+            "original_language": "en",
+            "original_name": "Crush - La storia di Diego",
+            "overview": "Diego is 13 years old and is the classic good boy with excellent grades at school, a long-time best friend and an unrequited love for the most beautiful girl in school, Erika, to whom he has never had the courage to declare himself. Everything changes when a new classmate arrives in class, Leo, who embodies everything Diego would like to be: handsome, self-confident, arrogant, with a bully's manner. They become friends, but almost without realizing it Diego finds himself in a baby gang: getting out won't be easy...",
+            "popularity": 0.1642,
+            "poster_path": "/4lWT3x8kz0rh9O4bvg2JUkj7os1.jpg",
+            "first_air_date": "2024-03-18",
+            "softcore": false,
+            "name": "Crush - Diego's story",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nNwuGt9MoSrHGfpiFmBIB2BrTQQ.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 249002,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Coma",
+            "overview": "Stressed by financial woes and local thugs, Simon loses control when teen Jordan threatens him and his family. Trapped in a web of lies, deceiving the police, his wife Beth and Jordan’s threatening father, Simon’s life is turned upside down.",
+            "popularity": 1.7421,
+            "poster_path": "/rUDLx0V9uvWojrHe69XnhfURS23.jpg",
+            "first_air_date": "2024-03-18",
+            "softcore": false,
+            "name": "Coma",
+            "vote_average": 5.4,
+            "vote_count": 7
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

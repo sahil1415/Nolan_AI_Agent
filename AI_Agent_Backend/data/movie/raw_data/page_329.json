@@ -1,0 +1,408 @@
+{
+    "page": 329,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/i4t9QiSAExxvu3yLGXZAyAXqSrZ.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53
+            ],
+            "id": 1400226,
+            "title": "Sounds of the Streets",
+            "original_language": "en",
+            "original_title": "Sounds of the Streets",
+            "overview": "While a drug kingpin floods the streets with Fentanyl laced drugs, overdose rates are through the roof. Detective Richard Haynes and Trevor Jones take matters into their own hands, but personal battles will push the detectives off course and cause loyalty to be questioned.",
+            "popularity": 0.0214,
+            "poster_path": "/19lZr9oR2KUoqTqYVeCSFYUFOcv.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1gKPUn9iL1jpVhFskBkjiG00dMc.jpg",
+            "genre_ids": [
+                99,
+                16,
+                18
+            ],
+            "id": 1399151,
+            "title": "Kujang Sasaka Bwaga Sunda",
+            "original_language": "en",
+            "original_title": "Kujang Sasaka Bwaga Sunda",
+            "overview": "Kang Aries and Kang Oca are two cultural observers of Kujang who try to provide a justification perspective on the Kujang Philosophy made by one of the blacksmiths named Abah Jajang, where the general public often considers that Kujang is a sharp weapon. The two of them \"Kang Aris & Kang Oca\" entered the realm of the trial to defend the essence of Kujang, so as not to be considered misunderstood by the general public.",
+            "popularity": 0.1319,
+            "poster_path": "/3lKzNTOclWYpBB6kjVG7HCx0qI1.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aq4gUPRp3YSMhBQGJ6clmx8enYn.jpg",
+            "genre_ids": [
+                27,
+                10749
+            ],
+            "id": 1396819,
+            "title": "Mimic",
+            "original_language": "en",
+            "original_title": "Mimic",
+            "overview": "A young couple makes one last ditch effort to recuperate their failing relationship. Taking an impromptu trip to a secluded camping location amidst dense woods they soon make shocking discoveries.",
+            "popularity": 0.7648,
+            "poster_path": "/365ZhxGlVP7sxuMDcjvtvcVysWJ.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r8MTApPJ4sIbKGO6Oz9tjPG0QD9.jpg",
+            "genre_ids": [
+                18,
+                99,
+                10751
+            ],
+            "id": 1396425,
+            "title": "Reminiscence: A Life Through the Lens",
+            "original_language": "en",
+            "original_title": "Reminiscence: A Life Through the Lens",
+            "overview": "A visual essay on the stimuli that draw a bridge to past memories of my life; a real documentary about where I was and where I am, what I did and what I do; a reflection of the person I was and continue to be.",
+            "popularity": 0.0214,
+            "poster_path": "/1SsUCw37q4zmFMuLaDZYYypiJww.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/obbMccV7WW9bnbLrua6zK2ZoVds.jpg",
+            "genre_ids": [
+                53,
+                9648,
+                10770
+            ],
+            "id": 1396130,
+            "title": "Don't Let Him Find You",
+            "original_language": "en",
+            "original_title": "Don't Let Him Find You",
+            "overview": "As Alex struggles to keep her dark past hidden from her husband and daughter, a reporter is found murdered. Now the primary suspect, Alex must elude police while trying to uncover the identity of the killer.",
+            "popularity": 0.436,
+            "poster_path": "/4P5LSl1rhLq7PtyFnyp3edUhIQa.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cQVlnxByROYI0uWBgjWzUJxijgJ.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1395364,
+            "title": "I'm the Mayor of Bimmi Gardens",
+            "original_language": "en",
+            "original_title": "I'm the Mayor of Bimmi Gardens",
+            "overview": "Rejected pilot about the mayor of a fictional town off the coast of Florida (but technically a territory of Maine).",
+            "popularity": 0.2441,
+            "poster_path": "/vTyjx3lImKzRxUgZx4294sZGKAH.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u1443RHdkq347yKNO62ZnEUKLvh.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1395184,
+            "title": "Kabzaa",
+            "original_language": "hi",
+            "original_title": "Kabzaa",
+            "overview": "Amidst the urban transformation driven by progress, bulldozers dismantle 'illegal' settlements, leaving countless lives shattered. In the aftermath of such upheaval, one basti, sacrificed to conceal poverty during the G20 summit, and another basti, abandoned by authorities without alternative housing, illustrate the stark realities of displacement. The film delves into the daily struggles of individuals who persist in the rubble of their former homes.",
+            "popularity": 0.1208,
+            "poster_path": "/1Kk9ZCLSHqItL3iSLEsGz3CfN1u.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/45wivLXY6HSVZYpBk2mr8MKaRy2.jpg",
+            "genre_ids": [],
+            "id": 1391007,
+            "title": "TNA Turning Point 2024",
+            "original_language": "en",
+            "original_title": "TNA Turning Point 2024",
+            "overview": "Turning Point was a professional wrestling event produced by Total Nonstop Action Wrestling. It took place on November 29, 2024, at the Benton Convention Center in Winston-Salem, North Carolina, and aired on TNA+. It was the 19th event under the Turning Point chronology. Eight matches were contested at the event, including one on the Countdown to Turning Point pre-show. In the main event, Nic Nemeth fought Eddie Edwards for the TNA World Championship. The event also featured the TNA debut of Matt Riddle.",
+            "popularity": 0.2731,
+            "poster_path": "/tQHpOCe8fvFlhkDkw5ipGxYEMB6.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ziyUBUwrN8nunKTd8LEvwyMM9UV.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1362374,
+            "title": "Purgatory Station",
+            "original_language": "en",
+            "original_title": "Purgatory Station",
+            "overview": "When a crooked lawyer wakes up in a large, pitch-dark container, he learns he has eight hours to scuttle a corporate land grab or see everyone he loves die horribly.",
+            "popularity": 0.525,
+            "poster_path": "/xf9qrzAe5DgM0z6DBDLJ8aoP7im.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/syoYVyLHYVzDUpU6WdRcHpatoV8.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361211,
+            "title": "Deck the Walls",
+            "original_language": "en",
+            "original_title": "Deck the Walls",
+            "overview": "Rose, a Chicago-based interior designer, returns to her Ohio hometown to save her brother's Christmas charity house flip, only to face her past, rekindle an old rivalry with her brother's best friend, and unexpectedly find love and purpose.",
+            "popularity": 0.4624,
+            "poster_path": "/1bHSS5RV8CHalQIZ1Z9qEjRcJQf.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b7waMfqh9jpxs2E480XomKVSCSm.jpg",
+            "genre_ids": [
+                10770,
+                10749,
+                35
+            ],
+            "id": 1361210,
+            "title": "A '90s Christmas",
+            "original_language": "en",
+            "original_title": "A '90s Christmas",
+            "overview": "Workaholic lawyer Lucy Clark is celebrating her promotion alone on Christmas Eve when a mysterious rideshare experience transports her back to 1999. Reliving the holiday with her mom, sister and best friend - not to mention her high school crush - Lucy gets a second chance to understand where her relationships went wrong. Will this magical journey help her rewrite her future or leave her destined to be alone?",
+            "popularity": 0.5703,
+            "poster_path": "/eUX70TC2xgEMz8uCoYVZeukxtZA.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 22
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                80
+            ],
+            "id": 1321867,
+            "title": "Miss Fortune",
+            "original_language": "en",
+            "original_title": "Miss Fortune",
+            "overview": "Two criminals decide to kidnap a fortune teller for her powers.",
+            "popularity": 0.0478,
+            "poster_path": "/6xVNDhxD9UFTKS4dQ9ha6QfQNYr.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sv3clpwOSSZO1c8i9uX4zig6Lzz.jpg",
+            "genre_ids": [
+                53,
+                80,
+                9648,
+                28
+            ],
+            "id": 1252470,
+            "title": "Sikandar Ka Muqaddar",
+            "original_language": "hi",
+            "original_title": "सिकंदर का मुकद्दर",
+            "overview": "After an unsolved diamond heist, a hard-nosed cop’s pursuit of his key suspect turns into obsession, until they finally face each other — and the truth.",
+            "popularity": 1.2665,
+            "poster_path": "/eWUh4rgxtgypgnOa6uGMnUt01ux.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 54
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/18xAFkv7NnaCikFSXYZhz9Bh7ly.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1230673,
+            "title": "Mogwai: If the Stars Had a Sound",
+            "original_language": "en",
+            "original_title": "Mogwai: If the Stars Had a Sound",
+            "overview": "Over 25 years and 10 studio albums—using powerful sonic force mixed with subtlety and grace—Mogwai have defined their own musical genre and built a cult following. The film takes us on a journey from their very beginnings, in the mid 1990s, to creating their tenth studio album in their hometown of Glasgow in 2020. While at first seemingly impossible to make, they ultimately made history with it.",
+            "popularity": 0.2102,
+            "poster_path": "/1AyMgwXsr7tbP7frUgeEEPLIORg.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8HbNKB2pMiD3mfLgbxe7DgAKjdS.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1173559,
+            "title": "Insidious Inferno",
+            "original_language": "en",
+            "original_title": "Insidious Inferno",
+            "overview": "A secluded cottage is plagued by gruesome murders and unbeknownst to the inhabitants something other worldly lurks within the halls. Can the couple solve the mystery of the cursed grounds in time or will they open the door to the inferno?",
+            "popularity": 0.2678,
+            "poster_path": "/8kljUAovBatZRYp2ye2RZr239hU.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ekCs1aReMB2QZ7sMpWG4i5oZFZu.jpg",
+            "genre_ids": [
+                18,
+                27
+            ],
+            "id": 1132497,
+            "title": "Falling Stars",
+            "original_language": "en",
+            "original_title": "Falling Stars",
+            "overview": "On the night of first harvest, three brothers in the American West set out to see a dead witch buried by their friend. When they accidentally desecrate the body, they learn the only way to stop a curse on their family is to burn it before sunrise.",
+            "popularity": 0.4523,
+            "poster_path": "/kVtI8KixtLJ8rXkvE7WWOTD0KAJ.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.1,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ivP9PVz7YOhQRGoswdOvWoYsCw5.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1087092,
+            "title": "A Cinderella Christmas Ball",
+            "original_language": "en",
+            "original_title": "A Cinderella Christmas Ball",
+            "overview": "Chelsea Jones, a Chicago-based dance instructor whose adoptive parents have long since passed, travels to the small European country of Havenshire over Christmas break in search of her heritage… and maybe even family. Discovering that the only way to get access to information she needs on her quest is via the royal family, she accepts an offer to teach a very reluctant Prince a special Waltz for the traditional Royal Christmas Ball.",
+            "popularity": 1.3767,
+            "poster_path": "/iS4MXjwNEhA5pqfQDz0cP43zRul.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.067,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10402
+            ],
+            "id": 1041348,
+            "title": "The B-52's: 1982 US Festival",
+            "original_language": "en",
+            "original_title": "The B-52's: 1982 US Festival",
+            "overview": "The B-52's recorded live at the 1982 US Festival.",
+            "popularity": 0.1534,
+            "poster_path": "/jKNgUrwj84beSBTLaWTZdnj0GcU.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/juq4EZz8bdrXFL1YEU12RWGiMaD.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 816949,
+            "title": "Daemon Mind",
+            "original_language": "en",
+            "original_title": "Daemon Mind",
+            "overview": "A neuroscientist creates a device which frees her inner Daemon allowing her to seek a terrible vengeance upon her enemies",
+            "popularity": 0.3067,
+            "poster_path": "/waHjXdkLAUOQcw9kvPJDJ1pjJSZ.jpg",
+            "release_date": "2024-11-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.917,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/baH0JMDKiHnutZZuj7kkzDuHX3w.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1681326,
+            "title": "My Eyes Only",
+            "original_language": "en",
+            "original_title": "My Eyes Only",
+            "overview": "After getting caught in an intimate act that leads to his expulsion from private academy, Cody navigates social life at a new school all while keeping his biggest secret at bay.",
+            "popularity": 0.1,
+            "poster_path": "/lqckF45Ebsi491aU3ryZi0jWsSy.jpg",
+            "release_date": "2024-11-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

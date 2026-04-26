@@ -1,0 +1,401 @@
+{
+    "page": 345,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1385451,
+            "title": "2-Minute Film",
+            "original_language": "en",
+            "original_title": "2-Minute Film",
+            "overview": "",
+            "popularity": 0.0071,
+            "poster_path": "/weWmq1SNbIeOQKBkcXcz8hvWacD.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                35,
+                10402
+            ],
+            "id": 1385407,
+            "title": "My Way Or The Highway",
+            "original_language": "en",
+            "original_title": "My Way Or The Highway",
+            "overview": "A young Man must win to find out what reality is truly about. But when a young man arrives.",
+            "popularity": 0.0429,
+            "poster_path": "/aMzEnjJjIu7pOcRjcNiOcOSobMT.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                16
+            ],
+            "id": 1383153,
+            "title": "Lunatic",
+            "original_language": "en",
+            "original_title": "Lunatic",
+            "overview": "The film addresses pressing Earth-related issues as seen by a lone astronaut named Antony. The Guardian Moon symbolizes defense against the danger of space debris from above. In addition to the climate crisis, human waste, even in space, determines our fate. Antony is aware of these problems and, as he puts it, “A little waste of man, a huge pile of humanity.”",
+            "popularity": 0.0143,
+            "poster_path": "/es42oL2eWbyljEONec6th5GxuYt.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uAyrlcim4gfKUfeElHcGcpywyTQ.jpg",
+            "genre_ids": [
+                9648
+            ],
+            "id": 1375705,
+            "title": "Off the Face of the Earth",
+            "original_language": "en",
+            "original_title": "Off the Face of the Earth",
+            "overview": "A reclusive photographer's strange encounter with a long-thought-missing woman threatens to draw him out of his isolation.",
+            "popularity": 0.1351,
+            "poster_path": "/tIHm4rinVMzkfE4V4psoADMnxNz.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hBEpta0dxpAUnqkwTH6tb47VCDO.jpg",
+            "genre_ids": [
+                10749,
+                10770
+            ],
+            "id": 1360791,
+            "title": "'Tis the Season to Be Irish",
+            "original_language": "en",
+            "original_title": "'Tis the Season to Be Irish",
+            "overview": "A house flipper heads to Ireland to renovate and sell a cottage, but her plans change when she meets a local realtor determined to preserve his town’s heritage.",
+            "popularity": 0.3429,
+            "poster_path": "/i1z1goMHlFqjjoEkOwwm2hZEZyN.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hg9zz8rjanBjQJHZnLzFlE1mqUg.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1357956,
+            "title": "Where in the Hell",
+            "original_language": "en",
+            "original_title": "Where in the Hell",
+            "overview": "When her girlfriend disappears mid-road trip, sardonic prop master Kasey is left stranded in a California backwater. Panicked, she hitches a ride with cash-strapped actor Alan on his trek to an audition in Canada. Together, the unlikely duo dodges Reno psychics, stale corn nuts, and border security on a quest to find a missing soulmate and maybe validation.",
+            "popularity": 0.3021,
+            "poster_path": "/3ggLYHuxNJnQdBEHsnh5S1kqdYG.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/boprqXZexBatujVC07gZzzxjWk.jpg",
+            "genre_ids": [
+                53,
+                27
+            ],
+            "id": 1109406,
+            "title": "Compulsion",
+            "original_language": "en",
+            "original_title": "Compulsion",
+            "overview": "Two women—Diana, a flamboyant and ruthless thief, and Evie, a seemingly innocent young woman with a troubled past—become embroiled in a series of horrific murders on the island of Malta.",
+            "popularity": 2.8879,
+            "poster_path": "/s3MzSdsMcmxmpVJMuH5ezNPjzs7.jpg",
+            "release_date": "2024-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.227,
+            "vote_count": 44
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1528783,
+            "title": "Please Come Home",
+            "original_language": "en",
+            "original_title": "Please Come Home",
+            "overview": "After the tragic loss of their wife and mother, Harry and Ann find themselves emotionally adrift. As the mother's birthday approaches, they must both navigate their way through grief in order to reconnect to make it through the day.",
+            "popularity": 0.0943,
+            "poster_path": "/y8hhj4P9Il8OMgZ3FQtBLOvUfQ0.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6JUAhsIAcqnYHcbjuBASEIDKtur.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                10770
+            ],
+            "id": 1389821,
+            "title": "A Christmas Dream",
+            "original_language": "en",
+            "original_title": "A Christmas Dream",
+            "overview": "Ashley and her mother Susan are two New Yorkers coming to Italy to sell the grandparents ranch. Once there Ashley falls in love with one of the potential buyers and decides to spend her life with him.",
+            "popularity": 0.1607,
+            "poster_path": "/vwYoyk5w4oeNuh2yaxouGSbv4l.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vvBPrjPvkp1sYzl3mupnB5EWHfS.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1386501,
+            "title": "Portrait of a Smile",
+            "original_language": "en",
+            "original_title": "Portrait of a Smile",
+            "overview": "Sent spiraling after the unexpected discovery of his girlfriend's suicide, Liam sifts through the memories of their relationship that he now must reinterpret.",
+            "popularity": 0.1655,
+            "poster_path": "/xW4Hj2oQUS3EUMs5kX1IBDfYRLK.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tU4E2DY8CYs7Weqyw5AjLJHJB4P.jpg",
+            "genre_ids": [
+                53,
+                10770,
+                18,
+                80
+            ],
+            "id": 1385838,
+            "title": "Searching for a Serial Killer: The Regina Smith Story",
+            "original_language": "en",
+            "original_title": "Searching for a Serial Killer: The Regina Smith Story",
+            "overview": "A single mother determined to provide a safer world for her daughter, Regina joins the Dallas Police Department. As a rookie, Regina and her partner Eddie stumble upon the first victim of what would be many murders of female prostitutes by the notorious serial killer, whom the media dubbed “The Eyeball Killer,” because he surgically removed the eyes of his victims. Despite only being months into the job and a woman in a profession dominated by men, Regina risks everything to get involved in the case. She discovers crucial evidence missed by FBI and city homicide detectives that lands her on the doorstep of a satanic killer.",
+            "popularity": 0.5196,
+            "poster_path": "/faEcRb0O1uUKDrOhrdbzkK7mJSf.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1385240,
+            "title": "Eternal Whispers of Sunshine",
+            "original_language": "en",
+            "original_title": "Eternal Whispers of Sunshine",
+            "overview": "Several shots during daylight reflecting life itself, and how the light fades through time.",
+            "popularity": 0.0143,
+            "poster_path": "/cGyVbC3Xhrv1ng2usVj5H265w1E.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3aqFlsTUvRAfthpQ3WvgAGDuR2b.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                18,
+                878
+            ],
+            "id": 1384841,
+            "title": "OK/NOTOK",
+            "original_language": "en",
+            "original_title": "OK/NOTOK",
+            "overview": "OK/NOTOK is a genre-bending love story set in the very near future with a darkly comic edge. Loretta, a working-class British Asian woman, attempts to navigate a turbulent world, a new stranger in her life and unskippable adverts.",
+            "popularity": 0.2176,
+            "poster_path": "/m7xU21tSlyxvo6zBTIXLBr9mKsx.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hJnXLZGqiNxjWfAR7XNBvMrsSqL.jpg",
+            "genre_ids": [],
+            "id": 1369128,
+            "title": "MLW Lucha Apocalypto",
+            "original_language": "en",
+            "original_title": "MLW Lucha Apocalypto",
+            "overview": "MLW Lucha Apocalypto(2024) was a professional wrestling supercard event produced by Major League Wrestling (MLW) that took place on November 09, 2024, at the Cicero Stadium in Cicero, Illinois.",
+            "popularity": 0.0362,
+            "poster_path": "/ezeW8qdYCOAJ706IiPjU7nF2D85.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x2WmIj5I5lmur68ZqrDkeQwJhrc.jpg",
+            "genre_ids": [
+                10770,
+                10749,
+                35
+            ],
+            "id": 1325888,
+            "title": "Santa Tell Me",
+            "original_language": "en",
+            "original_title": "Santa Tell Me",
+            "overview": "When Olivia, a successful interior designer, finds an old letter from Santa promising she’ll meet the love of her life by Christmas Eve — and that his name will be Nick — she’s stunned to meet not one, but three guys named Nick.” In addition to navigating three holiday romances, she finds herself drawn to a co-worker.",
+            "popularity": 0.7231,
+            "poster_path": "/zKvCa16DTB1gJJ9hdCpSHyWu9Ue.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.155,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t4P4drSXZ8W6CWu7vnlPbxnLlLQ.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 1315692,
+            "title": "The Christmas Letter",
+            "original_language": "en",
+            "original_title": "The Christmas Letter",
+            "overview": "Every year, unemployed copywriter Joe Michaels reads his wealthy friend's annual over-the-top Christmas letter, and feels like a loser. But this year's going to be different.",
+            "popularity": 0.3416,
+            "poster_path": "/boHHkwToybyAFydXcQoqAE0LQTE.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sQAhC37jBZD404i4AZNhcJGn6Ln.jpg",
+            "genre_ids": [
+                12,
+                27,
+                9648
+            ],
+            "id": 1243046,
+            "title": "Its Name Was Mormo",
+            "original_language": "en",
+            "original_title": "Its Name Was Mormo",
+            "overview": "The tangled tale of a young family's struggles with a malevolent force that affects each family member differently. Rendered through police evidence, Mark, Marcela and Mia are tormented by a primal Greek mythological demon called Mormo.",
+            "popularity": 0.0967,
+            "poster_path": "/yUTC20e616tKqZFCj1CYC4Gadt6.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hmJourn2rXwh4pSAHR9lLgm4I9U.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 1214713,
+            "title": "Fall Risk",
+            "original_language": "en",
+            "original_title": "Fall Risk",
+            "overview": "Set in Los Angeles, a young woman, Dylan, is in and out of the hospital with a life-changing diagnosis, but something isn't right with her partner, Emily. Dylan begins questioning her reality and everyone in it, until her best friend breaks her out of the rehabilitation center to confront the source of the deception.",
+            "popularity": 0.5894,
+            "poster_path": "/7y1fyqqPWwb1EmsjkAugRb6O1tw.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1095560,
+            "title": "I Brake for Caterpillars",
+            "original_language": "en",
+            "original_title": "I Brake for Caterpillars",
+            "overview": "Misdiagnosed with a terminal illness, a computer nerd dates his hospice worker, while suspecting someone is out to get him.",
+            "popularity": 0.3417,
+            "poster_path": "/aK0xpdLfddbqhjiLfVgpSEkmf1U.jpg",
+            "release_date": "2024-11-09",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/debUUS1FtjE0KhYS6foaUtRmXB3.jpg",
+            "genre_ids": [],
+            "id": 1575414,
+            "title": "Whispers",
+            "original_language": "en",
+            "original_title": "Whispers",
+            "overview": "In a world that seems to never make sense, a young boy finds solace in books of poetry.",
+            "popularity": 0.2382,
+            "poster_path": "/7yyr9oL6gvGYxGN5K8Mudg36Uv4.jpg",
+            "release_date": "2024-11-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

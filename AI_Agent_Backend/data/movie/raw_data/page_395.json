@@ -1,0 +1,402 @@
+{
+    "page": 395,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1596133,
+            "title": "Antediluvian",
+            "original_language": "en",
+            "original_title": "Antediluvian",
+            "overview": "A commemorative homage to classic Paleoart in animation form.",
+            "popularity": 0.0397,
+            "poster_path": "/8bS9A8isRjgAabvdt5EiZaUXcd5.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1419981,
+            "title": "A Tuesday Wedding",
+            "original_language": "en",
+            "original_title": "A Tuesday Wedding",
+            "overview": "A fight develops between sisters as the wedding of one sister approaches.",
+            "popularity": 0.0143,
+            "poster_path": "/hPeSsv1CTiAXgljcFYsOxJQo4pN.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1416928,
+            "title": "Mother's Child",
+            "original_language": "en",
+            "original_title": "Mother's Child",
+            "overview": "Being a loving mother and full-time carer for her mentally and physically disabled son is Mary’s daily struggle. The authorities are anything but helpful and she is in danger of drowning in a sea of bureaucracy.",
+            "popularity": 0.0143,
+            "poster_path": "/gHiskturoWnmOT6qtHPZIBdW4Vf.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kaS6K2RAfN3Ijdc65vbxSriTOa6.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1411878,
+            "title": "Poof",
+            "original_language": "en",
+            "original_title": "Poof",
+            "overview": "Three friends hang out late at night and all seems to be going well until one of them creates a scene, dividing the three based off of their morals, beliefs, and life choices.",
+            "popularity": 0.0741,
+            "poster_path": "/fM9Zhz3AIY9qeKfThyi1P4F1ZRf.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2t6ul6fgASTv8wOJCuHmH8aiPqD.jpg",
+            "genre_ids": [],
+            "id": 1386516,
+            "title": "Maqluba",
+            "original_language": "en",
+            "original_title": "Maqluba",
+            "overview": "Laila, a Palestinian-American drummer, visits her grandmother in her new apartment during a powerful storm under the guise of helping her unpack. But her nefarious goals slowly unfold as they delve deeper into the mystical fateful night.",
+            "popularity": 0.1255,
+            "poster_path": "/pSyAualLwQPvC1W1jtExpmmPIF5.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                12
+            ],
+            "id": 1385498,
+            "title": "Durango Wild Lands - The Beginning",
+            "original_language": "en",
+            "original_title": "Durango Wild Lands - The Beginning",
+            "overview": "Based on famous game Durango Wild lands.  A lonely banker named Tom is leaving for a hunting trip, but when his flight goes through an unusual turbulence he wakes up in the jungle but not any jungle, a jungle filled with dinosaurs, the hunter becomes the hunted.",
+            "popularity": 0.1624,
+            "poster_path": "/vNtRJGri5Odu7u84ThEaqxCRWJZ.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                12,
+                18,
+                28
+            ],
+            "id": 1372140,
+            "title": "The Shadow of Persecution",
+            "original_language": "en",
+            "original_title": "The Shadow of Persecution",
+            "overview": "In a world plunged into the darkness of authoritarianism, where society is ruled by a ruthless militia that hunts and exterminates Christians, we find Thomas and Rebecca not only fighting for survival but also confronted by something that will surely lead them to question just how far our faith can go.",
+            "popularity": 0.0143,
+            "poster_path": "/a1ke2D3373JKGlsvTmq61idLLnP.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1360376,
+            "title": "The Women of the Weaves",
+            "original_language": "en",
+            "original_title": "Karendehan Tennun",
+            "overview": "The Yakan weaving women of Isabela City, Basilan face their fair share of struggles post pandemic and battling with modernization as they weave together a tapestry of culture and identity.",
+            "popularity": 0.0143,
+            "poster_path": "/qsdKr3xwJGONunf23krJq1cAv4Z.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/10kSB56bY2gDumueDqhvDd31iF3.jpg",
+            "genre_ids": [
+                18,
+                53,
+                10770
+            ],
+            "id": 1360192,
+            "title": "Buried Alive and Survived",
+            "original_language": "en",
+            "original_title": "Buried Alive and Survived",
+            "overview": "After Alicia's obsessive ex-husband Victor is released from prison, she is determined to protect herself and their son Malcolm. Alicia resists Victor's demands to reconcile and reunite as a family, but in a twisted turn of events, Victor traps Alicia underground and buries her alive. Alicia pushes down the panic and fear of suffocating and manages to claw her way of out of her grave. Now freed, she searches desperately for her son who she fears may be next. Inspired by a true story.",
+            "popularity": 0.4764,
+            "poster_path": "/4THEJYmzJVE8KDOOn3lIcIV3pW1.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.3,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                14
+            ],
+            "id": 1360003,
+            "title": "Moonlit Bamboo Forest",
+            "original_language": "en",
+            "original_title": "Moonlit Bamboo Forest",
+            "overview": "",
+            "popularity": 0.0739,
+            "poster_path": null,
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jH23yQy71i1FtPnqTTeJTdGcjea.jpg",
+            "genre_ids": [
+                53,
+                35,
+                18
+            ],
+            "id": 1353777,
+            "title": "Mauled By a Dog",
+            "original_language": "en",
+            "original_title": "Mauled By a Dog",
+            "overview": "After his girlfriend is viciously attacked by a dog, a lowly call center worker ventures on a surreal mission for vengeance through the dark underbelly of the South Wales Valleys.",
+            "popularity": 0.1124,
+            "poster_path": "/fPei3rjSkIAlwW3PPFQC8G099vk.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uHblzdCzdOkQC9hDwYh2qCprEWF.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1336112,
+            "title": "Battersea",
+            "original_language": "en",
+            "original_title": "Battersea",
+            "overview": "Estranged siblings reconvene at their childhood home, where they spend a precarious weekend drinking and talking--uncovering the narratives and secrets that have shaped their lives.",
+            "popularity": 0.1578,
+            "poster_path": "/qqMmw7Gg5zTIBR4mvR3DlhNfMrd.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jnv8kCDPwu6j14iVWkBgU9v0NZf.jpg",
+            "genre_ids": [
+                9648,
+                18,
+                35
+            ],
+            "id": 1325568,
+            "title": "A Thousand Cuts",
+            "original_language": "en",
+            "original_title": "A Thousand Cuts",
+            "overview": "While investigating a notorious 30-year-old unsolved murder on a true crime special, the hosts find themselves dangerously intertwined with the case as their relationship begins to derail and mysteriously echo the brutal murders, all on live TV.",
+            "popularity": 0.3654,
+            "poster_path": "/95ybqv2GA3kkVH8Gzqm20pJ8A60.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                10749
+            ],
+            "id": 1318019,
+            "title": "X",
+            "original_language": "en",
+            "original_title": "X",
+            "overview": "After a chance encounter on a crowded subway, Matt and Sofia are immediately drawn to each other. However, as they start to fall in love, they realise that their pasts hold dark secrets that threaten to tear them apart.",
+            "popularity": 0.0071,
+            "poster_path": null,
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1269330,
+            "title": "Peppermint Diesel 20%",
+            "original_language": "en",
+            "original_title": "Peppermint Diesel 20%",
+            "overview": "Two women take hostage a man they mistake for an aggressor in a gas station. The three of them enact a ritualistic performance of revenge in a flamboyant film set.",
+            "popularity": 0.0168,
+            "poster_path": "/wcz3OaIBCR8vdLlWRk3YyY08zyj.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3omwe4CMdnaYqQ8ZHs7eg7nQsfS.jpg",
+            "genre_ids": [
+                35,
+                53,
+                18
+            ],
+            "id": 1236371,
+            "title": "O.C.D. (Obsessor Coercio Deus)",
+            "original_language": "en",
+            "original_title": "O.C.D. (Obsessor Coercio Deus)",
+            "overview": "A neurotic delivery driver named Owen battles his OCD at a local convenience store while his TikToker girlfriend plans an exposure therapy dinner date at home. But when she helps him resist his compulsion, it subsequently triggers the apocalypse.",
+            "popularity": 0.2638,
+            "poster_path": "/6O90dbSyUcYyYkDVcxtrix2Z7NX.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.4,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                80,
+                18
+            ],
+            "id": 1145031,
+            "title": "The Birds Who Fear Death",
+            "original_language": "en",
+            "original_title": "The Birds Who Fear Death",
+            "overview": "Two brothers, disinherited and desperate for cash, journey into the Canadian wilds to find themselves, their people and their fortune.",
+            "popularity": 0.5121,
+            "poster_path": "/yNehybyyKHwPzErBqJz8Ub2SnH9.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xD3ePiiueSrWp4aXtZNrWhzLrlh.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1128559,
+            "title": "Super/Man: The Christopher Reeve Story",
+            "original_language": "en",
+            "original_title": "Super/Man: The Christopher Reeve Story",
+            "overview": "Christopher Reeve portrayed the Man of Steel in four Superman films and played dozens of other roles that displayed his talent and range as an actor, before being injured in a near-fatal horse-riding accident in 1995 that left him paralyzed from the neck down. After becoming a quadriplegic, he became a charismatic leader and activist in the quest to find a cure for spinal cord injuries, as well as a passionate advocate for disability rights and care.",
+            "popularity": 2.1989,
+            "poster_path": "/73WchlI0Hj4HQd0T2KOztKquOek.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.058,
+            "vote_count": 200
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AiMXD4V8Y7CWRHsfpIy4ASZheVs.jpg",
+            "genre_ids": [
+                10770,
+                18,
+                10749
+            ],
+            "id": 1077910,
+            "title": "Falling Together",
+            "original_language": "en",
+            "original_title": "Falling Together",
+            "overview": "Natalie tries to bring feuding neighbors together in her new condo building. Her unexpected ally is the building's super who prefers to avoid getting involved.",
+            "popularity": 0.7042,
+            "poster_path": "/kk3111GZEUfBlJiY2iuOfAoc9vp.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aKCxzcNr8bUiJCwrrc0y9rYFfbU.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1014661,
+            "title": "House of Spoils",
+            "original_language": "en",
+            "original_title": "House of Spoils",
+            "overview": "An ambitious chef opens a restaurant on a remote estate where she battles kitchen chaos, crushing self doubts… and a haunting presence who threatens to sabotage her at every turn.",
+            "popularity": 2.9145,
+            "poster_path": "/udfMAdiyKhgAS47dRXEnXo6tHt6.jpg",
+            "release_date": "2024-09-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.533,
+            "vote_count": 151
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

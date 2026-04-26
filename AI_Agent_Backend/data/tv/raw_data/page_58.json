@@ -1,0 +1,441 @@
+{
+    "page": 58,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/itKoFZTymxEuSRxc4tsekPF7zRI.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 281898,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Tom Green Country",
+            "overview": "A funny and heartwarming glimpse into the hilarious life of the infamous comedian as he relocates from Los Angeles to a simpler life on his new remote farm. But farm life isn't easy. Tom scrambles to repair his century-old barns, build fences, install a chicken coop and take ownership of a variety of livestock! Has Tom Green finally bitten off more than he can chew?",
+            "popularity": 0.3643,
+            "poster_path": "/ir7wJhWYB4HDy5ilfJpPY1okFH8.jpg",
+            "first_air_date": "2025-01-31",
+            "softcore": false,
+            "name": "Tom Green Country",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2jlK90jVS4JDdKwyql0OPhuNozr.jpg",
+            "genre_ids": [
+                18,
+                10759
+            ],
+            "id": 280689,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Secret Of The Shiledars",
+            "overview": "A secret society unravels a hidden treasure belonging to Chhatrapati Shivaji Maharaj, with Rajeev leading the quest to protect it from falling into wrong hands, ultimately becoming the chief of the Shiledars.",
+            "popularity": 0.7948,
+            "poster_path": "/toe159W0ykkX6m9h3RSRBZv46ZA.jpg",
+            "first_air_date": "2025-01-31",
+            "softcore": false,
+            "name": "The Secret Of The Shiledars",
+            "vote_average": 5.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tpxyzbYvSFTYsYWzLr4Yfr5FDEK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 257945,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Vietnam: The War That Changed America",
+            "overview": "The reunion of old friends, first-person accounts, and rarely seen footage paint an extraordinary and deeply profound picture of what it was like to live through one of history's longest wars.",
+            "popularity": 1.5916,
+            "poster_path": "/lJiG3rmP8smQ415jJ0J0SG0sDtU.jpg",
+            "first_air_date": "2025-01-31",
+            "softcore": false,
+            "name": "Vietnam: The War That Changed America",
+            "vote_average": 8.467,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zIDsljEXSxNEuYo9GFFvFoYhUN8.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 258927,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Scamanda",
+            "overview": "Docuseries based on the podcast of the same name. The story of Amanda Riley — a wife, mother, blogger and Christian — whose tragic cancer tale captivates thousands. But Amanda has a secret that she's dying to keep, and after an anonymous tip to an investigative reporter, her own words may prove to be her downfall.",
+            "popularity": 0.5948,
+            "poster_path": "/x8TkCMW7XSLmcpj69NgAzO8eOkr.jpg",
+            "first_air_date": "2025-01-30",
+            "softcore": false,
+            "name": "Scamanda",
+            "vote_average": 6.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/khsh5z5G0fG3WMugCKg9DXBjztz.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                35,
+                10762,
+                10765
+            ],
+            "id": 227101,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mermicorno: Starfall",
+            "overview": "In a fantastical and magical undersea world, where a team of Mermicorno (enchanting half-Unicorno/half-fish creatures) join together to save the ocean from the threat of the evil Ika Inkblot.",
+            "popularity": 2.2099,
+            "poster_path": "/nuPJiSj9oGDyPOsuIfFZkD51D44.jpg",
+            "first_air_date": "2025-01-30",
+            "softcore": false,
+            "name": "Mermicorno: Starfall",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x1UekJjIbo2yX3aodKeP9I7FCT1.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 316721,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ask Hank Anything",
+            "overview": "Celebrity guests ask Hank Green questions, he does his best to answer them. In the process they might learn a little bit about each other and themselves.",
+            "popularity": 0.4512,
+            "poster_path": "/dP3PnkMJq3FL5mhpDTqIAsZ1ok0.jpg",
+            "first_air_date": "2025-01-29",
+            "softcore": false,
+            "name": "Ask Hank Anything",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/68LGg8EgQpAfcQWtMQUWIhrTLA1.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 283269,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Flip Off",
+            "overview": "America's most famous flipping exes Tarek El Moussa and Christina Haack reunite in a head-to-head competition to determine who's the ultimate flipper!",
+            "popularity": 0.4735,
+            "poster_path": "/3dwOlKmICGcx6iy3OSAw68tATpN.jpg",
+            "first_air_date": "2025-01-29",
+            "softcore": false,
+            "name": "The Flip Off",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/98TVpiAg0ez4ZpK7mXu4dUBzFGY.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 282653,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Optics",
+            "overview": "A death at a PR firm leads to the successor being sidelined, with control passing to two younger female employees who uncover a potential scandal",
+            "popularity": 0.3983,
+            "poster_path": "/34hTdB8vCer3LF2O8CZU5jnHAuD.jpg",
+            "first_air_date": "2025-01-29",
+            "softcore": false,
+            "name": "Optics",
+            "vote_average": 8.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yYVuH0O5GXmuLw0C06jRz98qVup.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 282405,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Manhunt: O.J. Simpson",
+            "overview": "The white Bronco. The gloves. The trial of the century. This documentary series investigates the shocking murder case that became a cultural phenomenon.",
+            "popularity": 1.3845,
+            "poster_path": "/okLe7Zpqnhoo6GXtmYwa688Xl9i.jpg",
+            "first_air_date": "2025-01-29",
+            "softcore": false,
+            "name": "American Manhunt: O.J. Simpson",
+            "vote_average": 7.163,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oOAy37Q7aIQ7Wj4ZI61Ow7WGSVQ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 256803,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Brian and Maggie",
+            "overview": "A dramatization of the story behind and occasion of Thatcher’s last TV interview, the hugely damaging ITV grilling by her old friend Brian Walden, which some view as the final nail in her prime ministerial coffin.",
+            "popularity": 1.4904,
+            "poster_path": "/dxoHKUrBMeYR2Jdwr1YHpJKrMfT.jpg",
+            "first_air_date": "2025-01-29",
+            "softcore": false,
+            "name": "Brian and Maggie",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
+            "genre_ids": [
+                16,
+                10759,
+                10765,
+                35
+            ],
+            "id": 138503,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Your Friendly Neighborhood Spider-Man",
+            "overview": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+            "popularity": 8.9406,
+            "poster_path": "/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
+            "first_air_date": "2025-01-29",
+            "softcore": false,
+            "name": "Your Friendly Neighborhood Spider-Man",
+            "vote_average": 7.768,
+            "vote_count": 256
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tBbKyeNTQa38kIErMr9t6hfyQXT.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 283631,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Hunting History with Steven Rinella",
+            "overview": "Join world-renowned outdoorsman and author Steven Rinella as he dives into history’s greatest and most perplexing wilderness mysteries. With his deep knowledge of the wild, survival expertise, and unyielding curiosity and grit, Steve is uniquely positioned to look at these mysteries through a totally new lens, examining how people’s interactions with their environment may rewrite the narrative on some of our most iconic legends.",
+            "popularity": 0.2225,
+            "poster_path": "/iIU4VgVT8cadgXicwgkhja0I8mI.jpg",
+            "first_air_date": "2025-01-28",
+            "softcore": false,
+            "name": "Hunting History with Steven Rinella",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kKHIbD5a6amRApTj0jwJT6LBKfz.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 283212,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Alison Hammond's Florida Unpacked",
+            "overview": "Former tour rep Alison and son Aidan head to the Sunshine State - on a quest for family adventure in true American style. Can they go full-on Florida without breaking the bank?",
+            "popularity": 0.2782,
+            "poster_path": "/3Bzef9r9qsh2xlfk6Xu9rzqIjoW.jpg",
+            "first_air_date": "2025-01-27",
+            "softcore": false,
+            "name": "Alison Hammond's Florida Unpacked",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yBprqQLuRZHDzwTisDwb1yVVRSO.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 283160,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "HELLO HELLO HELLO",
+            "overview": "Join us as we say “Hello! Hello! Hello!” to the queens of the latest season of RuPaul’s Drag Race! Get an in-depth look at the queen's audition tapes and find out what the cast really thinks about each other when the library is opened.",
+            "popularity": 0.8224,
+            "poster_path": "/89K2TNCWPsEBIJhME8oBuvr1I4m.jpg",
+            "first_air_date": "2025-01-27",
+            "softcore": false,
+            "name": "HELLO HELLO HELLO",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/HeCU5pnPLGkrx9J1B2dDSqvUa2.jpg",
+            "genre_ids": [
+                10762
+            ],
+            "id": 282238,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ms. Rachel",
+            "overview": "Come learn, play, sing and grow with Ms. Rachel in a fun series of interactive lessons teaching letters, numbers, colors, shapes — and so much more!",
+            "popularity": 0.8704,
+            "poster_path": "/bylLFLb56ZJsZTgvFC6D1EH4xU9.jpg",
+            "first_air_date": "2025-01-27",
+            "softcore": false,
+            "name": "Ms. Rachel",
+            "vote_average": 6.5,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uP7wGTMU79uGae1CGK3P9rpw1vp.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 282022,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "History's Most Shocking",
+            "overview": "History's Most Shocking won't just keep you on edge of your seat…. It will teach you the history lessons you were never taught in school.",
+            "popularity": 0.2643,
+            "poster_path": "/4EykGfUzxOSFFJcfjBmPlpS3Hnq.jpg",
+            "first_air_date": "2025-01-27",
+            "softcore": false,
+            "name": "History's Most Shocking",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3BEBbtjkufTiPjJwBhqSBKJM3TK.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 281999,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Fall of Diddy",
+            "overview": "Pull back the curtain on music mogul Sean Combs, and the allegations of violence and abuse kept quiet for years. This chilling chronicle redefines the music mogul and business titan everyone thinks they know.",
+            "popularity": 1.2284,
+            "poster_path": "/1igPXOqx7MUOBs9xjPHUHS3Ey7h.jpg",
+            "first_air_date": "2025-01-27",
+            "softcore": false,
+            "name": "The Fall of Diddy",
+            "vote_average": 6.424,
+            "vote_count": 46
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uFHwU84QwcYZ89v7kMC9DUhPdNv.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262870,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Guy Martin: Proper Jobs",
+            "overview": "The series will see Guy attempt a variety of different roles that involve a lot of hard graft, no shortage of skill and that perhaps don’t get the recognition they deserve.",
+            "popularity": 0.3007,
+            "poster_path": "/kw7YfrkmGYbM3ZGJyhYMjes5eTY.jpg",
+            "first_air_date": "2025-01-26",
+            "softcore": false,
+            "name": "Guy Martin: Proper Jobs",
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5QsLvWh8J1mXl1W05wNJknMmhzR.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 245927,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Paradise",
+            "overview": "The tranquility in a serene, wealthy community inhabited by some of the world's most prominent individuals explodes when a shocking murder occurs and a high stakes investigation unfolds.",
+            "popularity": 57.0464,
+            "poster_path": "/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
+            "first_air_date": "2025-01-26",
+            "softcore": false,
+            "name": "Paradise",
+            "vote_average": 7.47,
+            "vote_count": 427
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5rP0HHYAZrxQm4rF9E6DV41Krp4.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 242867,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Watson",
+            "overview": "A year after the death of his friend and partner Sherlock Holmes at the hands of Moriarty, Dr. John Watson resumes his medical career as the head of a clinic dedicated to treating rare disorders. However, he soon finds that his old life is not done with him yet.",
+            "popularity": 11.779,
+            "poster_path": "/b1sELCj9LK5a3olbLhPZlP8Liba.jpg",
+            "first_air_date": "2025-01-26",
+            "softcore": false,
+            "name": "Watson",
+            "vote_average": 4.982,
+            "vote_count": 55
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

@@ -1,0 +1,406 @@
+{
+    "page": 123,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1545607,
+            "title": "Merits",
+            "original_language": "en",
+            "original_title": "Merits",
+            "overview": "At the end of Summer after finishing sixth form, two friends meet up for the first time in a year to talk about what happens next.",
+            "popularity": 0.1021,
+            "poster_path": "/7RVKbxRoif8kExDxf7cK79g89gL.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/38r2Ji81M6xhlmQtU9yIhT8ul5g.jpg",
+            "genre_ids": [
+                10749,
+                16,
+                18
+            ],
+            "id": 1545063,
+            "title": "Mis-Angel",
+            "original_language": "en",
+            "original_title": "Mis-Angel",
+            "overview": "Mis-Angel is a love story between two people who will never meet. A transgender girl explores an overlap of gender and sexual fantasy as she recalls a brief interaction with a stranger at a bus stop.",
+            "popularity": 0.148,
+            "poster_path": "/fosjy1nw3370eEXuYgOPH9kV0rB.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1544734,
+            "title": "Thirteenth gear",
+            "original_language": "en",
+            "original_title": "Trinaesta brzina",
+            "overview": "Robert Palko, a 59-year-old mechanic and passionate cyclist, takes us into his world – from childhood and his first rides to his father’s legacy. Through every ride and every repair, he rekindles memories while finding his own path forward. ‘Thirteenth Gear’ is an intimate story about a man, family, and the passion that drives him.",
+            "popularity": 0.0143,
+            "poster_path": "/5osyRD5KjNJsFCaDMuWDdw9gu9l.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/h4iYBrYbt23GQuCRpHLNdE0T81d.jpg",
+            "genre_ids": [],
+            "id": 1538876,
+            "title": "WWE/AAA Worlds Collide 2025: Las Vegas",
+            "original_language": "en",
+            "original_title": "WWE/AAA Worlds Collide 2025: Las Vegas",
+            "overview": "Cox Pavilion at the Thomas & Mack Center in the Las Vegas suburb of Paradise, Nevada. The event will feature wrestlers from WWE's Raw, SmackDown, and NXT brand divisions, and from AAA, which WWE acquired in April 2025.",
+            "popularity": 0.5745,
+            "poster_path": "/dpfGTps4QTmWpIsi9PcIohscKag.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3T8zjFMH286tRDbTROLLprfIop2.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1536626,
+            "title": "Love in Vietnam",
+            "original_language": "hi",
+            "original_title": "Love in Vietnam",
+            "overview": "A passionate cross-cultural romance unfolds between Vietnam and Punjab, inspired by the classic Turkish novel 'Madonna in a Fur Coat.",
+            "popularity": 0.4646,
+            "poster_path": "/hhuIXwVSsQYWYSjgQ6t9AkzFmDi.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vrWwOGzEWlN0d4LYCnwvV271CL1.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1535935,
+            "title": "Larry the Cable Guy: It's a Gift",
+            "original_language": "en",
+            "original_title": "Larry the Cable Guy: It's a Gift",
+            "overview": "A stand-up special featuring Larry the Cable Guy at his best, delivering all new jokes with his signature rapid fire wit. Filmed at the historic Capitol Theater in Clearwater, Florida, this high energy show is packed with laughs and classic Larry charm.",
+            "popularity": 0.1779,
+            "poster_path": "/AiXQPYHufzbiWptGR4VhejLHMk.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5i1iuDU3eZyvJjvXUjsofHCG7UN.jpg",
+            "genre_ids": [
+                35,
+                18,
+                10751
+            ],
+            "id": 1525636,
+            "title": "Heer Express",
+            "original_language": "hi",
+            "original_title": "Heer Express",
+            "overview": "After moving to London to open a restaurant, a young woman finds herself encountering new love and new family.",
+            "popularity": 0.1984,
+            "poster_path": "/4rgfq74rY9ZuBixODvLoROEphd2.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m223f5ZdF71Bui9FUpmwYNJHDAV.jpg",
+            "genre_ids": [
+                18,
+                35,
+                80
+            ],
+            "id": 1525484,
+            "title": "Ek Chatur Naar",
+            "original_language": "hi",
+            "original_title": "एक चतुर नार",
+            "overview": "Abhishek Verma, a fund consultant, gets trapped in a web of lies, deception and blackmail after a good-for-nothing but cunning woman, failing to make ends meet, gets her hands on his phone, which lets slip more than anyone should know, forcing him to comply.",
+            "popularity": 0.4525,
+            "poster_path": "/apMb2Oz9uvqA19dawmeglKM7THX.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aqCE3IVKJOXJEsIY27IDyM2ZmNm.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1465549,
+            "title": "Bodyguard of Lies",
+            "original_language": "en",
+            "original_title": "Bodyguard of Lies",
+            "overview": "Exposes the tangled web of deception spun by the U.S. government during its 20-year war in Afghanistan, revealing the campaign of lies and misinformation fed to the American public. Through shocking testimonies from government insiders, confidential documents, and private audio recordings of those at the highest levels of the military and elected leadership, this gripping documentary urges a reckoning with the wider implications of government deception on a global scale.",
+            "popularity": 0.1708,
+            "poster_path": "/5chPJRFWC2BVdaBj87YIHnB7rTc.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gKW9lQc8418OyyAXLKE0qGuh5Or.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1425373,
+            "title": "The Golden Spurtle",
+            "original_language": "en",
+            "original_title": "The Golden Spurtle",
+            "overview": "In a quaint Scottish village in the Highlands, contenders from around the globe gather to compete for the title of World Porridge Champion armed only with oats, salt and water. As the ailing Porridge Chieftain's tenure ends, he embarks on a mission to find a successor. Amidst intense rivalries and the charm of eccentric locals, this documentary delves into the legacy of the village and unveils a captivating culinary spectacle.",
+            "popularity": 0.3234,
+            "poster_path": "/3nsFrrmaUGyoiqAMRolkqPPWv01.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.3,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nKrb2Bfh1Wl77ZE1XQwXdhXBgv3.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1418569,
+            "title": "Holding Liat",
+            "original_language": "en",
+            "original_title": "Holding Liat",
+            "overview": "Liat Atzili was kidnapped from her kibbutz on October 7. What begins as a chronicle of her parents, sister, and children's efforts to secure her return, becomes a portrait of conflicting impulses towards anger, indifference, and compassion straining the bonds of one grieving family.",
+            "popularity": 0.3171,
+            "poster_path": "/eqLXeHTCCepLaYSMwOcBpex5FJI.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.75,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mzdajWwCFo9Vj0eQB0BN31x39jp.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1367408,
+            "title": "Abir Gulaal",
+            "original_language": "hi",
+            "original_title": "Abir Gulaal",
+            "overview": "Two wounded souls, brought together by chance, find solace in each other's company and gradually develop a profound connection that blossoms into love.",
+            "popularity": 0.6514,
+            "poster_path": "/szDO8AXKZnIqJJxvBXiVcoXuhmy.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/apCxL7HURoO80r3DFgbIrTtWl2w.jpg",
+            "genre_ids": [
+                18,
+                14,
+                9648
+            ],
+            "id": 1234603,
+            "title": "The Fable",
+            "original_language": "hi",
+            "original_title": "जुगनूमा",
+            "overview": "In the late 1980s in the Himalayas, a man's life is turned upside down by a series of mysterious fires destroying his fruit orchards. As he struggles to stop the outbreaks, the escalating mystery forces him to confront not only the truth behind the blazes but also the long-hidden secrets of his family and his own past.",
+            "popularity": 0.3806,
+            "poster_path": "/xpFx3aG0CpK3CMo62BuUlqu5ySD.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4F8CzBISEqO102GuTlURSXbiXg7.jpg",
+            "genre_ids": [
+                18,
+                878,
+                53
+            ],
+            "id": 1223422,
+            "title": "Motherland",
+            "original_language": "en",
+            "original_title": "Motherland",
+            "overview": "In an alternate present society where the state frees parents from the burden of raising children, a rule enforcer learns a shocking truth that sparks her rebellion.",
+            "popularity": 1.7652,
+            "poster_path": "/fgoFNWTEVkzWEzxBqwUgfTopp3l.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oteo6Xt1PholKRKLi7eueX7f9gD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1204539,
+            "title": "Naked Ambition",
+            "original_language": "en",
+            "original_title": "Naked Ambition",
+            "overview": "Bunny Yeager, once heralded as the world's prettiest photographer, had a huge influence in 20th-century pop culture though few people know her name. Whether by popularizing the bikini, helping discover Bettie Page, shaping the image of Playboy or inventing the selfie, Bunny was a trailblazer whose work bucked against conservative 1950s America and helped pave the way for the feminist movement and the sexual revolution. Yet the very changes she helped usher in would soon render her a forgotten relic...till now.",
+            "popularity": 0.7159,
+            "poster_path": "/skZjqm2T3mfXIRujaquYCegwWd4.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xkKDKUHQKgjgGuyzFihKoWQIvK0.jpg",
+            "genre_ids": [
+                53,
+                27,
+                9648,
+                14
+            ],
+            "id": 1193824,
+            "title": "Rabbit Trap",
+            "original_language": "en",
+            "original_title": "Rabbit Trap",
+            "overview": "When a musician and her husband move to a remote house in Wales, the music they make disturbs local ancient folk magic, bringing a nameless child to their door who is intent on infiltrating their lives.",
+            "popularity": 2.048,
+            "poster_path": "/sKnwnnmBpjo9BEskHtja6ToXUV1.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/72AQnrG8i09wedydIDOb8DGt4BF.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1187431,
+            "title": "Where to Land",
+            "original_language": "en",
+            "original_title": "Where to Land",
+            "overview": "Joseph Fulton, a famous director, wants to work at a cemetery. Meanwhile, he has his last will and testament drawn up. His girlfriend thinks he's dying. Rumor spreads and soon everyone he knows gathers to say their last farewells.",
+            "popularity": 0.5776,
+            "poster_path": "/vuanADsekWwJpTqTZuxhq08kisf.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.333,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sO4cj2n0OQNOmWO0ykaazWCUDAb.jpg",
+            "genre_ids": [
+                35,
+                28,
+                18
+            ],
+            "id": 1161617,
+            "title": "Code 3",
+            "original_language": "en",
+            "original_title": "Code 3",
+            "overview": "A burned-out paramedic tries to survive his last 24 hours on the job while training a new recruit.",
+            "popularity": 7.3161,
+            "poster_path": "/gIAYMDb5mIAeCAj76q1sRsKjkzo.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 264
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18,
+                878
+            ],
+            "id": 1160020,
+            "title": "The Lemurian Candidate",
+            "original_language": "en",
+            "original_title": "The Lemurian Candidate",
+            "overview": "Three former college buddies who reunite for a backpacking trip on Mount Shasta to heal old wounds and improve their mental health. The weekend descends into madness and a quest for alien contact after one of them introduces hallucinogens into the mix.",
+            "popularity": 0.1751,
+            "poster_path": "/gUapaYHE8TOsG0P37FbDiz6VyWn.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/haq6qT4lrRf7pnNsTddPiF8MvWt.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1062402,
+            "title": "Bang Bang",
+            "original_language": "en",
+            "original_title": "Bang Bang",
+            "overview": "Retired pugilist Bernard “Bang Bang” Rozyski is inspired to try his hand at training once he reconnects with his estranged grandson. While their training brings Bang Bang out of the hole he’s been living in, everyone questions his motivations, including an ex-girlfriend from decades ago, who was privy to Bang Bang’s meteoric rise in the sport in the 80s as well as the rivalry with his former opponent, her cousin and Detroit's Mayoral candidate Darnell Washington. Is Bang Bang merely passing down inherited rage, or is there true altruism behind his tutelage?",
+            "popularity": 1.2462,
+            "poster_path": "/8qYYsOLVDg3dMdakor6V5cGfvS6.jpg",
+            "release_date": "2025-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

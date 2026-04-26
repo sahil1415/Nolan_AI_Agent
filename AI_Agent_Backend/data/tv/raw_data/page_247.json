@@ -1,0 +1,432 @@
+{
+    "page": 247,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/iKP3QEN2yK6bs8zURf17rN4UE8g.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 107407,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Gaslit",
+            "overview": "A modern take on the 1970s political Watergate scandal centering on untold stories and forgotten characters of the time.",
+            "popularity": 4.1032,
+            "poster_path": "/6B1EgOGOR5VPR1UK4ERlot1H5yM.jpg",
+            "first_air_date": "2022-04-24",
+            "softcore": false,
+            "name": "Gaslit",
+            "vote_average": 6.848,
+            "vote_count": 79
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oTaYCw9wnDXPFhoEGXqGf7Ntzho.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 196847,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Guilty Minds",
+            "overview": "Guilty Minds is a legal drama about one family that is the paragon of virtue and the other, a leading law firm dealing with all shades of grey.",
+            "popularity": 1.5901,
+            "poster_path": "/pgRxgC8NU0rbtSP3TLnfELIWhJI.jpg",
+            "first_air_date": "2022-04-22",
+            "softcore": false,
+            "name": "Guilty Minds",
+            "vote_average": 6.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eGYnmsEs5cutoPQKf2QUlT4RgCH.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 124834,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Heartstopper",
+            "overview": "Teens Charlie and Nick discover their unlikely friendship might be something more as they navigate school and young love in this coming-of-age series.",
+            "popularity": 11.877,
+            "poster_path": "/wJJt1HG62h3WoGnLcRIbO2nNNkg.jpg",
+            "first_air_date": "2022-04-22",
+            "softcore": false,
+            "name": "Heartstopper",
+            "vote_average": 8.557,
+            "vote_count": 1671
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rp7xYmGbdtyZnIQxnYfcw1LAaVL.jpg",
+            "genre_ids": [
+                80,
+                10765
+            ],
+            "id": 124477,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Rising",
+            "overview": "Neve Kelly is dead. She is stuck in limbo and must find out who killed her. This adaptation of the mystery series Beau Séjour impresses on account of its young cast and the breath-taking landscapes of England’s Lake District.",
+            "popularity": 1.8966,
+            "poster_path": "/pg1jhu8jtue4PQjUtkT4UUXf0XW.jpg",
+            "first_air_date": "2022-04-22",
+            "softcore": false,
+            "name": "The Rising",
+            "vote_average": 6.479,
+            "vote_count": 48
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/w2rISp6P9b0FvwwnQaPPAFEQ2H9.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 197989,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "London Files",
+            "overview": "An intense investigative thriller that follows homicide detective Om Singh as he reluctantly takes on a missing person's case in a politically divided and criminally rife London city.",
+            "popularity": 0.6355,
+            "poster_path": "/wOXidNaTGjRrKBoYTxVlsVPWHEL.jpg",
+            "first_air_date": "2022-04-21",
+            "softcore": false,
+            "name": "London Files",
+            "vote_average": 5.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zeU4euz4wYAXoUZVlxhyLxWaSf8.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 196583,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Long Game: Bigger Than Basketball",
+            "overview": "Makur Maker was a five-star NBA prospect headed to the Draft—until an unexpected detour led him to Howard University. This inspiring docuseries follows Makur's journey and his determination to rewrite his story with the help of his family.",
+            "popularity": 0.9291,
+            "poster_path": "/izIqcv8qVmO3F2mJQzum0F0GuXR.jpg",
+            "first_air_date": "2022-04-21",
+            "softcore": false,
+            "name": "The Long Game: Bigger Than Basketball",
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p6WQ6L8ioI8gO4iZ7t0jc76ovlC.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 195420,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Captive Audience: A Real American Horror Story",
+            "overview": "1972: 7-year-old Steven Stayner vanishes from Merced, California. For years, his family searches for him, only to find they’ve been looking for the wrong boy. 50 years on, Steven’s children unearth clues to their father’s mysterious past.",
+            "popularity": 1.3446,
+            "poster_path": "/cTeASlHFdnB4xBX9WrWuf4Sp9R0.jpg",
+            "first_air_date": "2022-04-21",
+            "softcore": false,
+            "name": "Captive Audience: A Real American Horror Story",
+            "vote_average": 7.2,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yc6eAxADgKiVLZeHve9t4ElegXT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 157002,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "They Call Me Magic",
+            "overview": "Earvin “Magic” Johnson is an icon for the ages—from humble beginnings to the Dream Team to business titan. Featuring interviews with President Obama, Larry Bird, Pat Riley, and more, this docuseries charts the life and career of a legend.",
+            "popularity": 2.8476,
+            "poster_path": "/aJKpiQYPiCfmsiwVKAMBcF65puR.jpg",
+            "first_air_date": "2022-04-21",
+            "softcore": false,
+            "name": "They Call Me Magic",
+            "vote_average": 7.2,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iQyVTs3sdSZN2LpCIvqEye2OooY.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 156942,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Chivalry",
+            "overview": "A successful producer and a woke writer and director are brought closer by a creeping attraction and a feeling that they are just pawns in the studio's agenda for a Saudi Arabian buyout.",
+            "popularity": 2.4171,
+            "poster_path": "/eQWAa4GYqyBNsbeut8b52FStdnj.jpg",
+            "first_air_date": "2022-04-21",
+            "softcore": false,
+            "name": "Chivalry",
+            "vote_average": 7.1,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 206806,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Clouds Valley",
+            "overview": "this is about drama series",
+            "popularity": 0.0143,
+            "poster_path": null,
+            "first_air_date": "2022-04-20",
+            "softcore": false,
+            "name": "Clouds Valley",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iCDbjSl2ZLAcJ3RFE3xI0NmgYyC.jpg",
+            "genre_ids": [
+                35,
+                10764
+            ],
+            "id": 197801,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "So Dumb It's Criminal Hosted by Snoop Dogg",
+            "overview": "Snoop Dogg and Tacarra Williams invite celebrity comedian panelists to examine clips of some of the dumbest crimes ever caught on camera.",
+            "popularity": 1.4083,
+            "poster_path": "/9jsgAx9cz57FcwQ4NKlE7VeWlWS.jpg",
+            "first_air_date": "2022-04-20",
+            "softcore": false,
+            "name": "So Dumb It's Criminal Hosted by Snoop Dogg",
+            "vote_average": 5.6,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yy2c2onYk9niBwUx9uZGYOUZTXV.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 197248,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Conversations with a Killer: The John Wayne Gacy Tapes",
+            "overview": "He dined with the powerful. He preyed on the vulnerable. Beneath a smiling exterior was the horrifying darkness of a sadistic serial killer.",
+            "popularity": 1.4276,
+            "poster_path": "/dSwfINzvtVJZYy1L7fsrRfOetAm.jpg",
+            "first_air_date": "2022-04-20",
+            "softcore": false,
+            "name": "Conversations with a Killer: The John Wayne Gacy Tapes",
+            "vote_average": 7.419,
+            "vote_count": 209
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5BYbU53gnYJBvHGPk3yzd99tUxM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 212928,
+            "origin_country": [
+                "NZ"
+            ],
+            "original_language": "en",
+            "original_name": "Ancient Earth: Dinosaurs of the Frozen Continent",
+            "overview": "Deep under Antarctica’s blanket of ice lies traces of a lost world of Dinosaurs and pre-historic creatures. Great forests once covered the now frozen Antarctic continent; gargantuan titanosaurs roamed its valleys, and proto-mammals darted through the undergrowth. It was also home to the largest carnivore of its day, the Cryolophosaurus – Antarctica’s T-Rex.",
+            "popularity": 0.1782,
+            "poster_path": "/rhX3pKTCkHzvy0rDFvCtWPCKki.jpg",
+            "first_air_date": "2022-04-19",
+            "softcore": false,
+            "name": "Ancient Earth: Dinosaurs of the Frozen Continent",
+            "vote_average": 4.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tb6fld03NBd1rRzXNxaWISBDZDv.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 197406,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Life After Life",
+            "overview": "If you could live your life time and again, would you ever get it right? Ursula dies and is reborn, living through turbulent times - but what is it she needs to stay alive for?",
+            "popularity": 2.4172,
+            "poster_path": "/s4b6C3B8M4JVGNvugs0jR7E1ywd.jpg",
+            "first_air_date": "2022-04-19",
+            "softcore": false,
+            "name": "Life After Life",
+            "vote_average": 6.946,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2OGIHu0auSJk21tWtkzaVieZCjl.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 195931,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Battle Kitty",
+            "overview": "In a futuristic-medieval world, warriors must find and defeat all the monsters on Battle Island, collecting their coveted keys in order to become 'Champion'. Cut to Kitty and Orc, two best friends on a mission to help Kitty become Champion their way through cuteness and friendship. The two embark on the journey to Championhood, facing many obstacles and naysayers only to discover a surprise waiting for them at the Ancient Ruins.",
+            "popularity": 3.4572,
+            "poster_path": "/Askif8sipMKNXDfelOFuKdnYHPv.jpg",
+            "first_air_date": "2022-04-19",
+            "softcore": false,
+            "name": "Battle Kitty",
+            "vote_average": 7.5,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oXcd1IPBrkP9U73Xu3Be5ZS3nYw.jpg",
+            "genre_ids": [
+                18,
+                16
+            ],
+            "id": 201091,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Interrogator",
+            "overview": "Interrogator is a grim and mature thriller set within the lowest levels of a hive city, with characters who will guide fans deeper into the Imperium’s underbelly than they’ve ever been before.",
+            "popularity": 0.7343,
+            "poster_path": "/ex9NwZW07bBWdVt48gSWRp7NP0v.jpg",
+            "first_air_date": "2022-04-18",
+            "softcore": false,
+            "name": "Interrogator",
+            "vote_average": 6.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/skoDRkKluLNjyW3jPCuHvNT1kDY.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 198159,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ross Kemp: Shipwreck Treasure Hunter",
+            "overview": "Actor and author Ross Kemp dives into the deep ocean to uncover long lost stories and mysteries in this new Sky series, `Ross Kemp: Shipwreck Treasure'. Accompanying him for the dives of a lifetime is expert diver Emily Turton, and together they will go on many expeditions to some of the most famous shipwrecks around the UK. They hope to find answers to long-standing questions, hidden secrets, and any potential treasures that could be lost on the sea floor. Through these wrecks, Britain's complex history will become a little more clear.",
+            "popularity": 0.5751,
+            "poster_path": "/kOEJlaDk1e1u1mpktz4VxtwKzhU.jpg",
+            "first_air_date": "2022-04-18",
+            "softcore": false,
+            "name": "Ross Kemp: Shipwreck Treasure Hunter",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nBy6B3fIsH1rkBeeudmOyzPXN6.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 198006,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Aussie Gold Hunters: Mine SOS",
+            "overview": "Paul Mackie and his expert team must haul a crew of first-time gold miners out of an epic three-year gold drought before their operation and family legacy ends in ruin.",
+            "popularity": 0.5107,
+            "poster_path": "/tDWfVueDoCPRaAKFHmL4SX0eC9k.jpg",
+            "first_air_date": "2022-04-18",
+            "softcore": false,
+            "name": "Aussie Gold Hunters: Mine SOS",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6ax1FcujIaMS0kq5SJ1l9fdDpe0.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 194929,
+            "origin_country": [
+                "IE",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Redemption",
+            "overview": "DI Colette Cunningham's no nonsense approach to policing has earned her the respect of her Merseyside Police colleagues. She seems unflappable, until she gets a call from the Garda in Dublin after the body of a young woman is discovered.",
+            "popularity": 2.3687,
+            "poster_path": "/k2u1Uyvz1EKz3NRaoNTpaigqll4.jpg",
+            "first_air_date": "2022-04-18",
+            "softcore": false,
+            "name": "Redemption",
+            "vote_average": 7.0,
+            "vote_count": 33
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 223081,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Betloo El Rouh",
+            "overview": "Rooh's husband tricks her into joining ISIS in Syria, but when she tries to escape, she is caught, which leads to the unexpected.",
+            "popularity": 0.0698,
+            "poster_path": "/o2vCuqJDPTNvCUYVcXvLjuC8HsI.jpg",
+            "first_air_date": "2022-04-17",
+            "softcore": false,
+            "name": "Betloo El Rouh",
+            "vote_average": 5.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

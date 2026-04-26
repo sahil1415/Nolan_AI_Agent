@@ -1,0 +1,395 @@
+{
+    "page": 337,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/hN9MssqApazdJTb8EJvGkGSfRbk.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1358165,
+            "title": "Jeff Dunham's Scrooged-Up Holiday Special",
+            "original_language": "en",
+            "original_title": "Jeff Dunham's Scrooged-Up Holiday Special",
+            "overview": "Jeff Dunham tries to to recreate the beloved holiday story, A Christmas Carol, with his iconic characters in the classic roles. Walter is obvious – there's only one man who can play Scrooge! But when Jeff assigns Bubba J, Peanut, Little Jeff and Achmed their thespian parts, they don't quite agree and his plan spins hilariously out-of-control.",
+            "popularity": 0.1503,
+            "poster_path": "/oE9faryVTtq78Qbr9izE3lGq1SA.jpg",
+            "release_date": "2024-11-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hRF8ANWixIaAgAGKZcxGYxuTr0Q.jpg",
+            "genre_ids": [
+                16,
+                12,
+                10751
+            ],
+            "id": 1258164,
+            "title": "Thomas & Friends: The Christmas Letter Express",
+            "original_language": "en",
+            "original_title": "Thomas & Friends: The Christmas Letter Express",
+            "overview": "Percy discovers a child's letter to Santa Claus forgotten at the bottom of his mail van on Christmas Eve, but he is determined to make things right, even if that means tracking down Mr. Claus himself! With help from Thomas and his friends, Percy travels through dazzling parades, sweet-smelling gingerbread bakes, and snowflake flurries on a quest to deliver the letter to Santa and make a child’s Christmas Wish come true.",
+            "popularity": 0.4267,
+            "poster_path": "/gLi0InRJqjYEnkd4H9gl00hRkvb.jpg",
+            "release_date": "2024-11-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3T9VPsKRuXLwpC7lJcu9pZCIvvE.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1209481,
+            "title": "Who's Watching Us",
+            "original_language": "en",
+            "original_title": "Who's Watching Us",
+            "overview": "While babysitting for a family, a woman and her charges must fight to protect themselves after discovering that a stalker is spying on them.",
+            "popularity": 0.0785,
+            "poster_path": "/hCACmHdF6f9guecvqUHdOcQZhQH.jpg",
+            "release_date": "2024-11-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1550248,
+            "title": "Reapers",
+            "original_language": "en",
+            "original_title": "Reapers",
+            "overview": "Follows Zion, a resurrected soul collector, on a mission to save his wife. With ghouls, demons, and deadly deals with Death, he must stop a powerful briefcase from falling into the wrong hands in this thrilling sci-fi action saga.",
+            "popularity": 0.1562,
+            "poster_path": "/zCgaGIAOlyWkd31TQT59gG6KDIy.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kpMUJakumadQltsyAiUNvAx5QqT.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1544183,
+            "title": "AGAIN",
+            "original_language": "en",
+            "original_title": "AGAIN",
+            "overview": "",
+            "popularity": 0.0705,
+            "poster_path": "/iGr5P3cNoBek3ZjZSRqwxs9JC7Q.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1p8xlaNoGEdYpW5IxGnrfVJGVMf.jpg",
+            "genre_ids": [
+                99,
+                14
+            ],
+            "id": 1417791,
+            "title": "Loch Ness Monster Captured",
+            "original_language": "en",
+            "original_title": "Loch Ness Monster Captured",
+            "overview": "Discover the mystery of the Loch Ness Monster in this captivating journey through history, folklore, and modern-day investigations. From ancient sightings to the famous 1934 \"Surgeon's Photograph,\" explore the enduring legend of Nessie. With expert interviews and cutting-edge technology, we delve into the possibilities behind the creature's existence, examining theories ranging from prehistoric survival to misidentified animals. We also explore the psychological and cultural impact of Nessie, from its influence on Scottish identity to its role in tourism. Through eyewitness accounts, scientific inquiry, and local lore, we uncover the legend that continues to fascinate the world.",
+            "popularity": 0.0512,
+            "poster_path": "/5hJQ5U61snwmJICJ8UcbXPV00dT.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1398046,
+            "title": "His Parents Never Taught Him",
+            "original_language": "en",
+            "original_title": "His Parents Never Taught Him",
+            "overview": "Kyle and Liam are taking a weekend getaway to address a major problem Liam is facing — meanwhile four women have somehow double-booked the same Airbnb.",
+            "popularity": 0.0655,
+            "poster_path": "/tM5zg8hUOvSuwAu0O4XCijq1L52.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ivOmClbGgWn1GE9oWYoHOeAv0H9.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1390127,
+            "title": "765874: Unification",
+            "original_language": "en",
+            "original_title": "765874: Unification",
+            "overview": "765874: Unification is a mind-bending Star Trek experience celebrating the 30th anniversary of Star Trek: Generations – William Shatner’s last appearance as Captain Kirk on screen.",
+            "popularity": 0.4679,
+            "poster_path": "/2SnqBkUoqWDMKreXWRdnlxmqpGq.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xNmMph2pGyB0fxu0wvjjdJp6nLn.jpg",
+            "genre_ids": [
+                35,
+                10770
+            ],
+            "id": 1390076,
+            "title": "Adam Ray Is Dr. Phil UNLEASHED",
+            "original_language": "en",
+            "original_title": "Adam Ray Is Dr. Phil UNLEASHED",
+            "overview": "Comedian Adam Ray transforms into Dr. Phil for this one-of-a-kind comedy show featuring celebrity guests, crowdwork and outrageous hijinks.",
+            "popularity": 0.758,
+            "poster_path": "/87ZcSrr76CFCrKIIK72luVJ3Jud.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.2,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iswhE6KEPHsEJbEdqkrbSmKWrve.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1389673,
+            "title": "Overkill",
+            "original_language": "en",
+            "original_title": "Overkill",
+            "overview": "True crime podcaster Cassidy dives into a chilling investigation after her college roommate's murder, only to find herself hunted by a killer on the loose. Will she solve the mystery before it’s too late?",
+            "popularity": 0.1752,
+            "poster_path": "/4mKHWRJvPz5lGS7GOJPtvX0KtWJ.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1386081,
+            "title": "Dream Car Wash",
+            "original_language": "en",
+            "original_title": "Dream Car Wash",
+            "overview": "The film follows Sara, an Iranian-Italian immigrant in London, through her daily struggle at a desolate car wash. Amidst mundane routines and fleeting encounters, Sara's inner dream of becoming a professional dancer yearns for expression.",
+            "popularity": 0.0671,
+            "poster_path": "/t02sXqrSElXPi8xPUkJf0aGsokg.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mOqRIHfuBTXlgbo3FObCTE4Hp6t.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1382447,
+            "title": "Nayanthara: Beyond the Fairy Tale",
+            "original_language": "en",
+            "original_title": "Nayanthara: Beyond the Fairy Tale",
+            "overview": "Celebrated actor Nayanthara looks back on her journey towards love and superstardom amidst personal struggles and triumphs in this intimate documentary.",
+            "popularity": 0.4171,
+            "poster_path": "/mSzSIygYwt690vvlE4qkLv2N3RQ.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u5sTwTgRlpf9ou7BBWRjVj6f3EP.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1380755,
+            "title": "The Making of Gladiator II",
+            "original_language": "en",
+            "original_title": "The Making of Gladiator II",
+            "overview": "An inside look that offers unprecedented access encompassing all aspects of production, from the grand scope of the sets — including reconstructing Ancient Rome — to characters, combat training, costumes, historical accuracy, scoring and more. The footage captured on the set of Gladiator II offers unparalleled, exclusive access to filmmaker Ridley Scott’s inner circle, and insights into his creative process.",
+            "popularity": 0.4494,
+            "poster_path": "/xbfAfaXZhw5fK3qQWRImlxb1HHi.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/82YxjrCr5rhHd00cm5XnQW1MuDZ.jpg",
+            "genre_ids": [
+                10749,
+                10770
+            ],
+            "id": 1375368,
+            "title": "Jingle Bell Love",
+            "original_language": "en",
+            "original_title": "Jingle Bell Love",
+            "overview": "Jack Cooper visits his late wife’s hometown for Christmas and gets more than he bargained for, when his determined daughter decides to match him up with a charming local shop owner.",
+            "popularity": 0.4845,
+            "poster_path": "/vp8kVFUiCZGWpoe5lSuAmxIw95y.jpg",
+            "release_date": "2024-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.6,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1394974,
+            "title": "Manal Issa, 2024",
+            "original_language": "en",
+            "original_title": "Manal Issa, 2024",
+            "overview": "In Beirut on September 22, 2024, just hours before bombing escalated throughout the country, the Lebanese French actress Manal Issa considers the role of the actor during the unfolding global conflict.",
+            "popularity": 0.0675,
+            "poster_path": "/qnS3wUyTTVSUr8rC4tY5Y987rfa.jpg",
+            "release_date": "2024-11-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b4RDcFL6SqQ8I8EnlwEz5kvKQ1O.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1389602,
+            "title": "DOORS",
+            "original_language": "en",
+            "original_title": "DOORS",
+            "overview": "Paulie tries to escape his confinement from a surreal labyrinth in hopes of finding the door that will bring him home.",
+            "popularity": 0.148,
+            "poster_path": "/5WP2TGEf0peL72Hv62zyKX1IsFb.jpg",
+            "release_date": "2024-11-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c4hGWr2PlT7EnPApWvr3dy6BtjG.jpg",
+            "genre_ids": [
+                18,
+                10402
+            ],
+            "id": 1387969,
+            "title": "Nostalgia of Everything",
+            "original_language": "en",
+            "original_title": "Hər Şeyin Nostaljiyası",
+            "overview": "\"Nostalgia of Everything\", the second short film experiment in the Experimental Test trilogy, blends fragments of the director’s personal past with newly filmed material. It features scenes originally shot as memories, never intended for a film and later combined with a few moments captured specifically for this project. As with the first entry in the trilogy (Days, Months, Years and Nothing Else), all visuals were filmed quickly using a phone camera, under natural light, without any formal setup. The monologue was written during post-production, crafted to emotionally resonate with the imagery and the atmosphere shaped by the non-original soundtrack, Mystery Man by Terje Rypdal.",
+            "popularity": 0.0404,
+            "poster_path": "/oHIxJwJ1ngfXbUKtNIIPjSzuPOP.jpg",
+            "release_date": "2024-11-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.8,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pqrWzBxuQVrYMNfOKmHoj1s4hJf.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1367341,
+            "title": "The Girls Aloud Show",
+            "original_language": "en",
+            "original_title": "The Girls Aloud Show",
+            "overview": "The UK's iconic pop group reunite on stage to commemorate over 20 years of their remarkable journey, in this performance special that features exclusive backstage moments.",
+            "popularity": 0.2946,
+            "poster_path": "/rXB5g35GpEMihDd8c0G19YRVqxe.jpg",
+            "release_date": "2024-11-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mbmluwvjMKx0htPZ4jzIhSm68Uj.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                10402
+            ],
+            "id": 1363371,
+            "title": "Kiss Me, Kate",
+            "original_language": "en",
+            "original_title": "Kiss Me, Kate",
+            "overview": "Recorded from the West End, Kiss Me Kate follows a pair of divorced actors brought together to participate in a musical version of The Taming of the Shrew. Of course, the couple seem to act a great deal like the characters they play, and they must work together when mistaken identities get them mixed up with the mafia.",
+            "popularity": 0.2464,
+            "poster_path": "/6SP2jqRelVAVH4BCiKZX3hEk2S1.jpg",
+            "release_date": "2024-11-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c4QBaD0XUEJH56d9CEM65trjFcH.jpg",
+            "genre_ids": [
+                10770,
+                35,
+                10749
+            ],
+            "id": 1361141,
+            "title": "Confessions of a Christmas Letter",
+            "original_language": "en",
+            "original_title": "Confessions of a Christmas Letter",
+            "overview": "Settie Rose, an eccentric matriarch, hires struggling novelist Juan to write her holiday contest entry. A mixup sparks gossip of Juan's engagement to Settie's daughter Lily, leading the family to play along humorously.",
+            "popularity": 0.4131,
+            "poster_path": "/2wJnPgWT2A4OVqyUgsQAGbij9FY.jpg",
+            "release_date": "2024-11-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 12
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

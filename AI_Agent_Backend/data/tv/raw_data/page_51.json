@@ -1,0 +1,441 @@
+{
+    "page": 51,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/uTvJ6aErrsVEm7kkirKE9inCu53.jpg",
+            "genre_ids": [
+                10762,
+                16,
+                35,
+                10751
+            ],
+            "id": 225303,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "BE@RBRICK",
+            "overview": "In a town where everyone's roles are predetermined, an aspiring singer-songwriter and her bandmates break free to pursue their dreams and inspire others to do the same.",
+            "popularity": 1.3477,
+            "poster_path": "/8QNmKKMhmjmSlQRtXQ0g1gIu7cM.jpg",
+            "first_air_date": "2025-03-20",
+            "softcore": false,
+            "name": "BE@RBRICK",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8R4CmbpTmgqfmXN7IFvQ1zqxMnH.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 292527,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Millionaire Murders",
+            "overview": "True crime documentary series. In each episode, a UK or US murder case that collides the wealthiest people with the most fatal of crimes is examined, with either the killer or the victim living a life of luxury and wealth.",
+            "popularity": 0.1331,
+            "poster_path": "/mxrruSYO8zmNUmvn6nqauXglYq5.jpg",
+            "first_air_date": "2025-03-19",
+            "softcore": false,
+            "name": "Millionaire Murders",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y4jIIuizjSU150TRsWiaLkdvfgU.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 285427,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Stadium Lockup",
+            "overview": "Follows the security team at the Cleveland Browns' stadium during game day, with more than 500 CCTV cameras monitored in real time, capturing large-scale brawls, lifesaving resuscitations, and heartfelt reunions with missing children.",
+            "popularity": 0.3487,
+            "poster_path": "/nxeChs62ZQKNySzrCwDnbHU00fg.jpg",
+            "first_air_date": "2025-03-19",
+            "softcore": false,
+            "name": "Stadium Lockup",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jkyjkLuKxKa2PXaTcPDfrBUHxi8.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 207411,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Good American Family",
+            "overview": "A Midwestern couple adopts who they believe to be a little girl with dwarfism, but gradually start to believe she may not be who she says she is.",
+            "popularity": 8.6192,
+            "poster_path": "/fzznLJmBzU5tTxFzklepKifE16o.jpg",
+            "first_air_date": "2025-03-19",
+            "softcore": false,
+            "name": "Good American Family",
+            "vote_average": 7.6,
+            "vote_count": 246
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5E0WRfZ3XB3liWyqL597GR21uYV.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 284428,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Bradley Walsh: Egypt's Cosmic Code",
+            "overview": "Egypt's Cosmic Code charts Bradley Walsh's first trip to Egypt in search of answers to some of Ancient History's biggest mysteries - who built the pyramids, why and how? Could Ancient Egyptians have supernatural abilities, and is the Great Sphinx much older than we think? This three-part series sees Bradley fulfil a lifetime’s ambition to visit the monuments of Ancient Egypt and try to understand how it could have been possible to produce such 'wonders of the ancient world' 4,500 years ago. Apprenticed to Rolls Royce long before he embarked on his stellar TV career, Bradley has had an enduring fascination with ancient engineering and with the idea that the construction feats of our ancient forebears could only have been possible with the participation of some 'other worldly' or extraterrestrial influence.",
+            "popularity": 0.3122,
+            "poster_path": "/6p7TFGHEDBXfG6zw6ezTnUXbIzZ.jpg",
+            "first_air_date": "2025-03-18",
+            "softcore": false,
+            "name": "Bradley Walsh: Egypt's Cosmic Code",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16,
+                35
+            ],
+            "id": 299237,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "The Hoodie Guy Show",
+            "overview": "this show is about a character called hoodie guy with is wacky adventures and made by KzR studios",
+            "popularity": 0.0387,
+            "poster_path": "/5xHHVSlXZ23gnpDjh5UXYMODvsF.jpg",
+            "first_air_date": "2025-03-17",
+            "softcore": false,
+            "name": "The Hoodie Guy Show",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dKRFQBfqgWdPFNAZG1eia1qIDqr.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 286718,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Masters Of Reinvention",
+            "overview": "Dr Shini Somara turns to back copies of Practical Mechanics magazine - once the bible of British inventors - and challenges a dream design team to reinvent its vintage blueprints for the 21st century.",
+            "popularity": 0.0143,
+            "poster_path": "/ijgJWL54bT4RqRcntZLVFl87N9m.jpg",
+            "first_air_date": "2025-03-17",
+            "softcore": false,
+            "name": "Masters Of Reinvention",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/14hJTV5uqRC03e8iBgrSkvgjaHj.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 286597,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Sam Pang Tonight",
+            "overview": "A weekly tonight show hosted by Sam Pang. Featuring a monologue roasting the news of the week, a mix of local and international guests and plenty of Sam's friends from across the comedy world.",
+            "popularity": 2.1915,
+            "poster_path": "/z9ni9kR6RkilnTkepFz8vtPThGl.jpg",
+            "first_air_date": "2025-03-17",
+            "softcore": false,
+            "name": "Sam Pang Tonight",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lEM3A9MrdbmPjpVo8r9OqC3wk4S.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 285338,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Body in the Snow - The Trial of Karen Read",
+            "overview": "This exclusive behind-the-scenes docuseries tells the story of murder defendant Karen Read and the controversial trial that has divided a town.",
+            "popularity": 0.2943,
+            "poster_path": "/astpM403t6uRvphO14FZE8Th8Mq.jpg",
+            "first_air_date": "2025-03-17",
+            "softcore": false,
+            "name": "A Body in the Snow - The Trial of Karen Read",
+            "vote_average": 7.8,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y49DF5SR6karXhQsQIQrZqOh40C.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 285014,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Ancient Greece By Train",
+            "overview": "Professor Alice Roberts travels across Greece and thousands of years back to our collective past, tracing how the Ancient Greeks developed philosophy, art, theatre and democracy.",
+            "popularity": 0.1117,
+            "poster_path": "/u8ZpDUyaSnL1fr9YmePZyPpKkBI.jpg",
+            "first_air_date": "2025-03-15",
+            "softcore": false,
+            "name": "Ancient Greece By Train",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/llZodlkVKRkTdUsiRxvn8h80hhx.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 249042,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Adolescence",
+            "overview": "When a 13-year-old is accused of the murder of a classmate, his family, therapist and the detective in charge are all left asking: what really happened?",
+            "popularity": 18.8901,
+            "poster_path": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+            "first_air_date": "2025-03-13",
+            "softcore": false,
+            "name": "Adolescence",
+            "vote_average": 7.848,
+            "vote_count": 1528
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xXgFEvZL0k7ac3hu8xsvaCJlU8D.jpg",
+            "genre_ids": [
+                18,
+                80,
+                9648
+            ],
+            "id": 244628,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Long Bright River",
+            "overview": "A police officer patrols a Philadelphia neighborhood hard-hit by the opioid crisis. When a series of murders begins in the neighborhood, Mickey realizes that her personal history might be related to the case.",
+            "popularity": 7.764,
+            "poster_path": "/tQHOmmDXtDSsmXn55GcdtSOLMAc.jpg",
+            "first_air_date": "2025-03-13",
+            "softcore": false,
+            "name": "Long Bright River",
+            "vote_average": 6.929,
+            "vote_count": 98
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qbUeqIQAn1cy01OuSctGmatVJCC.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 209876,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dope Thief",
+            "overview": "Two lifelong friends in Philadelphia pose as DEA agents to rob small-time drug dealers. It's a perfect grift—until they choose the wrong mark and become targets of a massive narcotics enterprise.",
+            "popularity": 6.0685,
+            "poster_path": "/sIed5PCiMNHd7G55DR9ObSRV9v2.jpg",
+            "first_air_date": "2025-03-13",
+            "softcore": false,
+            "name": "Dope Thief",
+            "vote_average": 6.504,
+            "vote_count": 117
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wBa9A5TD6bvjqJbop3u0Ho4t6H8.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285273,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Temptation Island",
+            "overview": "In this spicy update to the hit reality series, four couples test their relationships by shacking up with eligible singles on a tropical island.",
+            "popularity": 1.249,
+            "poster_path": "/qfRe9ODZilOkidcZvadSDunlImy.jpg",
+            "first_air_date": "2025-03-12",
+            "softcore": false,
+            "name": "Temptation Island",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rBznKeMlWgJAB2hlWH1q1r7VfKp.jpg",
+            "genre_ids": [
+                35,
+                10767
+            ],
+            "id": 283387,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Everybody's Live with John Mulaney",
+            "overview": "John Mulaney conducts the first-ever celebrity sit-down talk show. Live every week.",
+            "popularity": 7.5936,
+            "poster_path": "/c9hRxGJh6FjArAEpHnfk2IMkRkC.jpg",
+            "first_air_date": "2025-03-12",
+            "softcore": false,
+            "name": "Everybody's Live with John Mulaney",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 286362,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "BIOG",
+            "overview": "Welcome to BIOG, your go-to destination for all things entertainment! We’re passionate about bringing you the latest celebrity biographies, buzzing entertainment news, and updates on your favorite YouTubers and Instagram stars.\n\nAt BIOG, we believe in keeping you connected to the world of fame and glamour. Whether you’re curious about your favorite celeb’s journey or want to stay ahead with trending updates, we’ve got you covered.\n\nOur mission is simple: to deliver fresh, engaging, and easy-to-read content that keeps you informed and entertained. With us, you’ll never miss a beat in the entertainment world.\n\nThank you for being a part of our journey. Stay tuned, and let’s explore the exciting lives of stars together! 🌟",
+            "popularity": 0.0621,
+            "poster_path": null,
+            "first_air_date": "2025-03-11",
+            "softcore": false,
+            "name": "BIOG",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rJspbQYpIpiwrnhgwMn8WMvfvFx.jpg",
+            "genre_ids": [
+                99,
+                10764
+            ],
+            "id": 286073,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "School Swap: UK to USA",
+            "overview": "UK big-city diversity collides with small town America, as teens from London switch lives, and schools, with high school students in rural Arkansas",
+            "popularity": 0.4899,
+            "poster_path": "/wHRJsoi3rHVmplRM2a9AY5B27qh.jpg",
+            "first_air_date": "2025-03-11",
+            "softcore": false,
+            "name": "School Swap: UK to USA",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e0cJndbZrQ1qCFurJlVzg31CjMU.jpg",
+            "genre_ids": [
+                80,
+                10764
+            ],
+            "id": 286060,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Constables on Patrol",
+            "overview": "Constables patrol the streets of PA, deploying undercover schemes to lure people suspected of committing crimes out of hiding and serve them warrants.",
+            "popularity": 0.1554,
+            "poster_path": "/fXVeNeYtG3nFVoGTVShZ3v8nQUQ.jpg",
+            "first_air_date": "2025-03-11",
+            "softcore": false,
+            "name": "Constables on Patrol",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 286182,
+            "origin_country": [
+                "ES"
+            ],
+            "original_language": "en",
+            "original_name": "Time - a Journey through thousands of years",
+            "overview": "",
+            "popularity": 0.0256,
+            "poster_path": "/9oubNAKlbYhKaRfl8SVYSOhxSkc.jpg",
+            "first_air_date": "2025-03-10",
+            "softcore": false,
+            "name": "Time - a Journey through thousands of years",
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mP7p8MtNl6w3Vxn5XoNF7ttGCsq.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285296,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Chess Masters: The Endgame",
+            "overview": "Sue Perkins hosts this high-stakes chess contest, following 12 rising stars of the UK’s booming chess community as they battle it out to be crowned champion.",
+            "popularity": 0.3198,
+            "poster_path": "/mpAQiYbEH8PFF8n8mBEi1r2Y5CC.jpg",
+            "first_air_date": "2025-03-10",
+            "softcore": false,
+            "name": "Chess Masters: The Endgame",
+            "vote_average": 3.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

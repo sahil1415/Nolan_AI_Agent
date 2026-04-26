@@ -1,0 +1,394 @@
+{
+    "page": 460,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/gawXRvkNW1oIIqoogAPozKBGshd.jpg",
+            "genre_ids": [
+                878,
+                27
+            ],
+            "id": 1143790,
+            "title": "Space Sharks",
+            "original_language": "en",
+            "original_title": "Space Sharks",
+            "overview": "A military experiment conducted on a space station goes horribly wrong, sending a new breed of weaponized sharks to earth with only one mission: destroy everything in their path.",
+            "popularity": 0.5463,
+            "poster_path": "/4MRpQe6zhoKc792Bbrqmp3FjdaY.jpg",
+            "release_date": "2024-06-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.6,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4PXjYqkuBabnSAOaacAERf2D9zE.jpg",
+            "genre_ids": [
+                878,
+                28,
+                27
+            ],
+            "id": 931940,
+            "title": "The Fix",
+            "original_language": "en",
+            "original_title": "The Fix",
+            "overview": "When a troubled model takes a new drug at a party, she suffers a shocking transformation. Pursued by authorities and a dangerous gang, she hunts for a fix to reverse these effects, only to discover her mutations could save the human race.",
+            "popularity": 1.9673,
+            "poster_path": "/vY7bY2xZymoIOti4WM5K29OMzCS.jpg",
+            "release_date": "2024-06-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.235,
+            "vote_count": 68
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pHPmOjtxOd8BN9oQ0lztdLx5GaM.jpg",
+            "genre_ids": [
+                35,
+                878
+            ],
+            "id": 841781,
+            "title": "Someone Dies!",
+            "original_language": "en",
+            "original_title": "Someone Dies!",
+            "overview": "When his daughter is threatened by potential kidnappers, a deadbeat detective sets out to investigate a cryptic note that sends him spiraling down a rabbit hole of time and consequence.",
+            "popularity": 0.0768,
+            "poster_path": "/kh3DCUgC7lHe1LfBowZqA0RsvjW.jpg",
+            "release_date": "2024-06-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1604697,
+            "title": "White Lies",
+            "original_language": "en",
+            "original_title": "White Lies",
+            "overview": "After finding out the love of his life is hiding a secret, an emotionally disturbed man will stop at nothing to get answers and win back her heart.",
+            "popularity": 0.045,
+            "poster_path": "/8ZK898QlMDclBm8lMT5J2FMtqmC.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1506694,
+            "title": "Tacenda",
+            "original_language": "en",
+            "original_title": "Tacenda",
+            "overview": "When his best friend, Dillion, has to move across the country, Noah must come to terms with the poignant reality that 'what could have been' is a chapter that may be forever closed.",
+            "popularity": 0.0071,
+            "poster_path": "/w2L47FUifpy1OWoFMcKWohTUvfk.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zeZ5sSF2FsmsoOFJ0QUbESGRSDu.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1478255,
+            "title": "Embryo",
+            "original_language": "en",
+            "original_title": "Embryo",
+            "overview": "When geneticist Dr. Miranda Barrett, who creates human/alien hybrids, is given termination orders, she teams up with an ex-lover to race across unforgiving deserts to save her creations, confronting the mysterious extraterrestrial force orchestrating it all.",
+            "popularity": 0.1954,
+            "poster_path": "/il9GfIITywaMbXtRwcC1d7CeIr.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/unzl7qj1B2Uk9DoQ0bzr5q5rwzp.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 1424783,
+            "title": "Model Citizen",
+            "original_language": "en",
+            "original_title": "Model Citizen",
+            "overview": "A mailman develops a dangerous obsession with a pregnant woman on his mailroute and goes to extreme lengths to prove his love.",
+            "popularity": 0.1653,
+            "poster_path": "/7eKIPuZliyrrxltN2mIWbOCJqOe.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pIoaKC2eHYIyV2YS12tfX94mc3.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1388224,
+            "title": "Death of an Editor",
+            "original_language": "en",
+            "original_title": "Death of an Editor",
+            "overview": "A reclusive video editor receives footage of her own death.",
+            "popularity": 0.1492,
+            "poster_path": "/i8DYfClJt3xe7KrvhtMtOQFO600.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1372805,
+            "title": "Fool's Mate",
+            "original_language": "en",
+            "original_title": "Fool's Mate",
+            "overview": "Two professional chess players attempt their most challenging game yet.",
+            "popularity": 0.0214,
+            "poster_path": "/q1z11DZJ5Rpdy0hx1kKnKvo0vNC.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7YMKb96UqN8rc2GqpX2J9KdavPz.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1355202,
+            "title": "Locksmith",
+            "original_language": "en",
+            "original_title": "Locksmith",
+            "overview": "Emma, a striving professional, has her morning routine interrupted when a slovenly locksmith arrives to fix her broken lock. She prepares for the day but soon realizes he has intentions other than repair.",
+            "popularity": 0.0218,
+            "poster_path": "/fpx508ufOt88MQScGFlb3HkqDO9.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gi8JiYbmf0xow2bTtJFpu9rtOfr.jpg",
+            "genre_ids": [
+                10749,
+                10770
+            ],
+            "id": 1329442,
+            "title": "Valentine's Town",
+            "original_language": "en",
+            "original_title": "Valentine's Town",
+            "overview": "Jude works for a well-known dating service that will develop a cheesy, romantic resort in his hometown of Arrowheart. Local businesswoman Melissa has organized the town against the resort. Melissa is Jude's former high school sweetheart.",
+            "popularity": 0.5014,
+            "poster_path": "/o4GsQU5Sno15GEOeoaFn2EkdeJK.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.6,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uy1SezBPhraAn8BX4Gyezv5YMUQ.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1314608,
+            "title": "The Routine",
+            "original_language": "en",
+            "original_title": "The Routine",
+            "overview": "A robot wants to be a human. And well a human wants to be a robot. Symon with a Y has many crazy hobbies but let's not spoil too much",
+            "popularity": 0.0071,
+            "poster_path": "/qE2hzMXvnNyyryR6QORZfEBaeTa.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9XzrLkdMiMPYJwdWR5z1xHlBQpA.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1309344,
+            "title": "Effigy",
+            "original_language": "en",
+            "original_title": "Effigy",
+            "overview": "Isolated on the fringes of a soulless metropolis, Catherine survives on scraps of translation work. But a mysterious client offers a lucrative job, and an opportunity for Catherine to indulge in her malformed and incompatible desires.\r As the film unravels, the lines between reality and delusion blur, seamlessly mirroring Catherine's struggle to make sense of the tainted fragments of her client's mysterious scroll.",
+            "popularity": 0.3354,
+            "poster_path": "/c0XYF1aXPIOhR5PojLws4zqxCCD.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.8,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b547I3H6BlFxQ9s0Tw6uLAvXzO2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1309066,
+            "title": "My Name is João Chianca",
+            "original_language": "en",
+            "original_title": "My Name is João Chianca",
+            "overview": "Brazil's next surfing legend is growing up fast.  From the highs of qualifying to the lows of unlucky losses, Brazilian surfing's next big thing, João Chianca, is quickly learning about the highs and lows of life on the WSL Championship Tour.",
+            "popularity": 0.0143,
+            "poster_path": "/7gQ9w4PV8m2QHxIbKoH0FrCtzG8.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5hynz5KodxLNj85dcDxSRZ4Fb00.jpg",
+            "genre_ids": [
+                18,
+                10402
+            ],
+            "id": 1307794,
+            "title": "Hardstone Psycho, The Short Film",
+            "original_language": "en",
+            "original_title": "Hardstone Psycho, The Short Film",
+            "overview": "Short film released as companion to artist Don Toliver's fourth studio album HARDSTONE PSYCHO.",
+            "popularity": 0.1145,
+            "poster_path": "/4K7ffwQ00ECPL95KT02tRchtqLf.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yrwAvB2VrWnnOHdU0EETf0i1Ocb.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1307739,
+            "title": "ROMANCE: UNTOLD (Concept Cinema)",
+            "original_language": "en",
+            "original_title": "ROMANCE: UNTOLD (Concept Cinema)",
+            "overview": "When the world turns it face against the vampires, trying to extinguish them forever, the seven protagonists decide to run away. Although, they can't do it without saving their only human friend, Chloe. In an action based short film full of fight scenes, they try to protect their own lives.",
+            "popularity": 0.381,
+            "poster_path": "/2bjevaxF0mt8dMk7yZIx41gh8MX.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j0MHlHALhXB67jTMaI1pFW0R83x.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 1306603,
+            "title": "Transmission",
+            "original_language": "en",
+            "original_title": "Transmission",
+            "overview": "How conspiracy can arise. A man becomes involved in a surveillance theft that has more far-reaching consequences than he initially imagines.",
+            "popularity": 0.0261,
+            "poster_path": "/aWdBI2wcDbSXUkQDvMZJybE8sgC.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1303812,
+            "title": "Pit Stop",
+            "original_language": "en",
+            "original_title": "Pit Stop",
+            "overview": "A prisoner and guard are stranded and out of gas, but they're not alone.",
+            "popularity": 0.0919,
+            "poster_path": "/7xygd7nDvaYqMfw1rNAU8SOBZof.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dWdCNwv3DkQTGBiSyravZJvmrRl.jpg",
+            "genre_ids": [
+                18,
+                10770
+            ],
+            "id": 1300721,
+            "title": "The Bad Orphan",
+            "original_language": "en",
+            "original_title": "The Bad Orphan",
+            "overview": "Jessica and Karl, loving parents to Rhiannon, who after years of trying to add to their family are elated to adopt Gabby, an 8-year-old orphan born with personal challenges. Their ideas of a perfect family come into question when they discover that Gabby is a troubled little girl, and the family begins to believe things aren’t what they seem. As the unsettling behavior of their “child” worsens and lies are uncovered, cracks in the family dynamic form with Jessica becoming increasingly concerned that adopted daughter Gabby is a threat to their family.",
+            "popularity": 0.3219,
+            "poster_path": "/fcF7A5BMcJFMG1Upvv0aiaKt0CB.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AqC6hx4GG6KHO5At0TClW4qxF74.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1295152,
+            "title": "POPPED",
+            "original_language": "en",
+            "original_title": "POPPED",
+            "overview": "Mason Grate, a washed-up ex-boyband member who is now more famous for rehab stints than making music, is fired by his label and resorts to moving to his childhood home in a small town in Georgia, and then becomes mixed-up with the drug cartel who force him to create a new album and world tour through which they intend to launder cartel money.",
+            "popularity": 0.0379,
+            "poster_path": "/3k5UvZnA8W9YLJo1qYM0sGdDJtE.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

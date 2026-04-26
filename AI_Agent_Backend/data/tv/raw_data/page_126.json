@@ -1,0 +1,437 @@
+{
+    "page": 126,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/xjraGFNinYDENVPbpevrLoVTxfQ.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 234496,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Strife",
+            "overview": "Modern, imperfect publisher Evelyn Jones goes from lounge room blogger to becoming a force in women’s media.",
+            "popularity": 1.7577,
+            "poster_path": "/ugYEkoRdlB6MRqv5gvSlNQyjSJv.jpg",
+            "first_air_date": "2023-12-06",
+            "softcore": false,
+            "name": "Strife",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jq0jR5L2qlH6kAuU0saaVd1lHQn.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 255199,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Sports Wives",
+            "overview": "Sports Wives is turning up the heat off the soccer field in a reality show that gives you a front-row seat into the lives of the wives, girlfriends, and exes of South Africa's sporting greats.",
+            "popularity": 0.1033,
+            "poster_path": "/1KRsZ0KYnr6nlFojKFoojssQjYB.jpg",
+            "first_air_date": "2023-12-05",
+            "softcore": false,
+            "name": "Sports Wives",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ro5vAaT305hXhXy4Idm1SbBlu0s.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751
+            ],
+            "id": 242291,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Quentin Blake's Box of Treasures",
+            "overview": "A unique collection of six animated stories from the world-famous illustrator and master storyteller.",
+            "popularity": 1.2791,
+            "poster_path": "/rmjfzMO6Bk19o9vkzSyWkNGMyEg.jpg",
+            "first_air_date": "2023-12-05",
+            "softcore": false,
+            "name": "Quentin Blake's Box of Treasures",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qBDiU9hulXf48YqMITOScC6uyy3.jpg",
+            "genre_ids": [
+                18,
+                10768
+            ],
+            "id": 241086,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Atal",
+            "overview": "The untold stories of a prominent leader of India and former Prime Minister Atal Bihari Vajpayee. The show is set to explore the untold aspects of his childhood. The show will deep dive into the form...",
+            "popularity": 1.1029,
+            "poster_path": "/38CvEsblX5YvANC3yGlKJY7UDQK.jpg",
+            "first_air_date": "2023-12-05",
+            "softcore": false,
+            "name": "Atal",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zrbqAVx94VGWH7UHTkGMQLql5JH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 238127,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Geddy Lee Asks: Are Bass Players Human Too?",
+            "overview": "Famed Rush bassist Geddy Lee travels to the homes of some of music’s most renowned bass players and digs into the stories that make these musicians stand out. A follow-up to his recent book, “Geddy Lee’s Big Beautiful Book of Bass,” the new 4-part series features episodes with Krist Novoselic (Nirvana), Les Claypool (Primus), Melissa Auf der Maur (Hole, Smashing Pumpkins) and Rob Trujillo (Metallica).",
+            "popularity": 0.2839,
+            "poster_path": "/nr1hbm2cWbXJ0X7e1fSzJBXj1r.jpg",
+            "first_air_date": "2023-12-05",
+            "softcore": false,
+            "name": "Geddy Lee Asks: Are Bass Players Human Too?",
+            "vote_average": 7.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7PplUaUkmsxpYaXVJz131mlHe3m.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 237563,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bad Together",
+            "overview": "Over four years, two queer men's friendship evolves, as they learn to accept and love themselves and each other.",
+            "popularity": 0.3639,
+            "poster_path": "/7zw0bN4zSVAa756dCXokeo0z70H.jpg",
+            "first_air_date": "2023-12-05",
+            "softcore": false,
+            "name": "Bad Together",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gRJNJE6v5qstUGk3o1cD6Iek2b.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 238986,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murder in Boston: Roots, Rampage & Reckoning",
+            "overview": "On October 23, 1989, Charles Stuart places a frantic 911 call reporting that he and his pregnant wife — a white couple — have been shot by a Black man. The ensuing investigation ignites decades-old tensions and brutal racial profiling amidst a media firestorm and skepticism about Stuart's story.",
+            "popularity": 0.7867,
+            "poster_path": "/5fUnfGaKIJJYc8zRBgZLha5ACuh.jpg",
+            "first_air_date": "2023-12-04",
+            "softcore": false,
+            "name": "Murder in Boston: Roots, Rampage & Reckoning",
+            "vote_average": 6.9,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zu2ZOcQIjxfjB2ap11vbWquSP2S.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 241518,
+            "origin_country": [
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Murdered: The Baby on the Beach",
+            "overview": "In the rural Ireland of 1984, the murder of an unidentified infant begins a series of events that eventually shine a spotlight on prejudice, ignorance and police corruption.",
+            "popularity": 0.1367,
+            "poster_path": "/dwniXiPVxVxuV8bCaEa7oZUi42v.jpg",
+            "first_air_date": "2023-12-03",
+            "softcore": false,
+            "name": "Murdered: The Baby on the Beach",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wqTHTJF1JKyQjR1TCHE82kUqgU5.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 239804,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Paper Dolls",
+            "overview": "At the cusp of the new millennium, five aspiring singers are thrust into the spotlight in pursuit of pop-stardom and fame.",
+            "popularity": 0.9972,
+            "poster_path": "/xBSuqG68zh2DLZbLvF0TkwEYz3p.jpg",
+            "first_air_date": "2023-12-03",
+            "softcore": false,
+            "name": "Paper Dolls",
+            "vote_average": 8.0,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6qL1cPnnfqMjKSTmfXdFne58abZ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 221119,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Whale with Steve Backshall",
+            "overview": "Adventurer and conservationist Steve Backshall has first-hand, free-diving encounters with mighty Sperm whales and intelligent, caring humpback whales; smart but deadly Orcas; and ingenious Bottlenose Dolphins across the Atlantic, Pacific and Indian oceans. Using cutting-edge technology, from diver propulsion vehicles to tiny, high-quality drone cameras and split-rig cameras to film above and below the surface simultaneously, Backshall and the team capture never-before-seen behaviors and provide an immersive experience.",
+            "popularity": 0.4508,
+            "poster_path": "/lpHhW7FOSAvfnTYQwLyqaE8NtzO.jpg",
+            "first_air_date": "2023-12-03",
+            "softcore": false,
+            "name": "Whale with Steve Backshall",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kpMYpK0xqASVcX2D0Es5YL6ITml.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 240419,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Fatal Family Feuds",
+            "overview": "Explores the harrowing world of homicides ignited by intense disputes within families. The series provides an in-depth look at these tragic cases, featuring firsthand accounts from family members and friends who survived the ordeal, as well as insights from the detectives who cracked them. Each episode delves into the motives behind the crimes, charting the origins, intensification, and catastrophic conclusions of these deadly domestic conflicts.",
+            "popularity": 0.3594,
+            "poster_path": "/7tWyYCTUipH9KkEeW7v4OZES6Pk.jpg",
+            "first_air_date": "2023-12-02",
+            "softcore": false,
+            "name": "Fatal Family Feuds",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 289045,
+            "origin_country": [
+                "CY"
+            ],
+            "original_language": "en",
+            "original_name": "That's Wine!",
+            "overview": "Exploring cultural and historical peculiarities of different nations around the world from the perspective of winemaking. Docuseries that reveals unusual wine destinations.",
+            "popularity": 0.4623,
+            "poster_path": "/1i5cZWNc9HJ2xq0VOqfevWarWzX.jpg",
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "That's Wine!",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/r8AHstvgPDDpw2bCez37OI1xihB.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 255225,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Secret Nazi Science",
+            "overview": "When the war ends in 1945, the Allies and Soviets sweep across former Nazi territory, freeing Europe from the clutches of the Axis. As the threat of the Nazis recedes, it leaves behind artefacts of a dark science geared towards world domination.",
+            "popularity": 0.1472,
+            "poster_path": "/AodtbA2PEL5Ne0KDgatPaIdsdoc.jpg",
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "Secret Nazi Science",
+            "vote_average": 9.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/szjQO7A6vuR5GcQeZPxnBO470Uh.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 240962,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Planet or Plastic?",
+            "overview": "Our dependence on plastic is choking life on our planet. We explore the worrying impact of the global waste crisis and meet the environmental warriors trying to save our world.",
+            "popularity": 0.0071,
+            "poster_path": "/fnJL2T2oyFCq3bkr5v9ja8ILjrt.jpg",
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "Planet or Plastic?",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dwTHdzkAtwTc7EKPKV8Miu0gKbM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 240706,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The World According to Football",
+            "overview": "Trevor Noah takes a unique look at the world through its most popular game. More than any other sport, soccer functions as a mirror to society. Sometimes that shows us the best of ourselves, other times, the very worst",
+            "popularity": 0.2559,
+            "poster_path": "/fTM2hzyaiv79VozyZ3MPrjPHmDv.jpg",
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "The World According to Football",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 240687,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Erimi Xora",
+            "overview": "When Eva, an 11-year-old Greek-Romanian girl with a speech impediment, loses both her parents in an accident on the same day, Lukas, her reclusive racist grandfather who does not\n\nhas ever seen, he is the only relative who can take over her guardianship, but he stubbornly refuses. Eva's unknown fate is then taken over by Marina, one\n\n40-year-old social worker with a broken family, who decides to fight with Luke and his past, thus forcing him and herself to\n\nface their salvation for the first time.",
+            "popularity": 0.0281,
+            "poster_path": null,
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "Erimi Xora",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AfIZmPmhqO1AX1ZopEDoCaNAVGO.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 227521,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The UnBelievable with Dan Aykroyd",
+            "overview": "Each episode opens up a cabinet of curiosities to reveal the strangest-but-true stories in human history, brought to life through dynamic recreation, compelling graphics, and arresting archival. From Boston’s Great Molasses Flood to a man who survived being struck by lightning not once, not twice, but SEVEN times, these seemingly tall tales all actually happened, and our cast of experts dives into the historical record to tell you how and why.",
+            "popularity": 2.0451,
+            "poster_path": "/wCdcmyYICMZ4oceqiNraSztTJn6.jpg",
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "The UnBelievable with Dan Aykroyd",
+            "vote_average": 6.1,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3fKscUtLVH9LHp0H8EfDyCAk9ME.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 126299,
+            "origin_country": [
+                "KE",
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Twende",
+            "overview": "Twende is a pangolin, which is the slowest-moving animal in the Savannah. His belief that 'life is about the journey, not the destination' is at odds with his job as a boda boda driver in the busy, fictional African city of Milima.",
+            "popularity": 0.737,
+            "poster_path": "/glB9t6BaHsEqUTb6CCGF2IYDWAA.jpg",
+            "first_air_date": "2023-12-01",
+            "softcore": false,
+            "name": "Twende",
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/w8AsUq9kuS8vFO7hgEOrOws4YL4.jpg",
+            "genre_ids": [
+                35,
+                99
+            ],
+            "id": 244828,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Discontinued",
+            "overview": "Broadcasting from the safety of his bunker in the year 2037, host Bruce Campbell revisits humanity’s greatest pop culture successes and failures.",
+            "popularity": 1.78,
+            "poster_path": "/qY3lXB0hkObOrcgUFytrVSDigWa.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Discontinued",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 243170,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Turning Teddy",
+            "overview": "Three assistants attempt to navigate the worlds of their famous Hollywood bosses.",
+            "popularity": 0.7117,
+            "poster_path": "/3AFMr4Gr87uM4sXJ4ecrY6aJ7Ie.jpg",
+            "first_air_date": "2023-11-30",
+            "softcore": false,
+            "name": "Turning Teddy",
+            "vote_average": 1.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

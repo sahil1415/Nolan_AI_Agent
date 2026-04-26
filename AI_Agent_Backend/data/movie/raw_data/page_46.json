@@ -1,0 +1,402 @@
+{
+    "page": 46,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
+            "genre_ids": [
+                27,
+                53,
+                878
+            ],
+            "id": 1272837,
+            "title": "28 Years Later: The Bone Temple",
+            "original_language": "en",
+            "original_title": "28 Years Later: The Bone Temple",
+            "overview": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
+            "popularity": 50.3386,
+            "poster_path": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.134,
+            "vote_count": 1056
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/k1xAipbwG7mLsXK5hizMTZdc0lf.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1640034,
+            "title": "Scratching the Surface: A Look Back",
+            "original_language": "en",
+            "original_title": "Scratching the Surface: A Look Back",
+            "overview": "",
+            "popularity": 0.2483,
+            "poster_path": "/a4VhtzMrNqtAHpvpX6kMEEXgLCw.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/szyx0DMq7JwNza14kvIvVQ0tmcB.jpg",
+            "genre_ids": [],
+            "id": 1619281,
+            "title": "GAASAM",
+            "original_language": "en",
+            "original_title": "GAASAM",
+            "overview": "Srinu, a food obsessed guy, placed as a worker under landlord by his father, which changes his lifestyle and makes him despair",
+            "popularity": 0.0193,
+            "poster_path": "/qEDWQbMRBVoStS1QYJRCByArd9j.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                28,
+                80
+            ],
+            "id": 1619032,
+            "title": "The Bad Company",
+            "original_language": "en",
+            "original_title": "The Bad Company",
+            "overview": "He’s charming. He’s unstoppable. He’s left a trail of bodies no one can quite explain.  Now three determined agents are on his trail, chasing a master criminal whose deadly path is littered with darkly comic encounters, close calls, and outrageous twists. But as the hunt tightens and the laughs turn uneasy, the game shifts from pursuit to survival—and not everyone makes it out alive.",
+            "popularity": 0.0071,
+            "poster_path": "/wK4TjAmNLf40KCWugpxw03BSqLF.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 1617828,
+            "title": "Double Kill",
+            "original_language": "en",
+            "original_title": "Double Kill",
+            "overview": "When two people come back from a date, they discover that they both had the same idea of where the night was going.",
+            "popularity": 0.0638,
+            "poster_path": "/dCHbBcxcxyENwAvCGRMPReCXqzF.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1615582,
+            "title": "The Quiet Wing",
+            "original_language": "en",
+            "original_title": "The Quiet Wing",
+            "overview": "an experimental Claymation, stop motion short film done by Ellie Thatcher.",
+            "popularity": 0.0398,
+            "poster_path": "/ewhyeAgVJCddpWCBBsDdbuMwJ3t.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eUERZRVjCTNdgnESlQxyaOJ2d4K.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1584215,
+            "title": "The Internship",
+            "original_language": "en",
+            "original_title": "The Internship",
+            "overview": "A CIA-trained assassin recruits other graduates from her secret childhood program, The Internship, to violently destroy the organization. The CIA fights back with deadly force.",
+            "popularity": 14.633,
+            "poster_path": "/fYqSOkix4rbDiZW0ACNnvZCpT6X.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.129,
+            "vote_count": 66
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nUMDDTiywGAj0BJQynbyNJpE2Dw.jpg",
+            "genre_ids": [
+                9648,
+                53
+            ],
+            "id": 1425567,
+            "title": "A Murder Between Friends",
+            "original_language": "en",
+            "original_title": "A Murder Between Friends",
+            "overview": "A legendary TV star solves a murder mystery at her country estate.",
+            "popularity": 0.3534,
+            "poster_path": "/zbaHOXKKGoSkZeAEBDwLnttp6I8.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.25,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3F2EXWF1thX0BdrVaKvnm6mAhqh.jpg",
+            "genre_ids": [
+                28,
+                53,
+                80
+            ],
+            "id": 1306368,
+            "title": "The Rip",
+            "original_language": "en",
+            "original_title": "The Rip",
+            "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
+            "popularity": 43.3572,
+            "poster_path": "/eZo31Dhl5BQ6GfbMNf3oU0tUvPZ.jpg",
+            "release_date": "2026-01-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.053,
+            "vote_count": 1532
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pgVvGaqM77sQR90OeMMVNvQAxbg.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1146344,
+            "title": "Misdirection",
+            "original_language": "en",
+            "original_title": "Misdirection",
+            "overview": "A desperate couple have pulled off a string of high-end break-ins to pay off a mob debt. When they attempt to rob their latest victim, they find themselves caught in a deadly game of cat and mouse. The tables are turned and the hunters become the hunted.",
+            "popularity": 5.2184,
+            "poster_path": "/z7padnoIDHbmxPdqEHryhqlaVqc.jpg",
+            "release_date": "2026-01-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 37
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eHjIUKObI0BTb0V1IQph1hjcwIg.jpg",
+            "genre_ids": [],
+            "id": 1679465,
+            "title": "Match Point",
+            "original_language": "en",
+            "original_title": "Match Point",
+            "overview": "A film made in 48 hours for Babel48 film competition. The only requirements were to include a ping pong ball, the line \"The internet is never wrong\", and a 360 degree shot.",
+            "popularity": 0.0967,
+            "poster_path": "/vloDYqaJWc1OdvskWyIBoN6rtRe.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7z5d5CtweZVk7c0eLl0xQWi6j6G.jpg",
+            "genre_ids": [
+                18,
+                53,
+                10749,
+                878
+            ],
+            "id": 1659239,
+            "title": "Love Love: Fractures",
+            "original_language": "en",
+            "original_title": "Love Love: Fractures",
+            "overview": "Love doesn’t break all at once. Nine standalone stories catch it in the moment of fracture, from a bedroom argument to cross-border espionage, from quiet grief to genre worlds, and in the long, stubborn work of finding our way back.",
+            "popularity": 0.2292,
+            "poster_path": "/aNyyjKKIKoed2Z3jdaMuHUAZqG8.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1616489,
+            "title": "Muntazir",
+            "original_language": "hi",
+            "original_title": "Muntazir",
+            "overview": "Set entirely within a single scene, Muntazir unfolds in real time as a quiet confrontation shaped by waiting, power, and unspoken desperation.  Through restrained performances and careful observation, the film explores how tension accumulates in moments where very little seems to happen, yet everything is at stake.",
+            "popularity": 0.1884,
+            "poster_path": "/26mtENn9biTY1eKTtpAyOAbIkJ.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1614681,
+            "title": "It's Midnight in America",
+            "original_language": "en",
+            "original_title": "It's Midnight in America",
+            "overview": "A shaky, rainy depiction of America's literal darkest hour.",
+            "popularity": 0.0143,
+            "poster_path": "/yOkMdPkPZLfkmYZKxuOnxju7ETK.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rh2l19obYhsk8NeJuSfl7Gsf9pc.jpg",
+            "genre_ids": [
+                18,
+                99,
+                35,
+                10402,
+                36
+            ],
+            "id": 1614479,
+            "title": "WHO DO YOU THINK YOU ARE?",
+            "original_language": "en",
+            "original_title": "WHO DO YOU THINK YOU ARE?",
+            "overview": "In 1997, the feminist punk poet and experimental writer Kathy Acker interviewed the Spice Girls for the Guardian (not, as has passed into legend, US Vogue). The Spice Girls were at the height of their fame, flicking peace signs at us from every teenage girl’s bedroom wall on posters ripped from magazines. Acker on the other hand was an unapologetic weirdo in the same vein as William S Burroughs, writing books so filled with sex, incest and violence that West Germany banned Blood and Guts in High School for being too pornographic.  SEE THIS NEVER SEEN BEFORE EVA BERRY EXCLUSIVE NOW! NOW! NOW!",
+            "popularity": 0.0578,
+            "poster_path": "/lfp3dpFgo34Z3OW3xj1fDK3VRSl.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hHzTHK6VHEgqK7WNuIhCNHraduV.jpg",
+            "genre_ids": [
+                35,
+                28,
+                80
+            ],
+            "id": 1614400,
+            "title": "Folorn",
+            "original_language": "en",
+            "original_title": "Folorn",
+            "overview": "A masked woman attempts to rob a convenience store",
+            "popularity": 0.0621,
+            "poster_path": "/398bEbDxsZsKcYmkrYOyBVhUCSL.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iKFZFt8Z3RIwQHrIkmzULdKlYIi.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1611487,
+            "title": "Kill Tony: Once Upon a Time in Texas",
+            "original_language": "en",
+            "original_title": "Kill Tony: Once Upon a Time in Texas",
+            "overview": "One minute. One mic. No mercy. Tony Hinchcliffe and a panel of famous guests put up-and-coming comedians to the test at a relentless Austin showcase.",
+            "popularity": 1.1368,
+            "poster_path": "/kepiMVDrjSvNM9afWewWxlWXXK6.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5ytKgKy6IeigKh4w03IIl6t1npT.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1606833,
+            "title": "Locked Out",
+            "original_language": "en",
+            "original_title": "Locked Out",
+            "overview": "The hallway waits, but they're locked out.",
+            "popularity": 0.0643,
+            "poster_path": "/kftTgomLyXqRG8gFrk9o1jeSzTj.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1436102,
+            "title": "Southside Kev",
+            "original_language": "en",
+            "original_title": "Southside Kev",
+            "overview": "South-Side Kev follows a misguided teenager as he navigates the mean streets of South Jamaica Queens, struggling to find the balance between earning respect and maintaining his innocence.",
+            "popularity": 0.0588,
+            "poster_path": "/bVH0Lk7qF1OWPTpSN5Q27YWTPhC.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p8BLVyC0aRgpGk3H5tQGR7e1fbL.jpg",
+            "genre_ids": [
+                80,
+                53,
+                27
+            ],
+            "id": 1320756,
+            "title": "Doctor Plague",
+            "original_language": "en",
+            "original_title": "Doctor Plague",
+            "overview": "Jaded detective John Verney is on the trail of an ancient cult of Plague Doctors which is cutting a bloody swathe through the London underworld. Dismissed by his superiors as gang on gang killings, the murders draw Verney into an obsessive maze of a secret society conspiracy with links to the Jack The Ripper murders of 1888, putting him and his family in grave danger.",
+            "popularity": 0.582,
+            "poster_path": "/wO7AbxLIYzCjIMe9OV4f3Q4e06N.jpg",
+            "release_date": "2026-01-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 4
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

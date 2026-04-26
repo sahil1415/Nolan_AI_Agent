@@ -1,0 +1,430 @@
+{
+    "page": 14,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/r1DUI1JmjfiuOmYvE5LnHX6atGN.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 246864,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Amadeus",
+            "overview": "25-year-old Amadeus arrives in Vienna, unemployed after his father’s death. He allies with singer Constanze Weber, who helps bring him into the orbit of court composer Salieri, igniting a rivalry that defines their legacies.",
+            "popularity": 3.797,
+            "poster_path": "/sS8Q0Qf5GzTI1OcswDN5Vvvmm97.jpg",
+            "first_air_date": "2025-12-21",
+            "softcore": false,
+            "name": "Amadeus",
+            "vote_average": 4.9,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u1yy7HqnEbZ62Cenbj17bM2871Z.jpg",
+            "genre_ids": [],
+            "id": 309369,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Inside the Enchanted Waterways",
+            "overview": "Dive inside the enigmatic world of water, which shapes all life on Earth.",
+            "popularity": 0.0214,
+            "poster_path": "/hAKolHv6VVXuUhirvAaGUPQiLHY.jpg",
+            "first_air_date": "2025-12-19",
+            "softcore": false,
+            "name": "Inside the Enchanted Waterways",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tMK1ARxHSOrxCN4235VJ1z8eYRj.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 306697,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Mo' Waffles",
+            "overview": "When a hip hop legend vanishes before his waffle joint's opening, his oddball crew must crack the case, wondering if one of them could be the culprit.",
+            "popularity": 0.5456,
+            "poster_path": "/jnplohdWIEztnwNavmZzfMUI2u7.jpg",
+            "first_air_date": "2025-12-19",
+            "softcore": false,
+            "name": "Mo' Waffles",
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5lwjnSZvcaWyd1nkjoRQD0ON242.jpg",
+            "genre_ids": [
+                80
+            ],
+            "id": 260846,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Mrs. Deshpande",
+            "overview": "Behind a mask of beauty lies a darkness she's ready to unleash.",
+            "popularity": 1.4835,
+            "poster_path": "/7uZ9ZQHVfOACW7Got0wMg8ykGkz.jpg",
+            "first_air_date": "2025-12-19",
+            "softcore": false,
+            "name": "Mrs. Deshpande",
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/89WJ9Nih8F3cuS9gY7TtPns9AUG.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 230936,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Born to Be Wild",
+            "overview": "From first steps to first hunts, follow six rare baby animals as they learn survival skills and bring hope for the future of their species in the wild.",
+            "popularity": 1.8187,
+            "poster_path": "/m1Ih0GIUIWez6H4vNOdiKSow4w.jpg",
+            "first_air_date": "2025-12-19",
+            "softcore": false,
+            "name": "Born to Be Wild",
+            "vote_average": 8.1,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aaxT7Dh43Mzirgb9lPQZyQ1A41Y.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 305995,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "What's in the Box?",
+            "overview": "Players answer trivia to win spectacular hidden prizes — but can they keep them from the competition?",
+            "popularity": 0.6731,
+            "poster_path": "/riwRl7TPRH8OqMmleaPGtL1VBDC.jpg",
+            "first_air_date": "2025-12-17",
+            "softcore": false,
+            "name": "What's in the Box?",
+            "vote_average": 6.1,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/beG7wBGIyy5qOVIQ5Womvp5DTjS.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 308607,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Out of Bounds",
+            "overview": "A deep dive into the complex Universe of sports, revealing its impact on the human beings involved in it and how their personal journeys impact today's sporting world.",
+            "popularity": 0.3488,
+            "poster_path": "/y2QZJyWTnbZ3EWFQ3EtaDCDVU9H.jpg",
+            "first_air_date": "2025-12-16",
+            "softcore": false,
+            "name": "Out of Bounds",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/34ipcRcz8b9yBcJDyhOI41N5Wqj.jpg",
+            "genre_ids": [
+                99,
+                9648
+            ],
+            "id": 314288,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Forbidden Technologies Humanity's Stolen Future",
+            "overview": "What if the breakthroughs that could have ended disease, erased energy shortages, and rewritten human history… were deliberately taken from us? Forbidden Technologies: Humanity’s Stolen Future rips open the hidden record of inventions too disruptive to survive — frequency-based healing, zero-point propulsion, vaporized-fuel engines, and more.",
+            "popularity": 0.2891,
+            "poster_path": "/vLbmJtQr9gV5Bae89CyNfx7AT25.jpg",
+            "first_air_date": "2025-12-15",
+            "softcore": false,
+            "name": "Forbidden Technologies Humanity's Stolen Future",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bENE3TCATnQsFINOskY3sTZ5lSu.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 307975,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "The Imposter",
+            "overview": "A beachfront hotel sparks family conflict when Helen won't sell, despite her children's wishes. The arrival of Amanda, claiming to be Helen's long-lost daughter, adds complexity. As the hotel's fate hangs, deception leads to murder.",
+            "popularity": 0.6031,
+            "poster_path": "/ttGUEHHZaX4k16fYMksJ4WprBjM.jpg",
+            "first_air_date": "2025-12-15",
+            "softcore": false,
+            "name": "The Imposter",
+            "vote_average": 4.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mlbdvFoXsRmoDvKGLbJG6XwxT5h.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 285919,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Accidental Tourist",
+            "overview": "Stephen Mulhern is thrust out of his comfort zone to see if he can truly unearth the adventurer within. Ant & Dec are sending Stephen somewhere he has never been before, in an effort to help to test his resolve and push his boundaries.",
+            "popularity": 0.5709,
+            "poster_path": "/4qSsXKvQXLgw7nXCv1JTaIO9BR.jpg",
+            "first_air_date": "2025-12-14",
+            "softcore": false,
+            "name": "Accidental Tourist",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uIeHZyldg2FgXflxKmn8ZwvPm1s.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 310930,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "His Lost Lycan Luna",
+            "overview": "Adapted from Novel by Jessica Hall. After a pack that never wanted her took her in, Ivy expected death. But on her 18th birthday, King Kyson, the last Royal, came not to save her, but to claim her. Now, his obsession awakens a dangerous bond, threatened by secrets that could tear them apart",
+            "popularity": 0.3554,
+            "poster_path": "/ueL2iLxwK7HAQpe6s2t82SF6406.jpg",
+            "first_air_date": "2025-12-13",
+            "softcore": false,
+            "name": "His Lost Lycan Luna",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9EAJbb6IYjQCUcxMxb3kty4Thnm.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 308053,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "भय: गौरव तिवारी की कहानी",
+            "overview": "Gaurav Tiwari, a paranormal investigator, faces his greatest challenge when his pursuit of the truth behind unexplained phenomena leads him into a deadly spiral. As his mysterious death leaves questions unanswered, a journalist delves into his eerie and celebrated legacy, unearthing secrets that blur the line between reality and the supernatural.",
+            "popularity": 2.4932,
+            "poster_path": "/nERRTZKsieX3v3IhHPCviegcxaR.jpg",
+            "first_air_date": "2025-12-12",
+            "softcore": false,
+            "name": "Bhay: The Gaurav Tiwari Story",
+            "vote_average": 7.6,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qheCyer8rj7B8tJC1anXlCFNrlf.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 302919,
+            "origin_country": [
+                "GB",
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The End of an Era",
+            "overview": "A behind-the-scenes docuseries event chronicling the development, impact, and inner workings that created the phenomenon that was Taylor Swift | The Eras Tour, as well as providing an intimate look at Taylor's life as her tour made headlines and thrilled fans around the world. The series also spotlights performers, family members, and friends — including Gracie Abrams, Sabrina Carpenter, Ed Sheeran, and Florence Welch — offering never-before-seen insight into what it took to create a phenomenon.",
+            "popularity": 2.8979,
+            "poster_path": "/8qEyRXQMC3L77fjY924qcoxaaVs.jpg",
+            "first_air_date": "2025-12-12",
+            "softcore": false,
+            "name": "The End of an Era",
+            "vote_average": 8.739,
+            "vote_count": 46
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/q1nsXP3EcnMvf6gIx019KmSw8HP.jpg",
+            "genre_ids": [
+                18,
+                35,
+                80
+            ],
+            "id": 294120,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Revenge Club",
+            "overview": "Six strangers are brought together by a divorce support group who quickly transform from therapy-seeking victims into architects of retribution. With little in common beyond their pain, they form an unlikely bond. What begins as a cathartic outlet quickly spirals into something far more dangerous.",
+            "popularity": 1.3959,
+            "poster_path": "/8kLWMAVeXBS3oG5KP101T4GOlpS.jpg",
+            "first_air_date": "2025-12-12",
+            "softcore": false,
+            "name": "The Revenge Club",
+            "vote_average": 7.0,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gnOvCMpd2NTl99zTF3rAndq9RY0.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 292625,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "सिंगल पापा",
+            "overview": "When Gaurav finds a baby in the back of his car, he must defy his eccentric family, the adoption agency and societal norms to become a single papa.",
+            "popularity": 2.5025,
+            "poster_path": "/kSj4h1uVAKGn9yVjJTC1tQGcnoZ.jpg",
+            "first_air_date": "2025-12-12",
+            "softcore": false,
+            "name": "Single Papa",
+            "vote_average": 7.6,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 308113,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Vinny Ki Kitaab",
+            "overview": "Vinny appears to be an ordinary housewife living a quiet, routine life — but behind closed doors, her mind is a world of erotic fantasies and secret desires. Through these vivid, intimate stories she escapes the monotony of everyday life with her husband. Only one person knows the truth about her hidden world: her best friend, Sarla. But when her private stories are stolen and published, she is shocked to discover that betrayal comes from those she trusted most. Forced out of the shadows, Vinny sets out to reclaim her voice, her truth, and her life.",
+            "popularity": 0.7515,
+            "poster_path": "/gWxgPlh2BciJ1O9xcw2V21upj8i.jpg",
+            "first_air_date": "2025-12-11",
+            "softcore": false,
+            "name": "Vinny Ki Kitaab",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tWqTsCXemuebxVWGFcD3xJbG9JN.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 308056,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Raise the Flags: 50 Years of Buccaneers Football",
+            "overview": "From 0-26 to two-time Super Bowl champs - this is the Buccaneers' untold story, featuring Gruden, Sapp, Brady, Evans, Alslott & more.",
+            "popularity": 0.3872,
+            "poster_path": "/vfVCHqqQl4wzsJXb3WSkQl387k4.jpg",
+            "first_air_date": "2025-12-11",
+            "softcore": false,
+            "name": "Raise the Flags: 50 Years of Buccaneers Football",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 308022,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Rise and Fall of the Jesus Army",
+            "overview": "The Rise and Fall of the Jesus Army",
+            "popularity": 0.1007,
+            "poster_path": null,
+            "first_air_date": "2025-12-11",
+            "softcore": false,
+            "name": "The Rise and Fall of the Jesus Army",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lSffVt0etoSLyl2hsTREdJ1CnQ1.jpg",
+            "genre_ids": [
+                35,
+                10751
+            ],
+            "id": 279601,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Man vs Baby",
+            "overview": "As Christmas approaches, a blundering-all-the-way dad juggles housesitting a posh London penthouse with an unexpected pickle: caring for a lost baby.",
+            "popularity": 7.2956,
+            "poster_path": "/x7UZVTEr26H5yCSVQoKTeBdvUvg.jpg",
+            "first_air_date": "2025-12-11",
+            "softcore": false,
+            "name": "Man vs Baby",
+            "vote_average": 6.795,
+            "vote_count": 190
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gPbT2vNAIIWU538E7MqBr0oDEqG.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 299713,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Simon Cowell: The Next Act",
+            "overview": "Simon Cowell is looking for the next hit boy band. And he's risking it all to find them. Will these young singers prove he's still got the Midas touch?",
+            "popularity": 0.9355,
+            "poster_path": "/fHDbFaPAj0H1UuXUb7MVueHqrpb.jpg",
+            "first_air_date": "2025-12-10",
+            "softcore": false,
+            "name": "Simon Cowell: The Next Act",
+            "vote_average": 7.3,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

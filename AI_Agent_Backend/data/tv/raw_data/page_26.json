@@ -1,0 +1,433 @@
+{
+    "page": 26,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/tW80eVy19UxCp9WZrmLiztdthSE.jpg",
+            "genre_ids": [
+                35,
+                10759
+            ],
+            "id": 247043,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "The Ba***ds of Bollywood",
+            "overview": "In this high-stakes drama, an ambitious outsider and his friends navigate the chaotic, larger-than-life, yet uncertain world of Bollywood.",
+            "popularity": 3.6135,
+            "poster_path": "/6QFnXFx5XJAp0SxMd9g23cbti4m.jpg",
+            "first_air_date": "2025-09-18",
+            "softcore": false,
+            "name": "The Ba***ds of Bollywood",
+            "vote_average": 6.683,
+            "vote_count": 41
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hNxX5ZepuSkOJUBhkTnVAbMwafm.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 315243,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Professor, I'm Addicted to You",
+            "overview": "A passionate one-night stand leads to forbidden feelings when Jade realizes Ethan is her teacher. Caught between their secret attraction and his vengeful ex, their romance becomes a dangerous game that threatens them both.",
+            "popularity": 0.6825,
+            "poster_path": "/8SZvMsHEU6WpGbEWyYn9hk3jnNI.jpg",
+            "first_air_date": "2025-09-17",
+            "softcore": false,
+            "name": "Professor, I'm Addicted to You",
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kszXXBHbgAIQTQqyMcFyGZ6LwME.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 300913,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "A Restless Planet",
+            "overview": "A natural history series which takes viewers on four epic adventures across the globe and through time. With a constantly churning molten core, the planet rearranges continents like pieces of a giant puzzle. Each episode focuses on one dramatic geological change and its effects on the wildlife - covering the Americas, Africa, Australia and Eurasia.",
+            "popularity": 0.4859,
+            "poster_path": "/se0GHIQ5mpLEDpZcSYQgRQkoK3J.jpg",
+            "first_air_date": "2025-09-17",
+            "softcore": false,
+            "name": "A Restless Planet",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8Q6rCLnGfIJ3ggxPboubpK9QizT.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 299893,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Missing in Paradise: Searching for Sarm",
+            "overview": "Sarm Heslop disappeared from a luxury Caribbean charter yacht in 2021. Did she vanish of her own accord? Was there a terrible accident? Or did something more sinister happen?",
+            "popularity": 0.1507,
+            "poster_path": "/AcWP7WhbnBryKJMGk0vkyhApf83.jpg",
+            "first_air_date": "2025-09-17",
+            "softcore": false,
+            "name": "Missing in Paradise: Searching for Sarm",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ewH8SnWpJ6Hmsk9bXSEKCboCW4h.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 298620,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Next Gen Chef",
+            "overview": "Twenty-one rising chefs vie to be crowned a generational talent and win $500,000 in this cutthroat competition set at the Culinary Institute of America.",
+            "popularity": 0.5333,
+            "poster_path": "/omQ06GyWE8clsxcfL9q2YrQwzvy.jpg",
+            "first_air_date": "2025-09-17",
+            "softcore": false,
+            "name": "Next Gen Chef",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ablTteenPiu5mnuIN54IS1c8tWR.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 262279,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Matchroom: The Greatest Showmen",
+            "overview": "Matchroom is home to the biggest names in sport - from snooker to darts to fishing to boxing - and is the epicentre of some of the most lucrative deals and sporting events globally. With unprecedented access to Barry Hearn, his son Eddie and the whole Matchroom team at the Essex based HQ, this documentary series will dive into the drama of the family empire that has become synonymous with British sporting culture.",
+            "popularity": 0.6247,
+            "poster_path": "/mRIPc4ISxovSrUFycg3g7LcSvdQ.jpg",
+            "first_air_date": "2025-09-17",
+            "softcore": false,
+            "name": "Matchroom: The Greatest Showmen",
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 311254,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "EVO",
+            "overview": "From the hottest supercars to everyday rides, this series explores every car that graces the road — all for the thrill of driving.",
+            "popularity": 0.1347,
+            "poster_path": null,
+            "first_air_date": "2025-09-16",
+            "softcore": false,
+            "name": "EVO",
+            "vote_average": 5.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eSpaDavWE5QMa2q6kBz5cJc1i6t.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 300826,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Michael Palin in Venezuela",
+            "overview": "Michael visited Venezuela at a crucial moment in the country’s history. It is often called the most dangerous country in South America, where soaring inflation and high murder rates have led over seven million people to flee the country in the last ten years.",
+            "popularity": 0.4209,
+            "poster_path": "/3bsPNKCLWRjzvAZwCpVESg5hGmC.jpg",
+            "first_air_date": "2025-09-16",
+            "softcore": false,
+            "name": "Michael Palin in Venezuela",
+            "vote_average": 6.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/htz2G6Ndkk4uqqKj7XHljUa0wdb.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 298809,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Body in the Water",
+            "overview": "A ten-episode docuseries that uncovers the complexities of murder cases where the victim's body is found in a body of water. The series explores how factors like tidal movement, trace evidence loss, and the decomposition of the body create unique forensic challenges for investigators. Each episode focuses on a different case, showcasing how investigators were able to overcome these obstacles to solve the crime.",
+            "popularity": 0.3388,
+            "poster_path": "/qeCmCv7EWSeKZL1aK5fSuIz7Gek.jpg",
+            "first_air_date": "2025-09-16",
+            "softcore": false,
+            "name": "Body in the Water",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xJYHXIu317F4SgTwzK55MVKBNRM.jpg",
+            "genre_ids": [
+                80,
+                99,
+                10764
+            ],
+            "id": 300827,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Traffic Cops: Pursuit Squad One",
+            "overview": "Follow the UK's highly trained police bikers as they race to save lives and catch suspects.",
+            "popularity": 0.0728,
+            "poster_path": "/mEUuR7ndH40GznYu9SzeMm3B2ZQ.jpg",
+            "first_air_date": "2025-09-15",
+            "softcore": false,
+            "name": "Traffic Cops: Pursuit Squad One",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/euzlgl95XocL76FO9Q1MoUtxYLy.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 297005,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Celebrity Weakest Link",
+            "overview": "A rapid-fire quiz show in which eight celebrities compete to win up to one million dollars for the charity of their choosing.",
+            "popularity": 3.259,
+            "poster_path": "/9zpo2Tcgm2EOyx0E3cyWgKn8crN.jpg",
+            "first_air_date": "2025-09-15",
+            "softcore": false,
+            "name": "Celebrity Weakest Link",
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 301169,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "MDRJago: Secrets of the Kair Strike",
+            "overview": "When a imprisoned man uses the Scroll of Kair Strikes to unleash a Yusufish army, the Legion of Liars must protect MDRJago.",
+            "popularity": 0.0071,
+            "poster_path": null,
+            "first_air_date": "2025-09-14",
+            "softcore": false,
+            "name": "MDRJago: Secrets of the Kair Strike",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c67OFAUcHwWoII3XPrWQMQNaSmX.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 300683,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Revealed: Death Cap Murders",
+            "overview": "With exclusive access into one of the biggest criminal cases in recent history, Death Cap Murders unravels how a quiet family lunch in rural Victoria left three people dead, as the chef and host, Erin Patterson, left the world asking why.",
+            "popularity": 0.3113,
+            "poster_path": "/ea3Khs6Yjiaor9fFUjNLw5hIzAl.jpg",
+            "first_air_date": "2025-09-14",
+            "softcore": false,
+            "name": "Revealed: Death Cap Murders",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yufA0LfNVYYFApA07cgs3V45yJK.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 258190,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Coldwater",
+            "overview": "A man in the midst of a mid-life crisis moves his family to a remote Scottish village, only to find himself entangled in a dangerous friendship with a sinister neighbour.",
+            "popularity": 3.1576,
+            "poster_path": "/oguBhjxw7hwwCyq2G4ujFRy6kbX.jpg",
+            "first_air_date": "2025-09-14",
+            "softcore": false,
+            "name": "Coldwater",
+            "vote_average": 7.2,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yDSk6umQhAshVOflwG2s1UxmNjh.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 298756,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Death Row Confidential: Secrets of a Serial Killer",
+            "overview": "Death Row Confidential: Secrets of a Serial Killer examines the gripping story of convicted killer Joseph Naso, and how a fellow inmate came to connect him to many more cold cases.",
+            "popularity": 0.5952,
+            "poster_path": "/mXWZaQQRaN3NS1VDEVRtEIUvzw.jpg",
+            "first_air_date": "2025-09-13",
+            "softcore": false,
+            "name": "Death Row Confidential: Secrets of a Serial Killer",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/45R2UdckWwrZjABRsuSbeumGegW.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 298867,
+            "origin_country": [
+                "ZA"
+            ],
+            "original_language": "en",
+            "original_name": "Beauty and the Bester",
+            "overview": "Did renowned Dr Nandipha get embroiled in Thabo Bester's prison break? This chilling documentary series examines the enigmatic ties that bound them.",
+            "popularity": 0.6394,
+            "poster_path": "/obSkCHbM7FSxYS1raahO7TLVifO.jpg",
+            "first_air_date": "2025-09-12",
+            "softcore": false,
+            "name": "Beauty and the Bester",
+            "vote_average": 7.4,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m54fpF9Enq74G3liicywY1CzY2x.jpg",
+            "genre_ids": [
+                10765,
+                35
+            ],
+            "id": 275722,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Vampirina: Teenage Vampire",
+            "overview": "Follow a tween vampire girl who leaves the safety of Transylvania to attend a performing arts boarding school. Living amongst humans for the first time, she pursues her passion for music while keeping her vampire identity a secret, something that’s made more challenging when her overprotective father charges an overzealous ghost to live with her at the school.",
+            "popularity": 3.6598,
+            "poster_path": "/2o2jksVjFNOhs8NcDuUP6jhR1GP.jpg",
+            "first_air_date": "2025-09-12",
+            "softcore": false,
+            "name": "Vampirina: Teenage Vampire",
+            "vote_average": 6.733,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6Oqv8Zp1eV68EBKy75eC6GH8AjR.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 249767,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Do You Wanna Partner",
+            "overview": "Best friends Shikha and Anahita turn entrepreneurs with an exciting craft beer brand, Jugaaro, to stand out in the crowded NCR beer market. However, they face gender discrimination every step of the way. To fight for an equal place in this male dominated sector, they decide to invent a fictitious male partner to help smooth their way. Invariably, things don’t go exactly as planned. What follows are their collective adventures & misadventures in trying to build a successful start-up amidst the current boom, as the bunch of misfits band together and become a family.",
+            "popularity": 1.0536,
+            "poster_path": "/desoUeji3c4EDvSsDOoi7OEKH1a.jpg",
+            "first_air_date": "2025-09-12",
+            "softcore": false,
+            "name": "Do You Wanna Partner",
+            "vote_average": 6.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fduUEXMzRUqaxnrwNTJOnssukOA.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 271905,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Top End Bub",
+            "overview": "Lauren is a dynamic Indigenous lawyer ticking off life goals in Adelaide. She's married to Ned, a handsome husband who makes fresh croissants. What else could a person need? After Lauren's eight-year-old niece is orphaned, the couple reluctantly abandons their big-city goals and move to the Top End to raise the child. While Lauren and Ned juggle the responsibility of becoming unexpected parents and try to keep their marriage together, Lauren must come to terms with her responsibilities within her culture as she transforms from an individualist to the linchpin of her family.",
+            "popularity": 0.6773,
+            "poster_path": "/pm2ofsRHVvsxSAHHDGZPyqiBlHN.jpg",
+            "first_air_date": "2025-09-11",
+            "softcore": false,
+            "name": "Top End Bub",
+            "vote_average": 4.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/od9vqYpdzOZXJWFatf9K6mIVy4w.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 300612,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sacred Planet with Gulnaz Khan",
+            "overview": "Examine the impact of climate change on sacred places around the world with journalist Gulnaz Khan. Meet faith leaders drawing on ancient wisdom and spiritual resilience to confront the crisis with hope and action in this powerful four-part series.",
+            "popularity": 0.1054,
+            "poster_path": "/yUR0cAlGN9GNirgt9CepWnyQOjd.jpg",
+            "first_air_date": "2025-09-10",
+            "softcore": false,
+            "name": "Sacred Planet with Gulnaz Khan",
+            "vote_average": 5.3,
+            "vote_count": 3
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

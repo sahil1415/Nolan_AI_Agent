@@ -1,0 +1,424 @@
+{
+    "page": 311,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/r2ogqivZ9dwpU4ya7EKHA9kMcrL.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                10765
+            ],
+            "id": 113036,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Horror Stories",
+            "overview": "An anthology series of stand alone episodes delving into horror myths, legends and lore.",
+            "popularity": 14.9897,
+            "poster_path": "/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg",
+            "first_air_date": "2021-07-15",
+            "softcore": false,
+            "name": "American Horror Stories",
+            "vote_average": 7.773,
+            "vote_count": 946
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y8DjXCsyKFL1Ff0zGtpKIQ2MtoL.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 93749,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dr. Death",
+            "overview": "An anthology series, with each season following a new medical true crime story.",
+            "popularity": 9.3302,
+            "poster_path": "/pNnmxTSc2ixac4xk8T80wchec0r.jpg",
+            "first_air_date": "2021-07-15",
+            "softcore": false,
+            "name": "Dr. Death",
+            "vote_average": 7.293,
+            "vote_count": 205
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g85AO3zSUiaWkS153JbBBLHVrT0.jpg",
+            "genre_ids": [],
+            "id": 247177,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Covek koji pravi razliku",
+            "overview": "In collaboration with National Television of Serbia, this documentary series is about the Greats of Serbian basketball with international carriers: Nikola Jokic, Boban Marjanovic, Misko Raznatovic, and Duda Ivkovic.",
+            "popularity": 0.0362,
+            "poster_path": "/lW5WjEEGlF9uIdxCxjpdDBKxpeF.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "Covek koji pravi razliku",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nWxDWS3DpqQ0HpIPnD9BtAGy1te.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 129333,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "And We Danced",
+            "overview": "The Australian Ballet has evolved to become our nation's most treasured performing arts company and an icon of dance. 'And We Danced' looks back to reveal what has shaped this world-class institution and made it uniquely ours.",
+            "popularity": 0.5821,
+            "poster_path": "/9abaGUt4FwvUerAo5SS2pk3LUgP.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "And We Danced",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oGl54XdCzXb8I3e1yY4F4Wsr1Az.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 129193,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Craig and Bruno’s Great British Road Trips",
+            "overview": "Quickstep on the gas! Craig Revel Horwood and Bruno Tonioli are exploring some of the country’s most iconic and best loved road trips in this brand new six-part series, as the two great friends leave the dancefloor behind to enjoy some spectacular sights around beautiful Britain.",
+            "popularity": 0.2233,
+            "poster_path": "/zKIs44xYnBvlzbjjdOw2G762oWN.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "Craig and Bruno’s Great British Road Trips",
+            "vote_average": 6.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/balia4hJH9hzM4scuTNW2aTwIco.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 129130,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Nova Vita",
+            "overview": "A wealthy entrepreneur must face his corrupt business partner and a sinister organization in order to get his life back.",
+            "popularity": 1.3793,
+            "poster_path": "/aL6diwQW0c2FBGgIzhFRyFu7JJe.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "Nova Vita",
+            "vote_average": 5.3,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v88SoZxcUMyicPxLjlbeKwB3bwb.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 128246,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "My Unorthodox Life",
+            "overview": "The personal and professional life of fashion mogul Julia Haart - former member of an ultra-Orthodox Jewish community turned CEO of Elite World Group.",
+            "popularity": 0.6705,
+            "poster_path": "/q6VhvmTqvzvooQaAMcCM8ZvpGsG.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "My Unorthodox Life",
+            "vote_average": 6.2,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iHASnCwHjCavBL8JESlsdr30lp7.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 127643,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Heist",
+            "overview": "Millions in stolen cash. Missing luxury bourbon. Watch ordinary people almost get away with these extraordinary heists in this true crime series.",
+            "popularity": 1.0384,
+            "poster_path": "/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "Heist",
+            "vote_average": 6.754,
+            "vote_count": 59
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8IC1q0lHFwi5m8VtChLzIfmpaZH.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 86941,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The North Water",
+            "overview": "Henry Drax is a harpooner and brutish killer whose amorality has been shaped to fit the harshness of his world, who will set sail on a whaling expedition to the Arctic with Patrick Sumner, a disgraced ex-army surgeon who signs up as the ship’s doctor. Hoping to escape the horrors of his past, Sumner finds himself on an ill-fated journey with a murderous psychopath. In search of redemption, his story becomes a harsh struggle for survival in the Arctic wasteland.",
+            "popularity": 4.1909,
+            "poster_path": "/9CM0ca8pX1os3SJ24hsIc0nN8ph.jpg",
+            "first_air_date": "2021-07-14",
+            "softcore": false,
+            "name": "The North Water",
+            "vote_average": 7.365,
+            "vote_count": 170
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 158081,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Sin 13",
+            "overview": "She awoke a new person. She has no memories but what they give her. No history but what they tell her. No cultural reference but what they teach her. They train her in espionage, combat, cryptography, infiltration. They experiment with her psyche. They expose her to black magic. They are the only family she knows. Now, they set her against their enemies.\n\nThey tell her there are only two important laws: 1. Be loyal. 2. Survive.",
+            "popularity": 0.0404,
+            "poster_path": null,
+            "first_air_date": "2021-07-13",
+            "softcore": false,
+            "name": "Sin 13",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 137344,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Trouble Street Maker",
+            "overview": "Set in 2020; Trouble Street Maker follow the life of an 17 – years – Old boy ; named Dc Themmie. As The main Character he cause so many destruction, which make Lizzy Themmie and Goldex dealt with him",
+            "popularity": 0.1997,
+            "poster_path": null,
+            "first_air_date": "2021-07-13",
+            "softcore": false,
+            "name": "Trouble Street Maker",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7Eo2tQjLtGAkAM0QxIG2XnsDr7A.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 129678,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Walking Tudor England",
+            "overview": "Professor Suzannah Lipscomb wends her way around the country on the trail of history's most fascinating dynasty.",
+            "popularity": 0.4695,
+            "poster_path": "/ughSGZTyBg5nfqdAw8D4XZUvICD.jpg",
+            "first_air_date": "2021-07-13",
+            "softcore": false,
+            "name": "Walking Tudor England",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5KB1kXKAmAv0CIlyO8fErQEoT8x.jpg",
+            "genre_ids": [],
+            "id": 129105,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Cooking with the Stars",
+            "overview": "Celebrities are paired with a professional chef who will mentor, teach and take them from passionate amateur to restaurant level chefs.",
+            "popularity": 1.0228,
+            "poster_path": "/9ZzZZQW0PGjzZvDmm00tdHakyuC.jpg",
+            "first_air_date": "2021-07-13",
+            "softcore": false,
+            "name": "Cooking with the Stars",
+            "vote_average": 6.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x62LLGKPoba5E399rhn6FY5iBlP.jpg",
+            "genre_ids": [
+                16,
+                10762
+            ],
+            "id": 127289,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Ridley Jones",
+            "overview": "Curious kid Ridley and her friends protect the Museum of Natural History’s treasures and keep its magical secret safe: Everything comes alive at night!",
+            "popularity": 3.2604,
+            "poster_path": "/6BzkRAldoqpolMuAmNa9XnbMw83.jpg",
+            "first_air_date": "2021-07-13",
+            "softcore": false,
+            "name": "Ridley Jones",
+            "vote_average": 6.679,
+            "vote_count": 28
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1XaGCGC2gy0Bvzpsk96M4wlp3qk.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 119872,
+            "origin_country": [
+                "CN"
+            ],
+            "original_language": "en",
+            "original_name": "Wild China With Ray Mears",
+            "overview": "Ray Mears is on a journey of discovery among the landscapes and wildlife of China.Starting in the capital Beijing, and taking in wonders of the world like the Great Wall of China, Ray walks with elephants in the country's tropical rainforest, joins rangers rewilding the nation's giant pandas, searches for the elusive snow leopard, explores one of its most famous landscapes in Karst country, comes face to face with a brown bear, and treks in the foothills of the Himalayas alongside herbal medicine experts, uncovering secrets of its plants.",
+            "popularity": 0.3616,
+            "poster_path": "/801CSMku9VHMzXbPoAuOvoGYMsH.jpg",
+            "first_air_date": "2021-07-13",
+            "softcore": false,
+            "name": "Wild China With Ray Mears",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t3528HUJCdMgvZK7fP31WWg9bEy.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 129019,
+            "origin_country": [
+                "AU",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Lie with Me",
+            "overview": "A British woman and her husband seek a fresh start in Australia after infidelity in their marriage. The couple hire a young nanny, but she isn't the innocent stranger she pretends to be.",
+            "popularity": 1.8188,
+            "poster_path": "/lK34ugXXc5hxlRvFBEpyixuJEGU.jpg",
+            "first_air_date": "2021-07-12",
+            "softcore": false,
+            "name": "Lie with Me",
+            "vote_average": 6.3,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tBsfjwJJo4LaEw1zDXtrOStxMc2.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 127637,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Shark Attack Files",
+            "overview": "Scientific experts research about the bizarre and fascinating shark behavior based on real footage captured by professionals and bystanders.",
+            "popularity": 0.1771,
+            "poster_path": "/1j5Wg63hE9lHQOwbhPpyqFv9IQ6.jpg",
+            "first_air_date": "2021-07-12",
+            "softcore": false,
+            "name": "Shark Attack Files",
+            "vote_average": 7.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8zriY7qjdQnQp9NB9o6Xyyw0iHX.jpg",
+            "genre_ids": [
+                99,
+                18
+            ],
+            "id": 127632,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Catch and Kill: The Podcast Tapes",
+            "overview": "An expansion of the hit podcast and bestselling book, Catch and Kill: The Podcast Tapes brings to life the intimate interviews that broke Hollywood's most infamous story.",
+            "popularity": 0.7592,
+            "poster_path": "/xaCHlolr9OxvuPBD1z4iMxUVnIj.jpg",
+            "first_air_date": "2021-07-12",
+            "softcore": false,
+            "name": "Catch and Kill: The Podcast Tapes",
+            "vote_average": 6.615,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/t9lcaVWrEDVxqEnNuMuTlUOc4me.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 128984,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Battle on the Beach",
+            "overview": "Three skilled teams hit the beach to renovate identical beachfront properties. With some help from Ty Pennington, Alison Victoria and Taniya Nayak, they'll compete to wow the judges with their home remodels and walk away with a $50,000 cash prize!",
+            "popularity": 1.3051,
+            "poster_path": "/pb0E5brd2LEgZuBWgGmUVzbmm2e.jpg",
+            "first_air_date": "2021-07-11",
+            "softcore": false,
+            "name": "Battle on the Beach",
+            "vote_average": 6.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5B2rL9l2mJL05c19Juhrw4aEX8W.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 128498,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Shark Academy",
+            "overview": "Shark enthusiasts compete for a crew spot on shark scientist Dr. Riley Elliott’s next shark diving expedition.",
+            "popularity": 0.1002,
+            "poster_path": "/AeTUlhqBPSpLcPs1HejbncSSQpx.jpg",
+            "first_air_date": "2021-07-11",
+            "softcore": false,
+            "name": "Shark Academy",
+            "vote_average": 6.0,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

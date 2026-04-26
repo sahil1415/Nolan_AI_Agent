@@ -1,0 +1,441 @@
+{
+    "page": 130,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/ulbLs0vLkTKPmqW6WstARIr1nMO.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 236327,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Twin Love",
+            "overview": "Ten sets of twins will be divided into two houses with identical casts, where they will start an intriguing and gripping search for love. The series will discover if their inherent similarities extend to their romantic desires.",
+            "popularity": 0.9293,
+            "poster_path": "/6fiEBwwX3fBabsaWreyCTTKB0QK.jpg",
+            "first_air_date": "2023-11-16",
+            "softcore": false,
+            "name": "Twin Love",
+            "vote_average": 7.0,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/66REbPMYhTZNnEqM9btmXJcCOqZ.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 234212,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Scrublands",
+            "overview": "In a small town, a priest opens fire on his congregation, killing five parishioners. One year later, a journalist arrives to investigate the tragedy, and after digging beneath the surface finds himself in a life-and-death race to uncover the truth.",
+            "popularity": 2.7059,
+            "poster_path": "/iFRUtxh7OHLqoER6oflO6DWNaQJ.jpg",
+            "first_air_date": "2023-11-16",
+            "softcore": false,
+            "name": "Scrublands",
+            "vote_average": 7.222,
+            "vote_count": 27
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8W3oe7C34pon4EeW6FbO0N4q3uJ.jpg",
+            "genre_ids": [
+                10764,
+                99
+            ],
+            "id": 232941,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Drive with Swizz Beatz",
+            "overview": "The hip-hop legend and car collector Swizz Beatz visits car-loving destinations to examine each area’s distinctive car culture and bring together two otherwise disparate car clubs over a shared love of all things automotive and an appreciation for what it’s like to beat the odds through sheer drive alone.",
+            "popularity": 0.4215,
+            "poster_path": "/j4sesvDkqR3tghtySpjSWaZiH3n.jpg",
+            "first_air_date": "2023-11-16",
+            "softcore": false,
+            "name": "Drive with Swizz Beatz",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7IY4wELVMvtUc78vPiuL8kQV2iA.jpg",
+            "genre_ids": [
+                10765,
+                18,
+                10759
+            ],
+            "id": 202411,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Monarch: Legacy of Monsters",
+            "overview": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
+            "popularity": 124.2644,
+            "poster_path": "/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
+            "first_air_date": "2023-11-16",
+            "softcore": false,
+            "name": "Monarch: Legacy of Monsters",
+            "vote_average": 7.715,
+            "vote_count": 1180
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s2YyUwu5PrQWX5DltkGUXKg2jMK.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 239781,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Sunken Warships: Secrets from the Deep",
+            "overview": "The 20th century has seen some of the largest and most devastating naval battles in history. Warships symbolised a nation's power on the world stage, watched by an awe inspired public and press. However, many of these ocean titans were to become victims of the conflict.",
+            "popularity": 0.0671,
+            "poster_path": "/uNAYZd9UbtBggzBfzbxSFHZqBDF.jpg",
+            "first_air_date": "2023-11-15",
+            "softcore": false,
+            "name": "Sunken Warships: Secrets from the Deep",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j6hN6I2LwYu9kZJApvQ8dx6eMCv.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 233254,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Brawn: The Impossible Formula 1 Story",
+            "overview": "Keanu Reeves tells one of the greatest sagas in Formula 1 history. Through the insights of Ross Brawn and revered racing icons like Jenson Button and Rubens Barrichello, all is revealed in this gripping four-part series. From the formation of Brawn GP see their remarkable journey through strategic manoeuvres and financial trials during an exceptionally competitive era in the annals of the sport.",
+            "popularity": 2.3803,
+            "poster_path": "/dwBvRnL5cZb942oxwzC9OhmXK9d.jpg",
+            "first_air_date": "2023-11-15",
+            "softcore": false,
+            "name": "Brawn: The Impossible Formula 1 Story",
+            "vote_average": 7.8,
+            "vote_count": 56
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7hhnU6Kec24Z8LbjFaueyvCJgzm.jpg",
+            "genre_ids": [
+                35,
+                10765,
+                9648
+            ],
+            "id": 239960,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Encounter Party",
+            "overview": "Six strangers share a prophetic dream that condemns two of them to death. As they chase down their impending demise, a dangerous question grows. Does fate change once you've seen it?",
+            "popularity": 1.2497,
+            "poster_path": "/naD6uCermioYdZriEi2nhOpQqpC.jpg",
+            "first_air_date": "2023-11-14",
+            "softcore": false,
+            "name": "Encounter Party",
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vws9aNSyDgBFCBksIw5lbHwuwlQ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 239640,
+            "origin_country": [
+                "BE",
+                "IE"
+            ],
+            "original_language": "en",
+            "original_name": "Northern Lights",
+            "overview": "Northern Lights tells the story of two grieving strangers whose worlds collide on a rainy night in Dublin. Revelations, confessions, secrets, and lies envelop this darkly humorous, intimate series of hope.",
+            "popularity": 1.0325,
+            "poster_path": "/3lPOMkjtu6nsqN4TBRcvBAjId1v.jpg",
+            "first_air_date": "2023-11-14",
+            "softcore": false,
+            "name": "Northern Lights",
+            "vote_average": 7.0,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sAZuDUjG9TzRPnPUD1nudvbNTZD.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 237458,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "How to Become a Mob Boss",
+            "overview": "This darkly satirical how-to guide explores the rise and fall of history's most notorious mob bosses and their tactics for success.",
+            "popularity": 1.7053,
+            "poster_path": "/s6tFEGwTPzU3y6DoijzKaaJAjjs.jpg",
+            "first_air_date": "2023-11-14",
+            "softcore": false,
+            "name": "How to Become a Mob Boss",
+            "vote_average": 7.5,
+            "vote_count": 40
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nX3mNxSNgtVbzDFaqLW9sroqSkc.jpg",
+            "genre_ids": [
+                9648,
+                18,
+                80,
+                10765
+            ],
+            "id": 134095,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "A Murder at the End of the World",
+            "overview": "Gen Z amateur sleuth and tech-savvy hacker Darby Hart and eight other guests are invited by a reclusive billionaire to participate in a retreat at a remote location. When one of the other guests is found dead, Darby must use her skills to prove it was murder before the killer takes another life.",
+            "popularity": 4.7992,
+            "poster_path": "/1mWCXJefbNU1E2XPJVM2vejMSZO.jpg",
+            "first_air_date": "2023-11-14",
+            "softcore": false,
+            "name": "A Murder at the End of the World",
+            "vote_average": 6.937,
+            "vote_count": 268
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/67HsOMrMnTHdSDJZwEXAGhj6Qep.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 239566,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Playboy Bunny Murder",
+            "overview": "The Playboy Bunny Murder will see Marcel Theroux investigate a set of disturbing murders of young women that have remained unsolved since the 1970s and reveal a dark and violent side hidden beneath the wealth and glamour of exclusive corners of London’s nightlife at that time.\n\nThe journalist and filmmaker’s long-standing interest in the brutal murders, which shocked the London he grew up in, led him to return to the killings of Eve Stratford, a Playboy Bunny who aspired to be a famous model, Lynda Farrow, a croupier with years of experience working in nighttime London, and Lynne Weedon, a schoolgirl whose whole life lay ahead of her.",
+            "popularity": 0.2957,
+            "poster_path": "/2eOgYNQ0pTcMdW0cFFXgC82KAYM.jpg",
+            "first_air_date": "2023-11-13",
+            "softcore": false,
+            "name": "The Playboy Bunny Murder",
+            "vote_average": 6.5,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6cqDd6lFTQG8yOdB6lP0xMvu3nA.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 238179,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Love Has Won: The Cult of Mother God",
+            "overview": "Chronicles the life and death of Amy Carlson, also known as Mother God, a self-proclaimed spiritual savior who built a cult through her online manifestos and live-streaming sessions. As Amy's health declined, her followers believed her death would lead to her evacuation by UFO and salvation for humanity. Told through the eyes of Amy's devotees and constructed from the cult's archival footage, the three-part docuseries captures the perils of internet proselytizing and a conspiracy-driven faith.",
+            "popularity": 1.7571,
+            "poster_path": "/i5yPnJJ7tOzswWQSlZK83VYaVNV.jpg",
+            "first_air_date": "2023-11-13",
+            "softcore": false,
+            "name": "Love Has Won: The Cult of Mother God",
+            "vote_average": 6.9,
+            "vote_count": 29
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 239856,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Six Silent Killings: Ireland's Vanishing Triangle",
+            "overview": "The disappearances of six women in the 1990s",
+            "popularity": 0.0598,
+            "poster_path": "/yr6Q08fyCirOnPdJUxXo7aZ9Zop.jpg",
+            "first_air_date": "2023-11-12",
+            "softcore": false,
+            "name": "Six Silent Killings: Ireland's Vanishing Triangle",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/j4urVtymo77pYFJryXGfLsHjrGI.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 239393,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Good Cop, Bad Cop",
+            "overview": "Investigating a murder is hard enough. But when detectives realize the killer knows how to stage a crime scene to throw them off, the job gets even more difficult. They’re hunting down criminals who are sworn to protect and serve -- killers with a badge.",
+            "popularity": 0.5206,
+            "poster_path": "/jRLXkqdG59R6dntOP2NvWfk3kTH.jpg",
+            "first_air_date": "2023-11-12",
+            "softcore": false,
+            "name": "Good Cop, Bad Cop",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/khyOcSB8SOmn3Sx23p2jwIjmSYM.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 239355,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Bill Bailey's Australian Adventure",
+            "overview": "Comedian, musician and raconteur Bill Bailey explores the massive Australian state of Western Australia. Vast and epic, its frontier spirit inspires a mind-blowing journey into one of the sparsest and most surprising places on the planet.",
+            "popularity": 0.3463,
+            "poster_path": "/x9fHdb0C8pnIjPK0Dvjb2rZa2s8.jpg",
+            "first_air_date": "2023-11-12",
+            "softcore": false,
+            "name": "Bill Bailey's Australian Adventure",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tKVestLuegosuOHF5xBFNxTSEME.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 227551,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Dessert Masters",
+            "overview": "Some of the most exciting names in pastry, desserts and all things sweet and delicious will bring their elite skills to the competition as they contend to be the nation’s first Dessert Master, and with $100,000 on the line, the pressure is on not to fudge it up.",
+            "popularity": 0.7133,
+            "poster_path": "/2up6ftBBIlMckT9XzWcpsryd5jh.jpg",
+            "first_air_date": "2023-11-12",
+            "softcore": false,
+            "name": "Dessert Masters",
+            "vote_average": 6.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vi5RvXvMU1wT7bvNwQ69MPKyjCi.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 114655,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Curse",
+            "overview": "An alleged curse disturbs the relationship of a newly married couple as they try to conceive a child while co-starring on their problematic new HGTV show.",
+            "popularity": 6.0375,
+            "poster_path": "/k2qJPaGFdyFXEEJpwG5HrmeNpjv.jpg",
+            "first_air_date": "2023-11-12",
+            "softcore": false,
+            "name": "The Curse",
+            "vote_average": 6.434,
+            "vote_count": 165
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xKlxkxpNJs4klUKv9WX6tpSBkR2.jpg",
+            "genre_ids": [
+                10765,
+                18
+            ],
+            "id": 112388,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Beacon 23",
+            "overview": "Aster Calyx and Halan Kai Nielsen are inextricably drawn to Beacon 23. Navigating one threat after another, they unravel the beacon’s mysteries, just in time to face their most powerful enemy.",
+            "popularity": 6.5898,
+            "poster_path": "/navBdlLzcebb6ANZVg24Szfil9h.jpg",
+            "first_air_date": "2023-11-12",
+            "softcore": false,
+            "name": "Beacon 23",
+            "vote_average": 5.785,
+            "vote_count": 93
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tzrp22k260qEJL10VZeBustC5a7.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 242112,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Jhalak Dikhhla Jaa Season 11",
+            "overview": "In a spectacular comeback after 12-years, the beloved celebrity-based dance reality show 'Jhalak Dikhhla Jaa' returns with more glitz, glamour and dancing excitement than ever before. Anchored by Ritwik Dhanjani and Gauahar Khan, the participating celebrities will be judged by Malaika Arora, Arshad Warsi and Farah Khan.",
+            "popularity": 1.0859,
+            "poster_path": "/q5mFIabco4J1haA3dwccHnh37Xl.jpg",
+            "first_air_date": "2023-11-11",
+            "softcore": false,
+            "name": "Jhalak Dikhhla Jaa Season 11",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7ePAXRMiiz4bd52EqUaUiJyWExA.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 235665,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Buddy Valastro's Cake Dynasty",
+            "overview": "Buddy and his extended family involved in the business growing with restaurants, nationwide shipping, automated cake vending, and more while still staying true to their roots baking thousands of cakes Italian desserts and cookies.",
+            "popularity": 0.0831,
+            "poster_path": "/xNW5DhKo3YTbb1kXCJIYymtFQ6S.jpg",
+            "first_air_date": "2023-11-11",
+            "softcore": false,
+            "name": "Buddy Valastro's Cake Dynasty",
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

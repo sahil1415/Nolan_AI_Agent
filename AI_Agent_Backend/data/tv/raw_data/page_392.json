@@ -1,0 +1,431 @@
+{
+    "page": 392,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/1cVt0Tm7erwYT5lyae9vUkPr4XY.jpg",
+            "genre_ids": [
+                35,
+                16,
+                10765
+            ],
+            "id": 97645,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Solar Opposites",
+            "overview": "A family of aliens from a much better world must take refuge in middle America after the destruction of their planet. Their mission: protect the Pupa, a living super computer that will one day evolve into its true form, consume them and terraform the Earth.",
+            "popularity": 19.9879,
+            "poster_path": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
+            "first_air_date": "2020-05-08",
+            "softcore": false,
+            "name": "Solar Opposites",
+            "vote_average": 7.783,
+            "vote_count": 600
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9WHNZut5f7bQk3QsaKSp67Owi62.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 86784,
+            "origin_country": [
+                "FR"
+            ],
+            "original_language": "en",
+            "original_name": "The Eddy",
+            "overview": "The owner of a Paris jazz club gets tangled up with dangerous criminals as he fights to protect his business, his band and his teenage daughter.",
+            "popularity": 2.6739,
+            "poster_path": "/dfpB5bU70zPtwhKDT6s9N3iNXbU.jpg",
+            "first_air_date": "2020-05-08",
+            "softcore": false,
+            "name": "The Eddy",
+            "vote_average": 6.49,
+            "vote_count": 51
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b0MYUjfHOTPFxnyHZwdI8bdmbRO.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 103215,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Robbie",
+            "overview": "Robbie’s life may not have panned out the way he thought, but this small-town ice cream store manager, church league basketball coach and unexpected father isn’t ready to give up on his dreams just yet.",
+            "popularity": 1.444,
+            "poster_path": "/1JyFSbiCcWKPQ69MhkU4KfWXd5b.jpg",
+            "first_air_date": "2020-05-07",
+            "softcore": false,
+            "name": "Robbie",
+            "vote_average": 6.1,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/isVsViu7d6eCNi60PwqiBA2BM3T.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 103135,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Tyler Perry's Bruh",
+            "overview": "This dramedy follows four longtime friends as they navigate life and relationships through the strength of their brother-like bond. In a society where relationships between men of color are often misjudged and misrepresented, the series embraces male vulnerability versus hypermasculinity.",
+            "popularity": 2.4188,
+            "poster_path": "/awXwj4A63l9PoSlbj9scpEPuAaM.jpg",
+            "first_air_date": "2020-05-07",
+            "softcore": false,
+            "name": "Tyler Perry's Bruh",
+            "vote_average": 6.6,
+            "vote_count": 17
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5hjlyJBxVwyOAaLPhUMrAwbBGsY.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 103134,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Celebrity Watch Party",
+            "overview": "Celebrities and their families watch and react to the week's most interesting television shows in the comfort of their own homes.",
+            "popularity": 1.379,
+            "poster_path": "/slgwhj4va4pvlM9ddkGEcV5Tiyw.jpg",
+            "first_air_date": "2020-05-07",
+            "softcore": false,
+            "name": "Celebrity Watch Party",
+            "vote_average": 6.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yrtlHcwpSa8hGVGepq8nmmLzHcA.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 104938,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Secret Lives Of Big Cats",
+            "overview": "Big cat populations are shrinking fast, but now we have the means to view them in more detail than ever. This series looks at seven different members of the big cat family from around the world, from the tigers of Asia to the jaguars of South America.",
+            "popularity": 0.7442,
+            "poster_path": "/9PhNYkSfZIVaAn0b4VXmJuUcOsb.jpg",
+            "first_air_date": "2020-05-06",
+            "softcore": false,
+            "name": "The Secret Lives Of Big Cats",
+            "vote_average": 8.6,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dlzXJu1VbqzJR3rSpWpnJqcbbCW.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 103102,
+            "origin_country": [
+                "US",
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "X-Ray Earth",
+            "overview": "Earth as it has never been seen before, by challenging preconceived notions about the world, making use of cutting-edge scientific tools, and travelling over, across and deep into the Earth's crust to learn just what makes the world tick.",
+            "popularity": 0.8177,
+            "poster_path": "/s9DyS54KNIP0ScuajEaISHKBSIa.jpg",
+            "first_air_date": "2020-05-06",
+            "softcore": false,
+            "name": "X-Ray Earth",
+            "vote_average": 7.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y5bjjC7BSLnyv9dyuw6ZnKy8O5a.jpg",
+            "genre_ids": [
+                35,
+                10767
+            ],
+            "id": 203982,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Miss Tilly's Fun Time TV Minute",
+            "overview": "Tilly invites several live-action Disney Channel stars to sit down and talk about their lives.",
+            "popularity": 0.6794,
+            "poster_path": "/8FY4PT7i8Eq6sIbZO8mS4ZhS4ST.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "Miss Tilly's Fun Time TV Minute",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lKmTPablN493RmjQh1RjRNga646.jpg",
+            "genre_ids": [
+                35,
+                99
+            ],
+            "id": 158026,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "The Swamp Bois",
+            "overview": "No longer exsists.",
+            "popularity": 0.0264,
+            "poster_path": "/wL19x1pKrJPiHQ1HJ0MQoL6FKvm.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "The Swamp People",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yDBcd2GZLthCTG8Tv321jI7WfSe.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 106354,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bulge Bracket",
+            "overview": "In the high-intensity world of mergers, acquisitions, and IPOS, a young female investment banker confronts the patriarchy in the frat house of Wall Street. An ensemble dramedy about the costs of climbing the corporate ladder.",
+            "popularity": 0.8696,
+            "poster_path": "/qlDsbpb4sLZq88b6DhE7hP1xzn1.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "Bulge Bracket",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lfM4uGNhWCMpgfJu1opCoFhfYtl.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 103190,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Reno 911!",
+            "overview": "The deputies of the Reno Sheriff's Department are still in the line of duty. And they’re ready to do what it takes to keep this city safe.",
+            "popularity": 7.8592,
+            "poster_path": "/a12e96lgZWmSGy2MHzudXcHpSHy.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "Reno 911!",
+            "vote_average": 8.4,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xUYI7bPZGc84H7uIOOvNdJg9hyF.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 103041,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Isolation Stories",
+            "overview": "A series of four short dramas depicting life in lockdown. Each episode will be 15 minutes in duration and will reflect what families are going through after weeks of isolation. The series will be filmed observing the strict rules of lockdown with actors and their families filming the scenes themselves watched remotely by the directors. Each of the directors — Paul Whittington, Paul Andrew Williams, Louise Hooper and David Blair — will be watching footage via their mobile phones and giving advice to the actors and their family members about camera positioning, scene composition and lighting as they record the scenes.",
+            "popularity": 0.9742,
+            "poster_path": "/2YkjFXAsYGycxLd50rEinF9iaV6.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "Isolation Stories",
+            "vote_average": 6.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 102854,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "999 Police: Hour of Duty",
+            "overview": "Real-time documentary following police officers on duty between 9pm and 10pm.",
+            "popularity": 0.0382,
+            "poster_path": "/5uiyspo4ot3gqp7SglioxEj38we.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "999 Police: Hour of Duty",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/KAxl7efsVSSfIVmKguswjAO20P.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 101978,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Disney Gallery / Star Wars: The Mandalorian",
+            "overview": "Executive producer Jon Favreau invites the cast and crew of The Mandalorian to share an unprecedented look at the making of the series. Each chapter explores a different facet of the first live-action Star Wars television show through interviews, never-before-seen footage, and roundtable conversations hosted by Favreau himself.",
+            "popularity": 5.3357,
+            "poster_path": "/qwc5RFNadL7YYtMfly58AjYUA50.jpg",
+            "first_air_date": "2020-05-04",
+            "softcore": false,
+            "name": "Disney Gallery / Star Wars: The Mandalorian",
+            "vote_average": 7.4,
+            "vote_count": 68
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pIe5gpuLEdKX3FlcItwa1NxGfNH.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 203986,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Amazing Animal Friends",
+            "overview": "Best friends come in all shapes, sizes, and species, from America to Australia, and from Britain to Zimbabwe. This six-part series looks at the cutest, funniest, and least expected animal relationships in the world, featuring animals that shouldn't get along but, for whatever reason, make their special bonds work. Join us as we travel the globe to meet an orphaned rhino calf and her dog and sheep companions, an orphaned baby kangaroo and a wombat, a zebra-donkey hybrid and two camels, and many more unusual but amazing friendships.",
+            "popularity": 0.2414,
+            "poster_path": "/wksZtOCUexOHr8yafIvbpoiLdmj.jpg",
+            "first_air_date": "2020-05-03",
+            "softcore": false,
+            "name": "Amazing Animal Friends",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/RWAHyjmY6FWn7mVX1PexLnmpzF.jpg",
+            "genre_ids": [],
+            "id": 137089,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Deadline to Disaster",
+            "overview": "Eyewitnesses manage to capture the full fury of extreme weather on camera, including tornadoes, hurricanes, flash floods, and other events.",
+            "popularity": 0.3803,
+            "poster_path": "/ct0zW88eKhzwY8FftCyj0Q7fGiI.jpg",
+            "first_air_date": "2020-05-03",
+            "softcore": false,
+            "name": "Deadline to Disaster",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jrC0pxkYGUTA7SMgY6UHfEMamEF.jpg",
+            "genre_ids": [
+                10767
+            ],
+            "id": 118543,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bottomless Brunch at Colman's",
+            "overview": "Each week, Fear the Walking Dead's Colman Domingo will send a couple of friends all the mixings for a cocktail of choice, have them make something delicious and invite them to brunch, and he's inviting you too.",
+            "popularity": 4.6782,
+            "poster_path": "/aOTiofxWF4oBXYk3wuWGIUYuLPw.jpg",
+            "first_air_date": "2020-05-03",
+            "softcore": false,
+            "name": "Bottomless Brunch at Colman's",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/n43p9XKKoQrpIQyVeQ922PO6BOM.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 111973,
+            "origin_country": [],
+            "original_language": "en",
+            "original_name": "Useless Celebrity History",
+            "overview": "Olympian and comedian Adam Rippon will celebrate the anniversary of the most iconic pop culture moments by giving you the celebrity history lesson you need (and deserve).",
+            "popularity": 0.5781,
+            "poster_path": "/vmzJlexXykIXkfWoHlevtPaj8tO.jpg",
+            "first_air_date": "2020-05-03",
+            "softcore": false,
+            "name": "Useless Celebrity History",
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eo2dMSK7r5dJJ4eHAtj7tl8SICJ.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 102970,
+            "origin_country": [
+                "FI"
+            ],
+            "original_language": "en",
+            "original_name": "Cold Courage",
+            "overview": "Two young Finnish women in London are drawn inexorably together via the Studio - a clandestine group dedicated to bringing justice to those beyond the law. But, as their battle against exploitation, violence and corporate greed intensifies, will the Studio's ends continue to justify its means?",
+            "popularity": 1.6458,
+            "poster_path": "/4F54hdqsbPhPCO4x3sNwLgOa5fx.jpg",
+            "first_air_date": "2020-05-03",
+            "softcore": false,
+            "name": "Cold Courage",
+            "vote_average": 5.7,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/24qtH4IjVB4GxfftiyFLrDD8tn.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 208715,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Fatal Shot",
+            "overview": "Attacks that provoked tensions and affected the course of world history, including the assassinations of Archduke Franz Ferdinand and President John F. Kennedy.",
+            "popularity": 0.2434,
+            "poster_path": "/o6z6sVQGaYbiffRCPKKDeFGq7Cr.jpg",
+            "first_air_date": "2020-05-01",
+            "softcore": false,
+            "name": "Fatal Shot",
+            "vote_average": 7.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

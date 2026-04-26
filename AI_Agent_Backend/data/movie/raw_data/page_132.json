@@ -1,0 +1,397 @@
+{
+    "page": 132,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/zC24hMzwwizJXbY61LjYOSKYlud.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1497480,
+            "title": "Ish",
+            "original_language": "en",
+            "original_title": "Ish",
+            "overview": "Twelve-year-old best friends, Ish and Maram wrestle to hold onto their friendship, in the wake of a traumatic police stop & search. As the ripples take hold, the boys try to make sense of the men they are becoming – and how ‘letting go’ can be the hardest part of growing up.",
+            "popularity": 0.138,
+            "poster_path": "/dFu2bGDOOZRHNLicTe3P7ujLI4d.jpg",
+            "release_date": "2025-08-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gxIGqhyqMK5LcW5BvXB3AqTHMBI.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1487209,
+            "title": "The Other",
+            "original_language": "en",
+            "original_title": "The Other",
+            "overview": "A young woman’s routine morning takes a chilling turn when a familiar voice inside the house may not belong to who it claims.",
+            "popularity": 0.0457,
+            "poster_path": "/8D6mWdC97BnOl29ZvczOZy0llNz.jpg",
+            "release_date": "2025-08-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8H2FsPI310WCQ0jv3JfJTlnyPeC.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1457246,
+            "title": "A Real Genius",
+            "original_language": "en",
+            "original_title": "A Real Genius",
+            "overview": "Bill is a wannabe student filmmaker. When he sets out to make his own short film to impress a girl, he crosses paths with the most popular filmmaker in school, Gus Sanders.",
+            "popularity": 0.0416,
+            "poster_path": "/A3gbVi8t45mae7JiViA0ubeQDBi.jpg",
+            "release_date": "2025-08-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/v1OOffZGycdoNP5vWnBbOOUz6z7.jpg",
+            "genre_ids": [
+                28,
+                80,
+                18
+            ],
+            "id": 87513,
+            "title": "Motor City",
+            "original_language": "en",
+            "original_title": "Motor City",
+            "overview": "In 1970s Detroit, John Miller falls in love with the girlfriend of a local gangster. To get revenge, the gangster sets up a frame-up to send the innocent man to prison. With his life ruined, Miller plots revenge against the man who took his girlfriend away from him.",
+            "popularity": 1.1859,
+            "poster_path": "/2r4X5RmpKxVr1yQ8hhF6rbgypfj.jpg",
+            "release_date": "2025-08-30",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1551304,
+            "title": "Legacy Africa",
+            "original_language": "en",
+            "original_title": "Legacy Africa",
+            "overview": "A young man from an impoverished background studies to become a doctor in Germany.",
+            "popularity": 0.0387,
+            "poster_path": null,
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mDjsakfVVKMPJyMmxbA9dddFIjQ.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1539746,
+            "title": "President Down",
+            "original_language": "en",
+            "original_title": "President Down",
+            "overview": "A secret message warning that the President's pacemaker is compromised sends her team scrambling to stop an unseen enemy demanding $100M by midnight.",
+            "popularity": 0.7712,
+            "poster_path": "/fGhd4DurS1rhmNOb7b9EeobQTPe.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28
+            ],
+            "id": 1538244,
+            "title": "Graffiti",
+            "original_language": "en",
+            "original_title": "Graffiti",
+            "overview": "",
+            "popularity": 0.0143,
+            "poster_path": "/sCvYqPD6J3J0vIWgiTbhonnbrV8.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sAk7EcRl5HAQJwKdq5dDBZN7Hik.jpg",
+            "genre_ids": [
+                16,
+                28,
+                12
+            ],
+            "id": 1538186,
+            "title": "Sonic Racing:  CrossWorlds - The Animation",
+            "original_language": "en",
+            "original_title": "Sonic Racing:  CrossWorlds - The Animation",
+            "overview": "Shadow the Hedgehog competes in a CrossWorlds race.",
+            "popularity": 0.088,
+            "poster_path": "/c9Gpqf9BmJ5wcC2FSiw3jWDUEKl.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lWjajYUqOdqk7OAoYdcYFQoq5lk.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1537652,
+            "title": "Last Days on Lake Trinity",
+            "original_language": "en",
+            "original_title": "Last Days on Lake Trinity",
+            "overview": "When a South Florida trailer park is slated for closure by its owner, the evangelical TV network TBN, residents have until the end of the year to fight the eviction or find new homes.",
+            "popularity": 0.0214,
+            "poster_path": "/hwG66JsUG8qSd2mVttkCyLDq8iC.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lqYkVaXBBQXI53AiP3jHlDMHoSG.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1537649,
+            "title": "Song of My City",
+            "original_language": "en",
+            "original_title": "Song of My City",
+            "overview": "A city symphony of '70s New York as it exists in the movies that mythologized it.",
+            "popularity": 0.0791,
+            "poster_path": "/8xvBUcASsDNKhEz1HFbEcHqA4mf.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1537518,
+            "title": "The Cycle of Love",
+            "original_language": "en",
+            "original_title": "The Cycle of Love",
+            "overview": "Explores the romantic journey of PK Mahanandia, a Delhi street artist who trekked 6,000 miles by bicycle in 1977, venturing across continents to reunite with the woman he loved.",
+            "popularity": 0.3463,
+            "poster_path": "/6Apxi9rA5x1ilHepe30cXPZr8W3.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bIlRTBIo430gfqxViBa60ablsQA.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1535292,
+            "title": "Sharing Aloha",
+            "original_language": "en",
+            "original_title": "Sharing Aloha",
+            "overview": "A backstage exploration of what it means for young Islanders to preserve and pass on the culture of their ancestors, diving behind the scenes for a rare look into one of Hawaii's most popular (and least understood) tourist stops.",
+            "popularity": 0.0957,
+            "poster_path": "/g15lTV3bLr78rgR8QXApqorfIG5.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                9648,
+                53,
+                10770
+            ],
+            "id": 1530345,
+            "title": "A Beach Read Murder",
+            "original_language": "en",
+            "original_title": "A Beach Read Murder",
+            "overview": "Usually, best-selling novelist Jen only writes about murder, romance, and mystery, but when she retreats to her island bungalow for peace and inspiration, her own life soon becomes as deadly, steamy, and twisty as one of her beach reads.",
+            "popularity": 0.525,
+            "poster_path": "/zUwEcRPPbDoNmqjXiE5uyqvoHH4.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ugEpvmFNQA97Z1r0rllDyGMtmQc.jpg",
+            "genre_ids": [],
+            "id": 1525577,
+            "title": "ROH Death Before Dishonor 2025",
+            "original_language": "en",
+            "original_title": "ROH Death Before Dishonor 2025",
+            "overview": "The 2025 Death Before Dishonor was a professional wrestling live streaming event produced by Ring of Honor (ROH) that took place on August 29, 2025, at the 2300 Arena in Philadelphia, Pennsylvania, airing exclusively on Honor Club and featuring wrestlers from ROH’s sister promotion All Elite Wrestling (AEW), headlined by Athena (c) vs. Mina Shirakawa for the ROH Women’s World Title.",
+            "popularity": 0.4376,
+            "poster_path": "/kvlGzflzQzdIREj5S1uZEW3pick.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aCQCR1fq4kQ7mmP6e4arzR84nqc.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                10770,
+                80
+            ],
+            "id": 1490877,
+            "title": "Trust Her If You Dare",
+            "original_language": "en",
+            "original_title": "Trust Her If You Dare",
+            "overview": "Felicity Reynolds, a woman on the run with a dark past, discovers a murder at her spa and finds herself caught in a deadly web of lies. Fleeing to Atlanta, she seeks refuge with her estranged sister, Erin, while evading her vengeful boyfriend and mounting suspicions. As family tensions rise, Felicity races against time to gather evidence to expose the real killer.",
+            "popularity": 0.2523,
+            "poster_path": "/oyf5UNm0ySeljWVnRYeZOnExAjZ.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/amdFiGJJRdpeTGZQ7fZl17CAFbi.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1480847,
+            "title": "Sangre del Toro",
+            "original_language": "en",
+            "original_title": "Sangre del Toro",
+            "overview": "Director Guillermo del Toro journeys through a labyrinth of childhood memories, cultural myths and monsters to reveal the origins of his visionary films.",
+            "popularity": 0.6827,
+            "poster_path": "/i6gRde2TqBimsn1WTj4bgx0mnL.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 11
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xITlnhZ8sPCyhZoG8evQmL4wxE7.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1474023,
+            "title": "The Final Frame",
+            "original_language": "en",
+            "original_title": "The Final Frame",
+            "overview": "An obsessed man follows and films women with his camera, but when he begins to pursue a mysterious woman, his strange hobby soon turns deadly.",
+            "popularity": 0.1507,
+            "poster_path": "/oS4Th6xWjsqNzYt504ViopyOyqQ.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eXljqvIB67hXDOs4FAv8nkzzcfE.jpg",
+            "genre_ids": [
+                878,
+                53
+            ],
+            "id": 1434280,
+            "title": "Run",
+            "original_language": "en",
+            "original_title": "Run",
+            "overview": "When Melissa leaves her fiancé Andre at the altar, her best friends convince her to go to a Cabin in the woods on a much needed “Girls Trip” to get her mind off things. But things take a huge turn when their friend Jenny is found mutilated in the middle of the woods. When the news announces an all out Alien attack on the Nation, the girls will now have to try their best to survive.",
+            "popularity": 0.6462,
+            "poster_path": "/vXzicrFDiuL35OrYMfe4Dn56OLQ.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cGWu5LJqJmHw7LgXWkuGY2qApsX.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1423024,
+            "title": "The New Yorker at 100",
+            "original_language": "en",
+            "original_title": "The New Yorker at 100",
+            "overview": "Hard-hitting journalism. Era-defining fiction. Witty cartoons. The New Yorker marks its 100th anniversary with this look at its past, present and future.  The New Yorker's centennial reveals behind-the-scenes access to editors, writers, and archives of this culturally vital magazine, one of print's last survivors.",
+            "popularity": 0.6553,
+            "poster_path": "/4vNUHGzIFxI267gFZpq3eM8m0bl.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.05,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bu6Is28X0QPAUVXwz3TeylFvu1a.jpg",
+            "genre_ids": [
+                10749,
+                18,
+                35
+            ],
+            "id": 1398910,
+            "title": "Love, Brooklyn",
+            "original_language": "en",
+            "original_title": "Love, Brooklyn",
+            "overview": "Roger, a writer, navigates complicated relationships with his ex Casey and his current lover Nicole, a newly-single mother, with the support of his best friend Alan. A modern romance set against the rapidly changing landscape of Brooklyn, New York.",
+            "popularity": 0.8972,
+            "poster_path": "/24yyckA68QnwX3zh0UF6V6LYXIz.jpg",
+            "release_date": "2025-08-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

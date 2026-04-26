@@ -1,0 +1,396 @@
+{
+    "page": 355,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1394477,
+            "title": "Handpicked",
+            "original_language": "en",
+            "original_title": "Handpicked",
+            "overview": "A lonely young man falls for a mysterious stranger who may be more than what they appear.",
+            "popularity": 0.0,
+            "poster_path": null,
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/TDs3s27RUARogEqCyLlBYQpQ9T.jpg",
+            "genre_ids": [
+                18,
+                9648
+            ],
+            "id": 1388536,
+            "title": "Miss PJ",
+            "original_language": "en",
+            "original_title": "Miss PJ",
+            "overview": "A young lady on a National Youth Service assignment becomes the saviour of a little town at the mercy of a mysterious killer.",
+            "popularity": 0.1186,
+            "poster_path": "/wIdP9MR8ZhStVnCAsWLTvBFgj3K.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y3EMJAwUfDc9nD28g0B1BFt4bky.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1385146,
+            "title": "DRAG THEM TO THEIR DOOM",
+            "original_language": "en",
+            "original_title": "DRAG THEM TO THEIR DOOM",
+            "overview": "A classic zombie tale. Horror Short Filmed on HI8 filmed over the course of 3 days. This is the directorial debut by the pair.",
+            "popularity": 0.0882,
+            "poster_path": "/l6rArHGhAkIXASfMqki5iUAJaW5.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                16
+            ],
+            "id": 1384504,
+            "title": "Rouge",
+            "original_language": "en",
+            "original_title": "Rouge",
+            "overview": "Rouge pushes us into the horrific depths of a cosmetic factory as it manufactures the facade of commercialized beauty. Through the use of miniatures and mixed media techniques, this film voyeuristically plays with the audience’s perspective to showcase the beauty industry’s exploitation of humanity and the environment.",
+            "popularity": 0.0806,
+            "poster_path": "/3P4ItP6meTjxtYCl3CyJYtUiyUc.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xkQoFsP39nIP5s1wm8ISbRKzIEv.jpg",
+            "genre_ids": [],
+            "id": 1382445,
+            "title": "The Tell-Tale Heart",
+            "original_language": "en",
+            "original_title": "The Tell-Tale Heart",
+            "overview": "A paranoid caretaker’s obsession with her elderly charge drives her to make a deadly and irreversible choice.",
+            "popularity": 0.0898,
+            "poster_path": "/8Hwaaas20SxmbUG7SnNZXLRO4XZ.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1382149,
+            "title": "Escape: The Inner Shadow",
+            "original_language": "en",
+            "original_title": "Escape: The Inner Shadow",
+            "overview": "In a maze of books and mirrors, a student faces the hidden self he's tried to outrun.",
+            "popularity": 0.1544,
+            "poster_path": "/57hEqDBVt2OlECOKnzA5kAqX76h.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4YppzWYrHtiwYzY4igGuLeUZOXv.jpg",
+            "genre_ids": [
+                27,
+                10749
+            ],
+            "id": 1380774,
+            "title": "Bloodlust",
+            "original_language": "en",
+            "original_title": "Bloodlust",
+            "overview": "After transforming themselves into vampires for eternal love, Lilith and Dolores must navigate the murky waters of love and monstrosity as they face the chilling consequences of their eternal bond and the sacrifices it demands. As the centuries progress, Dolores struggles with her own self-image and humanity as Lilith struggles with continuing to kill to keep them and their relationship alive.",
+            "popularity": 0.0478,
+            "poster_path": "/3wQVSRBYg04kZqRh6VTGcoYhrwn.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wYaCrapJxWQdRgDiixDNo88crdj.jpg",
+            "genre_ids": [
+                9648,
+                27,
+                53
+            ],
+            "id": 1380632,
+            "title": "Postcards",
+            "original_language": "en",
+            "original_title": "Postcards",
+            "overview": "Fern CJ, a model and influencer, begins to receive strange postcards through her door with no address, and no sign of anyone posting them.",
+            "popularity": 0.3788,
+            "poster_path": "/c1b8G94tGexA7XoC6c8SPtdU8h7.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mY0e4HuUD6KwR8DU4sCiuMebjpf.jpg",
+            "genre_ids": [
+                878
+            ],
+            "id": 1380602,
+            "title": "TOWER AT NINE",
+            "original_language": "en",
+            "original_title": "TOWER AT NINE",
+            "overview": "After months of preparation and anticipation, the Tower At Nine interstellar spacecraft launches from its home of Ren, beginning its acceleration to near-lightspeed to cross the vast expanses between the stars.",
+            "popularity": 0.1315,
+            "poster_path": "/zmZX2yoqifOBOFTHmisl3SYwtzU.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1380466,
+            "title": "Motu Patlu & The Rise of Zombies",
+            "original_language": "hi",
+            "original_title": "Motu Patlu & The Rise of Zombies",
+            "overview": "As the zombie leader seeks to turn all humans into zombies, Motu and Patlu are determined to find a way to save the world from this trouble. Will they succeed in their mission?",
+            "popularity": 0.1102,
+            "poster_path": "/cSs8HZZ8YkZamGZIRTtJYmzjUXL.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/81cVUaV943bk5yYHQPT4xSrfmWN.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1380427,
+            "title": "Conditional",
+            "original_language": "en",
+            "original_title": "Conditional",
+            "overview": "Stuck with a sensation of ennui and numbness, a loner college student attempts to rekindle life by kidnapping his first crush.",
+            "popularity": 0.0662,
+            "poster_path": "/s1peYLJqB9Ai2CWmyv8EqEGNJNf.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wrMUo9EnTGV1htsJnpCHPoRS4Qk.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1380055,
+            "title": "In Control",
+            "original_language": "en",
+            "original_title": "In Control",
+            "overview": "When a few friends stumble upon a possessed game controller, they must work together to defeat the evil inhabiting their apartment.",
+            "popularity": 0.0404,
+            "poster_path": "/8OEF21BofYr7vC1NcxBu6ARhElT.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tXwxxs2m2qqWQOh8rWtsp6ckLgn.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1379538,
+            "title": "Parker Goes to A Party",
+            "original_language": "en",
+            "original_title": "Parker Goes to A Party",
+            "overview": "In which Parker goes to a party.",
+            "popularity": 0.0429,
+            "poster_path": "/kzhyA8u8Wijb0SANpyZtYcQoN0a.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rvjuE5ZIoPINf34NcbU0MxqLZit.jpg",
+            "genre_ids": [
+                35,
+                10749,
+                878
+            ],
+            "id": 1377853,
+            "title": "Take Me to Your Leader",
+            "original_language": "en",
+            "original_title": "Take Me to Your Leader",
+            "overview": "A lonely science-fiction fan, Janet, builds a machine to make contact with aliens. When she finally gets a response, she finds herself growing closer and closer to the extraterrestrial through their communication. Little does she know that she’s actually talking to Brad, another human being, who also believes he’s talking to an alien.",
+            "popularity": 0.0168,
+            "poster_path": "/4tZQTxWQfhhwUxOqgq4VkfWNlHS.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6h25XWOWPtumojsvYedWeOsuPYo.jpg",
+            "genre_ids": [
+                16,
+                10402
+            ],
+            "id": 1376934,
+            "title": "Melody Electronics",
+            "original_language": "en",
+            "original_title": "Melody Electronics",
+            "overview": "Melody loves when visitors stop by so she can show off all of her favorite electronics.",
+            "popularity": 0.2185,
+            "poster_path": "/j3fKZwMo40ADqxPFuFo2HxsOKhN.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4Iw7UDFQMfSOVU40Pov9iWTP5OS.jpg",
+            "genre_ids": [
+                27,
+                878,
+                35
+            ],
+            "id": 1371829,
+            "title": "Explorer from Another World",
+            "original_language": "en",
+            "original_title": "Explorer from Another World",
+            "overview": "On a quiet evening in Buetter County, a string of strange events lead an eclectic professor, local law enforcement, and a ragtag group of teenagers to search for answers among the missing persons, maimed animals, and flashing lights in the night sky. The residents must band together to stop whoever — or whatever — is committing these troubling acts. However, they have yet to find out that “its” preternatural behavior is far from random…",
+            "popularity": 0.1536,
+            "poster_path": "/yemKgAIt7y8QlF3JPCRwt9x4hwq.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/k7glTz6xCMiTl0NhiAB6Jx0zAtj.jpg",
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1369414,
+            "title": "To Hell With You",
+            "original_language": "en",
+            "original_title": "To Hell With You",
+            "overview": "A stubborn demon and a tenacious angel quarrel about the fate of a young man's soul after a botched exorcism.",
+            "popularity": 0.0742,
+            "poster_path": "/3kMXF1wFVAx8uBfvG4nPdizARTM.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ugy0CtLUMpAkQ2TbSBJRZsiU5pd.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1369348,
+            "title": "The Last Harvest",
+            "original_language": "en",
+            "original_title": "L'Ultima Vendemmia",
+            "overview": "A demonic scarecrow terrorizes teenagers at a party.",
+            "popularity": 0.048,
+            "poster_path": "/jVso0lLSkfE7pYuUxd1tuBdYUgP.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/u3oH61uJddpIGw7WUgkAdrzpgl.jpg",
+            "genre_ids": [
+                16
+            ],
+            "id": 1365217,
+            "title": "Rubble & Crew",
+            "original_language": "en",
+            "original_title": "Rubble & Crew",
+            "overview": "",
+            "popularity": 0.0168,
+            "poster_path": "/3MiRthUAlL8sH5rQlX4l2tId6Lf.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3CXCdAhvHefOUztcUMboPQJskWP.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1361292,
+            "title": "Cellar Door",
+            "original_language": "en",
+            "original_title": "Cellar Door",
+            "overview": "Looking for a fresh start after a miscarriage, a couple find themselves being gifted the house of their dreams with one caveat - they can never open the cellar door. Whether they can live without knowing triggers shocking consequences.",
+            "popularity": 1.7215,
+            "poster_path": "/9vasnPh69RoUg9oUpzXoErMVDB7.jpg",
+            "release_date": "2024-10-31",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.798,
+            "vote_count": 141
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

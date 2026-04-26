@@ -1,0 +1,397 @@
+{
+    "page": 461,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/w8uHTFCGBQq8GJc1TzaR7cHUiVI.jpg",
+            "genre_ids": [
+                10749,
+                18
+            ],
+            "id": 1285270,
+            "title": "Two Scoops of Italy",
+            "original_language": "en",
+            "original_title": "Two Scoops of Italy",
+            "overview": "When an American chef travels to a quant village in Italy for inspiration, she falls in love with the flavors, culture, gelato, and the Italian gentleman who helps her discover it all.",
+            "popularity": 0.3706,
+            "poster_path": "/bNusIXksXCMYize9ldIeBOZORcY.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 15
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mBGEluXNfoRuDEHIrMPMNphVI3l.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1248843,
+            "title": "Wide Open",
+            "original_language": "en",
+            "original_title": "Wide Open",
+            "overview": "In a crime-ridden Los Angeles, an anxious young man is put up to a menacing test by his girlfriend on a weekend retreat.",
+            "popularity": 0.0883,
+            "poster_path": "/vIN9rnyin9QWdRb9pQne8sbmMKW.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/munxOqvrcrZwNvmG38RPgfLdUBf.jpg",
+            "genre_ids": [
+                53,
+                27
+            ],
+            "id": 1227709,
+            "title": "Agonist",
+            "original_language": "en",
+            "original_title": "Agonist",
+            "overview": "A grieving young man falls into the final act of a cult leader's ritual.",
+            "popularity": 0.5138,
+            "poster_path": "/3QyXvBwxitZByl4nBo76mWmDeqY.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/suR1B6HjoIHQ2d8L0auT24DAwkl.jpg",
+            "genre_ids": [
+                28,
+                53,
+                878
+            ],
+            "id": 1181701,
+            "title": "Continental Split",
+            "original_language": "en",
+            "original_title": "Continental Split",
+            "overview": "As the New Madrid Fault threatens to tear the U.S. in half, a desperate team of seismologists and government agents race to prevent disaster while the clock ticks down.",
+            "popularity": 1.0703,
+            "poster_path": "/1LbJYo2l0Gfx6hs3CDdWZQSW2ZP.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.96,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/za8nSTAWG5NedzMzeWE8qvhKG0V.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1014757,
+            "title": "Looking for Dr. Love",
+            "original_language": "en",
+            "original_title": "Looking for Dr. Love",
+            "overview": "A romantic comedy about a young, divorced woman who sets out to reconnect with her college sweetheart only to discover that he has been a part of her life all along.",
+            "popularity": 0.3864,
+            "poster_path": "/4MiLASPCdcWGpMGIWADsBYQMM2s.jpg",
+            "release_date": "2024-06-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gY7mxuFgMYPM6PvSrPxwr1TYx5T.jpg",
+            "genre_ids": [
+                80,
+                9648,
+                53,
+                18
+            ],
+            "id": 1528611,
+            "title": "Maven",
+            "original_language": "hi",
+            "original_title": "Maven",
+            "overview": "",
+            "popularity": 0.0362,
+            "poster_path": "/aPNtcIqvib5fHq4Bc8JBj6R4GPB.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wcEFqW4rVc887sXyzEsgLl5kXBX.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1414636,
+            "title": "The Self Tape",
+            "original_language": "en",
+            "original_title": "The Self Tape",
+            "overview": "Michael helps Emily with her latest self-tape.",
+            "popularity": 0.0676,
+            "poster_path": "/Xa2VR1nxNhCd4eeVDTc7KVnIGJ.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/sAHFU3OW7TBTJq82kfiAYm0hUeK.jpg",
+            "genre_ids": [
+                35,
+                28
+            ],
+            "id": 1402825,
+            "title": "Jungle Jim and the Goblin Empire",
+            "original_language": "en",
+            "original_title": "Jungle Jim and the Goblin Empire",
+            "overview": "Jungle Jim and his superhero friends must defeat the goblin empire to retrieve the Sacred Sword",
+            "popularity": 0.0658,
+            "poster_path": "/vSjry4ThXWDjmBw84GRLS1W1IYG.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/njyFM2UBolwftWw3G2OOtNpMa23.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                878
+            ],
+            "id": 1340241,
+            "title": "Each of Us",
+            "original_language": "en",
+            "original_title": "Each of Us",
+            "overview": "A Short Film/VFX School Project by Anders Heiene and Ragna Aasen, inspired by the Blender artist Exequiel Martina, exploring a surreal story blending CG and Live Action.",
+            "popularity": 0.0931,
+            "poster_path": "/4rriTSKsef1OUK5endG6xBuIkss.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jikAFQ7UotPBSj2Bm4LxrvDQgV4.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1339025,
+            "title": "Follow the Rain",
+            "original_language": "en",
+            "original_title": "Follow the Rain",
+            "overview": "A visual exploration of the world of fungi within the wilderness of Australia.",
+            "popularity": 0.0362,
+            "poster_path": "/tkTP06lv8JQZISo36RhzG4H4j7T.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c7RIJZHgg4OJABtolGJd7YHpdgR.jpg",
+            "genre_ids": [],
+            "id": 1338466,
+            "title": "Pieces of Love",
+            "original_language": "en",
+            "original_title": "Pieces of Love",
+            "overview": "Tobe’s life is put on hold after his relationship and work take a different turn.",
+            "popularity": 0.0577,
+            "poster_path": "/mGzgo0u6XyXeENsWuvvQrZEZNH4.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1318034,
+            "title": "i will grow old, and what will i remember?",
+            "original_language": "en",
+            "original_title": "i will grow old, and what will i remember?",
+            "overview": "A meditation on childhood, loss, and the desire to recreate one’s innocence; the recalling of memories.",
+            "popularity": 0.0658,
+            "poster_path": "/kz6fMGgjQarkHSgluW3KLXRWBXS.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/msGMxc3MJ0cA6xjcHvwrnRdjxdo.jpg",
+            "genre_ids": [
+                10402,
+                14
+            ],
+            "id": 1311037,
+            "title": "AUBIN & LUCIUS: A MAGNUS MUSICAL",
+            "original_language": "en",
+            "original_title": "AUBIN & LUCIUS: A MAGNUS MUSICAL",
+            "overview": "“Don’t be so tragical, Lucius, it’s a magical day!”  In this short musical film, two forest spirits (and best friends) have a falling out and must navigate their own growing pains and anxieties with love and life before trying to reconnect.  Experience the beauty of summer in this modern myth, shot entirely on location (and outside) in Mid-Michigan in East Lansing, Grand Ledge, and Holt.  You can support River Magnus and future films on our Patreon page: patreon.com/themagnuscommonplace  If you enjoyed this, check out our other short films!\r The Moneytree: A Magnus Musical -\r Big Red: A Motion Capture Animated Short Film -  Find video essays and BTS for River Magnus projects on The Magnus Commonplace channel: patreon.com/themagnuscommonplace  AUBIN & LUCIUS: A MAGNUS MUSICAL - The Short Film | Sony A7siii | 4K | Musical Short Film | Queer Short Film | LGBTQ Film",
+            "popularity": 0.0214,
+            "poster_path": "/xw8Xu5H3vI8HXJjJMGhdba6h31P.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5XBLbklTihgPdc8dYEH6ZXbSwuY.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1307566,
+            "title": "home.",
+            "original_language": "en",
+            "original_title": "home.",
+            "overview": "",
+            "popularity": 0.0261,
+            "poster_path": "/5BXizCF716bB4ooiwleWeiNdpp.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1307282,
+            "title": "Secrets",
+            "original_language": "en",
+            "original_title": "Secrets",
+            "overview": "In the midst of her seemingly perfect life, high schooler Iris and her friends are thrust into a chilling nightmare after one of their own classmates gets massacred in the woods. As the killings continue, the group realizes that the murders have to be connected to them… and what they did last year.",
+            "popularity": 0.1566,
+            "poster_path": "/9f1bq42P183PguOe4LQ9Y5i91lk.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/o4GAGWx8PBXCug2fOAPLOBj2mQk.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1301579,
+            "title": "Azi",
+            "original_language": "en",
+            "original_title": "Azi",
+            "overview": "During a weekend vacation with her best friend’s family, 17-year-old Azi gets caught up in an unexpected game with another guest.",
+            "popularity": 0.2795,
+            "poster_path": "/jlkeeFFValGJgl4wCZxsGCZh338.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aMXrizLXyxofRvnB89joo4KN27o.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1300403,
+            "title": "T. REX",
+            "original_language": "en",
+            "original_title": "T. REX",
+            "overview": "From the team behind the NSF-supported prehistoric hits Dinosaurs Alive, Titans of the Ice Age, and Dinosaurs of Antarctica comes the planet’s most famous dinosaur — the hit-maker, the headliner, the apex attraction — TYRANNOSAURUS REX.",
+            "popularity": 0.6047,
+            "poster_path": "/q7GF5Vov2fl7U8rfGLm7rk5aq2C.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/74rGK2ZCriYXNnNOVLu7bHSL7Nl.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1293768,
+            "title": "Strike: An Uncivil War",
+            "original_language": "en",
+            "original_title": "Strike: An Uncivil War",
+            "overview": "The Battle of Orgreave, recounted by those who lived through it, is contextualised through the history of the British mining union and a government that was hell-bent on breaking it.",
+            "popularity": 0.1447,
+            "poster_path": "/adV7qQi2yMyt5V88a8uFjSdlcUa.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zR57tc0G0kc31VA37KYte4Gd9Ya.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1290032,
+            "title": "Sweet Cake",
+            "original_language": "en",
+            "original_title": "Sweet Cake",
+            "overview": "A girl bakes a cake for her boyfriend but things take a deadly turn.",
+            "popularity": 0.0286,
+            "poster_path": "/tHj64dWfvv3oyPqaAVeBGad96d0.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9HJ3654YEr1rsLdmRzX5V4TvHtt.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1287248,
+            "title": "Hank Green: Pissing Out Cancer",
+            "original_language": "en",
+            "original_title": "Hank Green: Pissing Out Cancer",
+            "overview": "Hank Green reflects on the good, the bad, and the weird parts of having cancer.",
+            "popularity": 0.7174,
+            "poster_path": "/6CXN3RT885XqePpvKHux4TRbyv9.jpg",
+            "release_date": "2024-06-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.2,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

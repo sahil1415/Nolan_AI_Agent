@@ -1,0 +1,415 @@
+{
+    "page": 361,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/sgsG18CWStL9PUWFv5ZffIgMdhl.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1369941,
+            "title": "The Man You Don't Know",
+            "original_language": "en",
+            "original_title": "The Man You Don't Know",
+            "overview": "An insightful documentary that offers a comprehensive exploration of the lesser-known facets of Donald J. Trump.  \"The Man You Don’t Know\" features interviews with prominent figures, including Donald Jr., Kimberly Guilfoyle, Eric and Lara, and granddaughter Kai. Their candid reflections, combined with perspectives from long-time friends, business partners, and notable personalities such as Hulk Hogan and Kyle Forgeard of the Nelk Boys, provide an intimate glimpse into Trump’s character. The documentary will also highlight stories from everyday Americans who have felt the impact of Trump's generosity.",
+            "popularity": 0.4103,
+            "poster_path": "/ggI3PWoNDrFtMtSS8sPuksVh1Sd.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                10770,
+                53
+            ],
+            "id": 1366446,
+            "title": "Surprise 3",
+            "original_language": "en",
+            "original_title": "Surprise 3",
+            "overview": "David is haunted by Lisa’s murder and the looming threat of exposure as he realizes he has nowhere to hide.",
+            "popularity": 0.1127,
+            "poster_path": "/aUqLL41AAAxewyAxaAWHSnyZYb6.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AsOzMmg7vPUlkXc6sGKrISyfpuX.jpg",
+            "genre_ids": [
+                10402
+            ],
+            "id": 1365141,
+            "title": "Olivia Rodrigo: GUTS World Tour",
+            "original_language": "en",
+            "original_title": "Olivia Rodrigo: GUTS World Tour",
+            "overview": "At a sold-out concert in her hometown of LA, Olivia Rodrigo pours her heart into an electrifying night of chart-topping hits and pop-rock power ballads.",
+            "popularity": 1.3417,
+            "poster_path": "/v6uuhdwzJpyMoYS0LGOoCnkgLXU.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.6,
+            "vote_count": 47
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zQguXiLkpiYQZS0Y5hQ2Iwpmq9U.jpg",
+            "genre_ids": [
+                99,
+                27
+            ],
+            "id": 1357778,
+            "title": "Chasing Zombies",
+            "original_language": "en",
+            "original_title": "Chasing Zombies",
+            "overview": "This documentary was shot at the George A. Romero Filmmaking Program, with special effects by Tom Savini's Special Make-up Effects Program. The story involves iconic zombie extras from the original Dawn and Day of the Dead who, decades later, find themselves in demand at Pop Culture Comicons. We chase down these zombies to see why these early Romero films resonate so much with fans. Meanwhile, the crew shooting this film set out on a horrifying adventure of their own.",
+            "popularity": 0.0509,
+            "poster_path": "/oHSEy596YBQvWbuQLoerWwoxlvR.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/a1LUaXJSJfW6NbobLRftFpZdRw3.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1327649,
+            "title": "Let's Start a Cult",
+            "original_language": "en",
+            "original_title": "Let's Start a Cult",
+            "overview": "Having missed out on his cult's long awaited ritual suicide, an obnoxious loser teams up with his bogus ex-messiah to rebuild their doomsday commune. Traveling together through middle America, the constantly-bickering duo induct a military wannabe, a mentally unstable mom, and a mysterious foreign hitchhiker into their cult... but will this family of outcasts fulfill their transcendent destiny, or decide this life might be worth living after all?",
+            "popularity": 0.9089,
+            "poster_path": "/kPb27onkJijmlKyEnFIufRL4mlI.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.763,
+            "vote_count": 20
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7nEUAywnhkHNPWnAjgs8TRy9Mw3.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1298541,
+            "title": "Green Day: 20 Years of American Idiot",
+            "original_language": "en",
+            "original_title": "Green Day: 20 Years of American Idiot",
+            "overview": "A celebration of the 20th anniversary of the punk band's bestselling and award-winning seventh studio album.",
+            "popularity": 0.1686,
+            "poster_path": "/epoXq5CjviVQFZ4Epr0BBZEmWqM.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/y7CwlS1FgKCmPbXPtLyLNdjeDEu.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1286767,
+            "title": "Black Cab",
+            "original_language": "en",
+            "original_title": "Black Cab",
+            "overview": "Estranged couple Anne and Patrick encounter ghostly apparitions while taking a ride from a mysterious cabbie with sinister intentions.",
+            "popularity": 0.5476,
+            "poster_path": "/OydsAHa1bLDQGaKIU7qW9SRjQb.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 38
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99,
+                12,
+                18,
+                28
+            ],
+            "id": 1278728,
+            "title": "Champions of the Golden Valley",
+            "original_language": "en",
+            "original_title": "Champions of the Golden Valley",
+            "overview": "In the high peaks of Afghanistan, young athletes from rival villages build makeshift wooden skis and convene for a mountain race that unites the community in a moment of peace and triumph just before their country’s collapse.  Champions of the Golden Valley merges the triumphant spirit of a classic underdog sports story with the heartfelt portrait of a community finding hope amid disrupted dreams. Revealing a stunning unseen side of Afghanistan, it is an uplifting exploration of what it means to be a champion – in all its forms.",
+            "popularity": 0.1663,
+            "poster_path": "/42aO3R5AQ9jbiQYOiiwzN4dynuY.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5QSQKR2cuPaQDfG5dWOXKnLmX2Y.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10751,
+                14,
+                12
+            ],
+            "id": 1275261,
+            "title": "Rebellious",
+            "original_language": "en",
+            "original_title": "Rebellious",
+            "overview": "In this modern twist on a classic fairy tale, a headstrong princess is stolen by an evil sorcerer, and her scholarly fiancé must use his wits in an epic quest to find her while she boldly challenges her captors and plots a daring escape.",
+            "popularity": 1.1714,
+            "poster_path": "/kUAP8vw4Bklp9Z01H9K0k6iRihk.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.2,
+            "vote_count": 9
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tPfXJcXxQ3MHyvhzNsDgsXoyPEM.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1249532,
+            "title": "Rippy",
+            "original_language": "en",
+            "original_title": "Rippy",
+            "overview": "Young police officer Maddy is determined to live up to her deceased father's legacy. Her courage is put to the test when locals are found brutally ripped to shreds by the zombie kangaroo. As the undead beast leaves a trail of carnage, Maddy, with the help of her eccentric Uncle Schmitty and resilient Aunt Donna, must embark on a high-stakes battle to save the town.",
+            "popularity": 0.9053,
+            "poster_path": "/cZ5U4Ae74g29E02JR5oR98RQhiR.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 45
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yf9AqaO6RcEFhCEW4HQzQvWS96N.jpg",
+            "genre_ids": [
+                18,
+                10749,
+                10402
+            ],
+            "id": 1191001,
+            "title": "Once Again (for the very first time)",
+            "original_language": "en",
+            "original_title": "Once Again (for the very first time)",
+            "overview": "Repetition is an illusion.  Everything is always new.  Legendary street dancer DeRay and spoken-word poet and battle rapper Naima explore a powerful love built on recognition and trauma that contains both the potential for inspiration and destruction.  Take an electrifying journey through the vibrant and impressionistic experience of their relationship to each other and through their own creative personal voyages in this hip-hop fantasia that opens a door into the choices we all make in our lives.",
+            "popularity": 0.177,
+            "poster_path": "/3vQQX9gGDob3uT7k3JHEFJJYxxn.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53
+            ],
+            "id": 1141424,
+            "title": "You’re Gonna Carry That Weight",
+            "original_language": "en",
+            "original_title": "You’re Gonna Carry That Weight",
+            "overview": "When a desperate man breaks into a home, he uncovers a lot more than he was prepared for.",
+            "popularity": 0.0261,
+            "poster_path": "/nWmMAay8rSa5HXt0ifUtQ1kHpAu.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uiEgyO6bFsNRt4CGd8VJwXcBnmD.jpg",
+            "genre_ids": [
+                10749,
+                35,
+                27
+            ],
+            "id": 1098378,
+            "title": "Your Monster",
+            "original_language": "en",
+            "original_title": "Your Monster",
+            "overview": "After her life falls apart, soft-spoken actress Laura Franco finds her voice again when she meets a terrifying, yet weirdly charming, monster living in her closet.",
+            "popularity": 3.6729,
+            "poster_path": "/nHlHRntqfDM0ORsfgPL28u4GiTT.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.519,
+            "vote_count": 104
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/g2Eb4cY8roTA6oAaVUti9Bph8IO.jpg",
+            "genre_ids": [
+                27,
+                53,
+                9648
+            ],
+            "id": 1005860,
+            "title": "Seeds",
+            "original_language": "en",
+            "original_title": "Seeds",
+            "overview": "A Mohawk woman is hired as a social media influencer but gets caught in a deadly cat-and-mouse game, as she's forced to go to war to preserve her people's heritage from corporate interests.",
+            "popularity": 1.1375,
+            "poster_path": "/A0oZJp3CCqKSeNLhkXEtHUqDJmx.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 16
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oYP1IG3t1HyEHQeTEQ31fhkOxVI.jpg",
+            "genre_ids": [
+                14,
+                27,
+                28
+            ],
+            "id": 986402,
+            "title": "Devil's Knight",
+            "original_language": "en",
+            "original_title": "Devil's Knight",
+            "overview": "In the medieval world of Veroka, monsters and demons alike roam and terrorize humankind. The Bone Devil has plagued the Kingdom of Remény for years. After a group of trackers fails to kill the creature, King Samuel decides to bring in an elite group of monster hunters. These hunters must use every skill they have obtained from around the globe to destroy this ancient evil. Will they be enough, or will the Bone Devil continue its reign of terror?",
+            "popularity": 0.4715,
+            "poster_path": "/6WbbsqqumjOPnt4ybrbOPDtle4m.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg",
+            "genre_ids": [
+                18,
+                53
+            ],
+            "id": 974576,
+            "title": "Conclave",
+            "original_language": "en",
+            "original_title": "Conclave",
+            "overview": "After the unexpected death of the Pope, Cardinal Lawrence is tasked with managing the covert and ancient ritual of electing a new one. Sequestered in the Vatican with the Catholic Church’s most powerful leaders until the process is complete, Lawrence finds himself at the center of a conspiracy that could lead to its downfall.",
+            "popularity": 13.0362,
+            "poster_path": "/vYEyxF1UT779RiEalpMjUT6kfdf.jpg",
+            "release_date": "2025-02-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.187,
+            "vote_count": 3340
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AfggVLgGXi8WdyzSRtAtYN62RTE.jpg",
+            "genre_ids": [
+                53,
+                18
+            ],
+            "id": 974292,
+            "title": "Magpie",
+            "original_language": "en",
+            "original_title": "Magpie",
+            "overview": "A couple's lives are thrown into disarray when their daughter is cast opposite a controversial major star.",
+            "popularity": 1.9345,
+            "poster_path": "/x6mB5j1IiM00Pl2u71hQXRcHV70.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 59
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AwU47jG5H9fyCUCxYnRiYS9ZPP.jpg",
+            "genre_ids": [
+                878,
+                27,
+                35,
+                28
+            ],
+            "id": 921384,
+            "title": "Alien Country",
+            "original_language": "en",
+            "original_title": "Alien Country",
+            "overview": "Reeling from the news of an unexpected pregnancy, Jimmy and Everly unknowingly release an alien invasion in their small town and learn to work together in order to save each other, their town and evidently, the entire galaxy.",
+            "popularity": 0.667,
+            "poster_path": "/4U6aL8CpRHO6f6GuONpHUk1C5fD.jpg",
+            "release_date": "2024-10-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.476,
+            "vote_count": 21
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/w66fvXUBIPYNz1pUXM3sSj7frq1.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1566807,
+            "title": "The Year I met You",
+            "original_language": "en",
+            "original_title": "The Year I met You",
+            "overview": "A meet cute between two college students",
+            "popularity": 0.0,
+            "poster_path": "/eP1W05JEWQAHuXvu5C1f7xqpMjc.jpg",
+            "release_date": "2024-10-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nHIYTe9wyzF4eXGT8OM3woGJCU5.jpg",
+            "genre_ids": [
+                80,
+                18,
+                53,
+                28
+            ],
+            "id": 1562418,
+            "title": "BRINK",
+            "original_language": "en",
+            "original_title": "BRINK",
+            "overview": "Out of work and desperate for money, a struggling family man plots an elaborate scheme to secure a cash grab that would exceed his drug-fueled ambitions.",
+            "popularity": 0.268,
+            "poster_path": "/tGPVOqTkTtWKZzpnGxessIxdSJg.jpg",
+            "release_date": "2024-10-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

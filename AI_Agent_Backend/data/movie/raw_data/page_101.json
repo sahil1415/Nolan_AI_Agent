@@ -1,0 +1,406 @@
+{
+    "page": 101,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/b9LTrsXMCOCyHu5861cA1ty6dOe.jpg",
+            "genre_ids": [
+                28
+            ],
+            "id": 1572790,
+            "title": "War Dawgz",
+            "original_language": "en",
+            "original_title": "War Dawgz",
+            "overview": "Foreign invaders strike Los Angeles, turning a neighborhood into ground zero for survival.",
+            "popularity": 0.4954,
+            "poster_path": "/4mxUPL7wWMg9Ao881Z6LUVv5kRL.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kQPGz9mE0vspcPRmLn7Sjslmrvz.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1570272,
+            "title": "Seantience",
+            "original_language": "en",
+            "original_title": "Seantience",
+            "overview": "Seantience is a short documentary exploring the sentience of aquatic animals, including invertebrates.",
+            "popularity": 0.0356,
+            "poster_path": "/ctWeYu3EZXFz1D2LzG3F0P5lnPp.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5MBqVVijMPVfimKacXRkCaX90w.jpg",
+            "genre_ids": [
+                12,
+                10751,
+                16
+            ],
+            "id": 1564058,
+            "title": "Spidey and Iron Man: Avengers Team Up!",
+            "original_language": "en",
+            "original_title": "Spidey and Iron Man: Avengers Team Up!",
+            "overview": "Spidey and Iron Man team up with the Avengers to stop Ultron and Green Goblin from controlling all of the city's devices.",
+            "popularity": 0.5568,
+            "poster_path": "/aV8K3EevkFNwj41C2MwpjHfrCAi.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.7,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                53,
+                28
+            ],
+            "id": 1563874,
+            "title": "The Mail Lady 2",
+            "original_language": "en",
+            "original_title": "The Mail Lady 2",
+            "overview": "After shooting Renee and disappearing without a trace, Sloan builds a new life under a stolen name. But when she learns she’s pregnant with Derek’s child, her obsession reignites, twisting into a desperate dream of reunion, redemption, and revenge. Derek must become a changed man if he is to protect everything he loves and take down Sloan once and for all.",
+            "popularity": 0.0871,
+            "poster_path": "/lF4sAJOMrlnoCQOruMsMDvdUZbA.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                28
+            ],
+            "id": 1563797,
+            "title": "Kagerō",
+            "original_language": "en",
+            "original_title": "Kagerō",
+            "overview": "A man drifts through a carnival, lost somewhere between play and purpose.  He buys a toy gun. Pretends to be a hero. For a few fleeting moments, the world bends to his imagination.  Shot in a Wong Kar Wai-esque mood of a half-remembered dream. Colored lights, quiet stares, and the heat haze of make-believe.",
+            "popularity": 0.0264,
+            "poster_path": "/klnlXWebJq9395tmgUxXRZzevFP.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oUzia5eFbNY3ZRybC9t8VLtkVez.jpg",
+            "genre_ids": [
+                878,
+                35
+            ],
+            "id": 1563738,
+            "title": "M.R.I. (or, Michael Returns Indefinitely)",
+            "original_language": "en",
+            "original_title": "M.R.I. (or, Michael Returns Indefinitely)",
+            "overview": "When Michael’s frustrations with the healthcare industry cause him to openly question his doctor’s motives, he awakens shadowy forces that threaten to fight back.",
+            "popularity": 0.1238,
+            "poster_path": "/aaDyuKZEalkHI8fUYYGwKCWnr2L.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aCr5oJPPCUoPras3L2Yazpj0z6w.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1563385,
+            "title": "How I Made £1 Million in 90 Days",
+            "original_language": "en",
+            "original_title": "How I Made £1 Million in 90 Days",
+            "overview": "Oobah Butler has three months to make a million. Do the get-rich-quick schemes work? A rollercoaster of wins and setbacks follows as Oobah's conscience starts to bite.",
+            "popularity": 0.1922,
+            "poster_path": "/yp1iEfJaPyozuBd8bcd3Sx53WNq.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                18,
+                9648
+            ],
+            "id": 1560075,
+            "title": "The Perfectionist",
+            "original_language": "en",
+            "original_title": "The Perfectionist",
+            "overview": "Tripp, a perfectionist, has a device that allows him to time travel back to any decision he regrets, trial running every outcome until he has the perfect lived experience. However as his reboots become more frequent, he must confront the fact that perhaps the perfect life can only be achieved through failures... To make matters worse, his hijinks have caused a problem he can't recuperate as time and space begin to unravel around him.",
+            "popularity": 0.0214,
+            "poster_path": "/iQjRAILbVbh7hAfA25M2zky9CgN.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aWKVIArm6RAZrymUmEDyWBpZphz.jpg",
+            "genre_ids": [
+                35,
+                18
+            ],
+            "id": 1547038,
+            "title": "The Shark Is Broken",
+            "original_language": "en",
+            "original_title": "The Shark Is Broken",
+            "overview": "FADE IN: The open ocean, 1974. Filming is delayed…again. The lead actors—theatre veteran Robert Shaw and young Hollywood hotshots Richard Dreyfuss and Roy Scheider—are crammed into a too-small boat, entirely at the mercy of foul weather and a faulty mechanical co-star. Alcohol flows, egos collide, and tempers flare on a chaotic voyage that just might lead to cinematic magic…if it doesn’t sink them all.",
+            "popularity": 0.1765,
+            "poster_path": "/mHx0vBk4M4zOgpE70g6wCkjEMPh.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/98PhUeOMK33Oyekw53tSGsfPZ7H.jpg",
+            "genre_ids": [
+                36,
+                18,
+                53
+            ],
+            "id": 1443940,
+            "title": "Truth & Treason",
+            "original_language": "en",
+            "original_title": "Truth & Treason",
+            "overview": "When loyalty to country becomes loyalty to a lie, one teen risks everything to expose the truth. With the Gestapo closing in, he must decide what it really means to be a good German.",
+            "popularity": 3.7248,
+            "poster_path": "/ArDLn658OjT3dMThIi4GDQJRuY3.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.917,
+            "vote_count": 54
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/AvZi098P3fUWDamCURw1GEzxtHe.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1374096,
+            "title": "Are You There?",
+            "original_language": "en",
+            "original_title": "Are You There?",
+            "overview": "When paranormal psychology student Rosa Gonzalez lights a summoning ritual candle, it ignites a life and death game of twenty questions. As the candle melts down, so does her chance of survival. She discovers some questions are best left unanswered.",
+            "popularity": 0.3096,
+            "poster_path": "/acyJsoLt8JsQV31p22v5cBTHMB7.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/lK1zWi7EpBIFaGJBf0Y7jjemZe2.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1362315,
+            "title": "The Hand That Rocks the Cradle",
+            "original_language": "en",
+            "original_title": "The Hand That Rocks the Cradle",
+            "overview": "Suburban couple Caitlin and Miguel hire the seemingly sweet Polly to take care of their newborn baby. But Polly's true motives have little to do with singing lullabies.",
+            "popularity": 5.2211,
+            "poster_path": "/qnLwCl7HPprx3OQCPXHIRZXOfPw.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.741,
+            "vote_count": 187
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1362199,
+            "title": "Stardust: A Story of Love and Architecture",
+            "original_language": "en",
+            "original_title": "Stardust: A Story of Love and Architecture",
+            "overview": "An intimate and moving portrait of two of the most influential architects of the second half of the 20th Century, Robert Venturi and Denise Scott Brown.",
+            "popularity": 0.0947,
+            "poster_path": "/hoeCRtPFAkoVTpkMZzq5q2ypwap.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zFK6Abddsh9FE8GAH61uO2Oq0St.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 1352624,
+            "title": "The Mastermind",
+            "original_language": "en",
+            "original_title": "The Mastermind",
+            "overview": "In a sedate Massachusetts suburb circa 1970, unemployed family man and amateur art thief J.B. Mooney sets out on his first heist. With the museum cased and accomplices recruited, he has an airtight plan. Or so he thinks.",
+            "popularity": 4.579,
+            "poster_path": "/oPaEQ3m4zHOzIAstgXCZZtzcHTL.jpg",
+            "release_date": "2025-11-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.831,
+            "vote_count": 175
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gQimJqYMKCkwHIo8wwYKhmnCfBr.jpg",
+            "genre_ids": [
+                28,
+                80,
+                53
+            ],
+            "id": 1242501,
+            "title": "Icefall",
+            "original_language": "en",
+            "original_title": "Icefall",
+            "overview": "A young Indigenous game warden arrests an infamous poacher only to discover that the poacher knows the location of a plane carrying millions of dollars that has crashed in a frozen lake. When a group of criminals and dirty cops are alerted to the poacher’s whereabouts, the warden and the poacher team up to fight back and escape across the treacherous lake before the ice melts.",
+            "popularity": 14.6246,
+            "poster_path": "/5Byv6nznAb2Izd0gHpODOXnuSbo.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.345,
+            "vote_count": 153
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zIFFlcvilrrbUlveEbIsFAtUfGT.jpg",
+            "genre_ids": [
+                16,
+                12,
+                10751,
+                35
+            ],
+            "id": 1214130,
+            "title": "Stitch Head",
+            "original_language": "en",
+            "original_title": "Stitch Head",
+            "overview": "Stitch Head was the first creature brought to 'almost life' by mad professor Erasmus. In the years since, he’s become nursemaid to the master’s ever-growing menagerie of neglected creatures, tasked with teaching them to suppress their 'inner monster' and hide out in the castle — away from prying eyes and itchy pitchfork fingers, of the village mob in the valley below. But when grubby circus impresario Fulbert Freakfinder arrives offering Stitch Head a starring role in his freak show, our hero is tempted by the promise of love and acceptance.",
+            "popularity": 3.3524,
+            "poster_path": "/p0ZOIaQ8oLEGmQVrYcmvIOUuSqs.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.7,
+            "vote_count": 31
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qNi4cEFgx8XeAr8r0CGx5QWhDgp.jpg",
+            "genre_ids": [
+                53,
+                18,
+                80
+            ],
+            "id": 1113951,
+            "title": "Whiteout",
+            "original_language": "en",
+            "original_title": "Whiteout",
+            "overview": "After escaping a Russian labor camp, three men must overcome the treacherous wilderness and each other, as their journey home turns into a brutal fight for survival.",
+            "popularity": 0.8352,
+            "poster_path": "/x84psre99S5nqaFatB8wtHVXFYA.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.935,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ax2qCKU6tUhdkStiCnrDdXKA5xC.jpg",
+            "genre_ids": [
+                28,
+                12
+            ],
+            "id": 1086910,
+            "title": "The Lost Princess",
+            "original_language": "en",
+            "original_title": "The Lost Princess",
+            "overview": "After an Ayahuasca vision transports him to a haunted castle, Alec meets Hanna who tales him the story of her mother's forced marriage and how the forbidden passion with her father was in danger when the princess pregnancy became obvious",
+            "popularity": 3.8704,
+            "poster_path": "/31S2ISsDtbnxb0kuXZl1SxSMD0K.jpg",
+            "release_date": "2025-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.205,
+            "vote_count": 44
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1609884,
+            "title": "לא נעים",
+            "original_language": "en",
+            "original_title": "לא נעים",
+            "overview": "Social media viral trend turned into 2 ahort films",
+            "popularity": 0.0143,
+            "poster_path": "/8jLdZ04lZiSsh3ySdmLCp9SxM9D.jpg",
+            "release_date": "2025-10-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1602206,
+            "title": "Christmas Cards",
+            "original_language": "en",
+            "original_title": "Christmas Cards",
+            "overview": "Single mom Kate is contemplating leaving the floundering small-town family business behind for the big-city life when she finds romance in an unlikely source in her hometown.",
+            "popularity": 0.6372,
+            "poster_path": "/mOFRc18nouE1mEoeGTDjwT903TU.jpg",
+            "release_date": "2025-10-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}

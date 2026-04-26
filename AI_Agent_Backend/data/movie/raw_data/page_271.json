@@ -1,0 +1,399 @@
+{
+    "page": 271,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/cu8qvfmdJ01od8AzbInW5reGSa2.jpg",
+            "genre_ids": [
+                878,
+                10402
+            ],
+            "id": 1440159,
+            "title": "The Overview",
+            "original_language": "en",
+            "original_title": "The Overview",
+            "overview": "A 42-minute audio-visual experience presented by world renowned musical polymath Steven Wilson, The Overview takes the listener on a Kubrickian journey into the endless darkness of outer space via a breathtakingly eclectic progressive rock opus. Longtime Wilson collaborator Miles Skarin's film presents a constantly evolving series of stunning visual sequences documenting the vastness of space and the almost imperceptibly tiny part of it that the human race occupies.",
+            "popularity": 0.112,
+            "poster_path": "/fpKfjJW2iO2LNFDJBSZArQD6H2w.jpg",
+            "release_date": "2025-02-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/no19QefHfsyjKzyskUHkGmi13dS.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1440123,
+            "title": "Dewayne White: A Boy Named Shannon",
+            "original_language": "en",
+            "original_title": "Dewayne White: A Boy Named Shannon",
+            "overview": "In his debut comedy special, Dewayne White tackles the issues that made him who he is today. From his parents' poor choice of names to his time in Iraq to his current role as a husband and father, Dewayne's energetic and irreverent style will have you roaring with laughter.",
+            "popularity": 0.0379,
+            "poster_path": "/eLOXWUj5dujWeaucp1n5lCeIou1.jpg",
+            "release_date": "2025-02-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1437522,
+            "title": "Forgotten Hero: Walter White and the NAACP",
+            "original_language": "en",
+            "original_title": "Forgotten Hero: Walter White and the NAACP",
+            "overview": "While many consider the birth of the civil rights movement to be 1955, when Rosa Parks refused to give up her seat on an Alabama bus, the stage had been set decades before by activists of the National Association for the Advancement of Colored People. Some of the NAACP leaders are familiar, including W.E.B. Du Bois and Thurgood Marshall, but Walter White, head of the NAACP from 1929 to 1955, has been all but forgotten. With his blond hair and blue eyes, Walter White looked white; he described himself as “an enigma, a Black man occupying a white body.”  Like virtually all light-skinned African Americans of his day, White was descended from enslaved Black women and powerful white men. But he was Black — by law, identity, and conviction and spent his entire life fighting for Black civil rights.  Forgotten Hero: Walter White and the NAACP traces the life of this neglected civil rights hero and seeks to explain his disappearance from our history.",
+            "popularity": 0.1799,
+            "poster_path": "/pwRUg4Ums5XXfMo9cJxLlumu2oj.jpg",
+            "release_date": "2025-02-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jc4raHnl4MiQfrF3otC9eLRm4Wk.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1436524,
+            "title": "Matthew Perry: A Hollywood Tragedy",
+            "original_language": "en",
+            "original_title": "Matthew Perry: A Hollywood Tragedy",
+            "overview": "The story of Matthew Perry's rise to fame is interwoven with the harrowing story of his final days, as his assistant allegedly sought ketamine from sources the U.S. Attorney claims \"should have known better.\" We hear from some of Perry's collaborators, Hollywood insiders, and law enforcement in telling this tragic Hollywood story.",
+            "popularity": 0.8966,
+            "poster_path": "/qjFrFQBEiH3DfKVpm179sDZh0GR.jpg",
+            "release_date": "2025-02-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.7,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1195809,
+            "title": "Lady in the Locket",
+            "original_language": "en",
+            "original_title": "Lady in the Locket",
+            "overview": "A young woman inherits more than just a house as the spirit of her estranged, eccentric aunt lingers, desperate to lead her to uncover the family secret.",
+            "popularity": 0.3685,
+            "poster_path": "/yRpNXMZ3ualCvGwUVRIFCOwlZVi.jpg",
+            "release_date": "2025-02-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1594885,
+            "title": "Jesus",
+            "original_language": "en",
+            "original_title": "Jesus",
+            "overview": "Jesus, history's most influential figure, transformed the world through his teachings. Explore his life from scholars who've dedicated their careers to studying him.",
+            "popularity": 0.1233,
+            "poster_path": "/u4PTko5EWhESRWN0xydBWuOqBty.jpg",
+            "release_date": "2025-02-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1438545,
+            "title": "The Worlds of a Second",
+            "original_language": "en",
+            "original_title": "The Worlds of a Second",
+            "overview": "Thirty worlds in less than a blink and oh-so many more...",
+            "popularity": 0.0256,
+            "poster_path": "/fhqDEucirXR7Vsfe4aSfjqc32zK.jpg",
+            "release_date": "2025-02-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dRIZlV3AbZFnOoEHr98k0WacZkM.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1433511,
+            "title": "Out of Body",
+            "original_language": "en",
+            "original_title": "Out of Body",
+            "overview": "Over the course of a muggy summer day in New England, two friends meander from place to place, getting high and avoiding the aftermath of a recent family tragedy.",
+            "popularity": 0.0896,
+            "poster_path": "/z4tpQQ7y6rdNEbwvhFOPDBPwxVd.jpg",
+            "release_date": "2025-02-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1289949,
+            "title": "A Known Woman",
+            "original_language": "en",
+            "original_title": "Uma Mulher Conhecida",
+            "overview": "Follows Patricia paying a surprise visit to Marc, who lives alone in his remote Douro villa.",
+            "popularity": 0.0819,
+            "poster_path": "/hdQ4D7eawu7X8t6Jh1f11Hgxmql.jpg",
+            "release_date": "2025-02-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c1yjFNj2yEuPLm4Y8gpehOhbTiZ.jpg",
+            "genre_ids": [
+                18,
+                14,
+                27
+            ],
+            "id": 900322,
+            "title": "The Night Time World",
+            "original_language": "en",
+            "original_title": "The Night Time World",
+            "overview": "Experience four spine-chilling stories woven into one dark and seductive fantasy. A late-night podcaster reveals his own tales of horror as he is pulled into the unspeakable world of an ominous caller who claims to be a vampire. Four unique filmmakers knit their harrowing narratives together to create a film of life, death and resurrection.",
+            "popularity": 0.1821,
+            "poster_path": "/4cjb7Fv2n8pN9La4RJO3uD1ngdz.jpg",
+            "release_date": "2025-02-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35,
+                80,
+                53,
+                28
+            ],
+            "id": 1566936,
+            "title": "Lost The Plot",
+            "original_language": "en",
+            "original_title": "Lost The Plot",
+            "overview": "Yung T, an aspiring actor decides to star in an advert to get some attention, only to discover he hasn't made a single dime of it but is noticed by one producer, this all leads him to go down the path of the criminal underworld.",
+            "popularity": 0.0,
+            "poster_path": null,
+            "release_date": "2025-02-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3e7MzkekUTQaBdMLTFccalZNRct.jpg",
+            "genre_ids": [
+                10402,
+                9648,
+                35
+            ],
+            "id": 1515711,
+            "title": "Jack Paints It Red",
+            "original_language": "en",
+            "original_title": "Jack Paints It Red",
+            "overview": "A painter unleashes his craft onto a blank canvas.",
+            "popularity": 0.0459,
+            "poster_path": "/pPsO4q83Bgg4ZjVYtXriUP83w4g.jpg",
+            "release_date": "2025-02-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                14,
+                10749,
+                35
+            ],
+            "id": 1507693,
+            "title": "The Youth of Today",
+            "original_language": "en",
+            "original_title": "The Youth of Today",
+            "overview": "An angel falls in love with a young man.",
+            "popularity": 0.0143,
+            "poster_path": "/pD8r0FkxkhncxzPtTa6ffNhotT1.jpg",
+            "release_date": "2025-02-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/srSo6dPvLLGfTtqPBGHRI4hBDe7.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1452400,
+            "title": "1 Bad Azz Day",
+            "original_language": "en",
+            "original_title": "1 Bad Azz Day",
+            "overview": "The day goes from bad to worse for a young delivery driver. As he tries to navigate life in the southern Alabama city of Mobile.",
+            "popularity": 0.0143,
+            "poster_path": "/dychQkJsNyZgbFT9rVROjSBM3DH.jpg",
+            "release_date": "2025-02-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kYYJmjeJ0MWJ9h6ryzJjYoOXVfh.jpg",
+            "genre_ids": [
+                10770,
+                18,
+                53
+            ],
+            "id": 1438973,
+            "title": "Murder at the Lighthouse",
+            "original_language": "en",
+            "original_title": "Murder at the Lighthouse",
+            "overview": "Fleeing her abusive ex, Jess hires a fishing boat captain to take her across Lake Superior to a new life in Canada. When an accident leaves her washed up on shore, she’s taken in by a reclusive lighthouse keeper. As Jess is nursed back to health, she realizes she’s wandered into another trap altogether.",
+            "popularity": 0.3091,
+            "poster_path": "/4vWDKzP6aA962Pkyb8puS106gVN.jpg",
+            "release_date": "2025-02-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bceFX3TuIEkdlWJ4NLoiGfFiUPm.jpg",
+            "genre_ids": [
+                53,
+                878,
+                14
+            ],
+            "id": 1271673,
+            "title": "Devil's Play",
+            "original_language": "en",
+            "original_title": "Devil's Play",
+            "overview": "Iva, a troubled teenager trapped between an abusive stepfather and a distant, deaf mother, finds unexpected salvation in a mysterious boy claiming to be Lucifer, a fallen angel sent to guide her. As she wrestles with faith, madness, and destiny, she is trained for a chilling mission: to assassinate a powerful American televangelist hiding a sinister truth beneath his holy image.",
+            "popularity": 0.4652,
+            "poster_path": "/zQAkJw3wNjYRrhH1fnITnYa2LRW.jpg",
+            "release_date": "2025-02-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/fTXwTsovxMgo8zBvI0qsPyfDgab.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1557227,
+            "title": "Solid Gold",
+            "original_language": "en",
+            "original_title": "Solid Gold",
+            "overview": "A pole dancer meets a harrowing fate.",
+            "popularity": 0.0071,
+            "poster_path": "/wIphrpzvXF6Yz9AAhZVpGxJsqT5.jpg",
+            "release_date": "2025-02-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pqRBJJrVyZNVIjeEgPTRhTGEcye.jpg",
+            "genre_ids": [
+                10749
+            ],
+            "id": 1528866,
+            "title": "Jack & Joker: U Steal My Heart! -  Special",
+            "original_language": "en",
+            "original_title": "Jack & Joker ทำไมต้องเป็นเธอทุกที Special Episode: จะอีกกี่ครั้ง...ก็ยังเป็นเธอ",
+            "overview": "While Jack and Joke prepare for their wedding, an enemy from their past returns threatening to ruin everything.",
+            "popularity": 0.4891,
+            "poster_path": "/z0BgViRV4nYtpQhlS3Dk849gg2s.jpg",
+            "release_date": "2025-02-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3oyfDpRjuxN4JMavHNi7316kjfB.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1464992,
+            "title": "Growing Pains",
+            "original_language": "en",
+            "original_title": "Growing Pains",
+            "overview": "A boy wakes up to go to the toilet.",
+            "popularity": 0.0071,
+            "poster_path": "/ptDytBBXxi0gepOnfNE2NBEo3Ci.jpg",
+            "release_date": "2025-02-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5SzhvZjm3Zfb5BsrE1LtgS6AZdC.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1444241,
+            "title": "I Am Joe Frazier",
+            "original_language": "en",
+            "original_title": "I Am Joe Frazier",
+            "overview": "A feature documentary celebrating the rise of a humble but driven boxing perfectionist who triumphantly emerged from Muhammad Ali's long shadow to become the Heavyweight Champion of the World and redefined greatness in his own image.",
+            "popularity": 0.2252,
+            "poster_path": "/sMlrATVO2Z5zldgREuS8V3BPPeQ.jpg",
+            "release_date": "2025-02-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

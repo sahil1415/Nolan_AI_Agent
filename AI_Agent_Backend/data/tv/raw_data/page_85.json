@@ -1,0 +1,438 @@
+{
+    "page": 85,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/hgcqf6Rv4RhAw4UzypPyNS6Si7D.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 232821,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "RuPaul's Drag Race Global All Stars",
+            "overview": "Twelve fan favorites drag queens from around the world will each represent their countries as they compete for the title of \"Queen of the Mothertucking World,\" a grand prize of $200,000, and a spot in the international pavilion at the Drag Race Hall of Fame.",
+            "popularity": 1.8567,
+            "poster_path": "/jbtW0zyr2fwo6SEOLK9jbq7ihZZ.jpg",
+            "first_air_date": "2024-08-16",
+            "softcore": false,
+            "name": "RuPaul's Drag Race Global All Stars",
+            "vote_average": 5.5,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c1xLYkiQKqZP8ZTD1ZlACcUXpvL.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 229459,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Golden Cobra",
+            "overview": "This animated comedy follows delivery driver Nick and the Abassi family, proprietors of the worst catering establishment in Ebbw Vale, The Golden Cobra Indian takeaway.",
+            "popularity": 0.8776,
+            "poster_path": "/9xGJfK248LDkQAlH3l8hd9E8bhp.jpg",
+            "first_air_date": "2024-08-16",
+            "softcore": false,
+            "name": "The Golden Cobra",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dhb5lfSpElYIaLLyJjeswn2dfnl.jpg",
+            "genre_ids": [
+                16,
+                10765,
+                10759
+            ],
+            "id": 202282,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Rick and Morty: The Anime",
+            "overview": "It's life mostly as usual for the Smith family. Rick is in a pseudo-world, Summer helps Space Beth and Morty's in love. And they're all an anime.",
+            "popularity": 4.2129,
+            "poster_path": "/kQFPw9W3EO6ZLhg3TI782edq9Fr.jpg",
+            "first_air_date": "2024-08-16",
+            "softcore": false,
+            "name": "Rick and Morty: The Anime",
+            "vote_average": 5.215,
+            "vote_count": 72
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/aDZ2cZ9tv57eAGrcyheWN2ZnWm2.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 241337,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Daddy Issues",
+            "overview": "After discovering she’s pregnant, hedonistic Gemma flatshares with her hapless father. Together, they have to navigate new friendships, new relationships and face up to parenthood.",
+            "popularity": 5.1213,
+            "poster_path": "/4HzeVlIIpEPSkTyqtkHTLUHTjPp.jpg",
+            "first_air_date": "2024-08-15",
+            "softcore": false,
+            "name": "Daddy Issues",
+            "vote_average": 6.8,
+            "vote_count": 25
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3tjHqQMR4j4nuD7Ws2KLI9OU0er.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 241278,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Stags",
+            "overview": "Stu's stag do in South America goes bad when Greg collapses at customs and is found to be full of cocaine. Arrested, the group are taken to an island prison run by cocaine-smuggling siblings, Selma and Branco. Things go from very bad to much worse.",
+            "popularity": 2.6632,
+            "poster_path": "/hWuPx5XHF8vnNWIW9hdq3CuRPAb.jpg",
+            "first_air_date": "2024-08-15",
+            "softcore": false,
+            "name": "Stags",
+            "vote_average": 6.2,
+            "vote_count": 13
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kghkAFnogNG6gcQlXEoLCbTrLsA.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261857,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Ray Martin: The Last Goodbye",
+            "overview": "Acclaimed journalist Ray Martin takes an investigative deep dive into one of Australia's last taboos, death, as he plans his own funeral.",
+            "popularity": 0.3645,
+            "poster_path": "/e166tlZsTMvuUt0IAfB0FxmI0LP.jpg",
+            "first_air_date": "2024-08-14",
+            "softcore": false,
+            "name": "Ray Martin: The Last Goodbye",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8saWPhle6xjbu3okGeHxSO7u1Wk.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 261034,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Murder: Laci Peterson",
+            "overview": "Laci Peterson was eight months pregnant when she vanished, sparking a search that ended in tragedy. This docuseries delves into the 2002 murder case.",
+            "popularity": 1.068,
+            "poster_path": "/gCpQBGkMHylnIfR0Qr28j4qBnGd.jpg",
+            "first_air_date": "2024-08-14",
+            "softcore": false,
+            "name": "American Murder: Laci Peterson",
+            "vote_average": 7.2,
+            "vote_count": 54
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1USGmpun43m4bAm0fMaf252oMmt.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 260203,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Shekhar Home",
+            "overview": "Set in 1990s Lonpur, Bengal, “Shekhar Home” combines suspense & comedy as eccentric Shekhar and his new housemate Jayavrat solve a variety of cases while interacting with a vibrant cast of characters in a charming, pre-technology era.",
+            "popularity": 1.7862,
+            "poster_path": "/cO6Qz9R1C5rh4lGaT5YRvPc2IH3.jpg",
+            "first_air_date": "2024-08-14",
+            "softcore": false,
+            "name": "Shekhar Home",
+            "vote_average": 6.7,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4mS7Vs9xd506ItgsIxw7maZh2zx.jpg",
+            "genre_ids": [
+                35,
+                10764
+            ],
+            "id": 259361,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Guy Montgomery's Guy Mont Spelling Bee",
+            "overview": "Get ready to laugh-out-loud as Guy Montgomery and his loyal assistant Aaron Chen are joined by some of Australia's favourite personalities, testing their spelling prowess with wildly inventive spelling challenges designed to befuddle, bamboozle, and bedazzle them all.",
+            "popularity": 1.7063,
+            "poster_path": "/uxIXTqpO132HJmeyTbZmTUCndHv.jpg",
+            "first_air_date": "2024-08-14",
+            "softcore": false,
+            "name": "Guy Montgomery's Guy Mont Spelling Bee",
+            "vote_average": 8.429,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/b6XOotmlHE40ev3ACo0x1AOre2j.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 230173,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Kidnapped: The Chloe Ayling Story",
+            "overview": "From burgeoning glamour model to vilified victim, this is the unbelievable, and often unbelieved, story of Chloe Ayling's terrifying kidnap and the media frenzy that followed.",
+            "popularity": 1.4588,
+            "poster_path": "/2GcsuWoY7DSU9YcUW0SW5db0fAb.jpg",
+            "first_air_date": "2024-08-14",
+            "softcore": false,
+            "name": "Kidnapped: The Chloe Ayling Story",
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jfotoI9S4lh920hYPUlUi3ezsBr.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 262335,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Sandhya Ke Aangan Mein",
+            "overview": "An actress leaves her profession for a life away from the limelight. But her last day of work becomes a nightmare as she finds herself unsure where her scripted persona ends and her true self begins.",
+            "popularity": 0.1774,
+            "poster_path": "/xpupXAW4yc0LCK9DIELkXqSNFsA.jpg",
+            "first_air_date": "2024-08-13",
+            "softcore": false,
+            "name": "Sandhya Ke Aangan Mein",
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gORIoi2IA1SRvSQzVdIHvSqrGvs.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 261554,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Warship: Life in the Royal Navy",
+            "overview": "Julia Bradbury and JJ Chalmers are given unprecedented access to the Royal Navy.",
+            "popularity": 0.3422,
+            "poster_path": "/a9iIDqA1HXk3zpvwoYFf9BE9mko.jpg",
+            "first_air_date": "2024-08-13",
+            "softcore": false,
+            "name": "Warship: Life in the Royal Navy",
+            "vote_average": 3.667,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg",
+            "genre_ids": [
+                35,
+                80
+            ],
+            "id": 130853,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bad Monkey",
+            "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+            "popularity": 6.9365,
+            "poster_path": "/lUGG3lxIF3f2N796t4aHmxDhLK5.jpg",
+            "first_air_date": "2024-08-13",
+            "softcore": false,
+            "name": "Bad Monkey",
+            "vote_average": 7.277,
+            "vote_count": 192
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/f2r2zXMPUOHFSrWRjgwnbVJ4hEW.jpg",
+            "genre_ids": [],
+            "id": 261393,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Forensics: Murder Scene",
+            "overview": "Documentary telling the inside story of forensics teams working alongside West Yorkshire Police.",
+            "popularity": 0.231,
+            "poster_path": "/uEyGqM2aq1xaZWo1f5z5IIdOTCx.jpg",
+            "first_air_date": "2024-08-12",
+            "softcore": false,
+            "name": "Forensics: Murder Scene",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iyoj5Z3SjN9IU3vgJLirBe0j9ak.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 249294,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Houses of Horror: Secrets of College Greek Life",
+            "overview": "Exposes the dark underbelly of fraternity and sorority life at some of America's top universities.",
+            "popularity": 0.3819,
+            "poster_path": "/b4tXLXhq6v8ieOQrnCE4YyEsbBe.jpg",
+            "first_air_date": "2024-08-12",
+            "softcore": false,
+            "name": "Houses of Horror: Secrets of College Greek Life",
+            "vote_average": 6.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6FZmrkLZdZaUTCBC3dJwMwRi0fA.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 248764,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Critical Incident",
+            "overview": "A police officer pursuing a teenage suspect onto a busy train platform, knocks a bystander onto the train tracks, critically injuring them. As an intense investigation commences, the lives of the pursued and the pursuer are thrown into turmoil.",
+            "popularity": 1.2833,
+            "poster_path": "/nW7VYn5FGFhSu6SFXchIdkf8Zd2.jpg",
+            "first_air_date": "2024-08-12",
+            "softcore": false,
+            "name": "Critical Incident",
+            "vote_average": 4.8,
+            "vote_count": 6
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cjJ3giKtumk2wfi2UbAWuGRkmWB.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 260881,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Body Next Door",
+            "overview": "In November 2015, a disturbing discovery of a human corpse thrust the quiet Welsh village of Beddau, into the spotlight. The identity of the deceased body remained a mystery, with no matching DNA, fingerprints, or dental records available, turning the case into a haunting dual mystery: who did this, and who was the victim?",
+            "popularity": 0.8495,
+            "poster_path": "/j7uIc7FZMWa0m4E3z8fTiMrPxdv.jpg",
+            "first_air_date": "2024-08-11",
+            "softcore": false,
+            "name": "The Body Next Door",
+            "vote_average": 8.2,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xWdsrSxyitffCad4z54gAnEkTqN.jpg",
+            "genre_ids": [
+                80,
+                99
+            ],
+            "id": 260871,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Godfathers: The Five Families",
+            "overview": "Explore five powerful New York Mafia families, who ran organized crime in America.",
+            "popularity": 1.193,
+            "poster_path": "/kzcU4HIl9wjAhxemXw9HTRaBDCn.jpg",
+            "first_air_date": "2024-08-11",
+            "softcore": false,
+            "name": "American Godfathers: The Five Families",
+            "vote_average": 8.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/l1wumNTj5N0qHlW0D1MMVhmt2Zo.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 252548,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Hollywood Black",
+            "overview": "The epic story of the actors, writers, directors, and producers who fought for their place on the page, behind the camera and on the screen. From blackface to Black Panther, this series is a definitive chronicle of more than a century of the black experience in Hollywood and a powerful reexamination of a quintessentially American story – in brilliant color.",
+            "popularity": 1.254,
+            "poster_path": "/i4hx4MIYk6nxhJN7KwTmMz2W1cO.jpg",
+            "first_air_date": "2024-08-11",
+            "softcore": false,
+            "name": "Hollywood Black",
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bh4X7F4ih5SM3Y4r6w0wEFOUnoa.jpg",
+            "genre_ids": [
+                35,
+                10767
+            ],
+            "id": 261373,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Aapka Apna Zakir",
+            "overview": "Zakir Khan, along with his four panelists - Shweta Tiwari, Rithvik Dhanjani, Gopal Datt and Paresh Ganatra, host quirky news debates, candid conversations with celebrities and influencers, and special guests who present their unique talents.",
+            "popularity": 1.5154,
+            "poster_path": "/kZa8vZJNZu85mrkUgovp1OY2KPD.jpg",
+            "first_air_date": "2024-08-10",
+            "softcore": false,
+            "name": "Aapka Apna Zakir",
+            "vote_average": 6.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

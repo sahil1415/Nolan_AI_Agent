@@ -1,0 +1,396 @@
+{
+    "page": 265,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/wNyAyZ7M9dtOo6tbx1OVigLGdBf.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1445698,
+            "title": "The Pearl Comb",
+            "original_language": "en",
+            "original_title": "The Pearl Comb",
+            "overview": "A doctor, hell-bent on proving a woman’s place is in the home and not practising medicine, is sent to investigate her miraculous claim - only to discover the source of her unearthly power...",
+            "popularity": 1.2859,
+            "poster_path": "/737hppvYVz8Wx9I2McyQPHCD7PB.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.125,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/as22q4Eymxh0JsUP12laPQCzFXd.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1443941,
+            "title": "Full Sweat",
+            "original_language": "en",
+            "original_title": "Full Sweat",
+            "overview": "Full Sweat is a 60-minute documentary about AFL club Hawthorn and their brutal 2025 pre-season.",
+            "popularity": 0.0863,
+            "poster_path": "/qDVvTgNfuo4LLYlATJxQMPiqOMm.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/s6jEjHXlCyUJEFnV2fAodwhIRi1.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 1426486,
+            "title": "Chaos: The Manson Murders",
+            "original_language": "en",
+            "original_title": "Chaos: The Manson Murders",
+            "overview": "In August 1969, Charles Manson's followers killed seven people on his orders. Why? Explore a conspiracy of mind control, CIA experiments, and murder.",
+            "popularity": 1.81,
+            "poster_path": "/lcWOKxTVZybE8aRUhzkKokU2s0s.jpg",
+            "release_date": "2025-03-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.153,
+            "vote_count": 72
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rbMUbtT7WHUEzrxJgSIEVEz5ACE.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                35
+            ],
+            "id": 1425816,
+            "title": "Barbie & Teresa: Recipe for Friendship",
+            "original_language": "en",
+            "original_title": "Barbie & Teresa: Recipe for Friendship",
+            "overview": "Barbie \"Brooklyn\" Roberts, Barbie \"Malibu\" Roberts, and best friends Teresa and Nikki head to the Big Apple for spring break to help with the launch of Teresa's cousin’s new restaurant. Taking inspiration from her family recipes, Teresa and her friends learn about her Mexican heritage as they prepare for the big opening. Along the way, they'll embark on thrilling adventures, explore delicious family recipes, and learn valuable lessons about the power of friendship.",
+            "popularity": 0.7557,
+            "poster_path": "/uDVsBMUE3QI0lZE44vfqpIojqRg.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 14
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1424947,
+            "title": "By the Throat",
+            "original_language": "en",
+            "original_title": "By the Throat",
+            "overview": "A wealthy couple, Amy and Alex Cummings have 'lost\" their daughter in a tragic car accident several years ago, and Amy is in need of supervision whilst Alex is away on business. The trauma of the crash, the loss of their daughter and Amy's inability to become pregnant again because of her horrendous injuries, have all pushed them to a dangerous place. Lizzy arrives at their beautiful, rural family home to find all is not what it seems. Dark forces are summoned and Lizzy soon finds herself part of a devious plan. Death and murder ensue.",
+            "popularity": 0.1543,
+            "poster_path": "/94LEtDFFr0PgcP5MJYrhLJnD6FT.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/x46cUPv2MZAULH2FqdnvnNBbsxY.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1405391,
+            "title": "Half Moon",
+            "original_language": "en",
+            "original_title": "Half Moon",
+            "overview": "An elegiac documentary following virtuosic clarinettist and composer Kinan Azmeh, a Damascus-born musician living in exile, as he attempts to find meaning and purpose after the outbreak of war in Syria. A profound exploration of the role art can play in forging identity and community.",
+            "popularity": 0.1109,
+            "poster_path": "/oz13mDQfTlfpk1CvrVZD51ir27B.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nkABLAG05R2fbtdtc3JksX3gFFV.jpg",
+            "genre_ids": [
+                35,
+                80
+            ],
+            "id": 1384027,
+            "title": "Spit",
+            "original_language": "en",
+            "original_title": "Spit",
+            "overview": "Spitteri finds himself locked up in an immigration detention centre upon his return to Australia. With old enemies on his tail and a target on his back, he navigates a series of comedic misadventures, sharing with his fellow detainees the meaning of mateship and what it is to be truly Australian.",
+            "popularity": 1.0666,
+            "poster_path": "/q48tOodYI79btVLcoahtM3O2tpo.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oaliethcvyREtDbNBp94hi5IXeP.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1379520,
+            "title": "Rule Breakers",
+            "original_language": "en",
+            "original_title": "Rule Breakers",
+            "overview": "In a nation where educating girls is seen as rebellion, a visionary woman dares to teach young minds to dream. When their innovation draws global attention, their success sparks hope—and opposition. As threats loom and sacrifices are made, their courage and unity ignite a movement that could forever transform the world.",
+            "popularity": 1.4624,
+            "poster_path": "/zJ6yH7e7XFsVTbF1gZnERCVeQJn.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.6,
+            "vote_count": 23
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27
+            ],
+            "id": 1375708,
+            "title": "They're Coming Tonight",
+            "original_language": "en",
+            "original_title": "They're Coming Tonight",
+            "overview": "A man and woman must hide out in a house as a mysterious group slowly approaches, searching for them...",
+            "popularity": 0.0845,
+            "poster_path": "/c6pzGnssIDkpvLrts5zgU2yFvl0.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/9yj3oxB4tEr4Clj9U2W2k0AWuGM.jpg",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "id": 1241726,
+            "title": "Candlewood",
+            "original_language": "en",
+            "original_title": "Candlewood",
+            "overview": "\"Candlewood\" follows a family that moves from New York City to a small, isolated town in Connecticut. Once there, their new neighbors and a local urban legend wreak havoc on the family, fracturing their once loving dynamic and causing them to turn on one another.",
+            "popularity": 0.4114,
+            "poster_path": "/kb4ETfD05QzJd8NS8ggmMOZPJIk.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vRO5fYu2e7Ciu840dYRdKqKqYiJ.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 1214522,
+            "title": "Every Little Thing",
+            "original_language": "en",
+            "original_title": "Every Little Thing",
+            "overview": "Amid the glamour of Hollywood, Los Angeles, a woman finds herself on a transformative journey as she nurtures wounded hummingbirds, unraveling a visually captivating and magical tale of love, fragility, healing, and the delicate beauty in tiny acts of greatness.",
+            "popularity": 0.1581,
+            "poster_path": "/1Ssw9BA1M2oqqbbmP3CIan9jLhA.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.4,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kYC6Z4XUvZ9JQKhrkvsif4bAJl3.jpg",
+            "genre_ids": [
+                35,
+                53,
+                27
+            ],
+            "id": 1200801,
+            "title": "F Marry Kill",
+            "original_language": "en",
+            "original_title": "F Marry Kill",
+            "overview": "When true-crime junkie Eva Vaugh is shoved into the dating app world by her besties on her 30th birthday, she suddenly finds herself at the center of a real-life murder case. As new details about the murders are revealed on her favorite podcast, she realizes that one of the three men she’s dating could be the infamous \"Swipe Right Killer\" terrorizing the city.",
+            "popularity": 2.3927,
+            "poster_path": "/v7eHvzCoRFXhqt0XM2d8MQ1FBKa.jpg",
+            "release_date": "2025-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 77
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1622830,
+            "title": "A Wonderful Lie",
+            "original_language": "en",
+            "original_title": "A Wonderful Lie",
+            "overview": "When a fading romance author goes missing, a team of investigators piece together clues that ultimately lead them to a shocking discovery.",
+            "popularity": 0.0143,
+            "poster_path": "/43GqqDIZfhfuxbT6gsAU47CsVhO.jpg",
+            "release_date": "2025-03-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eZZ5A5Sqw2Scin5qrIb5lxdi8fT.jpg",
+            "genre_ids": [
+                18,
+                35
+            ],
+            "id": 1525381,
+            "title": "Alleyways",
+            "original_language": "en",
+            "original_title": "Alleyways",
+            "overview": "A teenage boy is uncertain how to navigate his friend's identity after facing secondhand transphobia.",
+            "popularity": 0.0286,
+            "poster_path": "/l3n9icBj4cbpS2gVpjJxCtr8BIf.jpg",
+            "release_date": "2025-03-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dFTmTXMz9Va6jffXLtOYiIgC0in.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1425810,
+            "title": "Peacock",
+            "original_language": "en",
+            "original_title": "Peacock",
+            "overview": "A group of boys get invited to a party by the popular girl at school. They exude confidence on their way to see her, only to be taught a valuable life lesson on masculinity.",
+            "popularity": 0.3432,
+            "poster_path": "/dxu9fLYB0yse0R1Flps98pZ2pQn.jpg",
+            "release_date": "2025-03-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rFdO2aVMs9i6KY1ExDvxaoY7OxM.jpg",
+            "genre_ids": [
+                99,
+                10402
+            ],
+            "id": 1268422,
+            "title": "Peaches Goes Bananas",
+            "original_language": "en",
+            "original_title": "Peaches Goes Bananas",
+            "overview": "For the past 17 years, Marie Losier has captured the dynamic and provocative essence of Peaches, the trailblazing feminist queer icon.  This intimate portrait offers a deep dive into the life of an inspiring, taboo-shattering artist. Discover Peaches’ electrifying concerts, her close bond with her sister and how her boundless energy, fearless exploration on and off stage has transformed every phase of her life into a captivating work of art.",
+            "popularity": 0.2499,
+            "poster_path": "/c1NZGZuh5mz2tqbBOp8v9JQURGl.jpg",
+            "release_date": "2025-03-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.5,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8JqwRue6rKwj2j8Ous9zifmtwvW.jpg",
+            "genre_ids": [
+                10749,
+                35
+            ],
+            "id": 1204892,
+            "title": "Picture This",
+            "original_language": "en",
+            "original_title": "Picture This",
+            "overview": "Single and without a man on the horizon, Pia runs a failing photography studio in London with her best friend Jay. As her sister Sonal prepares for marriage and her mother Laxmi urges her to partner up, a spiritual guru predicts Pia will meet the love of her life among her next five dates. With her family intervening, Pia embarks on a hilarious yet heartfelt quest for love.",
+            "popularity": 2.2385,
+            "poster_path": "/qnUN0QoLE4Afay6iPa5f3tv8Wug.jpg",
+            "release_date": "2025-03-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.015,
+            "vote_count": 164
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p4KJ6dERrEdoEaHmuFrhiUcxNMC.jpg",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "id": 1608860,
+            "title": "Look Up",
+            "original_language": "en",
+            "original_title": "Look Up",
+            "overview": "Guided by a series of mysterious letters, a boy treads further into the unknown.",
+            "popularity": 0.0143,
+            "poster_path": "/nSLvlVn4VpbcUhbQzRREmMmBnKt.jpg",
+            "release_date": "2025-03-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/uFa55PpaguQXOfQjI8QA0Cyh7vc.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1443277,
+            "title": "Topper",
+            "original_language": "en",
+            "original_title": "Topper",
+            "overview": "Once a top rising comedian, Topper quickly falls from grace and finds himself struggling to get by in the cutthroat comedy scene of LA. His inability to face and accept his childhood has kept him from progressing. After an unexpected visit from a ghost of his past, Topper must return to Detroit to face his past and come to terms with his demons, before his dream and possibly himself dies off.",
+            "popularity": 0.4147,
+            "poster_path": "/hdqIvhWvG3C4izYk9564LPnPzgw.jpg",
+            "release_date": "2025-03-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7SPqczz0dploaLfMGdjF5zdmKzh.jpg",
+            "genre_ids": [
+                53
+            ],
+            "id": 1443097,
+            "title": "Ouija: A New Beginning",
+            "original_language": "en",
+            "original_title": "Ouija: A New Beginning",
+            "overview": "Molly Price is a woman on the run, but when her oldest daughter finds a Ouija board and attempts to communicate with her deceased father, she invites the spirit of an ancient witch into her soul and puts the entire family at risk.",
+            "popularity": 0.515,
+            "poster_path": "/ofbYV0q8QhqzI0kyYWwsqCjPDqk.jpg",
+            "release_date": "2025-03-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.167,
+            "vote_count": 6
+        }
+    ],
+    "total_pages": 9404,
+    "total_results": 188080
+}

@@ -1,0 +1,438 @@
+{
+    "page": 43,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 289444,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Matteo Lane: The Al Dente Special",
+            "overview": "Lane shares stories from his life, travels and family - like chatting with a friend over brunch. Filmed at the Broad Stage in Santa Monica last October.",
+            "popularity": 0.0327,
+            "poster_path": null,
+            "first_air_date": "2025-05-16",
+            "softcore": false,
+            "name": "Matteo Lane: The Al Dente Special",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/juIX1qE5yJp6pOPiLA0Ykt14pZi.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 289429,
+            "origin_country": [
+                "IN"
+            ],
+            "original_language": "hi",
+            "original_name": "Hai Junoon!",
+            "overview": "Talent vs Ambition. Music vs Dance. At Anderson College, rivalries explode in a cut-throat battle for the GOATs Trophy. Who will rise? Who will break?",
+            "popularity": 1.3211,
+            "poster_path": "/xwVZ2pYgzAkkbWeBYSNs0431aub.jpg",
+            "first_air_date": "2025-05-16",
+            "softcore": false,
+            "name": "Hai Junoon!",
+            "vote_average": 1.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nHnyOLoCjxDbUTdMZcBySnVRZau.jpg",
+            "genre_ids": [
+                16,
+                35,
+                10759
+            ],
+            "id": 245372,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Super Team Canada",
+            "overview": "Six little-known Canadian superheroes try to save the world from evil giant robots, an unemployed octopus and needy hardware store clerks. The stakes are high for the stereotypically underdog Canadian super-unknowns, who are called in as Earth’s last resort when all other superheroes have been destroyed.",
+            "popularity": 1.9894,
+            "poster_path": "/dTYkh6b1Cd1e6DDdgZIWAhJuWjW.jpg",
+            "first_air_date": "2025-05-16",
+            "softcore": false,
+            "name": "Super Team Canada",
+            "vote_average": 5.0,
+            "vote_count": 3
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vx4UhH0RKQOG5etc2qVikStLFqG.jpg",
+            "genre_ids": [
+                18,
+                9648,
+                80
+            ],
+            "id": 255779,
+            "origin_country": [
+                "CA"
+            ],
+            "original_language": "en",
+            "original_name": "Bet",
+            "overview": "At a private school where gambling determines social status, a skillful new student with a mysterious past is shaking things up — and betting on revenge.",
+            "popularity": 3.3406,
+            "poster_path": "/e3ENTAEDEO949khpVkJWgcWnwGG.jpg",
+            "first_air_date": "2025-05-15",
+            "softcore": false,
+            "name": "Bet",
+            "vote_average": 6.659,
+            "vote_count": 88
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vG1nIg9epHFzjqOlyiOlWkeKlXw.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 247619,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Overcompensating",
+            "overview": "Closeted former football player and homecoming king Benny becomes fast friends with Carmen, a high school outsider on a mission to fit in at all costs. With guidance from Benny's older sister and her campus-legend boyfriend, Benny and Carmen juggle horrible hookups, flavored vodka, and fake IDs.",
+            "popularity": 5.9399,
+            "poster_path": "/9g5QRUSPBK4ABLzhO9D8ooir6tS.jpg",
+            "first_air_date": "2025-05-15",
+            "softcore": false,
+            "name": "Overcompensating",
+            "vote_average": 7.277,
+            "vote_count": 101
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/if4r7bXrDH50GhNwCo3Bz8F2LOg.jpg",
+            "genre_ids": [
+                35,
+                18,
+                10765
+            ],
+            "id": 241554,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Murderbot",
+            "overview": "In a high-tech future, a rogue security robot secretly gains free will. To stay hidden, it reluctantly joins a new mission protecting scientists on a dangerous planet... even though it just wants to binge soap operas.",
+            "popularity": 8.8005,
+            "poster_path": "/mIKfKo2uDk3itzAPYIcSeYr4KtF.jpg",
+            "first_air_date": "2025-05-15",
+            "softcore": false,
+            "name": "Murderbot",
+            "vote_average": 7.299,
+            "vote_count": 432
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8UuyKCIaX0MqcECmcgPxFCANkq4.jpg",
+            "genre_ids": [
+                80,
+                18
+            ],
+            "id": 113959,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Duster",
+            "overview": "In 1972, the first Black female FBI agent heads to the Southwest and recruits a gutsy getaway driver in a bold effort to take down a growing crime syndicate.",
+            "popularity": 6.9591,
+            "poster_path": "/wYBsKEFU0qHdhSI9QtQjL8HELMn.jpg",
+            "first_air_date": "2025-05-15",
+            "softcore": false,
+            "name": "Duster",
+            "vote_average": 6.307,
+            "vote_count": 75
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/bDahfFpb1og3ov6bmhJhe0fIq2w.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 291492,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Bad Nanny",
+            "overview": "Jaw-dropping two-part documentary that unravels the astonishing true story of Samantha Cookes – serial scammer, master manipulator, and at one point, a trusted nanny.",
+            "popularity": 0.2593,
+            "poster_path": "/r2Z5R8VL2QylOyZWMl0yetAMKep.jpg",
+            "first_air_date": "2025-05-14",
+            "softcore": false,
+            "name": "Bad Nanny",
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/kXf0oLGrdKiAhoRJaABAAJiD5hy.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 289123,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Fred and Rose West: A British Horror Story",
+            "overview": "Recently discovered police recordings and first-person accounts tell the story of Fred and Rose West, two of the UK's most prolific murderers.",
+            "popularity": 1.03,
+            "poster_path": "/dVaLmQxdSoH2MVHPuwDZvx0mha1.jpg",
+            "first_air_date": "2025-05-14",
+            "softcore": false,
+            "name": "Fred and Rose West: A British Horror Story",
+            "vote_average": 6.94,
+            "vote_count": 42
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/caWsWNJBOogpYoz9vBiHDvnduy0.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 283367,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "American Manhunt: Osama bin Laden",
+            "overview": "Featuring rare footage and interviews with CIA insiders, this edge-of-your-seat documentary series traces the epic hunt for Osama bin Laden.",
+            "popularity": 1.8395,
+            "poster_path": "/g9CkBu9ZFGdguoukibrkyvbvCTo.jpg",
+            "first_air_date": "2025-05-14",
+            "softcore": false,
+            "name": "American Manhunt: Osama bin Laden",
+            "vote_average": 7.528,
+            "vote_count": 71
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                35
+            ],
+            "id": 291450,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Joan Rivers: A Dead Funny All-Star Tribute",
+            "overview": "A decade after the passing of Joan Rivers, the comedy community revisits her legendary cabinet of jokes and adds their own personal spin to reflect today's social and cultural landscape, along with a dose of their original material.",
+            "popularity": 0.0429,
+            "poster_path": "/3TiLVe9gsLGLzGqk731Mci4tO0T.jpg",
+            "first_air_date": "2025-05-13",
+            "softcore": false,
+            "name": "Joan Rivers: A Dead Funny All-Star Tribute",
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1R6NiiUgtIdAlTyb0ABf6dj8UKw.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 291443,
+            "origin_country": [
+                "AU"
+            ],
+            "original_language": "en",
+            "original_name": "Billion Dollar Playground",
+            "overview": "Ever wondered what the hardest job in the world is? It's making rich people happy. Luxico is Australia's number 1 luxury accommodation business, representing a billion dollars of Australia's best real estate. When the world's richest people come to Sydney, they stay in a Luxico house. Money is no object for these guests, and no is never an answer. That's where the Luxico concierge team comes in. They deliver the impossible every day - personalised service, unrepeatable experiences, the best day of our guests' lives, every day.  This 8 episode docu-soap follows the Luxico team of concierges, butlers, housekeepers and chefs as they use their connections and knowledge of Sydney to show off this magical city. Every stay is in a new property with its own idiosyncrasies in a new region, so there is no autopilot for our best in class staff who are business owners and hospitality pros with real life reputations at stake.",
+            "popularity": 0.1415,
+            "poster_path": "/1L77ec7KwtFSyrc3oNMDx3HEMen.jpg",
+            "first_air_date": "2025-05-13",
+            "softcore": false,
+            "name": "Billion Dollar Playground",
+            "vote_average": 8.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/spRZk4XAVHEvyi2qQSeg4DUdNxz.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 289189,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Cutthroat Kitchen: Knives Out",
+            "overview": "In Cutthroat Kitchen: Knives Out, hosted by Brian Malarkey, four chefs each start with $25,000 and face off in a high-stakes cooking competition where strategy is just as important as skill. Along the way, they can spend their cash to gain advantages—or sabotage their rivals. From stolen ingredients to destroyed utensils and wasted time, no tactic is too ruthless. In the end, only one chef will outcook and outsmart the rest to keep whatever money they have left.",
+            "popularity": 0.3789,
+            "poster_path": "/6ZQBWKrDBiqVyTmUfciZWbBhx2s.jpg",
+            "first_air_date": "2025-05-13",
+            "softcore": false,
+            "name": "Cutthroat Kitchen: Knives Out",
+            "vote_average": 8.5,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/FimxLnnk5EnKN1Gd6aPzzJ7Zr5.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 251608,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Bad Thoughts",
+            "overview": "A collection of hilariously disturbing stories that push the boundaries of decency in ways only Tom Segura could imagine.",
+            "popularity": 2.268,
+            "poster_path": "/5ByjkAKVjiMRwFTCX3AxibwennT.jpg",
+            "first_air_date": "2025-05-13",
+            "softcore": false,
+            "name": "Bad Thoughts",
+            "vote_average": 6.1,
+            "vote_count": 30
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1HHwxOIUnMkZhpAvhRpB5EGvHLL.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 291572,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Dream Destination: A Surprise Trip​",
+            "overview": "Mexican actor Alfonso “Poncho” Herrera will be the host who will take Karla Souza, Paulina Rubio, Melissa Joan Hart and Tony Dalton to Xcaret, tricked with some excuse or mission, to finally surprise them with a reunion as dreamed of as it is unexpected.",
+            "popularity": 0.4876,
+            "poster_path": "/iarl0KAoUyIqrbTJzyYTtgRopSf.jpg",
+            "first_air_date": "2025-05-12",
+            "softcore": false,
+            "name": "Dream Destination: A Surprise Trip​",
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zD99giQn93r35dg6dbyBZgKBXR4.jpg",
+            "genre_ids": [
+                99,
+                80
+            ],
+            "id": 291381,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Mengele Unveiled",
+            "overview": "An analysis of the life of German officer and physician Josef Mengele, exploring his youth and studies, his adherence to Nazism, the inhumane experiments conducted at Auschwitz, and the connection between Nazism and the German academic system.",
+            "popularity": 0.2584,
+            "poster_path": "/hF0WXjak4exIx30R1IHzhzNCWmH.jpg",
+            "first_air_date": "2025-05-12",
+            "softcore": false,
+            "name": "Mengele Unveiled",
+            "vote_average": 7.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/7V4eF4FlHzVfIOdw4kFu7cOaIfL.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 291076,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "The Game",
+            "overview": "While haunted by memories of a failed arrest that allowed the Ripton Stalker to remain free, retired detective Inspector Huw Miller becomes suspicious of his enigmatic new neighbour Patrick Harbottle.",
+            "popularity": 1.629,
+            "poster_path": "/8C1lALIuIOIk8IxouWHV5FnQbxx.jpg",
+            "first_air_date": "2025-05-12",
+            "softcore": false,
+            "name": "The Game",
+            "vote_average": 6.5,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qUD71mTEpernVETzS4KhLX50nEj.jpg",
+            "genre_ids": [
+                10764
+            ],
+            "id": 290923,
+            "origin_country": [
+                "GB"
+            ],
+            "original_language": "en",
+            "original_name": "Virgin Island",
+            "overview": "More people are remaining virgins for longer, but now 12 courageous adult virgins embark on a unique intimacy course, at a luxury Mediterranean retreat, to overcome their intimacy anxiety.",
+            "popularity": 0.5728,
+            "poster_path": "/6hntOLVmdgSqtc3aftCjlkEHNl.jpg",
+            "first_air_date": "2025-05-12",
+            "softcore": false,
+            "name": "Virgin Island",
+            "vote_average": 4.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dLjuu2ZyHhRSbO0qCvp7jXqVQVY.jpg",
+            "genre_ids": [
+                18,
+                10764
+            ],
+            "id": 291018,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies Gone Wild",
+            "overview": "A group of young Baddie hopefuls run wild in Rio de Janeiro, Brazil.",
+            "popularity": 0.5159,
+            "poster_path": "/hOtDYbvvDhl9zRvFI7ZjEMpZGJr.jpg",
+            "first_air_date": "2025-05-11",
+            "softcore": false,
+            "name": "Baddies Gone Wild",
+            "vote_average": 6.8,
+            "vote_count": 4
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/hI7wxAWC0q0pdybwRqncMBZUvfd.jpg",
+            "genre_ids": [
+                18,
+                10764
+            ],
+            "id": 291017,
+            "origin_country": [
+                "US"
+            ],
+            "original_language": "en",
+            "original_name": "Baddies Africa",
+            "overview": "The ladies travel to the Motherland for their next Baddies tour.",
+            "popularity": 1.2737,
+            "poster_path": "/qs06eGfHPQaq46SWQuILhwdWRU4.jpg",
+            "first_air_date": "2025-05-11",
+            "softcore": false,
+            "name": "Baddies Africa",
+            "vote_average": 9.5,
+            "vote_count": 8
+        }
+    ],
+    "total_pages": 1496,
+    "total_results": 29905
+}

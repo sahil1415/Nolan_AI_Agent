@@ -1,0 +1,391 @@
+{
+    "page": 140,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/iiujDvVswWeKB1P1fFoi8YRALll.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1385382,
+            "title": "Westgate",
+            "original_language": "en",
+            "original_title": "Westgate",
+            "overview": "Over the course of one day, a single mother in Melbourne’s working-class west must draw on all of her resources as she confronts the ghosts of her past.",
+            "popularity": 0.0761,
+            "poster_path": "/m4WkrMipEM7ahKHeMmfy5Hp7qyu.jpg",
+            "release_date": "2025-08-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 2
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/avbEBZQ77d5TsPY2EzS1lUJ22TF.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1219507,
+            "title": "In Transit",
+            "original_language": "en",
+            "original_title": "In Transit",
+            "overview": "When a complacent young bartender living in small-town Maine agrees to model for a existentially floundering painter on an artist's retreat, both women must confront their preconceptions of what makes a good life.",
+            "popularity": 0.2581,
+            "poster_path": "/6QmGmY4PBPovL74Rcvx0GHPtkQk.jpg",
+            "release_date": "2025-08-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                878,
+                18
+            ],
+            "id": 1677182,
+            "title": "Together",
+            "original_language": "en",
+            "original_title": "Together",
+            "overview": "Aira, Clarke and Tommy are three teenagers, who try to communicate, and at the same time — survive, while trying not to get mentally impacted by one another’s ignorance and emotional un-intelligence, in a world, where people have to work together, in order to achieve similar goals, not necessarily on a physical form.",
+            "popularity": 0.1917,
+            "poster_path": "/2g7Kb3Q9150w3Jf5uFLvKT1REKs.jpg",
+            "release_date": "2025-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1530893,
+            "title": "YES, WE EXIST",
+            "original_language": "en",
+            "original_title": "YES, WE EXIST",
+            "overview": "This film is a gentle reminder that even if we live differently, we are not alone. Yes, we exist.",
+            "popularity": 0.0261,
+            "poster_path": "/qd6aBHUbI8L6IAKZzZGFUpBnoiM.jpg",
+            "release_date": "2025-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/yyxYA453Px92TDJnaXDbRRHYGZ.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1526508,
+            "title": "Concorde",
+            "original_language": "en",
+            "original_title": "Concorde",
+            "overview": "Lifelong friends, James and Michael, are forced to confront their relationship to each other and their hometown, Portland, as Michael gets ready to move to New York.",
+            "popularity": 0.0071,
+            "poster_path": "/wr4N8BSuyprEWgqVshBVyNTAXQ8.jpg",
+            "release_date": "2025-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wdy7TUJom58vwIFpx0h5Z8pix3l.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1507796,
+            "title": "On the Sea",
+            "original_language": "en",
+            "original_title": "On the Sea",
+            "overview": "Jack has been married to Maggie for over half his life. He works as a Hand Raker on the mussel beds in North Wales alongside his younger brother, Dyfan, and Dyfan’s three sons. Jack has always assumed that his own boy, Tom, will join the family business on leaving school but Tom’s resistance to follow in his footsteps creates familial tension. Tensions are further inflamed by the arrival of an itinerant deckhand, Daniel, who makes known his feelings for Jack. In this remote, rural community where life revolves around Church and fishery, Jack is faced with an impossible dilemma. On The Sea is a beautiful, sensual and at times, tragic exploration of masculinity, place and desire.",
+            "popularity": 0.5251,
+            "poster_path": "/hP4JpQe7F7rcs5lOH97fM7kaSFs.jpg",
+            "release_date": "2025-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1507199,
+            "title": "Careless",
+            "original_language": "en",
+            "original_title": "Careless",
+            "overview": "When director Sue Thomson’s 89-year-old mum, Margaret, begins to need additional help with day-to-day life, they face a decision that most families will encounter: whether to consider a residential aged-care facility; and, if so, how to find a suitable one amid a sector with a reputation for neglect and mistreatment. Margaret’s story becomes a springboard for an investigation of the political history of aged care in Australia, marred by a 40-year bipartisan privatisation agenda. As we hear from advocates, journalists and senior citizens who have experienced the system, a group of schoolkids discuss the situation we’ve reached with aged care and where we need to go from here – and of what they, and we, can expect in the future.",
+            "popularity": 0.6852,
+            "poster_path": "/dXfkTfzN1CaNbhGULhl4vGYSVOY.jpg",
+            "release_date": "2025-08-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zadQdK2i9yR6QNv2XZDNZShQ5mn.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1646685,
+            "title": "Love is Stronger Than Hate",
+            "original_language": "en",
+            "original_title": "Love is Stronger Than Hate",
+            "overview": "Two best friends grow apart when one discovers Holocaust artifacts from her great-grandmother, deepening her faith, but despite their struggles, they rediscover their bond, showing that love can overcome their differences.",
+            "popularity": 0.0143,
+            "poster_path": "/fP7OqsqQNEw1HCMi9kwkFkr7Lj0.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/eaxiQ2VabbLT1UVjYrzKjmo64uk.jpg",
+            "genre_ids": [
+                53,
+                28
+            ],
+            "id": 1630711,
+            "title": "Road Rage",
+            "original_language": "en",
+            "original_title": "Road Rage",
+            "overview": "Frank, a regular working class man lets loose his rage.",
+            "popularity": 0.0143,
+            "poster_path": "/hZJz9Oha1EHMKBgkrSKyoZaIHxk.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                27,
+                35
+            ],
+            "id": 1600076,
+            "title": "Here Comes Santa Claus",
+            "original_language": "en",
+            "original_title": "Here Comes Santa Claus",
+            "overview": "When Timmy, a bright and impressionable young boy, discovers that his mother may be on the naughty list, he begins to believe that Santa Claus is not as nice as he once thought.",
+            "popularity": 0.0,
+            "poster_path": "/arHmBVfjAssgj0eqJ02z9kDENtp.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/phdSiYWnXDhKYJgU6z5eugzSudA.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 1573703,
+            "title": "Tall Sad Girl and Short Punk Girl Are Friends",
+            "original_language": "en",
+            "original_title": "Tall Sad Girl and Short Punk Girl Are Friends",
+            "overview": "Rebellious and outspoken Kat befriends lonely introvert Amanda, but when a bully from Kat's past outs her against her will, their budding friendship is put to the test.",
+            "popularity": 0.1085,
+            "poster_path": "/rulH4qo61LJWH7HVYM2zWYyj8iS.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 1565980,
+            "title": "Living In Fear",
+            "original_language": "en",
+            "original_title": "Living In Fear",
+            "overview": "Living in Fear is a poignant exploration of the human spirit amidst the shadows of prejudice and trauma, told through the eyes of a 15-year-old boy navigating the aftermath of 9/11.",
+            "popularity": 0.13,
+            "poster_path": "/48l4Tu3sY6hdYnRviA0xR4MtWq8.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                16
+            ],
+            "id": 1548532,
+            "title": "Pylo",
+            "original_language": "en",
+            "original_title": "Pylo",
+            "overview": "Pylo, a small robot who continues to prepare breakfast for its owner every morning — even though they’re no longer around.  This short animation tells a heartfelt story about routine, memory, and companionship.",
+            "popularity": 0.1342,
+            "poster_path": "/xcJN1bjvPNhDlx2UcS2AAWz6kub.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1532580,
+            "title": "Mountain",
+            "original_language": "en",
+            "original_title": "Mountain",
+            "overview": "An Experimental film about mountain",
+            "popularity": 0.0071,
+            "poster_path": "/ry4O5M0pkcRPOxaTYdJrh2wkwXg.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1532521,
+            "title": "Moviedrome: Welcome to the Cult",
+            "original_language": "en",
+            "original_title": "Moviedrome: Welcome to the Cult",
+            "overview": "Late at night, with the glow of the TV set illuminating their post-pub comedown, a generation of film fans were transported to wonderful new places by Moviedrome, the BBC's cult film series.",
+            "popularity": 0.1066,
+            "poster_path": "/p9zP6qR63VsDyqXFKsqe9DRN9Cu.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/dEqvqW66GhmBwfdfBnhMFgyATyQ.jpg",
+            "genre_ids": [
+                14,
+                878
+            ],
+            "id": 1532342,
+            "title": "Midnight Coachmen",
+            "original_language": "en",
+            "original_title": "Midnight Coachmen",
+            "overview": "A reimagining of a classic fairytale, told from the perspective of a dog and mouse who live as humans until the stroke of midnight disrupts their world.",
+            "popularity": 0.0413,
+            "poster_path": "/bE9j7ypPSxXdPmvOyFkIxfgWCh8.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/vrWOAGaOqrCYiPIXHQmGKH0Y2WK.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 1531170,
+            "title": "Sasha Dolgopolov: Pressure Makes Diamonds",
+            "original_language": "en",
+            "original_title": "Sasha Dolgopolov: Pressure Makes Diamonds",
+            "overview": "Sasha Dolgopolov's second stand-up special in English, filmed in Berlin",
+            "popularity": 0.0214,
+            "poster_path": "/b41m4fHxZeUZ8gVQeOT1dNt9aL8.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1530988,
+            "title": "Magic Beat",
+            "original_language": "en",
+            "original_title": "Magic Beat",
+            "overview": "Magic Beat",
+            "popularity": 0.045,
+            "poster_path": "/7IrkZehh8zWunybCvQfK0xRjrGv.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/As7Ol836YV08LUTmn1njvpx9rhW.jpg",
+            "genre_ids": [
+                27
+            ],
+            "id": 1530814,
+            "title": "The Monster Part 2: Hunting the Hunted",
+            "original_language": "en",
+            "original_title": "The Monster Part 2: Hunting the Hunted",
+            "overview": "A chilling sequel to the blockbuster hit The Monster (2025)... Edye Dunn and her loyal sidekick, Elijah Jitterman, venture out into the haunted warehouse next to RASOTA. The two set out on their grueling quest for vengeance, aiming to capture and kill the cruel yet mysterious Monster.",
+            "popularity": 0.0685,
+            "poster_path": "/3P6Gqrqf6bePkaAYwd5F72nZVrz.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oOgQ9TiWfpXgYLsXm5CaJ1fBbuY.jpg",
+            "genre_ids": [
+                37,
+                35,
+                12,
+                18
+            ],
+            "id": 1530669,
+            "title": "Ross Ryler",
+            "original_language": "en",
+            "original_title": "Ross Ryler",
+            "overview": "Ross Ryler is a few weeks away from becoming a deputy under the honorable sheriff Liam Colson, but when his predecessor is viciously killed and left in the woods, all eyes turn to Ross. Fleeing town to avoid wrongful arrest, Ross must figure out how to survive and clear his name.",
+            "popularity": 0.1149,
+            "poster_path": "/m5EWISg2LVKbaoYGrSugLjQ0PJb.jpg",
+            "release_date": "2025-08-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 10.0,
+            "vote_count": 1
+        }
+    ],
+    "total_pages": 9405,
+    "total_results": 188081
+}
